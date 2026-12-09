@@ -17,16 +17,25 @@
   }
   let storage;try{storage=window.localStorage;}catch{}
   let chosen=pick(storage), shown=fallback, loading=null;
+  const pending=new WeakSet();
   function apply(root,photo){
     const old=root.querySelector('.navi-hero-photo'),credit=root.querySelector('.navi-photo-credit');
     if(!old||!credit)return;
     if(photo.id!==fallback.id){
-      // Keep the bundled Fuji photograph beneath the new layer until the
-      // actual display image completes; a network failure never leaves a blank hero.
-      if(root.querySelector('.ctfe-rotating-photo'))return;
-      const img=new Image();img.className='navi-hero-photo ctfe-rotating-photo';img.alt=photo.title;img.style.objectPosition=photo.position;img.style.visibility='hidden';img.referrerPolicy='no-referrer';
-      img.onload=()=>{if(!img.isConnected)return;if(img.naturalWidth&&img.naturalHeight)root.style.setProperty('--ctfe-photo-aspect',String(img.naturalWidth/img.naturalHeight));img.style.visibility='visible';old.alt='';old.setAttribute('aria-hidden','true');credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;credit.title='Photo / '+photo.license+' · Responsive display crop';};
-      img.onerror=()=>img.remove();old.after(img);img.src=photo.src;
+      // Load offscreen, then replace the fallback. It must not show through
+      // the empty margins when the active image uses object-fit: contain.
+      if(root.querySelector('.ctfe-rotating-photo')||pending.has(root))return;
+      pending.add(root);
+      const img=new Image();img.className='navi-hero-photo ctfe-rotating-photo';img.alt=photo.title;img.style.objectPosition=photo.position;img.referrerPolicy='no-referrer';
+      img.onload=()=>{
+        pending.delete(root);
+        if(!root.isConnected||!root.contains(old)||!img.naturalWidth||!img.naturalHeight)return;
+        root.style.setProperty('--ctfe-photo-aspect',String(img.naturalWidth/img.naturalHeight));
+        old.replaceWith(img);
+        credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;credit.title='Photo / '+photo.license+' · Responsive display crop';
+      };
+      img.onerror=()=>pending.delete(root);
+      img.src=photo.src;
     } else {credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;}
   }
   function mount(root){
