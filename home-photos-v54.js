@@ -19,7 +19,7 @@
   let chosen=pick(storage), shown=fallback, loading=null;
   const pending=new WeakSet();
   function apply(root,photo){
-    const old=root.querySelector('.navi-hero-photo'),credit=root.querySelector('.navi-photo-credit');
+    const old=root.querySelector('.navi-hero-photo'),credit=root.nextElementSibling?.querySelector('.navi-photo-credit');
     if(!old||!credit)return;
     if(photo.id!==fallback.id){
       // Load offscreen, then replace the fallback. It must not show through

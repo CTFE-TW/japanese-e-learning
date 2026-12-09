@@ -1101,8 +1101,37 @@
     // Persist opening before showing the prize, or leave the same capsule pending.
     try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(error){state.toolCollection.reveal=tool.id;toast('無法保存開啟結果，請確認瀏覽器儲存設定。');return;}
     updateReviewBadge();
+    const latestPanel=$('.ctfe-latest-tool');
+    if(latestPanel)latestPanel.innerHTML=latestToolHomeHTML();
     openToolboxModal(tool);
   }
+  const TOOL_CHARACTER_PROFILES=Object.freeze({"spanner":["六角鎖定","逛老五金行"],"screwdriver":["十字一轉","修復老收音機"],"hex":["內六角精準轉","組模型機器人"],"combination":["雙面快切換","收集雙面小物"],"adjustable":["萬用開口","逛跳蚤市場"],"ratchet":["喀喀快轉","聽節拍器"],"nipper":["俐落剪線","編彩色手環"],"pliers":["滑牙救援","整理舊零件"],"longnose":["微件夾取","做微縮盆栽"],"cablecutter":["粗線俐落剪","整理音響線"],"cutter":["直線開箱","做紙雕卡片"],"pipecutter":["逐圈切管","畫同心圓"],"tape":["一拉就量","量老街店面的寬度"],"ruler":["直線校準","用方格本畫圖"],"caliper":["三向量測","量各種瓶蓋"],"feeler":["縫隙偵察","壓花做書籤"],"multimeter":["電路尋跡","玩電子積木"],"torque":["定扭鎖緊","整理單車工具"],"hammer":["敲擊微調","打節奏"],"drillbit":["木孔定位","觀察木頭紋路"],"saw":["手鋸推拉","做小木椅"],"riveter":["薄板扣合","收集牛仔扣"],"stripper":["剝皮留芯","編織彩線"],"solder":["微點接合","修老電子鐘"],"toolbox":["分類就位","替小物畫收納地圖"],"drill":["鑽鎖切換","組裝層架"],"circularsaw":["直切板材","畫木作設計圖"],"impact":["窄處鎖付","拼空間方塊"],"nailer":["細釘藏頭","做迷你相框"],"impact-makita":["靜音鎖付","聽雨聲"],"extra-01":["套住六角","收集舊螺帽"],"extra-02":["深處支援","用望遠鏡看鳥"],"extra-03":["T字穩旋","拼字母積木"],"extra-04":["環抱鎖定","看戒指工藝"],"extra-05":["一字對位","練寫招牌字"],"extra-06":["尺寸接力","交換拼圖"],"extra-07":["多段夾口","做各種夾子造型"],"extra-08":["圓管穩夾","研究水路圖"],"extra-09":["夾口扣鎖","收集各式扣件"],"extra-10":["扣環快拆","製作鑰匙圈"],"extra-11":["薄板剪形","剪金屬紙花"],"extra-12":["金屬桿俐落剪","做鐵線小雕塑"],"extra-13":["九十度校對","畫等角圖"],"extra-14":["水泡找平","走訪老建築"],"extra-15":["微距量測","量小石子的直徑"],"extra-16":["細微位移偵測","觀察鐘錶指針"],"extra-17":["遠距測溫","記下不同茶的水溫"],"extra-18":["鉗口測流","讀電路漫畫"],"extra-19":["柔面敲合","玩軟木拼圖"],"extra-20":["表面磨平","保養手作模型"],"extra-21":["中心標記","練習點描"],"extra-22":["內牙成形","畫螺旋紋"],"extra-23":["穩穩固定","壓葉做標本"],"extra-24":["潤滑到位","保養自行車"],"extra-25":["電動快轉","組裝小家具"],"extra-26":["工位照明","夜裡觀察昆蟲"],"extra-27":["表面研磨","磨亮舊徽章"],"extra-28":["熱風均勻加熱","觀察熱縮片變形"],"extra-29":["往復切割","組立木板拼圖"],"extra-30":["碎屑清場","整理工作桌"]});
+
+  const TOOL_BRAND_HQ=Object.freeze({"KTC":["京都府・久御山町","https://ktc.co.jp/company/summary/"],"VESSEL":["大阪府・大阪市東成區","https://www.vessel.co.jp/about/"],"EIGHT":["大阪府・大阪市生野區","https://www.eight-tool.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81"],"TONE":["東京都・荒川區","https://www.tonetool.co.jp/company/history.php"],"TOP":["新潟縣・三條市","https://www.toptools.co.jp/company/profile/"],"Ko-ken":["靜岡縣・掛川市","https://www.koken-tool.co.jp/info.html"],"FUJIYA":["大阪府・東大阪市","https://www.fujiya-kk.com/company/group-info/"],"ENGINEER":["大阪府・大阪市東成區","https://www.nejisaurus.engineer.jp/access"],"TSUNODA":["新潟縣・燕市","https://www.tsunoda-japan.com/profile"],"MERRY":["大阪府・枚方市","https://www.muromoto.co.jp/company/profile.html"],"OLFA":["大阪府・大阪市東成區","https://www.olfa.co.jp/company/overview.html"],"MCC":["三重縣・津市","https://mcccorp.co.jp/company/overview/"],"TAJIMA":["東京都・板橋區","https://www.tjmdesign.com/"],"SHINWA":["新潟縣・三條市","https://www.shinwasokutei.co.jp/corporate-top/corporate/"],"Mitutoyo":["神奈川縣・川崎市","https://www.mitutoyo.co.jp/corporate/network/japan/head-office/"],"Niigata Seiki":["新潟縣・三條市","https://www.niigataseiki.co.jp/company/"],"HIOKI":["長野縣・上田市","https://www.hioki.com/ja/corporate/outline.html"],"OH":["大阪府・東大阪市","https://ohnet.co.jp/profile.html"],"STAR-M":["兵庫縣・三木市","https://www.starminfo.com/jp/company/gaiyo.html"],"Z-SAW":["兵庫縣・三木市","https://www.z-saw.co.jp/saiyou/07_kaisya_mb_gaiyou.html"],"LOBSTER":["大阪府・東大阪市","https://www.lobtex.co.jp/company/outline/honsha/tabid/76/Default.aspx"],"HOZAN":["大阪府・大阪市浪速區","https://www.hozan.co.jp/corp/company/pg/1CompanyProfile/"],"HAKKO":["大阪府・大阪市浪速區","https://www.hakko.com/japan/company/profile.php"],"Makita":["愛知縣・安城市","https://www.makita.co.jp/company/about/data/"],"HiKOKI":["東京都・港區","https://www.koki-holdings.co.jp/corporate/info.html"],"KYOCERA":["廣島縣・福山市","https://www.kyocera-industrialtools.co.jp/company/summary.html"],"MAX":["東京都・中央區","https://www.max-ltd.co.jp/about/company/overview/base01.html"],"ASAHI":["新潟縣・燕市","https://www.asahi-tool.co.jp/company/profile.html"],"MORIMITSU":["東京都・台東區","https://morimitu.co.jp/showroom/"],"A&D":["東京都・豐島區","https://www.aandd.co.jp/company/domestic.html"],"TSUBOSAN":["廣島縣・吳市","https://tsubosan.co.jp/company/about/"],"OSG":["愛知縣・豐川市","https://www.osg.co.jp/about_us/company/profile.html"],"ERON":["岐阜縣・岐阜市","https://www.nabeya.co.jp/company/"],"YAMADA":["東京都・大田區","https://yamadacorp.co.jp/corporate/company/"]});
+
+  function latestToolHomeHTML(){
+    const opened=state.toolCollection.unlocked.filter(id=>id!==state.toolCollection.reveal);
+    const tool=TOOL_COLLECTION.find(item=>item.id===opened[opened.length-1]);
+    const count=opened.length, level=1+Math.floor(count/5), next=5-count%5;
+    const progress=count>=TOOL_COLLECTION.length?'已收集全部角色':`再收集 ${next} 個角色升級`;
+    const header=`<div class="ctfe-latest-tool-head"><div><small>MY TOOL COLLECTION</small><h2 id="ctfeLatestToolTitle">最新收藏角色</h2></div><strong>Lv.${level}</strong></div>`;
+    if(!tool)return `${header}<div class="ctfe-latest-tool-empty"><p>還沒有收藏角色。打開第一顆扭蛋，最新角色就會出現在這裡。</p><small>${progress}</small></div>`;
+    const [skill,hobby]=TOOL_CHARACTER_PROFILES[tool.type];
+    const [city,officialUrl]=TOOL_BRAND_HQ[tool.brand];
+    const bases={turn:[61,66],grip:[65,71],measure:[52,76],repair:[70,62],power:[78,57]};
+    const variation=[...tool.id].reduce((n,c)=>n+c.charCodeAt(0),0);
+    const [baseAttack,baseDefense]=bases[tool.section];
+    const attack=baseAttack+variation%7+2*(level-1), defense=baseDefense+Math.floor(variation/7)%7+2*(level-1);
+    return `${header}<div class="ctfe-latest-tool-card">
+      <div class="ctfe-latest-tool-art">${toolIcon(tool.type)}</div>
+      <div class="ctfe-latest-tool-info"><small>${escapeHTML(tool.brand)}</small><h3>${escapeHTML(tool.nameZh)}</h3><p lang="ja">${escapeHTML(tool.nameJa)}</p><p>${escapeHTML(tool.note)}</p>
+        <dl class="ctfe-latest-tool-stats"><div><dt>攻擊力</dt><dd>${attack}</dd></div><div><dt>防禦力</dt><dd>${defense}</dd></div></dl>
+        <dl class="ctfe-latest-tool-personality"><div><dt>出身地</dt><dd><a href="${escapeHTML(officialUrl)}" target="_blank" rel="noopener noreferrer">${escapeHTML(city)}</a><small>參照品牌總部所在地，並非產品製造地。</small></dd></div><div><dt>特技</dt><dd>${escapeHTML(skill)}</dd></div><div><dt>興趣</dt><dd>${escapeHTML(hobby)}</dd></div></dl>
+        <small>每收集 5 個角色升 1 級。 ${progress}。<br>角色能力僅供收藏趣味，不影響學習成績。</small>
+      </div>
+    </div>`;
+  }
+
   function gachaHTML(collection,revealed,freshDraw=false){
     const pending=!!state.toolCollection.reveal;
     const done=collection.unlocked.length===collection.total;
@@ -1123,7 +1152,7 @@
 
   function toolIcon(type, compact = false) {
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.73" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.75" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function progressBar(percent) {
@@ -1224,11 +1253,16 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.73" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.75" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
             <p class="hero-copy">從點餐、購物到工作現場，練習常用的日語。</p>
+          </div>
+        </section>
+        <section class="ctfe-home-start" aria-label="開始學習">
+          <div class="ctfe-home-photo-note"><a class="navi-photo-credit" href="https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_and_Mount_Fuji_at_sunset_during_the_Momijigari_period.jpg" target="_blank" rel="noopener noreferrer">Photo: Moyan Brenn · CC BY 2.0</a></div>
+          <div class="ctfe-home-start-inner">
             <div class="hero-actions hero-learning-actions">
               ${beginnerLesson ? `<button class="button primary hero-kana-start" type="button" data-action="continue-study" data-lesson="${beginnerLesson.id}" data-index="${Math.min(getLessonStat(beginnerLesson.id).lastIndex || 0, beginnerLesson.items.length - 1)}"><span>初學者推薦</span> 從日語短句開始</button>` : ''}
               <div class="hero-learning-choices" aria-label="選擇學習方式">
@@ -1238,8 +1272,8 @@
               </div>
               ${hasLessonHistory ? `<button class="button secondary hero-resume" type="button" data-action="continue-study" data-lesson="${activeLesson.id}" data-index="${continueIndex}">繼續上次的課程</button>` : ''}
             </div>
+            <div class="japanese-hero-status" aria-label="目前學習狀態"><b class="editorial-kana" aria-hidden="true">あ</b><span>學習進度</span><strong>${homeProgress.coursePercent}%</strong><small>${passed} / ${DATA.lessons.length} 課合格</small></div>
           </div>
-          <div class="japanese-hero-status" aria-label="目前學習狀態"><b class="editorial-kana" aria-hidden="true">あ</b><span>學習進度</span><strong>${homeProgress.coursePercent}%</strong><small>${passed} / ${DATA.lessons.length} 課合格</small></div><a class="navi-photo-credit" href="https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_and_Mount_Fuji_at_sunset_during_the_Momijigari_period.jpg" target="_blank" rel="noopener noreferrer">Photo: Moyan Brenn · CC BY 2.0</a>
         </section>
 
         ${homeCheer()}
@@ -1283,7 +1317,7 @@
           <button class="button primary kana-first-action" type="button" data-route="writing">${kana.rowsDone || kana.charDone ? '繼續練習' : '開始練習'} →</button>
         </section>
 
-        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>WORLD RADIO · 線上廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>收聽日本與世界的直播電台。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
+        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>收聽日語音樂電台：當紅 J-Pop 與昭和經典。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
 
         <section class="stats-grid" aria-label="學習進度">
           <div class="stat-card"><div class="stat-label">已學項目</div><div class="stat-value">${studied}<small>/ ${allItems.length}</small></div></div>
@@ -1338,6 +1372,7 @@
           </div>
           <button class="button primary toolbox-open-button" type="button" data-action="open-toolbox" aria-haspopup="dialog" aria-controls="toolboxModal">查看工具箱 →</button>
         </section>
+        <section class="ctfe-latest-tool" aria-labelledby="ctfeLatestToolTitle">${latestToolHomeHTML()}</section>
       </div>`;
     window.CTFEHomePhotos?.mount(main.querySelector('.japanese-editorial-hero'));
   }
@@ -2433,7 +2468,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.73')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.75')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group"><h3>個人學習設定</h3><button class="button secondary" type="button" data-action="edit-profile">變更暱稱、性別與職業</button></section><section class="setting-group"><h3>讀音顯示</h3><p>可依程度逐步隱藏輔助資訊。</p>
               ${settingSwitch('showReading','假名／振假名','最優先的日語讀音',state.settings.showReading)}

@@ -80,7 +80,7 @@
     const active = isBusyOrPlaying();
     return `<div class="radio-home-heading">
       <div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div>
-      <div class="radio-home-title"><span>WORLD RADIO · 線上廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>收聽台灣的經典金曲、爵士與古典音樂，也可切換日本、紐約、西班牙與夏威夷的直播電台。</p></div>
+      <div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>收聽日語音樂電台：當紅 J-Pop 與昭和經典。</p></div>
       <button type="button" class="radio-home-play${active ? ' is-playing' : ''}" data-radio-action="toggle" aria-label="${active ? '暫停' : '播放'} ${escapeHTML(station.name)}">
         <span aria-hidden="true">${active ? 'Ⅱ' : '▶'}</span><b>${active ? '暫停' : state.status === 'paused' ? '繼續播放' : '播放電台'}</b>
       </button>
