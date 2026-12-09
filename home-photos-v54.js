@@ -25,7 +25,7 @@
       // actual display image completes; a network failure never leaves a blank hero.
       if(root.querySelector('.ctfe-rotating-photo'))return;
       const img=new Image();img.className='navi-hero-photo ctfe-rotating-photo';img.alt=photo.title;img.style.objectPosition=photo.position;img.style.visibility='hidden';img.referrerPolicy='no-referrer';
-      img.onload=()=>{if(!img.isConnected)return;img.style.visibility='visible';old.alt='';old.setAttribute('aria-hidden','true');credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;credit.title='Photo / '+photo.license+' · Responsive display crop';};
+      img.onload=()=>{if(!img.isConnected)return;if(img.naturalWidth&&img.naturalHeight)root.style.setProperty('--ctfe-photo-aspect',String(img.naturalWidth/img.naturalHeight));img.style.visibility='visible';old.alt='';old.setAttribute('aria-hidden','true');credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;credit.title='Photo / '+photo.license+' · Responsive display crop';};
       img.onerror=()=>img.remove();old.after(img);img.src=photo.src;
     } else {credit.href=photo.page;credit.textContent=photo.title+' · '+photo.author+' · '+photo.license;}
   }

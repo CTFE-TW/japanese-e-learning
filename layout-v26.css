@@ -85,3 +85,23 @@ body[data-section="japanese"] .particle-page {max-width:none;}
   #modalRoot .modal.vocab-unit-modal{--ctfe-dialog-width:1040px}
   #modalRoot .modal.toolbox-modal{--ctfe-dialog-width:1120px}
 }
+
+/* The home banner and its message use the same container as the profile card. */
+body[data-route="home"] .home-page>:is(.japanese-editorial-hero,.cheers-card){
+  box-sizing:border-box;width:calc(100% - 40px);max-width:1160px;margin-inline:auto;
+}
+body[data-route="home"] .home-page>.cheers-card{margin-block:16px}
+body[data-route="home"] .home-page>.japanese-editorial-hero{overflow:hidden;border-radius:14px}
+@media(min-width:761px){
+  body[data-route="home"] .home-page>.japanese-editorial-hero{
+    height:clamp(440px,calc(min(1160px,100vw - 40px) / var(--ctfe-photo-aspect,1.639)),690px);
+    min-height:0;padding:clamp(28px,4vw,58px);background:#17383c;
+  }
+  .japanese-editorial-hero .navi-hero-photo{object-fit:contain;object-position:center top!important}
+}
+@media(max-width:760px), (max-width:950px) and (orientation:landscape) and (pointer:coarse){
+  body[data-route="home"] .home-page>:is(.japanese-editorial-hero,.cheers-card){
+    width:calc(100% - var(--navi-gutter-left) - var(--navi-gutter-right));
+    margin-inline:var(--navi-gutter-left) var(--navi-gutter-right);
+  }
+}
