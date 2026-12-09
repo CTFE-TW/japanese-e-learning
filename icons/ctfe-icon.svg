@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="CTFE Japanese e-Learning app icon">
+  <defs>
+    <linearGradient id="ink" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#194855"/><stop offset="1" stop-color="#0B252F"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#A6E7FF"/><stop offset="1" stop-color="#49B9EB"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#ink)" d="M0 0h512v512H0z"/>
+  <path fill="#F1F7F7" d="M276 114c-83 0-158 56-158 141 0 89 67 144 157 144v-52c-61 0-105-33-105-91 0-54 43-89 106-89z"/>
+  <path fill="url(#blue)" d="M222 232c39 0 63-14 91-32 23-16 48-32 80-32v50c-22 0-41 13-57 24-31 21-63 41-114 41z"/>
+  <path fill="#F1F7F7" d="M222 298c52 0 84-19 120-42 19-12 37-22 51-23v50c-13 0-25 7-42 18v98h-50v-75c-25 10-50 16-79 16z"/>
+</svg>

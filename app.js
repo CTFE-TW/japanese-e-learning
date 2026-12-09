@@ -1123,7 +1123,7 @@
 
   function toolIcon(type, compact = false) {
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.69" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.71" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function progressBar(percent) {
@@ -1224,7 +1224,7 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.69" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.71" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
@@ -1319,7 +1319,7 @@
           <div><h2>情境會話</h2><p>選擇想練習的生活或工作情境。</p></div>
         </div>
         <section class="lesson-grid">
-          ${DATA.lessons.map(lesson => renderLessonCard(lesson, getLessonStat(lesson.id))).join('')}
+          ${DATA.lessons.map(lesson => renderLessonCard(lesson, getLessonStat(lesson.id), { showCompletion:true })).join('')}
         </section>
 
         <div class="info-strip">
@@ -1342,19 +1342,21 @@
     window.CTFEHomePhotos?.mount(main.querySelector('.japanese-editorial-hero'));
   }
 
-  function renderLessonCard(lesson, stat) {
+  function renderLessonCard(lesson, stat, { showCompletion = false } = {}) {
     const learned = stat.studied.filter(id => itemMap.has(id)).length;
     const percent = Math.round(learned / lesson.items.length * 100);
+    const passedGroups = stat.sessionBest.slice(0,4).filter(score => score >= DATA.passPercent).length;
+    const complete = showCompletion && passedGroups === 4;
     return `
       <button type="button" class="lesson-card" data-action="open-lesson" data-lesson="${lesson.id}">
         <div class="lesson-card-top">
           <div class="lesson-icon">${lesson.icon}</div>
           <div class="lesson-title"><h3>${escapeHTML(lesson.titleZh)}</h3></div>
-          <span class="lesson-badge">${escapeHTML(lesson.level)}</span>
+          ${complete ? `<span class="lesson-card-tags"><span class="lesson-completion"><span aria-hidden="true">✓</span> 已完成</span><span class="lesson-badge">${escapeHTML(lesson.level)}</span></span>` : `<span class="lesson-badge">${escapeHTML(lesson.level)}</span>`}
         </div>
         <p class="lesson-description">${escapeHTML(lesson.description)}</p>
         <div class="progress-track" aria-label="${percent}%"><div class="progress-bar" style="width:${percent}%"></div></div>
-        <div class="lesson-meta"><span>${learned} / ${lesson.items.length} 已學｜${stat.sessionBest.filter(score => score >= 80).length} / 4 組合格</span>${renderStars(stat.stars)}</div>
+        <div class="lesson-meta"><span>${learned} / ${lesson.items.length} 已學｜${passedGroups} / 4 組合格</span>${renderStars(stat.stars)}</div>
       </button>`;
   }
 
@@ -2431,7 +2433,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.69')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.71')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group"><h3>個人學習設定</h3><button class="button secondary" type="button" data-action="edit-profile">變更暱稱、性別與職業</button></section><section class="setting-group"><h3>讀音顯示</h3><p>可依程度逐步隱藏輔助資訊。</p>
               ${settingSwitch('showReading','假名／振假名','最優先的日語讀音',state.settings.showReading)}

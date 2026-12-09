@@ -59,3 +59,29 @@ body[data-section="japanese"] .particle-page {max-width:none;}
 .japanese-editorial-hero .hero-learning-choices .button{flex:1 0 auto}
 .study-card .study-first-sentences{padding-top:14px;padding-bottom:6px}
 .settings-version{margin:4px 0 0;color:var(--muted);font-size:.875rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.lesson-card-tags{flex:none;display:grid;justify-items:end;gap:4px}
+.lesson-card-tags .lesson-completion{
+  display:inline-flex;align-items:center;gap:3px;padding:4px 6px;white-space:nowrap;
+  border:1px solid #bfd3c6;border-radius:4px;background:#e7f0e8;color:#22513d;
+  font:750 .75rem/1.2 system-ui,"Noto Sans TC",sans-serif;
+}
+
+/* Dialog widths reflect the content, rather than just an ineffective max-width. */
+@media (min-width:700px){
+  #modalRoot .modal-backdrop{
+    box-sizing:border-box;grid-template-columns:minmax(0,1fr);place-items:center;
+    padding:clamp(16px,2.1vw,32px);
+  }
+  #modalRoot .modal{
+    --ctfe-dialog-width:700px;
+    width:min(100%,var(--ctfe-dialog-width));max-width:100%;min-width:0;
+    max-height:min(90vh,920px);max-height:min(90dvh,920px);
+    box-sizing:border-box;
+  }
+  #modalRoot .modal[aria-labelledby="settingsTitle"]{--ctfe-dialog-width:640px}
+  #modalRoot .modal.quiz-modal{--ctfe-dialog-width:760px}
+  #modalRoot .modal.wide-modal{--ctfe-dialog-width:960px}
+  #modalRoot .modal.vocab-library-modal{--ctfe-dialog-width:920px}
+  #modalRoot .modal.vocab-unit-modal{--ctfe-dialog-width:1040px}
+  #modalRoot .modal.toolbox-modal{--ctfe-dialog-width:1120px}
+}
