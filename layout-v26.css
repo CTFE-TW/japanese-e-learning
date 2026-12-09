@@ -138,7 +138,8 @@ body[data-route="home"] .home-page>.japanese-editorial-hero{
 }
 
 /* The latest opened capsule is the last feature on the main page. */
-.home-page .ctfe-latest-tool{box-sizing:border-box;margin-block:18px 28px;overflow:hidden;border:1px solid #bed0c5;border-radius:14px;background:#f3f7f2;color:#133d38}
+.home-page .ctfe-latest-tool,#toolboxModal .ctfe-latest-tool{box-sizing:border-box;margin-block:18px 28px;overflow:hidden;border:1px solid #bed0c5;border-radius:14px;background:#f3f7f2;color:#133d38}
+#toolboxModal .modal-body > .ctfe-latest-tool{margin-block:0 16px}
 .ctfe-latest-tool-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px clamp(14px,3vw,30px);background:#173e3b;color:#f6f9f5}
 .ctfe-latest-tool-head small{font-size:.71rem;letter-spacing:.13em;color:#c2dcd2}
 .ctfe-latest-tool-head h2{font-size:clamp(1.05rem,2.2vw,1.54rem);line-height:1.25;margin:3px 0}
@@ -163,3 +164,10 @@ body[data-route="home"] .home-page>.japanese-editorial-hero{
 .ctfe-latest-tool-personality dd{margin:0;font-weight:700;overflow-wrap:anywhere}
 .ctfe-latest-tool-personality a{color:#164936;text-decoration-thickness:1px;text-underline-offset:.18em}
 .ctfe-latest-tool-personality dd small{display:block;font-weight:400;font-size:.73rem;margin-top:.22em}
+
+/* Independent broadcaster links are visually separate from in-app playback. */
+.ctfe-radio-official{display:flex;gap:10px 16px;flex-wrap:wrap;margin-top:10px;font-size:.84rem}
+.ctfe-radio-official a{color:inherit;text-underline-offset:.18em}
+.radio-dock-panel .ctfe-radio-official{padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:760px){.radio-home-card .radio-station-grid{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}}
+@media(max-width:370px){.radio-home-card .radio-station-chip{padding-inline:7px}.radio-home-card .radio-station-chip strong{overflow-wrap:anywhere;white-space:normal}}

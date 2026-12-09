@@ -1101,20 +1101,21 @@
     // Persist opening before showing the prize, or leave the same capsule pending.
     try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(error){state.toolCollection.reveal=tool.id;toast('無法保存開啟結果，請確認瀏覽器儲存設定。');return;}
     updateReviewBadge();
-    const latestPanel=$('.ctfe-latest-tool');
-    if(latestPanel)latestPanel.innerHTML=latestToolHomeHTML();
+    const latestHomePanel=$('.home-page > .ctfe-latest-tool', main);
+    if(latestHomePanel)latestHomePanel.innerHTML=latestToolCardHTML();
     openToolboxModal(tool);
   }
   const TOOL_CHARACTER_PROFILES=Object.freeze({"spanner":["六角鎖定","逛老五金行"],"screwdriver":["十字一轉","修復老收音機"],"hex":["內六角精準轉","組模型機器人"],"combination":["雙面快切換","收集雙面小物"],"adjustable":["萬用開口","逛跳蚤市場"],"ratchet":["喀喀快轉","聽節拍器"],"nipper":["俐落剪線","編彩色手環"],"pliers":["滑牙救援","整理舊零件"],"longnose":["微件夾取","做微縮盆栽"],"cablecutter":["粗線俐落剪","整理音響線"],"cutter":["直線開箱","做紙雕卡片"],"pipecutter":["逐圈切管","畫同心圓"],"tape":["一拉就量","量老街店面的寬度"],"ruler":["直線校準","用方格本畫圖"],"caliper":["三向量測","量各種瓶蓋"],"feeler":["縫隙偵察","壓花做書籤"],"multimeter":["電路尋跡","玩電子積木"],"torque":["定扭鎖緊","整理單車工具"],"hammer":["敲擊微調","打節奏"],"drillbit":["木孔定位","觀察木頭紋路"],"saw":["手鋸推拉","做小木椅"],"riveter":["薄板扣合","收集牛仔扣"],"stripper":["剝皮留芯","編織彩線"],"solder":["微點接合","修老電子鐘"],"toolbox":["分類就位","替小物畫收納地圖"],"drill":["鑽鎖切換","組裝層架"],"circularsaw":["直切板材","畫木作設計圖"],"impact":["窄處鎖付","拼空間方塊"],"nailer":["細釘藏頭","做迷你相框"],"impact-makita":["靜音鎖付","聽雨聲"],"extra-01":["套住六角","收集舊螺帽"],"extra-02":["深處支援","用望遠鏡看鳥"],"extra-03":["T字穩旋","拼字母積木"],"extra-04":["環抱鎖定","看戒指工藝"],"extra-05":["一字對位","練寫招牌字"],"extra-06":["尺寸接力","交換拼圖"],"extra-07":["多段夾口","做各種夾子造型"],"extra-08":["圓管穩夾","研究水路圖"],"extra-09":["夾口扣鎖","收集各式扣件"],"extra-10":["扣環快拆","製作鑰匙圈"],"extra-11":["薄板剪形","剪金屬紙花"],"extra-12":["金屬桿俐落剪","做鐵線小雕塑"],"extra-13":["九十度校對","畫等角圖"],"extra-14":["水泡找平","走訪老建築"],"extra-15":["微距量測","量小石子的直徑"],"extra-16":["細微位移偵測","觀察鐘錶指針"],"extra-17":["遠距測溫","記下不同茶的水溫"],"extra-18":["鉗口測流","讀電路漫畫"],"extra-19":["柔面敲合","玩軟木拼圖"],"extra-20":["表面磨平","保養手作模型"],"extra-21":["中心標記","練習點描"],"extra-22":["內牙成形","畫螺旋紋"],"extra-23":["穩穩固定","壓葉做標本"],"extra-24":["潤滑到位","保養自行車"],"extra-25":["電動快轉","組裝小家具"],"extra-26":["工位照明","夜裡觀察昆蟲"],"extra-27":["表面研磨","磨亮舊徽章"],"extra-28":["熱風均勻加熱","觀察熱縮片變形"],"extra-29":["往復切割","組立木板拼圖"],"extra-30":["碎屑清場","整理工作桌"]});
 
   const TOOL_BRAND_HQ=Object.freeze({"KTC":["京都府・久御山町","https://ktc.co.jp/company/summary/"],"VESSEL":["大阪府・大阪市東成區","https://www.vessel.co.jp/about/"],"EIGHT":["大阪府・大阪市生野區","https://www.eight-tool.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81"],"TONE":["東京都・荒川區","https://www.tonetool.co.jp/company/history.php"],"TOP":["新潟縣・三條市","https://www.toptools.co.jp/company/profile/"],"Ko-ken":["靜岡縣・掛川市","https://www.koken-tool.co.jp/info.html"],"FUJIYA":["大阪府・東大阪市","https://www.fujiya-kk.com/company/group-info/"],"ENGINEER":["大阪府・大阪市東成區","https://www.nejisaurus.engineer.jp/access"],"TSUNODA":["新潟縣・燕市","https://www.tsunoda-japan.com/profile"],"MERRY":["大阪府・枚方市","https://www.muromoto.co.jp/company/profile.html"],"OLFA":["大阪府・大阪市東成區","https://www.olfa.co.jp/company/overview.html"],"MCC":["三重縣・津市","https://mcccorp.co.jp/company/overview/"],"TAJIMA":["東京都・板橋區","https://www.tjmdesign.com/"],"SHINWA":["新潟縣・三條市","https://www.shinwasokutei.co.jp/corporate-top/corporate/"],"Mitutoyo":["神奈川縣・川崎市","https://www.mitutoyo.co.jp/corporate/network/japan/head-office/"],"Niigata Seiki":["新潟縣・三條市","https://www.niigataseiki.co.jp/company/"],"HIOKI":["長野縣・上田市","https://www.hioki.com/ja/corporate/outline.html"],"OH":["大阪府・東大阪市","https://ohnet.co.jp/profile.html"],"STAR-M":["兵庫縣・三木市","https://www.starminfo.com/jp/company/gaiyo.html"],"Z-SAW":["兵庫縣・三木市","https://www.z-saw.co.jp/saiyou/07_kaisya_mb_gaiyou.html"],"LOBSTER":["大阪府・東大阪市","https://www.lobtex.co.jp/company/outline/honsha/tabid/76/Default.aspx"],"HOZAN":["大阪府・大阪市浪速區","https://www.hozan.co.jp/corp/company/pg/1CompanyProfile/"],"HAKKO":["大阪府・大阪市浪速區","https://www.hakko.com/japan/company/profile.php"],"Makita":["愛知縣・安城市","https://www.makita.co.jp/company/about/data/"],"HiKOKI":["東京都・港區","https://www.koki-holdings.co.jp/corporate/info.html"],"KYOCERA":["廣島縣・福山市","https://www.kyocera-industrialtools.co.jp/company/summary.html"],"MAX":["東京都・中央區","https://www.max-ltd.co.jp/about/company/overview/base01.html"],"ASAHI":["新潟縣・燕市","https://www.asahi-tool.co.jp/company/profile.html"],"MORIMITSU":["東京都・台東區","https://morimitu.co.jp/showroom/"],"A&D":["東京都・豐島區","https://www.aandd.co.jp/company/domestic.html"],"TSUBOSAN":["廣島縣・吳市","https://tsubosan.co.jp/company/about/"],"OSG":["愛知縣・豐川市","https://www.osg.co.jp/about_us/company/profile.html"],"ERON":["岐阜縣・岐阜市","https://www.nabeya.co.jp/company/"],"YAMADA":["東京都・大田區","https://yamadacorp.co.jp/corporate/company/"]});
 
-  function latestToolHomeHTML(){
+  function latestToolCardHTML({titleId="ctfeLatestToolTitle", hideEmpty=false}={}){
     const opened=state.toolCollection.unlocked.filter(id=>id!==state.toolCollection.reveal);
     const tool=TOOL_COLLECTION.find(item=>item.id===opened[opened.length-1]);
+    if(!tool && hideEmpty)return '';
     const count=opened.length, level=1+Math.floor(count/5), next=5-count%5;
     const progress=count>=TOOL_COLLECTION.length?'已收集全部角色':`再收集 ${next} 個角色升級`;
-    const header=`<div class="ctfe-latest-tool-head"><div><small>MY TOOL COLLECTION</small><h2 id="ctfeLatestToolTitle">最新收藏角色</h2></div><strong>Lv.${level}</strong></div>`;
+    const header=`<div class="ctfe-latest-tool-head"><div><h2 id="${titleId}">最新收藏角色</h2></div><strong>Lv.${level}</strong></div>`;
     if(!tool)return `${header}<div class="ctfe-latest-tool-empty"><p>還沒有收藏角色。打開第一顆扭蛋，最新角色就會出現在這裡。</p><small>${progress}</small></div>`;
     const [skill,hobby]=TOOL_CHARACTER_PROFILES[tool.type];
     const [city,officialUrl]=TOOL_BRAND_HQ[tool.brand];
@@ -1152,7 +1153,7 @@
 
   function toolIcon(type, compact = false) {
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.75" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.76" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function progressBar(percent) {
@@ -1176,8 +1177,8 @@
         </section>
 
         <section class="progress-section">
-          <div class="section-heading compact"><div><h2>單字集</h2><p>三種單字集分開計算。完成20字測驗後才算一個單元完成。</p></div></div>
-          <div class="progress-module-grid">${bookSpecs.map(book=>{const units=vocabUnits.filter(u=>u.bookId===book.book_id); const passedUnits=units.filter(u=>getVocabStat(u.unitId).passed).length; const starCount=units.reduce((n,u)=>n+getVocabStat(u.unitId).stars,0); const unitPercent=Math.round((passedUnits/Math.max(1,units.length))*100); return `<article class="progress-module-card"><div class="module-head"><div><strong>${escapeHTML(book.title_zh_tw)}</strong><small>${escapeHTML(book.subtitle_zh_tw||'')}</small></div><span class="status-pill ${passedUnits===units.length&&units.length?'passed':'studying'}">${passedUnits}/${units.length} 單元</span></div><div class="module-number">${unitPercent}% <small>★ ${starCount}</small></div>${progressBar(unitPercent)}<p>每個單元學完後即可進行測驗。</p><button class="button secondary small" type="button" data-action="open-vocab-library" data-book="${book.book_id}">打開單字集</button></article>`}).join('')}</div>
+          <div class="section-heading compact"><div><h2>單字集</h2><p>每個單元有 20 個單字。</p></div></div>
+          <div class="progress-module-grid">${bookSpecs.map(book=>{const units=vocabUnits.filter(u=>u.bookId===book.book_id); const passedUnits=units.filter(u=>getVocabStat(u.unitId).passed).length; const starCount=units.reduce((n,u)=>n+getVocabStat(u.unitId).stars,0); const unitPercent=Math.round((passedUnits/Math.max(1,units.length))*100); return `<article class="progress-module-card"><div class="module-head"><div><strong>${escapeHTML(book.title_zh_tw)}</strong><small>${escapeHTML(book.subtitle_zh_tw||'')}</small></div><span class="status-pill ${passedUnits===units.length&&units.length?'passed':'studying'}">${passedUnits}/${units.length} 單元</span></div><div class="module-number">${unitPercent}% <small>★ ${starCount}</small></div>${progressBar(unitPercent)}<button class="button secondary small" type="button" data-action="open-vocab-library" data-book="${book.book_id}">打開單字集</button></article>`}).join('')}</div>
         </section>
 
         <section class="progress-section">
@@ -1253,7 +1254,7 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.75" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.76" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
@@ -1317,7 +1318,7 @@
           <button class="button primary kana-first-action" type="button" data-route="writing">${kana.rowsDone || kana.charDone ? '繼續練習' : '開始練習'} →</button>
         </section>
 
-        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>收聽日語音樂電台：當紅 J-Pop 與昭和經典。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
+        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>日本流行音樂、爵士樂與日語新聞。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
 
         <section class="stats-grid" aria-label="學習進度">
           <div class="stat-card"><div class="stat-label">已學項目</div><div class="stat-value">${studied}<small>/ ${allItems.length}</small></div></div>
@@ -1372,7 +1373,7 @@
           </div>
           <button class="button primary toolbox-open-button" type="button" data-action="open-toolbox" aria-haspopup="dialog" aria-controls="toolboxModal">查看工具箱 →</button>
         </section>
-        <section class="ctfe-latest-tool" aria-labelledby="ctfeLatestToolTitle">${latestToolHomeHTML()}</section>
+        <section class="ctfe-latest-tool" aria-labelledby="ctfeLatestToolTitle">${latestToolCardHTML()}</section>
       </div>`;
     window.CTFEHomePhotos?.mount(main.querySelector('.japanese-editorial-hero'));
   }
@@ -1391,7 +1392,7 @@
         </div>
         <p class="lesson-description">${escapeHTML(lesson.description)}</p>
         <div class="progress-track" aria-label="${percent}%"><div class="progress-bar" style="width:${percent}%"></div></div>
-        <div class="lesson-meta"><span>${learned} / ${lesson.items.length} 已學｜${passedGroups} / 4 組合格</span>${renderStars(stat.stars)}</div>
+        <div class="lesson-meta"><span>${learned} / ${lesson.items.length} 已學｜已通過 ${passedGroups} / 4 組測驗</span>${renderStars(stat.stars)}</div>
       </button>`;
   }
 
@@ -1406,17 +1407,21 @@
       ['grammar','文法重點'],
       ['stars','星星熟練度']
     ];
+    const latestTitleId='ctfeToolboxLatestToolTitle';
+    const latestCard=latestToolCardHTML({titleId:latestTitleId, hideEmpty:true});
     if(!$('#toolboxModal', modalRoot)) toolboxReturnFocus = document.activeElement;
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section id="toolboxModal" class="modal wide-modal toolbox-modal" role="dialog" aria-modal="true" aria-labelledby="toolboxModalTitle" aria-describedby="toolboxModalDescription" data-modal-panel>
           <header class="modal-header"><div><div class="toolbox-modal-kicker">日本工具收藏</div><h2 id="toolboxModalTitle" tabindex="-1">我的日本工具箱</h2></div><button class="modal-close" type="button" data-action="close-modal" aria-label="關閉工具箱">×</button></header>
           <div class="modal-body">
+            ${latestCard ? `<section class="ctfe-latest-tool" aria-labelledby="${latestTitleId}">${latestCard}</section>` : ''}
             ${gachaHTML(collection,revealed,freshDraw)}
             <section class="toolbox-modal-summary">
               <div><strong>工具點數 ${collection.score} / 100</strong><span>已收集 ${collection.unlocked.length} / ${collection.total} 件</span></div>
               ${progressBar(collection.score)}
-              <p id="toolboxModalDescription">工具收藏共規劃 ${TOOL_COLLECTION.length} 件，目前有 ${TOOL_COLLECTION.filter(isToolArtReady).length} 個角色可收集。未使用的扭蛋機會會保留。角色圖為非官方教學插圖。工具點數及各課程達成目標各提供一次扭蛋機會，不重複計算。已收藏的工具不會消失，也不會再次抽中。若要集滿全部工具，需要完成兩種職業的相關目標。<br>目前計分：${collection.route==='classic'?'一般學習':escapeHTML(CAREERS[collection.route].title)+'・職業學習'}。職業路線目標：假名及音變化、15 個職業單字、15 句職業會話、8 張一句日語卡、20 題助詞；職業答對合計 30 項。</p>
+              <p id="toolboxModalDescription">完成學習目標就能抽扭蛋，已收藏的角色不會重複抽中。</p>
+              <details class="gacha-rules"><summary>抽獎規則</summary><p>未使用的抽獎機會會保留。累積點數及通過課程目標，各可獲得抽獎機會。若要集滿所有角色，須完成兩種職業的學習目標。角色圖為非官方教學插圖。</p><p>職業學習目標：練習假名與音變化、答對 15 個單字與 15 句會話、完成 8 張短句卡、答對 20 題助詞。</p></details>
               <div class="tool-score-breakdown">${parts.map(([key,label]) => { const part=collection.breakdown[key]; return `<div><span>${label}</span><strong>${Math.round(part.points)} / ${part.max} 點</strong><div class="tool-mini-track"><i style="width:${part.percent}%"></i></div></div>`; }).join('')}</div>
               <div class="toolbox-next-callout">${collection.available?'已有扭蛋機會，現在就可以抽！':collection.banked?'扭蛋機會已保留，等待新角色登場。':collection.next?`下一個點數目標：${collection.next.threshold} 點。`:collection.pendingAchievement?'繼續完成課程目標，獲得更多扭蛋機會。':'所有學習目標的扭蛋機會已取得。'}</div>
               <details class="gacha-goals"><summary>查看學習目標（${collection.earned} / ${collection.total}）</summary><ul>${TOOL_COLLECTION.filter(t=>t.achievement).map(t=>`<li>${escapeHTML(t.condition)}：${Math.min(t.target,collection.achievements[t.achievement])} / ${t.target} ${t.unit}</li>`).join('')}</ul></details>
@@ -2468,7 +2473,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.75')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.76')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group"><h3>個人學習設定</h3><button class="button secondary" type="button" data-action="edit-profile">變更暱稱、性別與職業</button></section><section class="setting-group"><h3>讀音顯示</h3><p>可依程度逐步隱藏輔助資訊。</p>
               ${settingSwitch('showReading','假名／振假名','最優先的日語讀音',state.settings.showReading)}
@@ -2478,7 +2483,7 @@
             </section>
             <section class="setting-group"><h3>日語聲音與速度</h3><p>讀音與語調會依裝置上的日語聲音而異。可以切換聲音，再用同一句話試聽。</p><label for="japaneseVoiceSelect">日語聲音</label><div><select id="japaneseVoiceSelect"><option value="">自動選擇</option></select></div><label for="audioRateRange">一般播放速度</label><div class="range-row"><input id="audioRateRange" type="range" min="0.65" max="1.15" step="0.05" value="${state.settings.audioRate}"><output id="audioRateValue" class="range-value">${Number(state.settings.audioRate).toFixed(2)}×</output></div><div style="margin-top:10px"><button class="button secondary small" type="button" data-action="test-voice">🔊 試聽同一句話</button></div></section>
             <section class="setting-group"><h3>學習紀錄</h3><p>清除後無法復原。</p><button class="button danger" type="button" data-action="reset-progress">清除所有進度</button></section>
-            <section class="setting-group"><p style="margin:0">合格標準 ${DATA.passPercent}%｜共 ${allItems.length} 項</p></section>
+            
           </div>
         </section>
       </div>`;
