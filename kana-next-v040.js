@@ -194,7 +194,7 @@
       label_zh_tw: '完成平假名與片假名基本 92 字後開始'
     },
     display_order: ['日語', '平假名', '注音近似', '繁體中文'],
-    zhuyin_notice_zh_tw: '注音只提供台灣初學者記憶發音的近似提示，不能完全代替日語原音。請搭配日語語音練習。',
+    zhuyin_notice_zh_tw: '注音只提供台灣初學者記憶發音的近似提示，不能完全代替日語原音。',
     groups: GROUPS
   };
 
@@ -503,7 +503,6 @@
                   <h3>${escapeHTML(group.title_zh_tw)}<span lang="ja">${escapeHTML(group.title_ja)}</span></h3>
                   <p>${group.items.length} 個學習項目</p>
                 </div>
-                <button class="kn-speak" type="button" data-speak="${escapeHTML(group.speech_text_ja)}">🔊 聽這一組</button>
               </div>
               <div class="kn-sequences">
                 ${group.character_list.map((sequence) => `<span lang="ja">${escapeHTML(sequence)}</span>`).join('')}
@@ -523,7 +522,6 @@
                       <span class="kn-word-kana" lang="ja">${escapeHTML(item.representative_word.kana)}</span>
                       <span class="kn-word-zhuyin">${escapeHTML(item.representative_word.zhuyin_approx)}</span>
                       <span class="kn-word-zh">${escapeHTML(item.representative_word.zh_tw)}</span>
-                      <button type="button" data-speak="${escapeHTML(item.speech_text_ja)}" aria-label="播放 ${escapeHTML(item.representative_word.ja)}">🔊</button>
                     </div>
                     ${item.note_zh_tw ? `<p class="kn-note">${escapeHTML(item.note_zh_tw)}</p>` : ''}
                   </article>

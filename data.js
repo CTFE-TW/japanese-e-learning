@@ -22949,7 +22949,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L1_U1",
       "level": 1,
       "unitNo": 1,
-      "titleZh": "聽起來很像的日語｜Level 1-1",
+      "titleZh": "聽起來很像的日語｜第 1 課・練習 1",
       "goalZh": "先從發音最容易聯想到中文或台語的20個詞開始。",
       "items": [
         {
@@ -23219,7 +23219,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L1_U2",
       "level": 1,
       "unitNo": 2,
-      "titleZh": "聽起來很像的日語｜Level 1-2",
+      "titleZh": "聽起來很像的日語｜第 1 課・練習 2",
       "goalZh": "繼續利用中文漢字與部分相似的發音來記日語。",
       "items": [
         {
@@ -23489,7 +23489,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L2_U1",
       "level": 2,
       "unitNo": 1,
-      "titleZh": "聽起來很像的日語｜Level 2-1",
+      "titleZh": "聽起來很像的日語｜第 2 課・練習 1",
       "goalZh": "學習部分發音相近、搭配漢字就很好記的20個詞。",
       "items": [
         {
@@ -23759,7 +23759,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L2_U2",
       "level": 2,
       "unitNo": 2,
-      "titleZh": "聽起來很像的日語｜Level 2-2",
+      "titleZh": "聽起來很像的日語｜第 2 課・練習 2",
       "goalZh": "繼續利用漢字與部分相似的音，學會工作與日常都常見的20個詞。",
       "items": [
         {
@@ -24029,7 +24029,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L3_U1",
       "level": 3,
       "unitNo": 1,
-      "titleZh": "聽起來很像的日語｜Level 3-1",
+      "titleZh": "聽起來很像的日語｜第 3 課・練習 1",
       "goalZh": "這一級以「漢字和意思很容易看懂」為主，重點練習日語讀音。",
       "items": [
         {
@@ -24299,7 +24299,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L3_U2",
       "level": 3,
       "unitNo": 2,
-      "titleZh": "聽起來很像的日語｜Level 3-2",
+      "titleZh": "聽起來很像的日語｜第 3 課・練習 2",
       "goalZh": "利用繁體中文熟悉的漢字與意思，集中記住日語讀音。",
       "items": [
         {
@@ -24569,7 +24569,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L4_U1",
       "level": 4,
       "unitNo": 1,
-      "titleZh": "聽起來很像的日語｜Level 4-1 同字不同義",
+      "titleZh": "聽起來很像的日語｜第 4 課・練習 1 同字不同義",
       "goalZh": "學會20個最容易因中文漢字而誤解的日語詞。",
       "items": [
         {
@@ -24839,7 +24839,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L4_U2",
       "level": 4,
       "unitNo": 2,
-      "titleZh": "聽起來很像的日語｜Level 4-2 漢字陷阱",
+      "titleZh": "聽起來很像的日語｜第 4 課・練習 2 漢字陷阱",
       "goalZh": "避免看到熟悉漢字就直接套用中文意思。",
       "items": [
         {
@@ -25109,7 +25109,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L5_U1",
       "level": 5,
       "unitNo": 1,
-      "titleZh": "用漢字記日語｜Level 5-1 實用熟語",
+      "titleZh": "用漢字記日語｜第 5 課・練習 1 實用熟語",
       "goalZh": "利用熟悉的漢字與意思，快速擴充實際會用到的日語熟語。",
       "items": [
         {
@@ -25379,7 +25379,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L5_U2",
       "level": 5,
       "unitNo": 2,
-      "titleZh": "用漢字記日語｜Level 5-2 實用熟語②",
+      "titleZh": "用漢字記日語｜第 5 課・練習 2 實用熟語②",
       "goalZh": "利用熟悉的漢字，擴充工作與日常都常用的抽象詞彙。",
       "items": [
         {
@@ -25649,7 +25649,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L6_U1",
       "level": 6,
       "unitNo": 1,
-      "titleZh": "用漢字記日語｜Level 6-1 判斷・提案・處理",
+      "titleZh": "用漢字記日語｜第 6 課・練習 1 判斷・提案・處理",
       "goalZh": "利用熟悉的漢字，學會分析、提案、申請、處理與解決問題時常用的20個詞。",
       "items": [
         {
@@ -25919,7 +25919,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L6_U2",
       "level": 6,
       "unitNo": 2,
-      "titleZh": "用漢字記日語｜Level 6-2 實務處理・共享・更新",
+      "titleZh": "用漢字記日語｜第 6 課・練習 2 實務處理・共享・更新",
       "goalZh": "學會工作中很常出現的處理、共享、設定、更新與進度詞彙。",
       "items": [
         {
@@ -26189,7 +26189,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L7_U1",
       "level": 7,
       "unitNo": 1,
-      "titleZh": "用漢字記日語｜Level 7-1 評估・協議・進度",
+      "titleZh": "用漢字記日語｜第 7 課・練習 1 評估・協議・進度",
       "goalZh": "利用熟悉的漢字，學會評估、協議、變更與進度管理時常用的20個詞。",
       "items": [
         {
@@ -26459,7 +26459,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L7_U2",
       "level": 7,
       "unitNo": 2,
-      "titleZh": "用漢字記日語｜Level 7-2 承認・進度・回覆",
+      "titleZh": "用漢字記日語｜第 7 課・練習 2 承認・進度・回覆",
       "goalZh": "學會承認、變更、進度、回覆與文件處理時常見的20個日語詞。",
       "items": [
         {
@@ -26729,7 +26729,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_SIMILAR_L8_U1",
       "level": 8,
       "unitNo": 1,
-      "titleZh": "用漢字記日語｜Level 8-1 最終20字",
+      "titleZh": "用漢字記日語｜第 8 課・練習 1 最終20字",
       "goalZh": "利用繁體中文漢字快速理解，再記住日語讀音。",
       "items": [
         {
@@ -26999,7 +26999,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L1_U1",
       "level": 1,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 1-1",
+      "titleZh": "簡單生活日語｜第 1 課・練習 1",
       "goalZh": "先學每天最容易用到的20個基本詞。",
       "items": [
         {
@@ -27269,7 +27269,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L1_U2",
       "level": 1,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 1-2",
+      "titleZh": "簡單生活日語｜第 1 課・練習 2",
       "goalZh": "把超基本單字延伸到交通、購物、生活動作與形容詞。",
       "items": [
         {
@@ -27539,7 +27539,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L2_U1",
       "level": 2,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 2-1",
+      "titleZh": "簡單生活日語｜第 2 課・練習 1",
       "goalZh": "學習吃飯、購物、店內與移動時常用的20個詞。",
       "items": [
         {
@@ -27809,7 +27809,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L2_U2",
       "level": 2,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 2-2",
+      "titleZh": "簡單生活日語｜第 2 課・練習 2",
       "goalZh": "學習飯店、機場、購物與移動時很常用的20個詞。",
       "items": [
         {
@@ -28079,7 +28079,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L3_U1",
       "level": 3,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 3-1 旅行・出差",
+      "titleZh": "簡單生活日語｜第 3 課・練習 1 旅行・出差",
       "goalZh": "學會搭車、搭飛機與出差移動時最常用的20個詞。",
       "items": [
         {
@@ -28349,7 +28349,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L3_U2",
       "level": 3,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 3-2 體調・用餐・行程",
+      "titleZh": "簡單生活日語｜第 3 課・練習 2 體調・用餐・行程",
       "goalZh": "學習身體狀況、吃飯與安排時間時常用的20個詞。",
       "items": [
         {
@@ -28619,7 +28619,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L4_U1",
       "level": 4,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 4-1 對話擴展",
+      "titleZh": "簡單生活日語｜第 4 課・練習 1 對話擴展",
       "goalZh": "學會能把短句連起來、問更多事情的20個高頻詞。",
       "items": [
         {
@@ -28889,7 +28889,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L4_U2",
       "level": 4,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 4-2 請求・回答・邀請",
+      "titleZh": "簡單生活日語｜第 4 課・練習 2 請求・回答・邀請",
       "goalZh": "學會拜託、幫忙、回答、邀請與婉拒時最實用的20個詞。",
       "items": [
         {
@@ -29159,7 +29159,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L5_U1",
       "level": 5,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 5-1 實用動詞",
+      "titleZh": "簡單生活日語｜第 5 課・練習 1 實用動詞",
       "goalZh": "用常用動詞把短句擴展成更自然的日常會話。",
       "items": [
         {
@@ -29429,7 +29429,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L5_U2",
       "level": 5,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 5-2 感受・狀態・自然回答",
+      "titleZh": "簡單生活日語｜第 5 課・練習 2 感受・狀態・自然回答",
       "goalZh": "學會表達感受、狀態與自然反應的20個高頻詞。",
       "items": [
         {
@@ -29699,7 +29699,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L6_U1",
       "level": 6,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 6-1 行程・碰面・聯絡",
+      "titleZh": "簡單生活日語｜第 6 課・練習 1 行程・碰面・聯絡",
       "goalZh": "學會改行程、約時間、接送與找路時常用的20個詞。",
       "items": [
         {
@@ -29969,7 +29969,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L6_U2",
       "level": 6,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 6-2 飯店・餐廳・聯絡",
+      "titleZh": "簡單生活日語｜第 6 課・練習 2 飯店・餐廳・聯絡",
       "goalZh": "學會住宿、用餐與聯絡時更實用的20個詞。",
       "items": [
         {
@@ -30239,7 +30239,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L7_U1",
       "level": 7,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 7-1 說明・希望・選擇",
+      "titleZh": "簡單生活日語｜第 7 課・練習 1 說明・希望・選擇",
       "goalZh": "學會表達偏好、希望、比較與簡單說明時常用的20個詞。",
       "items": [
         {
@@ -30509,7 +30509,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L7_U2",
       "level": 7,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 7-2 遇到困難時",
+      "titleZh": "簡單生活日語｜第 7 課・練習 2 遇到困難時",
       "goalZh": "學會遺失、故障、求助、警察、醫療與文件處理時常用的20個詞。",
       "items": [
         {
@@ -30779,7 +30779,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L8_U1",
       "level": 8,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 8-1 自然招呼・回答",
+      "titleZh": "簡單生活日語｜第 8 課・練習 1 自然招呼・回答",
       "goalZh": "學會日本人每天真的會說的自然招呼與短回答。",
       "items": [
         {
@@ -31049,7 +31049,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L8_U2",
       "level": 8,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 8-2 禮貌請求・服務應對",
+      "titleZh": "簡單生活日語｜第 8 課・練習 2 禮貌請求・服務應對",
       "goalZh": "學會在飯店、餐廳、店家與日常場合自然又禮貌地請求與確認。",
       "items": [
         {
@@ -31319,7 +31319,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L9_U1",
       "level": 9,
       "unitNo": 1,
-      "titleZh": "簡單生活日語｜Level 9-1 行程變更・體貼・聯絡",
+      "titleZh": "簡單生活日語｜第 9 課・練習 1 行程變更・體貼・聯絡",
       "goalZh": "學會調整時間、體貼對方，以及電話與訊息聯絡時常用的20個詞。",
       "items": [
         {
@@ -31589,7 +31589,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_DAILY_L9_U2",
       "level": 9,
       "unitNo": 2,
-      "titleZh": "簡單生活日語｜Level 9-2 用餐偏好・點餐變更・結帳",
+      "titleZh": "簡單生活日語｜第 9 課・練習 2 用餐偏好・點餐變更・結帳",
       "goalZh": "學會調整口味、份量、追加點餐與結帳時常用的20個詞。",
       "items": [
         {
@@ -31859,7 +31859,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L1_U1",
       "level": 1,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 1-1",
+      "titleZh": "實用工作日語｜第 1 課・練習 1",
       "goalZh": "先學現場最常直接說出口的20個工作詞。",
       "items": [
         {
@@ -32129,7 +32129,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L1_U2",
       "level": 1,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 1-2 工具・作業",
+      "titleZh": "實用工作日語｜第 1 課・練習 2 工具・作業",
       "goalZh": "學會工具名稱與現場最常搭配的基本動作。",
       "items": [
         {
@@ -32399,7 +32399,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L2_U1",
       "level": 2,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 2-1 機械部品",
+      "titleZh": "實用工作日語｜第 2 課・練習 1 機械部品",
       "goalZh": "學會機械現場常見的20個部品名稱與最短實用句。",
       "items": [
         {
@@ -32669,7 +32669,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L2_U2",
       "level": 2,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 2-2 電氣・控制・點檢",
+      "titleZh": "實用工作日語｜第 2 課・練習 2 電氣・控制・點檢",
       "goalZh": "學會電氣、控制與維修檢查時最常出現的20個詞。",
       "items": [
         {
@@ -32939,7 +32939,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L3_U1",
       "level": 3,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 3-1 搬入・設置",
+      "titleZh": "實用工作日語｜第 3 課・練習 1 搬入・設置",
       "goalZh": "學會設備搬入、定位、水平、固定與安裝時常用的20個詞。",
       "items": [
         {
@@ -33209,7 +33209,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L3_U2",
       "level": 3,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 3-2 試運轉・維修",
+      "titleZh": "實用工作日語｜第 3 課・練習 2 試運轉・維修",
       "goalZh": "學會試運轉、數值確認、故障判斷與維修時常用的20個詞。",
       "items": [
         {
@@ -33479,7 +33479,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L4_U1",
       "level": 4,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 4-1 商談・出差",
+      "titleZh": "實用工作日語｜第 4 課・練習 1 商談・出差",
       "goalZh": "學會報價、交期、圖面、安排與商談時常用的20個工作詞。",
       "items": [
         {
@@ -33749,7 +33749,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L4_U2",
       "level": 4,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 4-2 安全・異常・現場聯絡",
+      "titleZh": "實用工作日語｜第 4 課・練習 2 安全・異常・現場聯絡",
       "goalZh": "學會安全裝備、事故風險、停電與緊急處理時常用的20個詞。",
       "items": [
         {
@@ -34019,7 +34019,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L5_U1",
       "level": 5,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 5-1 製程・品質・量測",
+      "titleZh": "實用工作日語｜第 5 課・練習 1 製程・品質・量測",
       "goalZh": "學會製程、品質、尺寸、公差與量測管理常用的20個詞。",
       "items": [
         {
@@ -34289,7 +34289,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L5_U2",
       "level": 5,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 5-2 保養・消耗品・更換零件",
+      "titleZh": "實用工作日語｜第 5 課・練習 2 保養・消耗品・更換零件",
       "goalZh": "學會設備保養、耗材、磨耗、潤滑與零件更換時常用的20個詞。",
       "items": [
         {
@@ -34559,7 +34559,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L6_U1",
       "level": 6,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 6-1 故障診斷・原因切分",
+      "titleZh": "實用工作日語｜第 6 課・練習 1 故障診斷・原因切分",
       "goalZh": "學會重現異常、查Log、確認警報與逐步切分故障原因時常用的20個詞。",
       "items": [
         {
@@ -34829,7 +34829,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L6_U2",
       "level": 6,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 6-2 PLC・感測器・控制",
+      "titleZh": "實用工作日語｜第 6 課・練習 2 PLC・感測器・控制",
       "goalZh": "學會PLC、I/O、感測器、原點與手動／自動運轉相關的20個詞。",
       "items": [
         {
@@ -35099,7 +35099,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L7_U1",
       "level": 7,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 7-1 空壓・油壓・真空",
+      "titleZh": "實用工作日語｜第 7 課・練習 1 空壓・油壓・真空",
       "goalZh": "學會食品機械與自動化設備現場常見的空壓、油壓與真空相關20個詞。",
       "items": [
         {
@@ -35369,7 +35369,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L7_U2",
       "level": 7,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 7-2 搬送・驅動・傳動",
+      "titleZh": "實用工作日語｜第 7 課・練習 2 搬送・驅動・傳動",
       "goalZh": "學會食品機械現場常見的輸送機、驅動部、減速機、張力與跑偏等20個詞。",
       "items": [
         {
@@ -35639,7 +35639,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L8_U1",
       "level": 8,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 8-1 加熱・冷卻・清洗・衛生",
+      "titleZh": "實用工作日語｜第 8 課・練習 1 加熱・冷卻・清洗・衛生",
       "goalZh": "學會食品機械現場常見的加熱、冷卻、CIP清洗與衛生管理相關20個詞。",
       "items": [
         {
@@ -35909,7 +35909,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L8_U2",
       "level": 8,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 8-2 計量・混合・充填・包裝",
+      "titleZh": "實用工作日語｜第 8 課・練習 2 計量・混合・充填・包裝",
       "goalZh": "學會食品工廠與食品機械現場常見的計量、投料、攪拌、充填與包裝相關20個詞。",
       "items": [
         {
@@ -36179,7 +36179,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L9_U1",
       "level": 9,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 9-1 炊飯・蒸煮・加水管理",
+      "titleZh": "實用工作日語｜第 9 課・練習 1 炊飯・蒸煮・加水管理",
       "goalZh": "學會食品工廠炊飯線常見的洗米、浸泡、加水、蒸煮與成品狀態相關20個詞。",
       "items": [
         {
@@ -36449,7 +36449,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L9_U2",
       "level": 9,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 9-2 炊飯後工程・冷卻・搬送・保管",
+      "titleZh": "實用工作日語｜第 9 課・練習 2 炊飯後工程・冷卻・搬送・保管",
       "goalZh": "學會炊飯後的鬆飯、冷卻、搬送、保溫、保管與品質確認相關20個詞。",
       "items": [
         {
@@ -36719,7 +36719,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L10_U1",
       "level": 10,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 10-1 烤箱・烘烤・加熱設備",
+      "titleZh": "實用工作日語｜第 10 課・練習 1 烤箱・烘烤・加熱設備",
       "goalZh": "學會食品機械現場常見的烤箱、烘烤溫度、熱風、燃燒器與排氣相關20個詞。",
       "items": [
         {
@@ -36989,7 +36989,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L10_U2",
       "level": 10,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 10-2 充填機",
+      "titleZh": "實用工作日語｜第 10 課・練習 2 充填機",
       "goalZh": "學會食品機械現場常見的充填機、活塞式、料斗、充填嘴、充填量、黏度與前後設備連動相關20個詞。",
       "items": [
         {
@@ -37259,7 +37259,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L11_U1",
       "level": 11,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 11-1 幫浦・馬達・減速機・保養・零件更換",
+      "titleZh": "實用工作日語｜第 11 課・練習 1 幫浦・馬達・減速機・保養・零件更換",
       "goalZh": "學會設備保養與維修現場常用的幫浦、馬達、減速機、潤滑、鏈條張力與零件更換相關20個詞。",
       "items": [
         {
@@ -37529,7 +37529,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L11_U2",
       "level": 11,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 11-2 更換零件・密封・緊固",
+      "titleZh": "實用工作日語｜第 11 課・練習 2 更換零件・密封・緊固",
       "goalZh": "學會維修現場常見的軸封、O型環、墊片、軸、螺栓、墊圈與鎖緊相關20個詞。",
       "items": [
         {
@@ -37799,7 +37799,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L12_U1",
       "level": 12,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 12-1 配管・閥門・衛生接頭",
+      "titleZh": "實用工作日語｜第 12 課・練習 1 配管・閥門・衛生接頭",
       "goalZh": "學會食品機械現場常見的衛生配管、接頭、閥門、洩漏與拆洗相關20個詞。",
       "items": [
         {
@@ -38069,7 +38069,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L12_U2",
       "level": 12,
       "unitNo": 2,
-      "titleZh": "實用工作日語｜Level 12-2 油炸機・油調・炸油管理",
+      "titleZh": "實用工作日語｜第 12 課・練習 2 油炸機・油調・炸油管理",
       "goalZh": "學會食品工廠油炸設備常見的油溫、油槽、炸油過濾、排油、瀝油與超溫保護相關20個詞。",
       "items": [
         {
@@ -38339,7 +38339,7 @@ window.APP_DATA = {
       "unitId": "VOCAB_WORK_L13_U1",
       "level": 13,
       "unitNo": 1,
-      "titleZh": "實用工作日語｜Level 13-1 真空冷卻機",
+      "titleZh": "實用工作日語｜第 13 課・練習 1 真空冷卻機",
       "goalZh": "學會食品工廠真空冷卻設備常見的冷卻槽、真空幫浦、真空度、減壓、芯溫、冷卻曲線與復壓相關20個詞。",
       "items": [
         {

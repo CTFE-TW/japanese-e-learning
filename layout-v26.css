@@ -44,3 +44,18 @@ body[data-section="japanese"] .particle-page {max-width:none;}
 @media (max-width:1000px) and (min-width:761px){.app-header{grid-template-columns:minmax(300px,1.2fr) minmax(0,1fr) auto;gap:12px;}.app-header .brand{gap:7px;}.app-header .brand-copy{padding-left:7px;}}
 @media(max-width:760px){.app-header .brand{gap:6px;}.app-header .ctfe-logo{width:38px;}.app-header .ctfe-wordmark{font-size:30px;}.app-header .brand-copy{padding-left:6px;gap:3px;}.app-header .brand-copy strong{font-size:clamp(12px,3.25vw,18px);}.app-header .brand-copy .ctfe-en{font-size:clamp(9px,2.4vw,12px);letter-spacing:0;}}
 @media(max-width:360px){.app-header .brand{gap:4px;}.app-header .ctfe-logo{width:30px;}.app-header .ctfe-wordmark{font-size:25px;}.app-header .brand-copy{padding-left:4px;}.app-header .brand-copy strong{font-size:11px;}.app-header .brand-copy .ctfe-en{font-size:9px;}}
+
+/* CTFE header actions share one size and align to the logo row. */
+.app-header .header-actions{display:flex;align-items:center;justify-content:flex-end;gap:6px}
+.app-header .header-actions :is(#updateButton,#settingsButton){
+  box-sizing:border-box;display:inline-grid;place-items:center;flex:none;
+  height:48px;min-height:48px;min-width:48px;line-height:1;padding:0;
+}
+.app-header .header-actions #updateButton{padding-inline:8px;white-space:nowrap}
+.app-header .header-actions #settingsButton{width:48px}
+.app-header #settingsButton svg{display:block;width:24px;height:24px;margin:0}
+@media(max-width:380px){.app-header .header-actions{gap:4px}.app-header .header-actions #updateButton{padding-inline:5px}}
+.japanese-editorial-hero .hero-learning-choices{display:flex;flex-wrap:wrap;gap:8px}
+.japanese-editorial-hero .hero-learning-choices .button{flex:1 0 auto}
+.study-card .study-first-sentences{padding-top:14px;padding-bottom:6px}
+.settings-version{margin:4px 0 0;color:var(--muted);font-size:.875rem;line-height:1.3;font-variant-numeric:tabular-nums}
