@@ -504,7 +504,7 @@
     return rubyBase(jp,reading,show);
   }
   function learnerText(e, cues=false){
-    const jp=e.jp||'',reading=e.reading||e.kana||e.sound||'';
+    const jp=e.jp||'',reading=checkedSpokenForm(jp).replaceAll('、','')||e.reading||e.kana||e.sound||'';
     const tokens=e.tokens||APPLICATION.breakdown[japaneseTextKey(jp)]||window.JP_BREAKDOWN_V43?.[japaneseTextKey(jp)];
     const usable=Array.isArray(tokens)&&tokens.length&&tokens.every(t=>t.jp&&t.sound)&&japaneseTextKey(tokens.map(t=>t.jp).join(''))===japaneseTextKey(jp);
     const trail=String(jp).match(/[。！？!?]+$/)?.[0]||'';
@@ -530,10 +530,6 @@
     if(type==='pattern'||type==='usage')return grammarPatternText(jp);
     const rule=(DATA.grammarRules||[]).find(g=>g.exampleJp===jp);
     return rule?learnerText(grammarExampleEntry(rule),true):knownLearnerText(jp);
-  }
-  function vocabExampleAudio(jp){
-    // These readings are ambiguous when passed to a Japanese speech engine as kanji.
-    return ({'十分蒸らします。':'じゅっぷんむらします。','十分予熱します。':'じゅっぷんよねつします。','PLCを確認します。':'ピーエルシーを確認します。','CIP洗浄を開始します。':'シーアイピー洗浄を開始します。'})[jp]||jp;
   }
   function vocabExampleText(jp){
     if(!jp)return '';
@@ -747,13 +743,79 @@
     const voices = japaneseVoices();
     for (const v of new Map(voices.filter(v=>v.voiceURI).map(v=>[v.voiceURI,v])).values()) select.add(new Option(v.name,v.voiceURI));
     select.value = voices.some(v=>v.voiceURI===state.settings.japaneseVoiceURI) ? state.settings.japaneseVoiceURI : '';
+    const hint=$('#ctfeJapaneseVoiceHint',modalRoot);
+    if(hint){
+      const count=select.options.length-1;
+      hint.hidden=count>1;
+      hint.textContent=count===1?'此瀏覽器只提供一款日語聲音。自動選擇也會使用同一款。':'此瀏覽器未列出可選的日語聲音。';
+    }
   }
   function chooseJapaneseVoice() {
     const voices = japaneseVoices();
     return voices.find(v => v.voiceURI === state.settings.japaneseVoiceURI) || voices[0] || null;
   }
+  // Spoken forms are separate from ordinary Japanese spelling. Only use
+  // reviewed whole examples, not blanket replacement of は・へ・を.
+  const checkedSpeechReadings = new Map(Object.entries({
+    '私は台湾人です':'わたしわ、たいわんじんです',
+    '私は日本人です':'わたしわ、にほんじんです',
+    '今日は休みです':'きょうわやすみです',
+    'これは本です':'これわほんです',
+    '肉は食べません':'にくわたべません',
+    '明日は行きます':'あしたわいきます',
+    '私は行きます':'わたしわいきます',
+    'この部品は新しいです':'このぶひんわあたらしいです',
+    '駅へ行きます':'えきえいきます',
+    '日本へ行きます':'にほんえいきます',
+    '家へ帰ります':'いええかえります',
+    '北へ進みます':'きたえすすみます',
+    '出口へ向かいます':'でぐちえむかいます',
+    '水を飲みます':'みずおのみます',
+    '本を読みます':'ほんおよみます',
+    '窓を開けます':'まどおあけます',
+    '道を歩きます':'みちおあるきます',
+    '家を出ます':'いえおでます',
+    '箸を持ちます':'はしおもちます',
+    '猫を見ます':'ねこおみます',
+    '九時に会社へ行きます':'くじにかいしゃえいきます',
+    '台湾へようこそ':'たいわんえようこそ',
+    '工場へ行きます':'こうじょうえいきます',
+    '今日は八月二十四日です':'きょうわはちがつにじゅうよっかです',
+    '八月二十四日です':'はちがつにじゅうよっかです',
+    'この薬は一日三回飲んでください':'このくすりわいちにちさんかいのんでください',
+    'ここは台北です':'ここわたいぺいです',
+    '私は日本語を勉強しています':'わたしわにほんごおべんきょうしています',
+    '十分蒸らします':'じゅっぷんむらします',
+    '十分予熱します':'じゅっぷんよねつします',
+    '三十分浸漬します':'さんじゅっぷんしんせきします',
+    '五分間攪拌します':'ごふんかんかくはんします',
+    '圧力計を見てください':'あつりょくけいおみてください',
+    '締付トルクを確認します':'しめつけトルクおかくにんします'
+  }));
+  function checkedSpokenForm(jp) {
+    const text=String(jp||'');
+    const form=checkedSpeechReadings.get(japaneseTextKey(text));
+    return form ? form+(text.trim().match(/[。！？!?]+$/)?.[0]||'') : '';
+  }
   function japaneseSpeechText(text) {
-    return String(text || '')
+    const written=String(text || '');
+    const spoken=checkedSpokenForm(written) || written
+      // Keep the rest of the written sentence so the device can preserve phrasing.
+      // Only substitute reviewed words or context-specific phrases.
+      .replace(/[台臺][湾灣]人(?![形口民])/gu,'タイワンジン')
+      .replace(/日本人(?![形口民])/gu,'にほんじん')
+      .replace(/[台臺]北/gu,'タイペイ')
+      .replace(/夜市/gu,'よいち')
+      .replace(/小籠包/gu,'しょうろんぽう')
+      .replace(/何人(?=(?:で行|で来|来ます|います|です))/gu,'なんにん')
+      .replace(/一人前(?=でお願いします)/gu,'ひとりまえ')
+      .replace(/何時(?=(?:から|ですか|に|まで))/gu,'なんじ')
+      .replace(/三十分(?=(?:くらい|浸漬|遅らせ))/gu,'さんじゅっぷん')
+      .replace(/十分(?=(?:で着き|ほど遅れ|予熱|蒸らし|遅れてい))/gu,'じゅっぷん')
+      .replace(/十分(?=(?:疲れ|あります|だよ))/gu,'じゅうぶん')
+      .replace(/三階(?=です)/gu,'さんがい')
+      .replace(/\b(?:PLC|CIP|MRT|Wi-Fi)\b/gu,m=>({PLC:'ピーエルシー',CIP:'シーアイピー',MRT:'エムアールティー','Wi-Fi':'ワイファイ'})[m]);
+    return spoken
       .replace(/[／/]([\s\n]*)(?=[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}])/gu,'、')
       .replace(/([。？！!?…])\s*、/gu,'$1')
       .replace(/([。？！!?…])\s*/gu,'$1 ')
@@ -915,8 +977,12 @@
   let particleQuizMode='10';
   const particleFind=p=>particleData.parts.find(x=>x.p===p);
   function particleExample(e,p){
-    const jp=learnerText(e);
-    return `<article class="particle-example"><div class="particle-note">${escapeHTML(e.note)}</div><strong lang="ja">${jp}</strong>${state.settings.showReading?`<small lang="ja">${escapeHTML(e.reading)}</small>`:''}${state.settings.showZhuyin&&zhuyinFor(e)?`<small>注音近似：${escapeHTML(zhuyinFor(e))}</small>`:''}${state.settings.showChinese?`<p>${escapeHTML(e.zh)}</p>`:''}${applicationAudio(e.jp.replace("台北","タイペイ"))}</article>`;
+    const phonetic=checkedSpokenForm(e.jp);
+    const reading=phonetic?.replaceAll('、','')||e.reading;
+    const example=reading===e.reading?e:{...e,reading};
+    const jp=learnerText(example);
+    const cue=state.settings.showZhuyin?zhuyinFor(example):'';
+    return `<article class="particle-example"><div class="particle-note">${escapeHTML(e.note)}</div><strong lang="ja">${jp}</strong>${state.settings.showReading?`<small lang="ja">${phonetic?'讀音：':''}${escapeHTML(reading)}</small>`:''}${cue?`<small>注音近似：${escapeHTML(cue)}</small>`:''}${state.settings.showChinese?`<p>${escapeHTML(e.zh)}</p>`:''}${applicationAudio(e.jp)}</article>`;
   }
   function particleShuffle(list){const out=[...list];for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}return out;}
   function startParticleQuiz(list=null){const pool=list||particleData.quiz;const seen=new Set(state.extraMastery?.particles||[]);const selected=particleShuffle(pool).sort((a,b)=>Number(seen.has(a.prompt+"|"+a.answer))-Number(seen.has(b.prompt+"|"+b.answer))).slice(0,list||particleQuizMode==='all'?pool.length:10);particleQuiz={list:selected.map(q=>({...q,options:particleShuffle(q.options)})),i:0,selected:null,correct:0,wrong:[]};particleTab='quiz';renderParticles();}
@@ -1153,7 +1219,7 @@
 
   function toolIcon(type, compact = false) {
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.76" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.79" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function progressBar(percent) {
@@ -1254,7 +1320,7 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.76" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.79" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
@@ -1720,7 +1786,7 @@
     return sentenceList(item).map((s, idx) => `
       <div class="short-sentence-block">
         <div class="example-jp">${learnerText(s)}</div>
-        ${state.settings.showReading ? `<div class="example-reading">${escapeHTML(s.reading)}</div>` : ''}
+        ${state.settings.showReading ? `<div class="example-reading">${escapeHTML(checkedSpokenForm(s.jp).replaceAll('、','')||s.reading)}</div>` : ''}
         ${state.settings.showZhuyin && zhuyinFor(s) ? `<div class="term-zhuyin example-zhuyin"><small>注音近似：</small>${escapeHTML(zhuyinFor(s))}</div>` : ''}
         ${state.settings.showChinese ? `<div class="example-zh">${escapeHTML(s.zh)}</div>` : ''}
         ${state.settings.showRomaji ? `<div class="example-romaji">${escapeHTML(s.romaji)}</div>` : ''}
@@ -1773,7 +1839,10 @@
     const examples=APPLICATION.examples[grammarId];
     const basic=APPLICATION.basic?.[grammarId] || [];
     if (!examples?.length && !basic.length) return '';
-    const renderItems = items => items.map(e=>`<article class="application-example"><strong>${learnerText(e)}</strong>${state.settings.showReading?`<div class="example-reading">${escapeHTML(e.reading)}</div>`:''}${state.settings.showZhuyin&&zhuyinFor(e)?`<small class="application-hint">注音近似：${escapeHTML(zhuyinFor(e))}</small>`:''}${state.settings.showRomaji?`<small class="example-romaji">${escapeHTML(e.romaji)}</small>`:''}${state.settings.showChinese?`<div class="example-zh">${escapeHTML(e.zh)}</div>`:''}${applicationAudio(e.jp)}${renderApplicationBreakdown(e.jp)}</article>`).join('');
+    const renderItems = items => items.map(item=>{
+      const phonetic=checkedSpokenForm(item.jp);
+      const e=phonetic?{...item,reading:phonetic.replaceAll('、','')}:item;
+      return `<article class="application-example"><strong>${learnerText(e)}</strong>${state.settings.showReading?`<div class="example-reading">${escapeHTML(e.reading)}</div>`:''}${state.settings.showZhuyin&&zhuyinFor(e)?`<small class="application-hint">注音近似：${escapeHTML(zhuyinFor(e))}</small>`:''}${state.settings.showRomaji?`<small class="example-romaji">${escapeHTML(e.romaji)}</small>`:''}${state.settings.showChinese?`<div class="example-zh">${escapeHTML(e.zh)}</div>`:''}${applicationAudio(e.jp)}${renderApplicationBreakdown(e.jp)}</article>`;}).join('');
     return `<details class="application-details application-examples" ${compact?'':'open'}><summary>句型練習｜基本 ${basic.length} 句・延伸 ${examples?.length || 0} 句</summary><p class="application-hint">先從短句開始，再練習不同情境。注音為近似讀音，請以日語語音為準。</p><section class="application-level application-basic"><h4>① 基本短句 <small>先學會開口</small></h4>${renderItems(basic)}</section><details class="application-details application-advanced"><summary>② 延伸應用｜${examples?.length || 0} 個情境</summary>${renderItems(examples || [])}</details></details>`;
   }
   function extraGrammarMatches(text, first) {
@@ -2473,7 +2542,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.76')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.79')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group"><h3>個人學習設定</h3><button class="button secondary" type="button" data-action="edit-profile">變更暱稱、性別與職業</button></section><section class="setting-group"><h3>讀音顯示</h3><p>可依程度逐步隱藏輔助資訊。</p>
               ${settingSwitch('showReading','假名／振假名','最優先的日語讀音',state.settings.showReading)}
@@ -2481,7 +2550,7 @@
               ${settingSwitch('showZhuyin','注音近似','注音僅為近似提示；ː 延長一拍，〔短停〕停一拍。ㄍ／ㄎ等僅借用符號區分日語濁音與清音，並非國語送氣規則；ら行、ふ、う、ん、拗音也不完全相同。注音不標示日語高低音，請以日語語音為準。',state.settings.showZhuyin)}
               ${settingSwitch('showChinese','繁體中文','顯示詞義與例句翻譯',state.settings.showChinese)}
             </section>
-            <section class="setting-group"><h3>日語聲音與速度</h3><p>讀音與語調會依裝置上的日語聲音而異。可以切換聲音，再用同一句話試聽。</p><label for="japaneseVoiceSelect">日語聲音</label><div><select id="japaneseVoiceSelect"><option value="">自動選擇</option></select></div><label for="audioRateRange">一般播放速度</label><div class="range-row"><input id="audioRateRange" type="range" min="0.65" max="1.15" step="0.05" value="${state.settings.audioRate}"><output id="audioRateValue" class="range-value">${Number(state.settings.audioRate).toFixed(2)}×</output></div><div style="margin-top:10px"><button class="button secondary small" type="button" data-action="test-voice">🔊 試聽同一句話</button></div></section>
+            <section class="setting-group"><h3>日語聲音與速度</h3><label for="japaneseVoiceSelect">日語聲音</label><div><select id="japaneseVoiceSelect" aria-describedby="ctfeJapaneseVoiceHint"><option value="">自動選擇</option></select></div><p id="ctfeJapaneseVoiceHint" hidden></p><label for="audioRateRange">一般播放速度</label><div class="range-row"><input id="audioRateRange" type="range" min="0.65" max="1.15" step="0.05" value="${state.settings.audioRate}"><output id="audioRateValue" class="range-value">${Number(state.settings.audioRate).toFixed(2)}×</output></div><div style="margin-top:10px"><button class="button secondary small" type="button" data-action="test-voice">🔊 試聽同一句話</button></div></section>
             <section class="setting-group"><h3>學習紀錄</h3><p>清除後無法復原。</p><button class="button danger" type="button" data-action="reset-progress">清除所有進度</button></section>
             
           </div>
@@ -2527,7 +2596,7 @@
       <header class="modal-header"><button class="back-button modal-back" type="button" data-action="open-vocab-library" data-book="${unit.bookId}">←</button><div><h2>${escapeHTML(unit.titleZh)}</h2><small>${escapeHTML(unit.goalZh)}</small></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
       <div class="modal-body">
         <div class="vocab-unit-progress"><strong>${stat.studied.length}/20 已學</strong>${renderStars(stat.stars)}<span>最高 ${stat.best}%</span></div>${progressBar(Math.round(stat.studied.length/20*100))}
-        <div class="vocab-study-list">${unit.items.map((x,i)=>`<article class="vocab-study-item ${stat.studied.includes(x.id)?'done':''}"><div class="vocab-study-index">${i+1}</div><div class="vocab-study-main"><div class="vocab-study-jp">${learnerText(x)}</div><div class="vocab-study-reading">${escapeHTML(x.reading)} · ${escapeHTML(x.romaji)}</div>${state.settings.showZhuyin&&zhuyinFor(x)?`<small class="vocab-jp-zhuyin">日語注音近似：${escapeHTML(zhuyinFor(x))}</small>`:''}<div class="vocab-study-zh">${escapeHTML(x.zh)}</div>${x.zhPronunciation?`<small class="vocab-memory-hook">${x.similarityTier?`近似 ${x.similarityTier}｜`:''}${escapeHTML(x.zhPronunciation)} ${x.bopomofo&&x.bopomofo!=='—'?`｜${escapeHTML(x.bopomofo)}`:''}</small>`:''}<div class="vocab-example"><strong>${vocabExampleText(x.exampleJp)}</strong><span>${escapeHTML(x.exampleZh)}</span>${applicationAudio(vocabExampleAudio(x.exampleJp))}${renderApplicationBreakdown(x.exampleJp)}</div></div><div class="vocab-study-actions"><button class="button ${stat.studied.includes(x.id)?'success':'soft'} small" type="button" data-action="toggle-vocab-studied" data-unit="${unitId}" data-id="${x.id}">${stat.studied.includes(x.id)?'✓':'學會'}</button></div></article>`).join('')}</div>
+        <div class="vocab-study-list">${unit.items.map((x,i)=>`<article class="vocab-study-item ${stat.studied.includes(x.id)?'done':''}"><div class="vocab-study-index">${i+1}</div><div class="vocab-study-main"><div class="vocab-study-jp">${learnerText(x)}</div><div class="vocab-study-reading">${escapeHTML(x.reading)} · ${escapeHTML(x.romaji)}</div>${state.settings.showZhuyin&&zhuyinFor(x)?`<small class="vocab-jp-zhuyin">日語注音近似：${escapeHTML(zhuyinFor(x))}</small>`:''}<div class="vocab-study-zh">${escapeHTML(x.zh)}</div>${x.zhPronunciation?`<small class="vocab-memory-hook">${x.similarityTier?`近似 ${x.similarityTier}｜`:''}${escapeHTML(x.zhPronunciation)} ${x.bopomofo&&x.bopomofo!=='—'?`｜${escapeHTML(x.bopomofo)}`:''}</small>`:''}<div class="vocab-example"><strong>${vocabExampleText(x.exampleJp)}</strong><span>${escapeHTML(x.exampleZh)}</span>${applicationAudio(x.exampleJp)}${renderApplicationBreakdown(x.exampleJp)}</div></div><div class="vocab-study-actions"><button class="button ${stat.studied.includes(x.id)?'success':'soft'} small" type="button" data-action="toggle-vocab-studied" data-unit="${unitId}" data-id="${x.id}">${stat.studied.includes(x.id)?'✓':'學會'}</button></div></article>`).join('')}</div>
         <div class="study-footer-cta"><h3>學完20字後進行測驗</h3><p>20題中答對16題（80%）以上即可合格。單字集會另外取得星星，並與文章・情境課程的星星一起顯示在總覽頁。</p><button class="button success block" type="button" data-action="start-vocab-quiz" data-unit="${unitId}">開始20題測驗</button></div>
       </div></section></div>`;
     document.body.style.overflow='hidden';

@@ -171,3 +171,16 @@ body[data-route="home"] .home-page>.japanese-editorial-hero{
 .radio-dock-panel .ctfe-radio-official{padding-top:8px;border-top:1px solid var(--line)}
 @media(max-width:760px){.radio-home-card .radio-station-grid{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible}}
 @media(max-width:370px){.radio-home-card .radio-station-chip{padding-inline:7px}.radio-home-card .radio-station-chip strong{overflow-wrap:anywhere;white-space:normal}}
+
+.ctfe-radio-catalog{min-width:0}
+.ctfe-radio-categories{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.ctfe-radio-categories button{padding:7px 9px;min-height:40px;border:1px solid #bdcec4;border-radius:6px;background:#fafdf9;color:#1b493e;font:inherit;font-size:.87rem;font-weight:700;cursor:pointer}
+.ctfe-radio-categories button[aria-pressed=true]{background:#225a51;border-color:#225a51;color:white}
+.ctfe-radio-categories small{margin-inline-start:2px}
+.ctfe-radio-grid .radio-station-chip{width:100%;min-width:0;white-space:normal;text-align:left;align-items:center;color:inherit;text-decoration:none}
+.ctfe-radio-grid .ctfe-radio-item-copy{min-width:0}
+.ctfe-radio-grid .ctfe-radio-item-copy strong,.ctfe-radio-grid .ctfe-radio-item-copy small{white-space:normal;overflow-wrap:anywhere}
+.radio-dock-panel .ctfe-radio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;gap:6px}
+.radio-dock-panel .ctfe-radio-grid .radio-station-chip{padding:5px}
+.radio-dock-panel .ctfe-radio-grid .radio-station-chip-mark{width:24px;height:24px;flex:none}
+@media(max-width:370px){.radio-dock-panel .ctfe-radio-grid{grid-template-columns:1fr}.radio-dock-panel .ctfe-radio-categories button{padding-inline:6px}}

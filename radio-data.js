@@ -4,33 +4,7 @@
   // CTFE is a Japanese-learning app: only Japanese-language programming.
   const stations = [
     {
-      id: 'j1-hits',
-      name: 'J1 HITS',
-      shortName: 'J1 HITS',
-      regionZh: '當紅 J-Pop',
-      regionJa: '日本音楽・世界配信',
-      programZh: '現在的 J-Pop・日本 FM 熱門歌曲',
-      programJa: '今日のJ-Pop・日本のFMヒット',
-      streamUrl: 'https://jenny.torontocast.com:2000/stream/J1HITS',
-      sourceUrl: 'https://www.j1fm.tokyo/j1/developers/',
-      accent: '#1677b8',
-      icon: '日'
-    },
-    {
-      id: 'j1-gold',
-      name: 'J1 GOLD',
-      shortName: 'J1 GOLD',
-      regionZh: '昭和歌謠',
-      regionJa: '日本音楽・昭和歌謡',
-      programZh: '60～80 年代日本流行歌曲',
-      programJa: '60～80年代の日本のヒット曲',
-      streamUrl: 'https://jenny.torontocast.com:2000/stream/J1GOLD',
-      sourceUrl: 'https://www.j1fm.tokyo/j1/developers/',
-      accent: '#2879a3',
-      icon: '昭'
-    },
-    {
-      id: 'listen-jpop',
+      id: 'listen-jpop', category: 'music',
       name: 'LISTEN.moe',
       shortName: 'LISTEN.moe',
       regionZh: '動畫歌曲・J-Pop',
@@ -41,7 +15,7 @@
       icon: '漫'
     },
     {
-      id: 'shonan-beach',
+      id: 'shonan-beach', category: 'music',
       name: '湘南ビーチFM',
       shortName: '湘南ビーチFM',
       regionZh: '爵士樂・湘南生活',
@@ -52,7 +26,14 @@
       icon: '爵'
     },
     {
-      id: 'nhk-news',
+      id:'gotanno-fm', category:'music', name:'五反野FM', shortName:'五反野FM',
+      regionZh:'日本同人音樂・直播', programZh:'東京足立區的同人音樂與日語談話節目',
+      streamUrl:'https://radio.gotanno.love/;',
+      sourceUrl:'https://gotanno.love/#how-to-listen',
+      accent:'#885181', icon:'同'
+    },
+    {
+      id: 'nhk-news', category: 'news', titlePrefix: 'ニュース',
       name: 'NHKラジオニュース',
       shortName: 'NHKラジオニュース',
       regionZh: '日語新聞・回聽',
@@ -61,12 +42,63 @@
       sourceUrl: 'https://www.nhk.or.jp/radionews/',
       accent: '#a15135',
       icon: '聞'
+    },
+    {
+      id: 'nhk-easy', category: 'news', titlePrefix: 'NHKやさしいことばニュース',
+      name: 'NHK やさしいことばニュース', shortName: 'NHK やさしいことばニュース',
+      regionZh: '簡明日語新聞・回聽',
+      programZh: '用較容易懂的日語播報新聞',
+      feedUrl: 'https://www.nhk.or.jp/s-media/F1164/podcast/list/v1/all.xml',
+      sourceUrl: 'https://www.nhk.jp/p/rs/34PY344RPJ/',
+      accent: '#387646', icon: '易'
+    },
+    {
+      id:'tbs-session', category:'news', name:'TBS・荻上チキ Session', shortName:'TBS・荻上チキ Session',
+      regionZh:'日語時事・回聽', programZh:'TBS 廣播的每日新聞重點',
+      feedUrl:'https://feeds.megaphone.fm/TBS7072964704', filterTitles:'ニュース(?:[！!。]|$)',
+      mediaRule:'session', accent:'#405b9c', icon:'時'
+    },
+    {
+      id:'nikkei-nagara', category:'news', name:'ラジオNIKKEI・ながら日経', shortName:'ながら日経',
+      regionZh:'經濟新聞・回聽', programZh:'以日語播報經濟新聞',
+      feedUrl:'https://feeds.megaphone.fm/nagara',
+      mediaRule:'nikkei', accent:'#517244', icon:'經'
+    },
+    {
+      id:'nippon-cozy', category:'news', name:'ニッポン放送・OK! Cozy up!', shortName:'OK! Cozy up!',
+      regionZh:'日語早間新聞・回聽', programZh:'晨間新聞與來賓解說',
+      feedUrl:'https://www.omnycontent.com/d/playlist/67122501-9b17-4d77-84bd-a93d00dc791e/3c31cad9-230a-4a5f-b487-a9de001adcdd/47a5ec59-4c22-496d-b71d-b2a4001ebd5d/podcast.rss',
+      mediaRule:'cozy', accent:'#99612a', icon:'朝'
+    },
+    {
+      id:'joqr-news-parade', category:'news', name:'文化放送・ニュースパレード', shortName:'ニュースパレード',
+      regionZh:'全國新聞・回聽', programZh:'彙整日本各地廣播電台的新聞',
+      feedUrl:'https://www.omnycontent.com/d/playlist/92f07af0-df9c-498e-a68a-ab4201477bd9/53510f47-30f6-4032-9b72-aeca00662d2b/91bdcf3c-d83b-43f5-98b3-aeca0066c8a2/podcast.rss',
+      mediaRule:'newsParade', maxAgeHours:36, accent:'#8a3754', icon:'報'
+    },
+    {
+      id:'jwave-headline', category:'news', name:'J-WAVE HEADLINE NEWS', shortName:'J-WAVE NEWS',
+      regionZh:'日語快訊・回聽', programZh:'用幾分鐘掌握當日新聞重點',
+      feedUrl:'https://feeds.megaphone.fm/j-wave-headline-news',
+      mediaRule:'jwave', accent:'#275f91', icon:'快'
+    },
+    {
+      id:'bayfm-ashita', category:'talk', name:'BAYFM78・あしたの音楽', shortName:'あしたの音楽',
+      regionZh:'音樂訪談・回聽', programZh:'用日語聊歌曲與創作，並非音樂直播',
+      feedUrl:'https://www.omnycontent.com/d/playlist/bb765a38-8102-49b9-a89b-abff012a2b97/01ef91e6-6b43-4306-b299-ac06002d1bc4/22c6ffd7-68d4-4169-a292-ac06002dc836/podcast.rss',
+      mediaRule:'bayfm', accent:'#826040', icon:'樂'
+    },
+    {
+      id:'nikkei-taiwan', category:'talk', name:'ラジオNIKKEI・21世紀の台湾と日本', shortName:'21世紀の台湾と日本',
+      regionZh:'台日交流・節目典藏', programZh:'好久不見！謝謝台湾！（2023年12月1日）',
+      streamUrl:'https://podcasting.radionikkei.jp/podcasting/taiwan/taiwan-231201.mp3',
+      recorded:true, accent:'#208476', icon:'台'
     }
   ].map(station => Object.freeze(station));
 
   window.MARKET_BASE_RADIO = Object.freeze({
-    version: '1.0.76',
-    defaultStationId: 'j1-hits',
+    version: '1.0.79',
+    defaultStationId: 'listen-jpop',
     stations: Object.freeze(stations)
   });
 })();

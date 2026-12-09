@@ -21,6 +21,7 @@
   const preference = loadPreference();
   const state = {
     stationId: preference.stationId,
+    catalog: 'music',
     volume: preference.volume,
     status: 'idle',
     message: '',
@@ -37,6 +38,16 @@
   let playGeneration = 0;
   const newsCache = new Map();
   const newsRequests = new Map();
+  const episodeRules = {
+    nhk: /^https:\/\/www\.nhk\.or\.jp\/s-media\/(?:news|F1164)\/podcast\/audio\/[a-z0-9_]+\.mp3$/i,
+    nikkei: /^https:\/\/traffic\.megaphone\.fm\/NRBC\d+\.mp3(?:\?[^#]*)?$/i,
+    session: /^https:\/\/(?:pdst\.fm\/e\/pscrb\.fm\/rss\/p\/)?traffic\.megaphone\.fm\/TBS\d+\.mp3(?:\?[^#]*)?$/i,
+    jwave: /^https:\/\/traffic\.megaphone\.fm\/JWAV\d+\.mp3(?:\?[^#]*)?$/i,
+    newsParade: /^https:\/\/traffic\.omny\.fm\/d\/clips\/92f07af0-df9c-498e-a68a-ab4201477bd9\/53510f47-30f6-4032-9b72-aeca00662d2b\/[a-f0-9-]+\/audio\.mp3(?:\?[^#]*)?$/i,
+    bayfm: /^https:\/\/traffic\.omny\.fm\/d\/clips\/bb765a38-8102-49b9-a89b-abff012a2b97\/01ef91e6-6b43-4306-b299-ac06002d1bc4\/[a-f0-9-]+\/audio\.mp3(?:\?[^#]*)?$/i,
+    cozy: /^https:\/\/traffic\.omny\.fm\/d\/clips\/67122501-9b17-4d77-84bd-a93d00dc791e\/3c31cad9-230a-4a5f-b487-a9de001adcdd\/[a-f0-9-]+\/audio\.mp3(?:\?[^#]*)?$/i
+  };
+  const isRecorded = station => !!(station.feedUrl || station.recorded);
   function resolveNews(station) {
     const cached = newsCache.get(station.id);
     if (cached && Date.now() - cached.fetched < 5 * 60_000) return Promise.resolve(cached);
@@ -51,8 +62,9 @@
         title: item.querySelector('title')?.textContent?.trim() || '',
         date: Date.parse(item.querySelector('pubDate')?.textContent || ''),
         url: item.querySelector('enclosure')?.getAttribute('url') || ''
-      })).filter(item => item.title.startsWith('ニュース') && item.date <= Date.now() &&
-        /^https:\/\/www\.nhk\.or\.jp\/s-media\/news\/podcast\/audio\/[a-z0-9_]+\.mp3$/i.test(item.url))
+      })).filter(item => item.title && (!station.titlePrefix || item.title.startsWith(station.titlePrefix)) &&
+        (!station.filterTitles || new RegExp(station.filterTitles).test(item.title)) && item.date <= Date.now() && (!station.maxAgeHours || item.date >= Date.now() - station.maxAgeHours * 3_600_000) &&
+        episodeRules[station.mediaRule || 'nhk']?.test(item.url))
         .sort((a, b) => b.date - a.date);
       if (!entries.length) throw new Error('No available bulletin');
       const data = { ...entries[0], fetched: Date.now() };
@@ -78,7 +90,7 @@
   const isBusyOrPlaying = () => ['loading', 'playing', 'buffering'].includes(state.status);
   const statusCopy = () => {
     if (state.status === 'loading') return '正在連線…';
-    if (state.status === 'playing') return currentStation().feedUrl ? '播放中' : '直播中';
+    if (state.status === 'playing') return isRecorded(currentStation()) ? '播放中' : '直播中';
     if (state.status === 'buffering') return '緩衝中…';
     if (state.status === 'paused') return '已暫停';
     if (state.status === 'offline') return '目前離線';
@@ -94,14 +106,23 @@
   };
   const dispatchState = () => window.dispatchEvent(new CustomEvent('radio-state-change', { detail: getState() }));
 
-  function stationButtonsMarkup() {
-    return DATA.stations.map(station => {
-      const selected = station.id === state.stationId;
-      return `<button type="button" class="radio-station-chip${selected ? ' selected' : ''}" data-radio-action="select" data-radio-station="${escapeHTML(station.id)}" aria-pressed="${selected ? 'true' : 'false'}">
-        <span class="radio-station-chip-mark" style="--station-accent:${escapeHTML(station.accent)}">${escapeHTML(station.icon)}</span>
-        <span><strong>${escapeHTML(station.shortName)}</strong><small>${escapeHTML(station.regionZh)}</small></span>
-      </button>`;
-    }).join('');
+  const catalogs = { music: '音樂', news: '新聞', talk: '生活與對談' };
+  const catalogItems = DATA.stations;
+  function catalogMarkup() {
+    const entries = catalogItems.filter(station => station.category === state.catalog);
+    return `<div class="ctfe-radio-catalog">
+      <div class="ctfe-radio-categories" role="group" aria-label="廣播類型">
+        ${Object.entries(catalogs).map(([key,label]) => `<button type="button" data-radio-action="category" data-radio-category="${key}" aria-pressed="${key===state.catalog}">${label} <small>${catalogItems.filter(s=>s.category===key).length}</small></button>`).join('')}
+      </div>
+      <div class="radio-station-grid ctfe-radio-grid" role="group" aria-label="${catalogs[state.catalog]}">
+        ${entries.map(station => {
+          const selected=station.id===state.stationId;
+          const inner=`<span class="radio-station-chip-mark" aria-hidden="true" style="--station-accent:${escapeHTML(station.accent)}">${escapeHTML(station.icon)}</span>
+            <span class="ctfe-radio-item-copy"><strong>${escapeHTML(station.shortName)}</strong><small>${escapeHTML(station.regionZh)}</small></span>`;
+          return `<button type="button" class="radio-station-chip${selected?' selected':''}" data-radio-action="select" data-radio-station="${escapeHTML(station.id)}" aria-pressed="${selected}">${inner}</button>`;
+        }).join('')}
+      </div>
+    </div>`;
   }
 
   function homeBodyMarkup() {
@@ -109,24 +130,15 @@
     const active = isBusyOrPlaying();
     return `<div class="radio-home-heading">
       <div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div>
-      <div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>日本流行音樂、爵士樂與日語新聞。</p></div>
+      <div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>音樂、日語新聞與生活對談，共 ${catalogItems.length} 個選擇。</p></div>
       <button type="button" class="radio-home-play${active ? ' is-playing' : ''}" data-radio-action="toggle" aria-label="${active ? '暫停' : '播放'} ${escapeHTML(station.name)}">
         <span aria-hidden="true">${active ? 'Ⅱ' : '▶'}</span><b>${active ? '暫停' : state.status === 'paused' ? '繼續播放' : '播放電台'}</b>
       </button>
     </div>
-    <div class="radio-station-grid" role="group" aria-label="選擇電台">${stationButtonsMarkup()}</div>
+    ${catalogMarkup()}
     <div class="radio-home-now" data-radio-status="${escapeHTML(state.status)}">
       <span class="radio-live-dot" aria-hidden="true"></span>
       <div><small>${escapeHTML(statusCopy())}</small><strong>${escapeHTML(station.name)}</strong><p><b>節目／類型</b> ${escapeHTML(currentProgram(station))}　<span>${escapeHTML(station.regionZh)}</span></p></div>
-      <a href="${escapeHTML(station.sourceUrl)}" target="_top" rel="noopener noreferrer">電台資訊 ↗</a>
-    </div>
-    ${otherRadioLinks()}`;
-  }
-
-  function otherRadioLinks() {
-    return `<div class="ctfe-radio-official" aria-label="更多官方廣播">
-      <a href="https://ottava.jp/" target="_blank" rel="noopener noreferrer">OTTAVA 古典音樂 ↗</a>
-      <a href="https://www.tbsradio.jp/ss954/" target="_blank" rel="noopener noreferrer">TBS 新聞專題 ↗</a>
     </div>`;
   }
 
@@ -157,12 +169,8 @@
           <button type="button" class="radio-dock-play" data-radio-action="toggle" aria-label="${active ? '暫停' : '播放'} ${escapeHTML(station.name)}"><span aria-hidden="true">${active ? 'Ⅱ' : '▶'}</span><b>${active ? '暫停' : state.status === 'paused' ? '繼續' : '播放'}</b></button>
           <button type="button" data-radio-action="next" aria-label="下一個電台">›</button>
         </div>
-        <div class="radio-dock-stations" role="group" aria-label="選擇電台">
-          ${DATA.stations.map(item => `<button type="button" class="radio-dock-station${item.id === state.stationId ? ' selected' : ''}" data-radio-action="select" data-radio-station="${escapeHTML(item.id)}" aria-pressed="${item.id === state.stationId ? 'true' : 'false'}"><span style="--station-accent:${escapeHTML(item.accent)}">${escapeHTML(item.icon)}</span><b>${escapeHTML(item.shortName)}</b></button>`).join('')}
-        </div>
+        ${catalogMarkup()}
         <label class="radio-dock-volume"><span>音量</span><input type="range" min="0" max="1" step="0.05" value="${state.volume}" data-radio-volume aria-label="廣播音量"></label>
-        <div class="radio-dock-footer"><a href="${escapeHTML(station.sourceUrl)}" target="_blank" rel="noopener noreferrer">${station.feedUrl ? '到 NHK 聆聽 ↗' : '電台資訊 ↗'}</a></div>
-        ${otherRadioLinks()}
       </div>
     </section>`;
   }
@@ -207,7 +215,7 @@
 
   async function reconnectLiveStream() {
     recoveryTimer = null;
-    if (!state.wantsPlayback || navigator.onLine === false || currentStation().feedUrl) return false;
+    if (!state.wantsPlayback || navigator.onLine === false || isRecorded(currentStation())) return false;
     const generation = ++playGeneration;
     retireAudio();
     const element = ensureAudio();
@@ -262,7 +270,7 @@
     element.addEventListener('error', fail);
     element.addEventListener('ended', () => {
       if (element !== audio || !state.wantsPlayback) return;
-      if (!currentStation().feedUrl) { fail(); return; }
+      if (!isRecorded(currentStation())) { fail(); return; }
       state.wantsPlayback = false;
       clearRecoveryTimer();
       state.status = 'idle';
@@ -306,7 +314,7 @@
     }
     window.speechSynthesis?.cancel?.();
     const selected = currentStation();
-    const resumeNews = selected.feedUrl && audio && state.sourceStationId === state.stationId && state.status === 'paused';
+    const resumeNews = isRecorded(selected) && audio && state.sourceStationId === state.stationId && state.status === 'paused';
     if (!resumeNews && (selected.feedUrl || state.sourceStationId !== state.stationId || ["paused", "error", "offline", "loading", "buffering"].includes(state.status))) retireAudio();
     const element = ensureAudio();
     const previousStatus = state.status;
@@ -320,7 +328,7 @@
       try {
         if (!latest) { sync(); latest = await resolveNews(selected); }
       } catch (error) {
-        if (generation === playGeneration && state.wantsPlayback) markPlaybackFailure('暫時取不到新聞，請再試一次，或到 NHK 官網收聽。');
+        if (generation === playGeneration && state.wantsPlayback) markPlaybackFailure('暫時取不到節目，請再試一次。');
         return false;
       }
       if (generation !== playGeneration || !state.wantsPlayback) return false;
@@ -361,6 +369,7 @@
     if (!stationMap.has(stationId)) return false;
     const wasActive = isBusyOrPlaying() || state.wantsPlayback;
     state.stationId = stationId;
+    state.catalog = currentStation().category;
     warmNews(currentStation());
     state.message = '';
     savePreference();
@@ -430,7 +439,17 @@
     if (!control) return;
     event.preventDefault();
     const action = control.dataset.radioAction;
-    if (action === 'toggle') toggle();
+    if (action === 'category') {
+      const key = control.dataset.radioCategory;
+      if (!Object.hasOwn(catalogs,key) || key === state.catalog) return;
+      const dock = control.closest('#radioDockPanel');
+      const scroll = dock?.scrollTop || 0;
+      state.catalog = key;
+      sync();
+      const nextRoot = document.querySelector(dock ? '#radioDockPanel' : '[data-radio-home]');
+      if (dock && nextRoot) nextRoot.scrollTop = scroll;
+      nextRoot?.querySelector(`[data-radio-category="${key}"]`)?.focus({preventScroll:true});
+    } else if (action === 'toggle') toggle();
     else if (action === 'panel-toggle') togglePanel();
     else if (action === 'select') selectStation(control.dataset.radioStation);
     else if (action === 'previous') stepStation(-1);
