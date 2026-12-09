@@ -9,3 +9,14 @@
 .career-page > .career-levels{grid-template-columns:repeat(3,minmax(0,1fr))}.career-page > .career-levels button{white-space:normal;min-height:40px}
 
 .pro-turn{border-top:1px solid #d9e1d8;padding:12px 0}.pro-role{display:block;font-weight:700;color:#386d59;margin-bottom:6px}.pro-dialogue .career-item{margin:4px 0}.pro-dialogue .application-details{margin:4px 0}.pro-dialogue .career-group-list{margin:10px 0}
+
+.career-training-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}
+.career-training-links button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;min-width:0;min-height:54px;text-align:left;white-space:normal;line-height:1.25}
+.career-training-links small{font-size:.8rem;font-weight:400}
+.career-training{margin:12px 0 20px}
+@media(max-width:360px){.career-training-links{grid-template-columns:minmax(0,1fr)}}
+
+.career-topic-picker{display:grid;gap:7px;margin:12px 0;max-width:34rem;min-width:0}
+.career-topic-picker label{font-size:.9rem;font-weight:700;color:#275946}
+.career-topic-picker select{width:100%;min-width:0;min-height:44px;box-sizing:border-box;padding:8px 10px;border:1px solid #91a89d;border-radius:7px;background:#fff;color:#20352b;font:inherit}
+.career-topic-picker select:focus-visible{outline:2px solid #347861;outline-offset:2px}

@@ -818,6 +818,978 @@ window.JP_CAREER_V11 = {
         "note": "會議中已確認的結論。",
         "group": "秘書・口譯實戰",
         "level": "pro"
+      },
+      {
+        "jp": "前倒し",
+        "reading": "まえだおし",
+        "romaji": "maedaoshi",
+        "zh": "提前原定時程",
+        "note": "與「延期」相反；可修飾交期或會議。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "到着見込み",
+        "reading": "とうちゃくみこみ",
+        "romaji": "touchakumikomi",
+        "zh": "預計抵達時間",
+        "note": "不是已確認的到貨承諾。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "納入先",
+        "reading": "のうにゅうさき",
+        "romaji": "nounyuusaki",
+        "zh": "交貨地點或收貨單位",
+        "note": "與下單的「発注元」不一定相同。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "旧版",
+        "reading": "きゅうばん",
+        "romaji": "kyuuban",
+        "zh": "舊版",
+        "note": "通知對方以新版為準時使用。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "差し替え",
+        "reading": "さしかえ",
+        "romaji": "sashikae",
+        "zh": "抽換、換成新版",
+        "note": "表示用別的版本取代現有文件。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "送料",
+        "reading": "そうりょう",
+        "romaji": "souryou",
+        "zh": "運費",
+        "note": "與商品單價「単価」分開說明。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "方針",
+        "reading": "ほうしん",
+        "romaji": "houshin",
+        "zh": "方針、方向",
+        "note": "不同於具體做法或細節「手順」。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "選択肢",
+        "reading": "せんたくし",
+        "romaji": "sentakushi",
+        "zh": "可選的方案",
+        "note": "常與「比較する」「絞る」搭配。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "担当割り",
+        "reading": "たんとうわり",
+        "romaji": "tantouwari",
+        "zh": "分派負責人",
+        "note": "常用於內部討論與交接。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "用件",
+        "reading": "ようけん",
+        "romaji": "youken",
+        "zh": "來意、要處理的事",
+        "note": "接待時加「ご」成為「ご用件」。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "折り返し先",
+        "reading": "おりかえしさき",
+        "romaji": "orikaeshisaki",
+        "zh": "回電的聯絡方式",
+        "note": "記下電話並順便確認方便的時間。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "取次ぎ",
+        "reading": "とりつぎ",
+        "romaji": "toritsugi",
+        "zh": "轉接、代為聯繫",
+        "note": "電話轉接與訪客聯絡都可使用。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "税抜き",
+        "reading": "ぜいぬき",
+        "romaji": "zeinuki",
+        "zh": "未稅",
+        "note": "報價與請款單若基準不同，應明確註記。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "内訳",
+        "reading": "うちわけ",
+        "romaji": "uchiwake",
+        "zh": "明細、構成項目",
+        "note": "常用於金額、數量或人數。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "外箱",
+        "reading": "そとばこ",
+        "romaji": "sotobako",
+        "zh": "外箱",
+        "note": "與內包材「内装」分開指稱。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "返送",
+        "reading": "へんそう",
+        "romaji": "hensou",
+        "zh": "寄回、退回寄送",
+        "note": "不一定表示已完成退貨退款。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "値引き率",
+        "reading": "ねびきりつ",
+        "romaji": "nebikiritsu",
+        "zh": "折扣率",
+        "note": "不要和折扣金額「値引き額」混淆。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "可否",
+        "reading": "かひ",
+        "romaji": "kahi",
+        "zh": "可行與否、准駁",
+        "note": "適合用於正式的核准或判定情境。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "試作分",
+        "reading": "しさくぶん",
+        "romaji": "shisakubun",
+        "zh": "試作的部分、試作批次",
+        "note": "用於區分試作與正式量產。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "見込み",
+        "reading": "みこみ",
+        "romaji": "mikomi",
+        "zh": "預估、預期",
+        "note": "未達「確定」的承諾程度。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "継続検討",
+        "reading": "けいぞくけんとう",
+        "romaji": "keizokukentou",
+        "zh": "繼續評估、尚未定案",
+        "note": "與「承認」「決定」不同。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "代替案",
+        "reading": "だいたいあん",
+        "romaji": "daitaian",
+        "zh": "替代方案",
+        "note": "也有「だいがえあん」的讀法，教材採「だいたい」。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "不足分",
+        "reading": "ふそくぶん",
+        "romaji": "fusokubun",
+        "zh": "短少的部分",
+        "note": "可指少交的數量或差額。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "代替便",
+        "reading": "だいたいびん",
+        "romaji": "daitaibin",
+        "zh": "替代的配送班次",
+        "note": "確認有無、費用與抵達時間後再承諾。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "適用開始日",
+        "reading": "てきようかいしび",
+        "romaji": "tekiyoukaishibi",
+        "zh": "適用起始日",
+        "note": "不一定與簽約日或發文日相同。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "覚書",
+        "reading": "おぼえがき",
+        "romaji": "oboegaki",
+        "zh": "備忘錄、協議書",
+        "note": "實際效力要依雙方的文件條款判斷。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "誤送信",
+        "reading": "ごそうしん",
+        "romaji": "gosoushin",
+        "zh": "誤寄、誤傳",
+        "note": "常見於電子郵件與訊息，應如實描述。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "閲覧権限",
+        "reading": "えつらんけんげん",
+        "romaji": "etsurankengen",
+        "zh": "檢視權限",
+        "note": "與編輯權限或轉寄行為不同。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "初期費用",
+        "reading": "しょきひよう",
+        "romaji": "shokihiyou",
+        "zh": "初期費用",
+        "note": "相對於持續發生的月費或維護費。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "再見積もり",
+        "reading": "さいみつもり",
+        "romaji": "saimitsumori",
+        "zh": "重新報價",
+        "note": "比較時應以相同的條件請廠商報價。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "代理出席",
+        "reading": "だいりしゅっせき",
+        "romaji": "dairishusseki",
+        "zh": "代理出席",
+        "note": "不能因此推定有最終決定權。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "拝受",
+        "reading": "はいじゅ",
+        "romaji": "haiju",
+        "zh": "謹收、已收到",
+        "note": "正式書面用語；一般口語可說「受け取りました」。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "見送り",
+        "reading": "みおくり",
+        "romaji": "miokuri",
+        "zh": "暫緩、此次不採行",
+        "note": "不必然等於永久取消。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "人員確保",
+        "reading": "じんいんかくほ",
+        "romaji": "jin'inkakuho",
+        "zh": "確保人力",
+        "note": "用於說明執行方案的人力條件。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "併記",
+        "reading": "へいき",
+        "romaji": "heiki",
+        "zh": "並列記載",
+        "note": "可同時標註兩地時間、兩種貨幣或兩種名稱。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "締切基準",
+        "reading": "しめきりきじゅん",
+        "romaji": "shimekirikijun",
+        "zh": "截止基準",
+        "note": "跨國時用地區與時區來明確界定。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "認識のずれ",
+        "reading": "にんしきのずれ",
+        "romaji": "ninshikinozure",
+        "zh": "理解落差",
+        "note": "不一定是意見對立，也可能是掌握的資訊不同。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "論点整理",
+        "reading": "ろんてんせいり",
+        "romaji": "rontenseiri",
+        "zh": "整理討論重點",
+        "note": "把要決定的問題與背景資訊分開。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "集計",
+        "reading": "しゅうけい",
+        "romaji": "shuukei",
+        "zh": "彙整統計",
+        "note": "常搭配「集計結果」「月次集計」。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "確定版",
+        "reading": "かくていばん",
+        "romaji": "kakuteiban",
+        "zh": "確定版",
+        "note": "與仍可能修改的「暫定版」不同。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "見通し",
+        "reading": "みとおし",
+        "romaji": "mitooshi",
+        "zh": "預估、後續展望",
+        "note": "不等同已承諾的交期或結果。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "休暇明け",
+        "reading": "きゅうかあけ",
+        "romaji": "kyuukaake",
+        "zh": "休假結束後",
+        "note": "常用於交接與安排回覆日。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "代理窓口",
+        "reading": "だいりまどぐち",
+        "romaji": "dairimadoguchi",
+        "zh": "代理聯絡窗口",
+        "note": "只接洽事項，未必有全部決策權。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "対応済み",
+        "reading": "たいおうずみ",
+        "romaji": "taiouzumi",
+        "zh": "已處理",
+        "note": "用來把已完成事項和待辦區分開來。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "受領",
+        "reading": "じゅりょう",
+        "romaji": "juryou",
+        "zh": "收件、正式收受",
+        "note": "書面常用；須說清收到的是什麼。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "文脈",
+        "reading": "ぶんみゃく",
+        "romaji": "bunmyaku",
+        "zh": "上下文",
+        "note": "同一個詞可能因前後內容而有不同含義。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "表記ゆれ",
+        "reading": "ひょうきゆれ",
+        "romaji": "hyoukiyure",
+        "zh": "寫法不一致",
+        "note": "可指同一名稱在不同段落使用不同寫法。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "搬入",
+        "reading": "はんにゅう",
+        "romaji": "hannyuu",
+        "zh": "運入、進場搬入",
+        "note": "會展語境常用；與「搬出」相對。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "優先便",
+        "reading": "ゆうせんびん",
+        "romaji": "yuusenbin",
+        "zh": "優先配送的班次",
+        "note": "實際服務名稱及送達時間須向物流業者確認。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "費用差",
+        "reading": "ひようさ",
+        "romaji": "hiyousa",
+        "zh": "費用差額",
+        "note": "比較兩案時要說明是差額或總額。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "席",
+        "reading": "せき",
+        "romaji": "seki",
+        "zh": "座位",
+        "note": "「私の席」是我的座位。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "窓",
+        "reading": "まど",
+        "romaji": "mado",
+        "zh": "窗戶",
+        "note": "「窓のそば」是窗戶旁邊。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "総務",
+        "reading": "そうむ",
+        "romaji": "soumu",
+        "zh": "總務",
+        "note": "可指公司內負責總務事務的部門。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "番号",
+        "reading": "ばんごう",
+        "romaji": "bangou",
+        "zh": "號碼",
+        "note": "分機或電話號碼皆可用。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "荷物",
+        "reading": "にもつ",
+        "romaji": "nimotsu",
+        "zh": "行李、包裹",
+        "note": "在收件場合指送來的物品。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "サイン",
+        "reading": "さいん",
+        "romaji": "sain",
+        "zh": "簽名",
+        "note": "例如「ここにサイン」是簽在這裡。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "封筒",
+        "reading": "ふうとう",
+        "romaji": "fuutou",
+        "zh": "信封",
+        "note": "用來裝信件或文件。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "右",
+        "reading": "みぎ",
+        "romaji": "migi",
+        "zh": "右邊",
+        "note": "常和「左」一起練習。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "水曜日",
+        "reading": "すいようび",
+        "romaji": "suiyoubi",
+        "zh": "星期三",
+        "note": "日本語的星期名稱以「曜日」結尾。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "午後",
+        "reading": "ごご",
+        "romaji": "gogo",
+        "zh": "下午",
+        "note": "「午後二時」就是下午兩點。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "鉛筆",
+        "reading": "えんぴつ",
+        "romaji": "enpitsu",
+        "zh": "鉛筆",
+        "note": "數鉛筆用「本」。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "消しゴム",
+        "reading": "けしごむ",
+        "romaji": "keshigomu",
+        "zh": "橡皮擦",
+        "note": "可用「消しゴムを使います」練習。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "引き出し",
+        "reading": "ひきだし",
+        "romaji": "hikidashi",
+        "zh": "抽屜",
+        "note": "「引き出しの中」就是抽屜裡面。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "印刷",
+        "reading": "いんさつ",
+        "romaji": "insatsu",
+        "zh": "列印、印刷",
+        "note": "在辦公室可說「資料を印刷します」。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "片面",
+        "reading": "かためん",
+        "romaji": "katamen",
+        "zh": "單面",
+        "note": "與「両面」相對。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "両面",
+        "reading": "りょうめん",
+        "romaji": "ryoumen",
+        "zh": "雙面",
+        "note": "例如「両面で印刷します」。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "昼休み",
+        "reading": "ひるやすみ",
+        "romaji": "hiruyasumi",
+        "zh": "午休",
+        "note": "「昼」是中午，「休み」是休息。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "食堂",
+        "reading": "しょくどう",
+        "romaji": "shokudou",
+        "zh": "餐廳、員工餐廳",
+        "note": "在公司時常指員工用餐的地方。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "支店",
+        "reading": "してん",
+        "romaji": "shiten",
+        "zh": "分公司、分行",
+        "note": "與「本店」「本社」相對，依公司類型翻譯。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "接続テスト",
+        "reading": "せつぞくてすと",
+        "romaji": "setsuzokutesuto",
+        "zh": "連線測試",
+        "note": "視訊會議開始前可先測試。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "外出中",
+        "reading": "がいしゅつちゅう",
+        "romaji": "gaishutsuchuu",
+        "zh": "外出中",
+        "note": "用來說明當下不在辦公室。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "署名",
+        "reading": "しょめい",
+        "romaji": "shomei",
+        "zh": "簽名、電子郵件簽名欄",
+        "note": "此處是信件底部的姓名及聯絡資訊。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "月報",
+        "reading": "げっぽう",
+        "romaji": "geppou",
+        "zh": "月報",
+        "note": "與「日報」「週報」依週期區分。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "宛先",
+        "reading": "あてさき",
+        "romaji": "atesaki",
+        "zh": "收件人、目的地址",
+        "note": "郵件情境通常指收件人或地址欄。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "入り直す",
+        "reading": "はいりなおす",
+        "romaji": "hairinaosu",
+        "zh": "重新進入、重新加入",
+        "note": "可用於線上會議或房間。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "音声",
+        "reading": "おんせい",
+        "romaji": "onsei",
+        "zh": "聲音、語音",
+        "note": "與畫面的「映像」區分。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "受付番号",
+        "reading": "うけつけばんごう",
+        "romaji": "uketsukebangou",
+        "zh": "報到編號、受理編號",
+        "note": "依情境可用於展覽報到或收件。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "入場証",
+        "reading": "にゅうじょうしょう",
+        "romaji": "nyuujoushou",
+        "zh": "入場證",
+        "note": "與報名確認信不一定是同一份。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "予備",
+        "reading": "よび",
+        "romaji": "yobi",
+        "zh": "備品、備用物",
+        "note": "與目前使用的物品分開。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "未開封",
+        "reading": "みかいふう",
+        "romaji": "mikaifuu",
+        "zh": "尚未開封",
+        "note": "常見於盤點或退換貨的確認。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "集合場所",
+        "reading": "しゅうごうばしょ",
+        "romaji": "shuugoubasho",
+        "zh": "集合地點",
+        "note": "與「集合時間」分開寫。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "社内向け",
+        "reading": "しゃないむけ",
+        "romaji": "shanaimuke",
+        "zh": "供公司內部使用",
+        "note": "與「社外向け」相對。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "優先する",
+        "reading": "ゆうせんする",
+        "romaji": "yuusensuru",
+        "zh": "優先處理",
+        "note": "常用「Aを優先する」。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "仕分け",
+        "reading": "しわけ",
+        "romaji": "shiwake",
+        "zh": "分類、分送前的分類",
+        "note": "郵件或文件都可用。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "振り分け先",
+        "reading": "ふりわけさき",
+        "romaji": "furiwakesaki",
+        "zh": "分送或分配的對象",
+        "note": "此處是郵件要分到的部門。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "会場",
+        "reading": "かいじょう",
+        "romaji": "kaijou",
+        "zh": "活動會場",
+        "note": "報行程時可一起說「会場の最寄り駅」。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "最寄り駅",
+        "reading": "もよりえき",
+        "romaji": "moyorieki",
+        "zh": "離目的地最近的車站",
+        "note": "不一定是轉乘最方便的車站。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "宿泊先",
+        "reading": "しゅくはくさき",
+        "romaji": "shukuhakusaki",
+        "zh": "住宿地點",
+        "note": "可問旅館名稱和地址。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "出席者",
+        "reading": "しゅっせきしゃ",
+        "romaji": "shussekisha",
+        "zh": "出席者",
+        "note": "與「欠席者」相對。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "修正点",
+        "reading": "しゅうせいてん",
+        "romaji": "shuuseiten",
+        "zh": "需要修正的地方",
+        "note": "請同事回覆時，比只說「確認してください」更具體。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "下書き",
+        "reading": "したがき",
+        "romaji": "shitagaki",
+        "zh": "草稿",
+        "note": "不是可直接對外發送的正式版本。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "事務用品",
+        "reading": "じむようひん",
+        "romaji": "jimuyouhin",
+        "zh": "辦公用品",
+        "note": "例如紙張、文具等辦公室耗材。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "裏口",
+        "reading": "うらぐち",
+        "romaji": "uraguchi",
+        "zh": "後門",
+        "note": "相對於「正面入口」。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "受取時間",
+        "reading": "うけとりじかん",
+        "romaji": "uketorijikan",
+        "zh": "收貨時間",
+        "note": "可與「到着予定時刻」分開確認。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "共有フォルダー",
+        "reading": "きょうゆうふぉるだー",
+        "romaji": "kyouyuuforudaa",
+        "zh": "共享資料夾",
+        "note": "工作群組可共同存取的資料夾。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "閲覧",
+        "reading": "えつらん",
+        "romaji": "etsuran",
+        "zh": "檢視、查看",
+        "note": "和「編集」是不同權限。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "利用期間",
+        "reading": "りようきかん",
+        "romaji": "riyoukikan",
+        "zh": "使用期間",
+        "note": "表明從何時開始、到何時結束。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "梱包",
+        "reading": "こんぽう",
+        "romaji": "konpou",
+        "zh": "包裝、裝箱",
+        "note": "與印刷或交寄不是同一步。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "追跡番号",
+        "reading": "ついせきばんごう",
+        "romaji": "tsuisekibangou",
+        "zh": "物流追蹤號碼",
+        "note": "可以查詢配送狀態。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "研修",
+        "reading": "けんしゅう",
+        "romaji": "kenshuu",
+        "zh": "研習、職務訓練",
+        "note": "公司安排的工作技能課程常用這個詞。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "満席",
+        "reading": "まんせき",
+        "romaji": "manseki",
+        "zh": "額滿、座位已滿",
+        "note": "可用於研習、活動或交通工具。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "申込フォーム",
+        "reading": "もうしこみふぉーむ",
+        "romaji": "moushikomifoomu",
+        "zh": "報名表單",
+        "note": "「申込」是「申し込み」在表單名稱中的簡寫。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "退勤",
+        "reading": "たいきん",
+        "romaji": "taikin",
+        "zh": "下班離開",
+        "note": "與「出勤」相對。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "修正理由",
+        "reading": "しゅうせいりゆう",
+        "romaji": "shuuseiriyuu",
+        "zh": "更正原因",
+        "note": "描述為什麼需要作這次更正。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "申請一覧",
+        "reading": "しんせいいちらん",
+        "romaji": "shinseiichiran",
+        "zh": "申請清單",
+        "note": "可用於確認各筆申請的目前狀態。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "注文番号",
+        "reading": "ちゅうもんばんごう",
+        "romaji": "chuumonbangou",
+        "zh": "訂單編號",
+        "note": "可用於查詢對應的一筆訂單。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "末尾",
+        "reading": "まつび",
+        "romaji": "matsubi",
+        "zh": "尾端、最後一段",
+        "note": "常用來說明字串或編號的位置。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "出荷準備中",
+        "reading": "しゅっかじゅんびちゅう",
+        "romaji": "shukkajunbichuu",
+        "zh": "出貨準備中",
+        "note": "表示流程已啟動，但未確認已送出。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
       }
     ],
     "phrases": [
@@ -3689,6 +4661,2490 @@ window.JP_CAREER_V11 = {
         ],
         "group": "秘書・口譯實戰",
         "level": "pro"
+      },
+      {
+        "jp": "可能でしたら、納品を一日早めていただけますか。",
+        "reading": "かのうでしたら、のうひんお いちにち はやめていただけますか。",
+        "romaji": "kanoudeshitara, nouhin'o ichinichi hayameteitadakemasuka.",
+        "zh": "如果可以，能提前一天交貨嗎？",
+        "note": "「可能でしたら」讓請求保留商量空間；「一日」此處指一天。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "前倒しできるか、倉庫に確認いたします。",
+        "reading": "まえだおしできるか、そうこに かくにんいたします。",
+        "romaji": "maedaoshidekiruka, soukoni kakunin'itashimasu.",
+        "zh": "我會向倉庫確認能否提前。",
+        "note": "「できるか」是嵌入句中的疑問，不是承諾。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "出荷日ではなく、到着日を教えてください。",
+        "reading": "しゅっかびでわなく、とうちゃくびお おしえてください。",
+        "romaji": "shukkabidewanaku, touchakubio oshietekudasai.",
+        "zh": "請告訴我到貨日，不是出貨日。",
+        "note": "「AではなくB」用來修正對方理解的項目。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "現時点では、金曜日の到着を見込んでおります。",
+        "reading": "げんじてんでわ、きんようびの とうちゃくお みこんでおります。",
+        "romaji": "genjitendewa, kin'youbino touchakuo mikondeorimasu.",
+        "zh": "依目前情況，預計星期五到貨。",
+        "note": "「見込む」表示預估，還不是保證。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "確定したら、メールで知らせていただけますか。",
+        "reading": "かくていしたら、めーるで しらせていただけますか。",
+        "romaji": "kakuteishitara, meerude shiraseteitadakemasuka.",
+        "zh": "確定後能寄信通知我嗎？",
+        "note": "「確定したら」把通知時點設在結果確定後。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "配達日が確定次第、書面でご案内します。",
+        "reading": "はいたつびが かくていしだい、しょめんで ごあんないします。",
+        "romaji": "haitatsubiga kakuteishidai, shomende goannaishimasu.",
+        "zh": "配送日期一確定，我就會以書面通知。",
+        "note": "「動作＋次第」表示一完成就做下一步。",
+        "group": "交期協調",
+        "level": "advanced"
+      },
+      {
+        "jp": "どちらの見積書が最新版でしょうか。",
+        "reading": "どちらの みつもりしょが さいしんばんでしょうか。",
+        "romaji": "dochirano mitsumorishoga saishinbandeshouka.",
+        "zh": "哪一份是最新版的報價單？",
+        "note": "已知只有兩份時，「どちら」比「どれ」明確。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "先ほど再送した見積書をご確認ください。",
+        "reading": "さきほど さいそうした みつもりしょお ごかくにんください。",
+        "romaji": "sakihodo saisoushita mitsumorishoo gokakuninkudasai.",
+        "zh": "請確認剛才重寄的報價單。",
+        "note": "「先ほど再送した」用來辨認文件版本。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "変更になったのは送料だけですか。",
+        "reading": "へんこうになったのわ そうりょうだけですか。",
+        "romaji": "henkouninattanowa souryoudakedesuka.",
+        "zh": "只有運費變更了嗎？",
+        "note": "「のは」把重點放在變更項目。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "単価はそのままで、送料のみ訂正しました。",
+        "reading": "たんかわ そのままで、そうりょうのみ ていせいしました。",
+        "romaji": "tankawa sonomamade, souryounomi teiseishimashita.",
+        "zh": "單價不變，只更正了運費。",
+        "note": "「のみ」比「だけ」正式，適合書面通知。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "古い見積書は破棄してよろしいですか。",
+        "reading": "ふるい みつもりしょわ はきして よろしいですか。",
+        "romaji": "furui mitsumorishowa hakishite yoroshiidesuka.",
+        "zh": "舊報價單可以作廢嗎？",
+        "note": "「よろしいですか」是在採取行動前徵求同意。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "お手数ですが、旧版は破棄していただけますか。",
+        "reading": "おてすうですが、きゅうばんわ はきしていただけますか。",
+        "romaji": "otesuudesuga, kyuubanwa hakishiteitadakemasuka.",
+        "zh": "麻煩您將舊版作廢。",
+        "note": "「お手数ですが」體諒對方需要額外處理。",
+        "group": "郵件更正",
+        "level": "advanced"
+      },
+      {
+        "jp": "本日の会議で方針まで決める予定ですか。",
+        "reading": "ほんじつの かいぎで ほうしんまで きめる よていですか。",
+        "romaji": "honjitsuno kaigide houshinmade kimeru yoteidesuka.",
+        "zh": "今天的會議預計連方針都要定案嗎？",
+        "note": "「まで」指出決策範圍的上限。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "本日は選択肢を比較するところまでにしましょう。",
+        "reading": "ほんじつわ せんたくしお ひかくする ところまでに しましょう。",
+        "romaji": "honjitsuwa sentakushio hikakusuru tokoromadeni shimashou.",
+        "zh": "今天先做到比較各個選項就好。",
+        "note": "「ところまでにする」明示本次只做到哪一步。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "法務の回答は、いつまでに必要ですか。",
+        "reading": "ほうむの かいとうわ、いつまでに ひつようですか。",
+        "romaji": "houmuno kaitouwa, itsumadeni hitsuyoudesuka.",
+        "zh": "法務的回覆最晚何時需要？",
+        "note": "「いつまでに」問期限，不是問持續期間。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "次回の会議に間に合うよう、木曜日を期限にします。",
+        "reading": "じかいの かいぎに まにあうよう、もくようびお きげんに します。",
+        "romaji": "jikaino kaigini maniauyou, mokuyoubio kigenni shimasu.",
+        "zh": "為了趕上下次會議，期限訂在星期四。",
+        "note": "「よう」在這裡交代設定期限的目的。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "私から法務に確認しておきましょうか。",
+        "reading": "わたしから ほうむに かくにんしておきましょうか。",
+        "romaji": "watashikara houmuni kakuninshiteokimashouka.",
+        "zh": "要不要由我先跟法務確認？",
+        "note": "「私から」提出由自己先聯繫；「ておく」有事先處理的意思。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "お願いします。回答が届いたら、関係者にも共有してください。",
+        "reading": "おねがいします。かいとうが とどいたら、かんけいしゃにも きょうゆうしてください。",
+        "romaji": "onegaishimasu. kaitouga todoitara, kankeishanimo kyouyuushitekudasai.",
+        "zh": "那就麻煩你了。收到回覆後也請分享給相關人員。",
+        "note": "「にも」補充原本收件人以外的對象。",
+        "group": "會議與分工",
+        "level": "advanced"
+      },
+      {
+        "jp": "予約していないのですが、山田部長にお会いできますか。",
+        "reading": "よやくしていないのですが、やまだぶちょうに おあいできますか。",
+        "romaji": "yoyakushiteinainodesuga, yamadabuchouni oaidekimasuka.",
+        "zh": "我沒有預約，能見山田部長嗎？",
+        "note": "來訪者可以稱對方公司的職稱。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "山田はただいま別の打ち合わせに入っております。",
+        "reading": "やまだわ ただいま べつの うちあわせに はいっております。",
+        "romaji": "yamadawa tadaima betsuno uchiawaseni haitteorimasu.",
+        "zh": "山田目前正在開另一場會議。",
+        "note": "對外說自己公司的「山田」，不稱「山田部長様」。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "急ぎではないので、伝言をお願いできますか。",
+        "reading": "いそぎでわないので、でんごんお おねがいできますか。",
+        "romaji": "isogidewanainode, dengon'o onegaidekimasuka.",
+        "zh": "事情不急，可以請您代為轉達嗎？",
+        "note": "「急ぎではない」讓接待人員知道不必打斷會議。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "よろしければ、ご用件をお預かりいたします。",
+        "reading": "よろしければ、ごようけんお おあずかりいたします。",
+        "romaji": "yoroshikereba, goyouken'o oazukariitashimasu.",
+        "zh": "如果方便，我可以先記下您的來意。",
+        "note": "「お預かりする」也可指代為接收訊息，不只保管物品。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "午後なら、こちらの番号でつながります。",
+        "reading": "ごごなら、こちらの ばんごうで つながります。",
+        "romaji": "gogonara, kochirano bangoude tsunagarimasu.",
+        "zh": "下午打這個號碼就能聯絡到我。",
+        "note": "「〜なら」限定方便聯絡的時間。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "折り返し先とご都合のよい時間を、山田に申し伝えます。",
+        "reading": "おりかえしさきと ごつごうのよい じかんお、やまだに もうしつたえます。",
+        "romaji": "orikaeshisakito gotsugounoyoi jikan'o, yamadani moushitsutaemasu.",
+        "zh": "我會把回電號碼和方便聯絡的時間轉告山田。",
+        "note": "「申し伝える」對外表示會轉告自己公司的人。",
+        "group": "接待與轉達",
+        "level": "advanced"
+      },
+      {
+        "jp": "請求書の金額が注文書と一致しません。",
+        "reading": "せいきゅうしょの きんがくが ちゅうもんしょと いっちしません。",
+        "romaji": "seikyuushono kingakuga chuumonshoto itchishimasen.",
+        "zh": "請款單的金額與訂單不一致。",
+        "note": "「一致しない」是客觀描述，不先指責對方算錯。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "請求書は税込み、注文書は税抜きで表示されています。",
+        "reading": "せいきゅうしょわ ぜいこみ、ちゅうもんしょわ ぜいぬきで ひょうじされています。",
+        "romaji": "seikyuushowa zeikomi, chuumonshowa zeinukide hyoujisareteimasu.",
+        "zh": "請款單顯示含稅金額，訂單顯示未稅金額。",
+        "note": "「税込み／税抜き」必須譯出差異。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "税額を除けば、同じ金額になりますか。",
+        "reading": "ぜいがくお のぞけば、おなじ きんがくに なりますか。",
+        "romaji": "zeigakuo nozokeba, onaji kingakuni narimasuka.",
+        "zh": "扣除稅額後，金額就一樣嗎？",
+        "note": "用「〜ば」檢查條件改變後的結果。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。税抜きの小計は両方とも同じです。",
+        "reading": "はい。ぜいぬきの しょうけいわ りょうほうとも おなじです。",
+        "romaji": "hai. zeinukino shoukeiwa ryouhoutomo onajidesu.",
+        "zh": "是的，兩份文件的未稅小計相同。",
+        "note": "「両方とも」表示兩者都符合。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "経理処理のため、内訳が分かる資料もお願いします。",
+        "reading": "けいりしょりのため、うちわけが わかる しりょうも おねがいします。",
+        "romaji": "keirishorinotame, uchiwakega wakaru shiryoumo onegaishimasu.",
+        "zh": "為了帳務處理，也請提供能看出明細的資料。",
+        "note": "「内訳」指構成總額的各項金額。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "品目別にまとめて、本日中にお送りします。",
+        "reading": "ひんもくべつに まとめて、ほんじつちゅうに おおくりします。",
+        "romaji": "hinmokubetsuni matomete, honjitsuchuuni ookurishimasu.",
+        "zh": "我會依品項彙整，今天之內寄出。",
+        "note": "「別」表示依類別分開整理。",
+        "group": "費用請款核對",
+        "level": "advanced"
+      },
+      {
+        "jp": "注文した型番と異なる商品が届きました。",
+        "reading": "ちゅうもんした かたばんと ことなる しょうひんが とどきました。",
+        "romaji": "chuumonshita katabanto kotonaru shouhinga todokimashita.",
+        "zh": "收到的商品與訂購型號不同。",
+        "note": "「〜と異なる」是書面、商務語氣的「不一樣」。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "お届けした商品の型番を確認させていただけますか。",
+        "reading": "おとどけした しょうひんの かたばんお かくにんさせていただけますか。",
+        "romaji": "otodokeshita shouhinno kataban'o kakuninsaseteitadakemasuka.",
+        "zh": "能讓我確認送到的商品型號嗎？",
+        "note": "需要對方配合時，可使用這種請求說法。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "外箱のラベルの写真で分かりますか。",
+        "reading": "そとばこの らべるの しゃしんで わかりますか。",
+        "romaji": "sotobakono raberuno shashinde wakarimasuka.",
+        "zh": "拍外箱標籤的照片可以辨識嗎？",
+        "note": "「で」表示用來判斷的資料來源。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "ラベルと納品書が確認できれば、照合できます。",
+        "reading": "らべると のうひんしょが かくにんできれば、しょうごうできます。",
+        "romaji": "raberuto nouhinshoga kakunindekireba, shougoudekimasu.",
+        "zh": "能確認標籤及交貨單，就可以核對。",
+        "note": "「できれば」交代核對所需的條件。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "商品は返送せずに保管しておけばよいですか。",
+        "reading": "しょうひんわ へんそうせずに ほかんしておけば よいですか。",
+        "romaji": "shouhinwa hensousezuni hokanshiteokeba yoidesuka.",
+        "zh": "商品先不要寄回、暫時保管即可嗎？",
+        "note": "「せずに」表示不採取某項動作。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。確認後に、返送方法と交換の可否をご案内します。",
+        "reading": "はい。かくにんごに、へんそうほうほうと こうかんの かひお ごあんないします。",
+        "romaji": "hai. kakuningoni, hensouhouhouto koukanno kahio goannaishimasu.",
+        "zh": "是的。確認後我會說明寄回方式，以及能否更換。",
+        "note": "「交換の可否」不是保證更換。",
+        "group": "退貨條件說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "この値引き率で、正式な見積書を出していただけますか。",
+        "reading": "この ねびきりつで、せいしきな みつもりしょお だしていただけますか。",
+        "romaji": "kono nebikiritsude, seishikina mitsumorishoo dashiteitadakemasuka.",
+        "zh": "能以這個折扣率出具正式報價單嗎？",
+        "note": "「この〜で」明指採用眼前的條件。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "現段階では、社内承認を前提としたご提案です。",
+        "reading": "げんだんかいでわ、しゃないしょうにんお ぜんていとした ごていあんです。",
+        "romaji": "gendankaidewa, shanaishounin'o zenteitoshita goteiandesu.",
+        "zh": "現階段這是以公司內部核准為前提的提案。",
+        "note": "「前提」不能譯成已經核准。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "承認前でも、社内の予算申請に使えますか。",
+        "reading": "しょうにんまえでも、しゃないの よさんしんせいに つかえますか。",
+        "romaji": "shouninmaedemo, shanaino yosanshinseini tsukaemasuka.",
+        "zh": "尚未核准，也可以拿來申請我們的內部預算嗎？",
+        "note": "「でも」保留尚未完成核准這一限制。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "参考資料としてお使いいただけますが、正式な価格ではありません。",
+        "reading": "さんこうしりょうとして おつかいいただけますが、せいしきな かかくでわ ありません。",
+        "romaji": "sankoushiryoutoshite otsukaiitadakemasuga, seishikina kakakudewa arimasen.",
+        "zh": "可以當參考資料，但不是正式價格。",
+        "note": "「〜として」限定資料可使用的身分與用途。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "それでは、承認の可否だけ先に教えてください。",
+        "reading": "それでわ、しょうにんの かひだけ さきに おしえてください。",
+        "romaji": "soredewa, shouninno kahidake sakini oshietekudasai.",
+        "zh": "那請先告訴我是否核准。",
+        "note": "「可否」同時包含核准與不核准。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "結論が出ましたら、承認の有無にかかわらずご連絡いたします。",
+        "reading": "けつろんが でましたら、しょうにんの うむに かかわらず ごれんらくいたします。",
+        "romaji": "ketsuronga demashitara, shouninno umuni kakawarazu gorenrakuitashimasu.",
+        "zh": "結果一出來，無論是否核准，我都會通知您。",
+        "note": "「にかかわらず」指不論何種結果都會聯絡。",
+        "group": "交渉與授權",
+        "level": "pro"
+      },
+      {
+        "jp": "まずは試作分だけ、先に送るつもりです。",
+        "reading": "まずわ しさくぶんだけ、さきに おくる つもりです。",
+        "romaji": "mazuwa shisakubundake, sakini okuru tsumoridesu.",
+        "zh": "打算先只寄出試作的部分。",
+        "note": "「つもり」是意向，不是確定的承諾。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "通訳のために一点確認です。「試作分」は何台を指しますか。",
+        "reading": "つうやくのために いってん かくにんです。しさくぶんわ なんだいお さしますか。",
+        "romaji": "tsuuyakunotameni itten kakunindesu. shisakubunwa nandaio sashimasuka.",
+        "zh": "為了口譯確認一點，「試作的部分」是指幾台？",
+        "note": "說明插話原因後，只問不清楚的範圍。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "二台を予定していますが、出荷日はまだ確定していません。",
+        "reading": "にだいお よていしていますが、しゅっかびわ まだ かくていしていません。",
+        "romaji": "nidaio yoteishiteimasuga, shukkabiwa mada kakuteishiteimasen.",
+        "zh": "預計兩台，但出貨日尚未確定。",
+        "note": "台數有預計，出貨日未定，兩種狀態要分開。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "数量は予定、日程は未定という理解でよろしいでしょうか。",
+        "reading": "すうりょうわ よてい、にっていわ みていという りかいで よろしいでしょうか。",
+        "romaji": "suuryouwa yotei, nitteiwa miteitoiu rikaide yoroshiideshouka.",
+        "zh": "可以理解為數量有預計值，但日期還沒定嗎？",
+        "note": "重述關鍵資訊請對方確認，不加入個人判斷。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "はい。量産分の日程とは切り分けてください。",
+        "reading": "はい。りょうさんぶんの にっていとわ きりわけてください。",
+        "romaji": "hai. ryousanbunno nitteitowa kiriwaketekudasai.",
+        "zh": "是的，請與量產批次的日程分開。",
+        "note": "「切り分ける」在這裡指分別討論兩種時程。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "では、試作分に限った見込みであることも併せて伝えます。",
+        "reading": "でわ、しさくぶんに かぎった みこみで あることも あわせて つたえます。",
+        "romaji": "dewa, shisakubunni kagitta mikomide arukotomo awasete tsutaemasu.",
+        "zh": "那我也會一併說明，這項預估僅限試作批次。",
+        "note": "「に限った」保留原話的適用範圍。",
+        "group": "逐步口譯與澄清",
+        "level": "pro"
+      },
+      {
+        "jp": "先ほどの発言は、発注に同意したという意味ではありません。",
+        "reading": "さきほどの はつげんわ、はっちゅうに どういしたという いみでわ ありません。",
+        "romaji": "sakihodono hatsugenwa, hatchuuni douishitatoiu imidewa arimasen.",
+        "zh": "剛才的發言不代表同意下單。",
+        "note": "「という意味ではない」否認的是對發言的解讀。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "議事録には「継続検討」と記載し、決定事項とは分けます。",
+        "reading": "ぎじろくにわ けいぞくけんとうと きさいし、けっていじこうとわ わけます。",
+        "romaji": "gijirokuniwa keizokukentouto kisaishi, ketteijikoutowa wakemasu.",
+        "zh": "我會記成「持續評估」，並與已決議事項分開。",
+        "note": "直接引用要寫入的用語，方便對方校對。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "次回までの宿題は、担当部署と期限も明記してください。",
+        "reading": "じかいまでの しゅくだいわ、たんとうぶしょと きげんも めいきしてください。",
+        "romaji": "jikaimadeno shukudaiwa, tantoubushoto kigenmo meikishitekudasai.",
+        "zh": "下次會議前的待辦也請明列負責部門和期限。",
+        "note": "商務會議的「宿題」可指會後待辦。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "では、購買部が代替案をまとめ、来週火曜日までに提出する、と記載します。",
+        "reading": "でわ、こうばいぶが だいたいあんお まとめ、らいしゅう かようびまでに ていしゅつすると きさいします。",
+        "romaji": "dewa, koubaibuga daitaian'o matome, raishuu kayoubimadeni teishutsusuruto kisaishimasu.",
+        "zh": "那我會記載由採購部彙整替代方案，下週二前提交。",
+        "note": "把任務、負責單位、期限放在同一句。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "外部に共有する前に、出席者に内容を確認してください。",
+        "reading": "がいぶに きょうゆうする まえに、しゅっせきしゃに ないようお かくにんしてください。",
+        "romaji": "gaibuni kyouyuusuru maeni, shussekishani naiyouo kakuninshitekudasai.",
+        "zh": "對外提供以前，請與出席者確認內容。",
+        "note": "「前に」指出不可顛倒的順序。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "社内確認用と対外共有用を分け、対象者ごとに送付します。",
+        "reading": "しゃないかくにんようと たいがいきょうゆうようお わけ、たいしょうしゃごとに そうふします。",
+        "romaji": "shanaikakunin'youto taigaikyouyuuyouo wake, taishoushagotoni soufushimasu.",
+        "zh": "我會區分內部確認版與對外版，依收件對象寄送。",
+        "note": "「〜用」標示版本用途；「ごと」表示按對象分開。",
+        "group": "高層會議紀錄",
+        "level": "pro"
+      },
+      {
+        "jp": "納品書には二十ケースとありますが、届いたのは十八ケースです。",
+        "reading": "のうひんしょにわ にじゅっけーすと ありますが、とどいたのわ じゅうはちけーすです。",
+        "romaji": "nouhinshoniwa nijukkeesuto arimasuga, todoitanowa juuhachikeesudesu.",
+        "zh": "交貨單上寫20箱，實際只收到18箱。",
+        "note": "「とあります」引用文件記載，與實收數量分開。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "ご不便をおかけし、申し訳ございません。まず出荷記録を確認いたします。",
+        "reading": "ごふべんお おかけし、もうしわけございません。まず しゅっかきろくお かくにんいたします。",
+        "romaji": "gofuben'o okakeshi, moushiwakegozaimasen. mazu shukkakirokuo kakunin'itashimasu.",
+        "zh": "造成您的不便，非常抱歉。我會先確認出貨紀錄。",
+        "note": "先為困擾致歉，並說明已能安排的查核。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "不足分が今日中に届かないと、作業に影響します。",
+        "reading": "ふそくぶんが きょうじゅうに とどかないと、さぎょうに えいきょうします。",
+        "romaji": "fusokubunga kyoujuuni todokanaito, sagyouni eikyoushimasu.",
+        "zh": "缺少的部分若今天沒到，會影響作業。",
+        "note": "「〜ないと」提出負面條件及後果。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "ご使用に間に合う時刻を教えていただけますか。",
+        "reading": "ごしように まにあう じこくお おしえていただけますか。",
+        "romaji": "goshiyouni maniau jikokuo oshieteitadakemasuka.",
+        "zh": "能告訴我最晚幾點到才趕得上使用嗎？",
+        "note": "問的是最晚可接受的具體時間。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "午後四時までなら、受け入れできます。",
+        "reading": "ごご よじまでなら、うけいれできます。",
+        "romaji": "gogo yojimadenara, ukeiredekimasu.",
+        "zh": "下午四點以前都可以收貨。",
+        "note": "「までなら」限定仍可接受的條件。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "代替便の可否を調べ、正午までに状況をご報告します。",
+        "reading": "だいたいびんの かひお しらべ、しょうごまでに じょうきょうお ごほうこくします。",
+        "romaji": "daitaibinno kahio shirabe, shougomadeni joukyouo gohoukokushimasu.",
+        "zh": "我會確認能否安排替代配送，並在中午前回報狀況。",
+        "note": "承諾的是回報時間，不是補貨已確認。",
+        "group": "客訴與初步回報",
+        "level": "pro"
+      },
+      {
+        "jp": "新しい条件は今月の発注分にも適用されますか。",
+        "reading": "あたらしい じょうけんわ こんげつの はっちゅうぶんにも てきようされますか。",
+        "romaji": "atarashii joukenwa kongetsuno hatchuubunnimo tekiyousaremasuka.",
+        "zh": "新條件也適用於本月下的訂單嗎？",
+        "note": "「にも」問是否涵蓋額外一批訂單。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "適用開始日前のご注文は、従来の条件で処理します。",
+        "reading": "てきようかいしびまえの ごちゅうもんわ、じゅうらいの じょうけんで しょりします。",
+        "romaji": "tekiyoukaishibimaeno gochuumonwa, juuraino joukende shorishimasu.",
+        "zh": "生效日前的訂單按原條件處理。",
+        "note": "「従来の」指到目前為止採用的條件。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "基準は納品日ではなく、発注日ということでしょうか。",
+        "reading": "きじゅんわ のうひんびでわなく、はっちゅうびということでしょうか。",
+        "romaji": "kijunwa nouhinbidewanaku, hatchuubitoiukotodeshouka.",
+        "zh": "也就是以訂購日為準，不是交貨日嗎？",
+        "note": "用對比句確認起算基準。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "はい。双方で確認できるよう、覚書に明記します。",
+        "reading": "はい。そうほうで かくにんできるよう、おぼえがきに めいきします。",
+        "romaji": "hai. souhoude kakunindekiruyou, oboegakini meikishimasu.",
+        "zh": "是的。為了讓雙方都能確認，我們會在備忘錄寫明。",
+        "note": "「覚書」是正式記錄合意內容的文件之一。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "例外がある場合は、対象となる注文番号も記載してください。",
+        "reading": "れいがいが ある ばあいわ、たいしょうとなる ちゅうもんばんごうも きさいしてください。",
+        "romaji": "reigaiga aru baaiwa, taishoutonaru chuumonbangoumo kisaishitekudasai.",
+        "zh": "若有例外，也請寫明涉及的訂單編號。",
+        "note": "「対象となる」明確界定例外涉及哪些訂單。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "確認済みの注文一覧を添え、変更箇所に印を付けてお送りします。",
+        "reading": "かくにんずみの ちゅうもんいちらんお そえ、へんこうかしょに しるしお つけて おおくりします。",
+        "romaji": "kakuninzumino chuumon'ichiran'o soe, henkoukashoni shirushio tsukete ookurishimasu.",
+        "zh": "我會附上已核對的訂單清單，標記修訂處後寄出。",
+        "note": "「確認済み」表示動作已完成。",
+        "group": "合約條件",
+        "level": "pro"
+      },
+      {
+        "jp": "送付先と添付ファイルの内容を確認できていますか。",
+        "reading": "そうふさきと てんぷふぁいるの ないようお かくにんできていますか。",
+        "romaji": "soufusakito tenpufairuno naiyouo kakunindekiteimasuka.",
+        "zh": "有確認收件方及附件內容了嗎？",
+        "note": "「確認できていますか」問目前是否掌握事實。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "送付先は一社です。添付には未公開の売上見込みが含まれています。",
+        "reading": "そうふさきわ いっしゃです。てんぷにわ みこうかいの うりあげみこみが ふくまれています。",
+        "romaji": "soufusakiwa isshadesu. tenpuniwa mikoukaino uriagemikomiga fukumareteimasu.",
+        "zh": "只寄給一家公司，附件含未公開的預估營收。",
+        "note": "「含まれている」說明資料範圍，不表示對方已讀。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "先方がファイルを開いたかどうかは分かりますか。",
+        "reading": "せんぽうが ふぁいるお ひらいたかどうかわ わかりますか。",
+        "romaji": "senpouga fairuo hiraitakadoukawa wakarimasuka.",
+        "zh": "知道對方是否開過檔案嗎？",
+        "note": "「かどうか」把開啟與否作為要確認的事項。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "現時点では確認できていません。転送されたかどうかも不明です。",
+        "reading": "げんじてんでわ かくにんできていません。てんそうされたかどうかも ふめいです。",
+        "romaji": "genjitendewa kakunindekiteimasen. tensousaretakadoukamo fumeidesu.",
+        "zh": "目前還沒確認，也不知道是否被轉寄。",
+        "note": "未查證的情況用「不明」，別用肯定語氣。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "社内手順に従い、関係部署への連絡を優先してください。",
+        "reading": "しゃないてじゅんに したがい、かんけいぶしょえの れんらくお ゆうせんしてください。",
+        "romaji": "shanaitejunni shitagai, kankeibushoeno renrakuo yuusenshitekudasai.",
+        "zh": "請遵循公司內部流程，優先聯絡相關部門。",
+        "note": "「に従い」表示依據事前規定行動。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "送信時刻と対応状況を記録し、担当部署に引き継ぎます。",
+        "reading": "そうしんじこくと たいおうじょうきょうお きろくし、たんとうぶしょに ひきつぎます。",
+        "romaji": "soushinjikokuto taioujoukyouo kirokushi, tantoubushoni hikitsugimasu.",
+        "zh": "我會記錄寄送時間及處理進度，再交接給負責部門。",
+        "note": "把時間與處理狀況分成兩項記錄。",
+        "group": "文件誤寄與權限",
+        "level": "pro"
+      },
+      {
+        "jp": "月額だけでなく、導入から一年間の費用で比較できますか。",
+        "reading": "げつがくだけでなく、どうにゅうから いちねんかんの ひようで ひかくできますか。",
+        "romaji": "getsugakudakedenaku, dounyuukara ichinenkanno hiyoude hikakudekimasuka.",
+        "zh": "除了月費，可以比較導入後一整年的成本嗎？",
+        "note": "「だけでなく」增加必須納入的比較項目。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "初期費用と保守費用を含めた総額を、表の右欄に示しました。",
+        "reading": "しょきひようと ほしゅひようお ふくめた そうがくお、ひょうの うらんに しめしました。",
+        "romaji": "shokihiyouto hoshuhiyouo fukumeta sougakuo, hyouno uranni shimeshimashita.",
+        "zh": "我在表格右欄列出了含初期費用和維護費的總額。",
+        "note": "「を含めた」要明說總額包含哪些費用。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "利用人数が増えた場合も、同じ結論になりますか。",
+        "reading": "りようにんずうが ふえた ばあいも、おなじ けつろんに なりますか。",
+        "romaji": "riyouninzuuga fueta baaimo, onaji ketsuronni narimasuka.",
+        "zh": "使用人數增加時，結論也一樣嗎？",
+        "note": "「場合も」檢驗假設改變後是否仍成立。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "利用者が五十人を超えると、追加料金で順位が逆転します。",
+        "reading": "りようしゃが ごじゅうにんお こえると、ついかりょうきんで じゅんいが ぎゃくてんします。",
+        "romaji": "riyoushaga gojuunin'o koeruto, tsuikaryoukinde jun'iga gyakutenshimasu.",
+        "zh": "使用者超過50人時，加收費用會使排名互換。",
+        "note": "「超える」不包含50人整。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "人数が確定する前に、どこまで進められますか。",
+        "reading": "にんずうが かくていする まえに、どこまで すすめられますか。",
+        "romaji": "ninzuuga kakuteisuru maeni, dokomade susumeraremasuka.",
+        "zh": "人數確定以前，可以先進行到哪個階段？",
+        "note": "不是問能不能訂購，而是問可先做的程度。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "両社に同じ条件で再見積もりを依頼し、契約判断は保留します。",
+        "reading": "りょうしゃに おなじ じょうけんで さいみつもりお いらいし、けいやくはんだんわ ほりゅうします。",
+        "romaji": "ryoushani onaji joukende saimitsumorio iraishi, keiyakuhandanwa horyuushimasu.",
+        "zh": "我會以相同條件請兩家重報價格，先保留簽約的決定。",
+        "note": "把可先執行的動作和尚未作出的決定分開。",
+        "group": "內部提案與決策",
+        "level": "pro"
+      },
+      {
+        "jp": "部長が欠席の場合、当日はどなたがいらっしゃいますか。",
+        "reading": "ぶちょうが けっせきの ばあい、とうじつわ どなたが いらっしゃいますか。",
+        "romaji": "buchouga kessekino baai, toujitsuwa donataga irasshaimasuka.",
+        "zh": "若部長缺席，當天會由哪位出席？",
+        "note": "「いらっしゃる」是對對方人員表示敬意。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "弊社からは、担当の佐藤が代理で出席いたします。",
+        "reading": "へいしゃからわ、たんとうの さとうが だいりで しゅっせきいたします。",
+        "romaji": "heishakarawa, tantouno satouga dairide shussekiitashimasu.",
+        "zh": "我方將由承辦人佐藤代理出席。",
+        "note": "對外說自己公司用「弊社」，自家人員不加敬稱。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "当日中に結論を出すことも可能でしょうか。",
+        "reading": "とうじつちゅうに けつろんお だすことも かのうでしょうか。",
+        "romaji": "toujitsuchuuni ketsuron'o dasukotomo kanoudeshouka.",
+        "zh": "是否也能在會議當天得出結論？",
+        "note": "「当日中」指出必須在同一天內完成。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "条件の確認までは可能ですが、最終判断は持ち帰ります。",
+        "reading": "じょうけんの かくにんまでわ かのうですが、さいしゅうはんだんわ もちかえります。",
+        "romaji": "joukenno kakuninmadewa kanoudesuga, saishuuhandanwa mochikaerimasu.",
+        "zh": "可以確認條件，但最後決定要帶回公司討論。",
+        "note": "「持ち帰る」在會議中表示回公司進一步確認。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "では、決裁が必要な論点を事前にお送りします。",
+        "reading": "でわ、けっさいが ひつような ろんてんお じぜんに おおくりします。",
+        "romaji": "dewa, kessaiga hitsuyouna ronten'o jizenni ookurishimasu.",
+        "zh": "那我會事先把需要核決的議題寄給您。",
+        "note": "「論点」是需要討論或判斷的重點。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "拝受しましたら、先に社内で確認できる点を整理いたします。",
+        "reading": "はいじゅしましたら、さきに しゃないで かくにんできる てんお せいりいたします。",
+        "romaji": "haijushimashitara, sakini shanaide kakunindekiru ten'o seiriitashimasu.",
+        "zh": "收到後，我會先整理可以在公司內部確認的事項。",
+        "note": "「拝受」是正式書信裡謙稱自己收到。",
+        "group": "行程與代理安排",
+        "level": "pro"
+      },
+      {
+        "jp": "提案自体には賛成ですが、今期の実施には反対です。",
+        "reading": "ていあんじたいにわ さんせいですが、こんきの じっしにわ はんたいです。",
+        "romaji": "teianjitainiwa sanseidesuga, konkino jisshiniwa hantaidesu.",
+        "zh": "我贊成提案本身，但反對在本期執行。",
+        "note": "同時保留贊成的對象和反對的時點。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "反対されているのは、案の内容ではなく実施時期ですね。",
+        "reading": "はんたいされているのわ、あんの ないようでわなく じっしじきですね。",
+        "romaji": "hantaisareteirunowa, anno naiyoudewanaku jisshijikidesune.",
+        "zh": "您反對的是執行時機，不是方案內容，對嗎？",
+        "note": "用反問式重述確認，不替對方新增理由。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "そうです。人員を確保できないことが主な理由です。",
+        "reading": "そうです。じんいんお かくほできないことが おもな りゆうです。",
+        "romaji": "soudesu. jin'in'o kakuhodekinaikotoga omona riyuudesu.",
+        "zh": "是的。主要原因是無法確保人力。",
+        "note": "「主な」表示主要原因，並非唯一理由。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "「今期は見送るべき」というご意見として通訳します。",
+        "reading": "こんきわ みおくるべきという ごいけんとして つうやくします。",
+        "romaji": "konkiwa miokurubekitoiu goikentoshite tsuuyakushimasu.",
+        "zh": "我會以「本期應暫緩執行」這項意見來口譯。",
+        "note": "「べき」的建議語氣要保留，不能譯成已作決議。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "来期の実施まで否定したわけではない、と付け加えてください。",
+        "reading": "らいきの じっしまで ひていした わけでわないと つけくわえてください。",
+        "romaji": "raikino jisshimade hiteishita wakedewanaito tsukekuwaetekudasai.",
+        "zh": "請補充說明，這不代表連下期執行都否定。",
+        "note": "「わけではない」避免對方把部分否定聽成全面否定。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。時期の判断と提案そのものの評価を分けて伝えます。",
+        "reading": "しょうちしました。じきの はんだんと ていあんそのものの ひょうかお わけて つたえます。",
+        "romaji": "shouchishimashita. jikino handanto teiansonomonono hyoukao wakete tsutaemasu.",
+        "zh": "了解，我會把時程判斷和對提案本身的評價分開轉達。",
+        "note": "「そのもの」強調方案本身，而非執行條件。",
+        "group": "傳達不同意見",
+        "level": "pro"
+      },
+      {
+        "jp": "締切は、現地時間の木曜日午後三時という認識です。",
+        "reading": "しめきりわ、げんちじかんの もくようび ごごさんじという にんしきです。",
+        "romaji": "shimekiriwa, genchijikanno mokuyoubi gogosanjitoiu ninshikidesu.",
+        "zh": "我理解截止時間是當地時間星期四下午三點。",
+        "note": "「現地時間」若未指明地點仍然會有歧義。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "念のため、その「現地」は日本と台湾のどちらですか。",
+        "reading": "ねんのため、その げんちわ にほんと たいわんの どちらですか。",
+        "romaji": "nennotame, sono genchiwa nihonto taiwanno dochiradesuka.",
+        "zh": "為了避免誤會，您說的當地是日本還是台灣？",
+        "note": "用引號指出有疑義的詞，語氣比直接糾正柔和。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "日本時間です。台湾では同じ日の午後二時になります。",
+        "reading": "にほんじかんです。たいわんでわ おなじひの ごごにじに なります。",
+        "romaji": "nihonjikandesu. taiwandewa onajihino gogonijini narimasu.",
+        "zh": "是日本時間，換成台灣時間是當天下午兩點。",
+        "note": "日本比台灣快一小時，這裡仍是同一天。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "では、双方の時刻を併記し、資料の共有場所も書いておきます。",
+        "reading": "でわ、そうほうの じこくお へいきし、しりょうの きょうゆうばしょも かいておきます。",
+        "romaji": "dewa, souhouno jikokuo heikishi, shiryouno kyouyuubashomo kaiteokimasu.",
+        "zh": "那我會並列兩地時間，也會附上資料的共享位置。",
+        "note": "「併記」用於同時列出兩種基準。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "遅れる場合は、見込み時刻だけでも事前にお知らせください。",
+        "reading": "おくれる ばあいわ、みこみじこくだけでも じぜんに おしらせください。",
+        "romaji": "okureru baaiwa, mikomijikokudakedemo jizenni oshirasekudasai.",
+        "zh": "如果會延誤，至少先告知預估的時間。",
+        "note": "「だけでも」提出最低限度需要的資訊。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。提出できる範囲と残りの予定を分けてお知らせします。",
+        "reading": "しょうちしました。ていしゅつできる はんいと のこりの よていお わけて おしらせします。",
+        "romaji": "shouchishimashita. teishutsudekiru han'ito nokorino yoteio wakete oshiraseshimasu.",
+        "zh": "了解，我會分別告知目前能提交的部分及剩餘進度。",
+        "note": "先交與晚交的部分必須明確分開。",
+        "group": "跨國交接與時區",
+        "level": "pro"
+      },
+      {
+        "jp": "この件は、営業と開発で優先順位が異なります。",
+        "reading": "このけんわ、えいぎょうと かいはつで ゆうせんじゅんいが ことなります。",
+        "romaji": "konokenwa, eigyouto kaihatsude yuusenjun'iga kotonarimasu.",
+        "zh": "這件事，業務部和開發部的優先順序不同。",
+        "note": "「〜で異なる」指出哪些團隊的看法不一致。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "まず、両部門で認識が一致している点から確認しましょう。",
+        "reading": "まず、りょうぶもんで にんしきが いっちしている てんから かくにんしましょう。",
+        "romaji": "mazu, ryoubumonde ninshikiga itchishiteiru tenkara kakuninshimashou.",
+        "zh": "先確認兩個部門已有共識的部分吧。",
+        "note": "「〜から」明確交代討論從哪裡開始。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "納期を守る点では一致していますが、仕様をどこまで変えるかで意見が分かれています。",
+        "reading": "のうきお まもる てんでわ いっちしていますが、しようお どこまで かえるかで いけんが わかれています。",
+        "romaji": "noukio mamoru tendewa itchishiteimasuga, shiyouo dokomade kaerukade ikenga wakareteimasu.",
+        "zh": "在維持交期上有共識，但對規格要調整到什麼程度有不同意見。",
+        "note": "「どこまで〜か」問調整的範圍或程度。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "残り時間が限られていますので、今日は変更の範囲に絞りましょう。",
+        "reading": "のこりじかんが かぎられていますので、きょうわ へんこうの はんいに しぼりましょう。",
+        "romaji": "nokorijikanga kagirareteimasunode, kyouwa henkouno han'ini shiborimashou.",
+        "zh": "剩餘時間有限，今天先聚焦在變更範圍吧。",
+        "note": "「〜に絞る」把討論限縮到一個重點。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "費用への影響は、次回の議題にしてもよろしいですか。",
+        "reading": "ひようえの えいきょうわ、じかいの ぎだいに しても よろしいですか。",
+        "romaji": "hiyoueno eikyouwa, jikaino gidaini shitemo yoroshiidesuka.",
+        "zh": "對成本的影響可以列為下次議題嗎？",
+        "note": "「議題にする」是排入議程，並不是當場決定。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。今日決めた範囲と次回の議題を分けて共有します。",
+        "reading": "はい。きょう きめた はんいと じかいの ぎだいお わけて きょうゆうします。",
+        "romaji": "hai. kyou kimeta han'ito jikaino gidaio wakete kyouyuushimasu.",
+        "zh": "可以。我會分開列出今天決定的範圍和下次議題再分享。",
+        "note": "會後重述決議和待討論事項，避免兩者混在一起。",
+        "group": "主持跨部門會議",
+        "level": "advanced"
+      },
+      {
+        "jp": "今週の提出に影響しそうな点はありますか。",
+        "reading": "こんしゅうの ていしゅつに えいきょうしそうな てんわ ありますか。",
+        "romaji": "konshuuno teishutsuni eikyoushisouna tenwa arimasuka.",
+        "zh": "有可能影響本週提交的事項嗎？",
+        "note": "「〜しそう」表示可能性，不是已發生。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "集計に必要な数字が一部届いておらず、確定版の作成が遅れています。",
+        "reading": "しゅうけいに ひつような すうじが いちぶ とどいておらず、かくていばんの さくせいが おくれています。",
+        "romaji": "shuukeini hitsuyouna suujiga ichibu todoiteorazu, kakuteibanno sakuseiga okureteimasu.",
+        "zh": "彙整所需的部分數字還沒收到，因此確定版的製作延後了。",
+        "note": "「おらず」是「いない」較正式的接續語氣。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "数字を待たずに進められる作業は何ですか。",
+        "reading": "すうじお またずに すすめられる さぎょうわ なんですか。",
+        "romaji": "suujio matazuni susumerareru sagyouwa nandesuka.",
+        "zh": "有哪些工作不用等數字就能先進行？",
+        "note": "「待たずに」表示在不等待的情況下先做。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "資料の構成と前月分との比較表までは先にまとめられます。",
+        "reading": "しりょうの こうせいと ぜんげつぶんとの ひかくひょうまでわ さきに まとめられます。",
+        "romaji": "shiryouno kouseito zengetsubuntono hikakuhyoumadewa sakini matomeraremasu.",
+        "zh": "資料架構和與上月的比較表，可以先整理到這裡。",
+        "note": "「までは」說明可先完成的範圍。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "未提出の部署には、こちらからも連絡しましょうか。",
+        "reading": "みていしゅつの ぶしょにわ、こちらからも れんらくしましょうか。",
+        "romaji": "miteishutsuno bushoniwa, kochirakaramo renrakushimashouka.",
+        "zh": "還沒提交的部門，要不要我方也跟他們聯絡？",
+        "note": "「こちらからも」是主動提出再多一道聯繫。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "お願いします。夕方までに、揃った数字と残りの見通しをお伝えします。",
+        "reading": "おねがいします。ゆうがたまでに、そろった すうじと のこりの みとおしお おつたえします。",
+        "romaji": "onegaishimasu. yuugatamadeni, sorotta suujito nokorino mitooshio otsutaeshimasu.",
+        "zh": "麻煩您。我會在傍晚前回報已收到的數字和剩餘資料的預估進度。",
+        "note": "「見通し」是依目前狀況作出的預估。",
+        "group": "進度回報與支援請求",
+        "level": "advanced"
+      },
+      {
+        "jp": "ご不在の間、定例の問い合わせは私が受けてよろしいですか。",
+        "reading": "ごふざいの あいだ、ていれいの といあわせわ わたしが うけて よろしいですか。",
+        "romaji": "gofuzaino aida, teireino toiawasewa watashiga ukete yoroshiidesuka.",
+        "zh": "您不在時，例行的詢問由我處理可以嗎？",
+        "note": "「受ける」是承接詢問，不等於一律能代為決定。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。回答例は共有フォルダーにまとめてあります。",
+        "reading": "はい。かいとうれいわ きょうゆうふぉるだーに まとめてあります。",
+        "romaji": "hai. kaitoureiwa kyouyuuforudaani matometearimasu.",
+        "zh": "可以。我已把回覆範例整理在共享資料夾裡。",
+        "note": "「〜てあります」描述事前準備已完成。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "回答例にない依頼が来た場合は、どなたに相談すればよいですか。",
+        "reading": "かいとうれいに ない いらいが きた ばあいわ、どなたに そうだんすれば よいですか。",
+        "romaji": "kaitoureini nai iraiga kita baaiwa, donatani soudansureba yoidesuka.",
+        "zh": "如果收到範例裡沒有的請求，我應該找哪位討論？",
+        "note": "「〜すればよい」是詢問合適的下一步。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "判断に迷ったら、先に課長に相談してください。",
+        "reading": "はんだんに まよったら、さきに かちょうに そうだんしてください。",
+        "romaji": "handanni mayottara, sakini kachouni soudanshitekudasai.",
+        "zh": "如果不知道怎麼判斷，請先找課長討論。",
+        "note": "「迷ったら」設定需要向上確認的條件。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "休暇明けに確認していただきたい案件は、一覧にしておきます。",
+        "reading": "きゅうかあけに かくにんしていただきたい あんけんわ、いちらんに しておきます。",
+        "romaji": "kyuukaakeni kakuninshiteitadakitai ankenwa, ichiranni shiteokimasu.",
+        "zh": "休假結束後要請您確認的案件，我會先整理成清單。",
+        "note": "「休暇明け」指休假結束、回到工作時。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "対応済みのものにも印を付けておいていただけると助かります。",
+        "reading": "たいおうずみの ものにも しるしお つけておいていただけると たすかります。",
+        "romaji": "taiouzumino mononimo shirushio tsuketeoiteitadakeruto tasukarimasu.",
+        "zh": "如果已處理的事項也能標記一下，就太好了。",
+        "note": "「〜と助かります」用柔和的方式提出具體請求。",
+        "group": "休假與工作交接",
+        "level": "advanced"
+      },
+      {
+        "jp": "原文の「受領後」は、何を受け取った後という意味ですか。",
+        "reading": "げんぶんの じゅりょうごわ、なにお うけとった あとという いみですか。",
+        "romaji": "genbunno juryougowa, nanio uketotta atotoiu imidesuka.",
+        "zh": "原文的「收到後」是指收到什麼之後？",
+        "note": "句子沒明說受領的對象時，先確認而不要直接補寫。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "文脈からは申請書の受領ですが、訳文では資料全体を指すように読めます。",
+        "reading": "ぶんみゃくからわ しんせいしょの じゅりょうですが、やくぶんでわ しりょうぜんたいお さすように よめます。",
+        "romaji": "bunmyakukarawa shinseishono juryoudesuga, yakubundewa shiryouzentaio sasuyouni yomemasu.",
+        "zh": "依上下文是指收到申請書，但譯文讀起來像是指整套資料。",
+        "note": "「〜ように読める」說明讀者可能的解讀。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "申請書が届いた日を基準にする、と訳文に明記できますか。",
+        "reading": "しんせいしょが とどいた ひお きじゅんにすると、やくぶんに めいきできますか。",
+        "romaji": "shinseishoga todoita hio kijunnisuruto, yakubunni meikidekimasuka.",
+        "zh": "可以在譯文裡寫明，以申請書到件日為基準嗎？",
+        "note": "「〜を基準にする」把日期計算的依據具體化。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "先に作成者に確認し、確認が取れたら両言語の記載を揃えます。",
+        "reading": "さきに さくせいしゃに かくにんし、かくにんが とれたら りょうげんごの きさいお そろえます。",
+        "romaji": "sakini sakuseishani kakuninshi, kakuninga toretara ryougengono kisaio soroemasu.",
+        "zh": "我先跟原作者確認，確認後再統一兩種語言的寫法。",
+        "note": "「確認が取れる」指已取得相關人員的確認。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "読み手に誤解されそうな箇所が、ほかにもないか見てください。",
+        "reading": "よみてに ごかいされそうな かしょが、ほかにも ないか みてください。",
+        "romaji": "yomiteni gokaisaresouna kashoga, hokanimo naika mitekudasai.",
+        "zh": "請再看看是否還有其他容易讓讀者誤解的地方。",
+        "note": "「〜そう」描述可預見的風險，不是說讀者已誤解。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "期限と対象者の表記も見直し、変更箇所をまとめてお返しします。",
+        "reading": "きげんと たいしょうしゃの ひょうきも みなおし、へんこうかしょお まとめて おかえしします。",
+        "romaji": "kigento taishoushano hyoukimo minaoshi, henkoukashoo matomete okaeshishimasu.",
+        "zh": "我也會重新核對期限與對象的寫法，再把修改處彙整回傳。",
+        "note": "「〜も見直す」把查核範圍擴及其他關鍵項目。",
+        "group": "雙語文件校對",
+        "level": "advanced"
+      },
+      {
+        "jp": "通常便では展示会の準備に間に合わないのですか。",
+        "reading": "つうじょうびんでわ てんじかいの じゅんびに まにあわないのですか。",
+        "romaji": "tsuujoubindewa tenjikaino junbini maniawanainodesuka.",
+        "zh": "用一般配送就趕不上展覽準備嗎？",
+        "note": "「では」拿目前方案作為判斷條件。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。通常便だと搬入の翌日に到着する見込みです。",
+        "reading": "はい。つうじょうびんだと はんにゅうの よくじつに とうちゃくする みこみです。",
+        "romaji": "hai. tsuujoubindato hannyuuno yokujitsuni touchakusuru mikomidesu.",
+        "zh": "是的。採一般配送的話，預估會在進場隔天抵達。",
+        "note": "「見込み」表示目前的估計，不是已確定的時刻。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "展示に使う分だけを先に送ることはできますか。",
+        "reading": "てんじに つかう ぶんだけお さきに おくることわ できますか。",
+        "romaji": "tenjini tsukau bundakeo sakini okurukotowa dekimasuka.",
+        "zh": "能不能先寄展覽要用的部分？",
+        "note": "「〜分だけ」把加急範圍限於必要的數量。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "可能です。先に送る二点だけを優先便にすれば、追加費用を抑えられます。",
+        "reading": "かのうです。さきに おくる にてんだけお ゆうせんびんに すれば、ついかひようお おさえられます。",
+        "romaji": "kanoudesu. sakini okuru nitendakeo yuusenbinni sureba, tsuikahiyouo osaeraremasu.",
+        "zh": "可以。只把先寄的兩件改成快遞，就能壓低額外費用。",
+        "note": "「費用を抑える」是減少增加的支出，不代表沒有費用。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "では、追加費用と到着予定を添えて申請してください。",
+        "reading": "でわ、ついかひようと とうちゃくよていお そえて しんせいしてください。",
+        "romaji": "dewa, tsuikahiyouto touchakuyoteio soete shinseishitekudasai.",
+        "zh": "那就附上額外費用與預計到達時間提出申請。",
+        "note": "「添えて」表示申請時一併提出必要資訊。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "承知しました。通常便との費用差も記載して提出します。",
+        "reading": "しょうちしました。つうじょうびんとの ひようさも きさいして ていしゅつします。",
+        "romaji": "shouchishimashita. tsuujoubintono hiyousamo kisaishite teishutsushimasu.",
+        "zh": "了解。我也會寫明和一般配送的費用差額再提交。",
+        "note": "「費用差」是兩個方案之間的差額，不是運費總計。",
+        "group": "加急申請與費用說明",
+        "level": "advanced"
+      },
+      {
+        "jp": "おはようございます。今日から働きます。",
+        "reading": "おはようございます。きょうから はたらきます。",
+        "romaji": "ohayougozaimasu. kyoukara hatarakimasu.",
+        "zh": "早安。我今天開始上班。",
+        "note": "「〜から」表示起點。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "おはようございます。私は佐藤です。",
+        "reading": "おはようございます。わたしわ さとうです。",
+        "romaji": "ohayougozaimasu. watashiwa satoudesu.",
+        "zh": "早安。我是佐藤。",
+        "note": "自我介紹可用「私は〜です」。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "私の席はここですか。",
+        "reading": "わたしの せきわ ここですか。",
+        "romaji": "watashino sekiwa kokodesuka.",
+        "zh": "我的座位在這裡嗎？",
+        "note": "「私の」表示是自己的。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、窓のそばの席です。",
+        "reading": "はい、まどの そばの せきです。",
+        "romaji": "hai, madono sobano sekidesu.",
+        "zh": "對，是窗邊的位子。",
+        "note": "「〜のそば」表示在……旁邊。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "荷物はどこに置きますか。",
+        "reading": "にもつわ どこに おきますか。",
+        "romaji": "nimotsuwa dokoni okimasuka.",
+        "zh": "東西要放哪裡？",
+        "note": "「どこに」在這句問放置的位置。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "机の下に置いてください。",
+        "reading": "つくえの したに おいてください。",
+        "romaji": "tsukueno shitani oitekudasai.",
+        "zh": "請放在桌子下面。",
+        "note": "「〜の下」表示下方。",
+        "group": "到新座位報到",
+        "level": "basic"
+      },
+      {
+        "jp": "総務の内線は何番ですか。",
+        "reading": "そうむの ないせんわ なんばんですか。",
+        "romaji": "soumuno naisenwa nanbandesuka.",
+        "zh": "總務的分機是幾號？",
+        "note": "「何番」詢問號碼。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "内線は二、一、ゼロです。",
+        "reading": "ないせんわ に、いち、ぜろです。",
+        "romaji": "naisenwa ni, ichi, zerodesu.",
+        "zh": "是210。",
+        "note": "分機可逐個數字念。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "二、一、ゼロですね。",
+        "reading": "に、いち、ぜろですね。",
+        "romaji": "ni, ichi, zerodesune.",
+        "zh": "是2、1、0，對吧？",
+        "note": "「ですね」可用來複述確認。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、その番号です。",
+        "reading": "はい、その ばんごうです。",
+        "romaji": "hai, sono bangoudesu.",
+        "zh": "是，就是這個號碼。",
+        "note": "「その」指對方剛說的內容。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "ここから電話してもいいですか。",
+        "reading": "ここから でんわしても いいですか。",
+        "romaji": "kokokara denwashitemo iidesuka.",
+        "zh": "可以從這裡打電話嗎？",
+        "note": "「〜てもいいですか」詢問是否可以。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、この電話を使ってください。",
+        "reading": "はい、この でんわお つかってください。",
+        "romaji": "hai, kono denwao tsukattekudasai.",
+        "zh": "可以，請用這支電話。",
+        "note": "「この電話」指眼前這支電話。",
+        "group": "問公司分機",
+        "level": "basic"
+      },
+      {
+        "jp": "田中さんに荷物です。",
+        "reading": "たなかさんに にもつです。",
+        "romaji": "tanakasanni nimotsudesu.",
+        "zh": "這是給田中先生／小姐的包裹。",
+        "note": "「〜さんに」表示給某人。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "田中は今、席にいません。",
+        "reading": "たなかわ いま、せきに いません。",
+        "romaji": "tanakawa ima, sekini imasen.",
+        "zh": "田中現在不在座位上。",
+        "note": "對外提到自己公司的田中，可以不加「さん」。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "ここに置いてもいいですか。",
+        "reading": "ここに おいても いいですか。",
+        "romaji": "kokoni oitemo iidesuka.",
+        "zh": "可以放這裡嗎？",
+        "note": "「置いてもいいですか」用來問放置許可。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、台の上にお願いします。",
+        "reading": "はい、だいの うえに おねがいします。",
+        "romaji": "hai, daino ueni onegaishimasu.",
+        "zh": "可以，麻煩放在台子上。",
+        "note": "「〜にお願いします」可簡短指定放哪裡。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "ここにサインをお願いします。",
+        "reading": "ここに さいんお おねがいします。",
+        "romaji": "kokoni sain'o onegaishimasu.",
+        "zh": "麻煩在這裡簽名。",
+        "note": "「サイン」在這裡指簽名。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、名前を書きます。",
+        "reading": "はい、なまえお かきます。",
+        "romaji": "hai, namaeo kakimasu.",
+        "zh": "好，我寫上名字。",
+        "note": "「名前を書く」就是寫下名字。",
+        "group": "收到一件包裹",
+        "level": "basic"
+      },
+      {
+        "jp": "この書類は鈴木さんの分ですか。",
+        "reading": "この しょるいわ すずきさんの ぶんですか。",
+        "romaji": "kono shoruiwa suzukisanno bundesuka.",
+        "zh": "這份文件是鈴木的嗎？",
+        "note": "「〜の分」指某人的份。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "いいえ、それは私の分です。",
+        "reading": "いいえ、それわ わたしの ぶんです。",
+        "romaji": "iie, sorewa watashino bundesu.",
+        "zh": "不是，那一份是我的。",
+        "note": "「それ」指對方手上的文件。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "じゃあ、これはどこに置きますか。",
+        "reading": "じゃあ、これわ どこに おきますか。",
+        "romaji": "jaa, korewa dokoni okimasuka.",
+        "zh": "那這份要放哪裡？",
+        "note": "「じゃあ」用來接續對話、帶出下一步。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "私の机の右に置いてください。",
+        "reading": "わたしの つくえの みぎに おいてください。",
+        "romaji": "watashino tsukueno migini oitekudasai.",
+        "zh": "請放在我桌子的右邊。",
+        "note": "「〜の右」用一個物品來指出方向。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "封筒も一緒に置きますか。",
+        "reading": "ふうとうも いっしょに おきますか。",
+        "romaji": "fuutoumo isshoni okimasuka.",
+        "zh": "信封也放在一起嗎？",
+        "note": "「も」表示也包含後面問的物品。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、書類の下に入れてください。",
+        "reading": "はい、しょるいの したに いれてください。",
+        "romaji": "hai, shoruino shitani iretekudasai.",
+        "zh": "對，請把它放到文件下面。",
+        "note": "「入れてください」在這裡指放進去或塞在下面。",
+        "group": "把紙本交給同事",
+        "level": "basic"
+      },
+      {
+        "jp": "次の会議は何曜日ですか。",
+        "reading": "つぎの かいぎわ なんようびですか。",
+        "romaji": "tsugino kaigiwa nan'youbidesuka.",
+        "zh": "下次會議是星期幾？",
+        "note": "「何曜日」問星期，不問日期幾號。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "水曜日です。",
+        "reading": "すいようびです。",
+        "romaji": "suiyoubidesu.",
+        "zh": "星期三。",
+        "note": "「水曜日」的「水」念「すい」。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "午前ですか、午後ですか。",
+        "reading": "ごぜんですか、ごごですか。",
+        "romaji": "gozendesuka, gogodesuka.",
+        "zh": "是上午，還是下午？",
+        "note": "「Aですか、Bですか」讓對方二選一。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "午後二時からです。",
+        "reading": "ごご にじからです。",
+        "romaji": "gogo nijikaradesu.",
+        "zh": "從下午兩點開始。",
+        "note": "「〜から」可表示開始時間。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "木村さんも来ますか。",
+        "reading": "きむらさんも きますか。",
+        "romaji": "kimurasanmo kimasuka.",
+        "zh": "木村也會來嗎？",
+        "note": "「も」表示在已知的人之外再確認一位。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "はい。木村さんも来ます。",
+        "reading": "はい。きむらさんも きます。",
+        "romaji": "hai. kimurasanmo kimasu.",
+        "zh": "會，木村也會來。",
+        "note": "回答時可重複對方問的重點。",
+        "group": "看行事曆確認日期",
+        "level": "basic"
+      },
+      {
+        "jp": "鉛筆はありますか。",
+        "reading": "えんぴつわ ありますか。",
+        "romaji": "enpitsuwa arimasuka.",
+        "zh": "有鉛筆嗎？",
+        "note": "問物品有沒有，用「ありますか」。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、引き出しの中にあります。",
+        "reading": "はい、ひきだしの なかに あります。",
+        "romaji": "hai, hikidashino nakani arimasu.",
+        "zh": "有，在抽屜裡。",
+        "note": "「中にあります」表示物品所在處。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "一本借りてもいいですか。",
+        "reading": "いっぽん かりても いいですか。",
+        "romaji": "ippon karitemo iidesuka.",
+        "zh": "可以借一支嗎？",
+        "note": "數細長物品時，「一本」念「いっぽん」。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "どうぞ。この消しゴムも使えます。",
+        "reading": "どうぞ。この けしごむも つかえます。",
+        "romaji": "douzo. kono keshigomumo tsukaemasu.",
+        "zh": "請用。這塊橡皮擦也可以用。",
+        "note": "「使えます」表示能使用。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "ありがとうございます。あとで返します。",
+        "reading": "ありがとうございます。あとで かえします。",
+        "romaji": "arigatougozaimasu. atode kaeshimasu.",
+        "zh": "謝謝。我等一下會還。",
+        "note": "「返します」表示歸還。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "会議のあとで大丈夫です。",
+        "reading": "かいぎの あとで だいじょうぶです。",
+        "romaji": "kaigino atode daijoubudesu.",
+        "zh": "會議結束後還就可以。",
+        "note": "「大丈夫です」在此表示沒問題。",
+        "group": "借文具",
+        "level": "basic"
+      },
+      {
+        "jp": "このプリンターを使ってもいいですか。",
+        "reading": "この ぷりんたーお つかっても いいですか。",
+        "romaji": "kono purintaao tsukattemo iidesuka.",
+        "zh": "這台印表機可以用嗎？",
+        "note": "「〜てもいいですか」詢問可不可以。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "はい。何枚印刷しますか。",
+        "reading": "はい。なんまい いんさつしますか。",
+        "romaji": "hai. nanmai insatsushimasuka.",
+        "zh": "可以。要印幾張？",
+        "note": "數紙用「枚」，「何枚」念「なんまい」。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "五枚お願いします。",
+        "reading": "ごまい おねがいします。",
+        "romaji": "gomai onegaishimasu.",
+        "zh": "麻煩印五張。",
+        "note": "「五枚」念「ごまい」。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "両面ですか。",
+        "reading": "りょうめんですか。",
+        "romaji": "ryoumendesuka.",
+        "zh": "要雙面印嗎？",
+        "note": "省去「印刷しますか」，仍能從上下文理解。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "いいえ、片面でお願いします。",
+        "reading": "いいえ、かためんで おねがいします。",
+        "romaji": "iie, katamende onegaishimasu.",
+        "zh": "不用，麻煩印單面。",
+        "note": "這裡的「で」表示採用的方式。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "はい。紙はここにあります。",
+        "reading": "はい。かみわ ここに あります。",
+        "romaji": "hai. kamiwa kokoni arimasu.",
+        "zh": "好。紙在這裡。",
+        "note": "「ここにあります」指出物品位置。",
+        "group": "在印表機前確認",
+        "level": "basic"
+      },
+      {
+        "jp": "昼休みは何時からですか。",
+        "reading": "ひるやすみわ なんじからですか。",
+        "romaji": "hiruyasumiwa nanjikaradesuka.",
+        "zh": "午休從幾點開始？",
+        "note": "「何時から」問開始時間。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "十二時からです。",
+        "reading": "じゅうにじからです。",
+        "romaji": "juunijikaradesu.",
+        "zh": "從十二點開始。",
+        "note": "「十二時」是「じゅうにじ」。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "お昼はどこで食べますか。",
+        "reading": "おひるわ どこで たべますか。",
+        "romaji": "ohiruwa dokode tabemasuka.",
+        "zh": "午餐在哪裡吃？",
+        "note": "「どこで」問動作發生的地方。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "食堂で食べます。一緒に行きませんか。",
+        "reading": "しょくどうで たべます。いっしょに いきませんか。",
+        "romaji": "shokudoude tabemasu. isshoni ikimasenka.",
+        "zh": "在餐廳吃。要不要一起去？",
+        "note": "「行きませんか」可用來邀請對方。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "いいですね。何時に行きますか。",
+        "reading": "いいですね。なんじに いきますか。",
+        "romaji": "iidesune. nanjini ikimasuka.",
+        "zh": "好啊。幾點去？",
+        "note": "「何時に」問行動的時間。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "十二時に入口で会いましょう。",
+        "reading": "じゅうにじに いりぐちで あいましょう。",
+        "romaji": "juunijini iriguchide aimashou.",
+        "zh": "我們十二點在入口見吧。",
+        "note": "「〜ましょう」邀請雙方一起做某事。",
+        "group": "到休息區約時間",
+        "level": "basic"
+      },
+      {
+        "jp": "明日の午後、何人で会議室を使いますか。",
+        "reading": "あしたの ごご、なんにんで かいぎしつお つかいますか。",
+        "romaji": "ashitano gogo, nanninde kaigishitsuo tsukaimasuka.",
+        "zh": "明天下午有幾個人要用會議室？",
+        "note": "「何人で」問會一起使用的總人數。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "こちらは六人で、支店からも二人がオンラインで参加します。",
+        "reading": "こちらわ ろくにんで、してんからも ふたりが おんらいんで さんかします。",
+        "romaji": "kochirawa rokuninde, shitenkaramo futariga onrainde sankashimasu.",
+        "zh": "我們這邊有六人，分公司也有兩人會線上參加。",
+        "note": "用「こちらは」區分同一地點的與會者。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "画面を共有できる会議室は、三時から空いています。",
+        "reading": "がめんお きょうゆうできる かいぎしつわ、さんじから あいています。",
+        "romaji": "gamen'o kyouyuudekiru kaigishitsuwa, sanjikara aiteimasu.",
+        "zh": "可以分享畫面的會議室，三點以後有空。",
+        "note": "「空いている」表示目前未被預約。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "では、準備の時間も含めて一時間取ってください。",
+        "reading": "でわ、じゅんびの じかんも ふくめて いちじかん とってください。",
+        "romaji": "dewa, junbino jikanmo fukumete ichijikan tottekudasai.",
+        "zh": "那麻煩把準備時間也算進去，預約一小時。",
+        "note": "「時間を取る」在這裡指保留一段時間。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "接続テストは、会議が始まる前に行いますか。",
+        "reading": "せつぞくてすとわ、かいぎが はじまるまえに おこないますか。",
+        "romaji": "setsuzokutesutowa, kaigiga hajimarumaeni okonaimasuka.",
+        "zh": "會在會議開始前做連線測試嗎？",
+        "note": "「〜前に」交代先後順序。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。会議案内に、部屋と参加用リンクの両方を書いておきます。",
+        "reading": "はい。かいぎあんないに、へやと さんかようりんくの りょうほうお かいておきます。",
+        "romaji": "hai. kaigiannaini, heyato sankayourinkuno ryouhouo kaiteokimasu.",
+        "zh": "會。我先在會議通知上寫好會議室與參加連結。",
+        "note": "「書いておく」表示為之後的使用事先寫好。",
+        "group": "預約會議室與設備",
+        "level": "middle"
+      },
+      {
+        "jp": "総務の佐々木さんに、書類のことで確認したいことがあります。",
+        "reading": "そうむの ささきさんに、しょるいのことで かくにんしたい ことが あります。",
+        "romaji": "soumuno sasakisanni, shoruinokotode kakuninshitai kotoga arimasu.",
+        "zh": "我有件文件的事想跟總務的佐佐木確認。",
+        "note": "「〜のことで」交代聯絡的主題。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "佐々木は外出中です。戻り次第、お電話するよう伝えます。",
+        "reading": "ささきわ がいしゅつちゅうです。もどりしだい、おでんわするよう つたえます。",
+        "romaji": "sasakiwa gaishutsuchuudesu. modorishidai, odenwasuruyou tsutaemasu.",
+        "zh": "佐佐木外出了。我會轉告他一回來就回電。",
+        "note": "「〜次第」表示事情一做完就進行下一步。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "五時以降は席にいないので、携帯のほうにお願いします。",
+        "reading": "ごじいこうわ せきに いないので、けいたいの ほうに おねがいします。",
+        "romaji": "gojiikouwa sekini inainode, keitaino houni onegaishimasu.",
+        "zh": "五點以後我不在座位上，麻煩打我的手機。",
+        "note": "「以降」包含所提到的時間點。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "念のため、お電話番号をもう一度お願いします。",
+        "reading": "ねんのため、おでんわばんごうお もういちど おねがいします。",
+        "romaji": "nennotame, odenwabangouo mouichido onegaishimasu.",
+        "zh": "為了避免抄錯，麻煩再說一次您的電話號碼。",
+        "note": "「念のため」說明重複確認的理由。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "メールでもかまいません。署名に番号を入れておきます。",
+        "reading": "めーるでも かまいません。しょめいに ばんごうお いれておきます。",
+        "romaji": "meerudemo kamaimasen. shomeini bangouo ireteokimasu.",
+        "zh": "用電子郵件也可以。我會把電話放在簽名欄。",
+        "note": "「〜でもかまわない」表示另一種方式也能接受。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "承知しました。折り返しの方法も一緒に伝えます。",
+        "reading": "しょうちしました。おりかえしの ほうほうも いっしょに つたえます。",
+        "romaji": "shouchishimashita. orikaeshino houhoumo isshoni tsutaemasu.",
+        "zh": "了解。我會把回覆方式一起轉告。",
+        "note": "「折り返し」在電話情境指回電或回覆。",
+        "group": "電話留言與回電",
+        "level": "middle"
+      },
+      {
+        "jp": "月報を送る前に、ファイル名を確認してもらえますか。",
+        "reading": "げっぽうお おくるまえに、ふぁいるめいお かくにんしてもらえますか。",
+        "romaji": "geppouo okurumaeni, fairumeio kakuninshitemoraemasuka.",
+        "zh": "寄月報前，可以請你確認檔名嗎？",
+        "note": "「〜てもらえますか」是同事間的禮貌請求。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "何月分か分かるように、ファイル名に年月を入れましょう。",
+        "reading": "なんがつぶんか わかるように、ふぁいるめいに ねんげつお いれましょう。",
+        "romaji": "nangatsubunka wakaruyouni, fairumeini nengetsuo iremashou.",
+        "zh": "為了讓人知道是哪一個月，把年月放進檔名吧。",
+        "note": "「〜ように」說明修改檔名的目的。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "閲覧用と編集用は、別々に送ったほうがいいですか。",
+        "reading": "えつらんようと へんしゅうようわ、べつべつに おくったほうが いいですか。",
+        "romaji": "etsuran'youto henshuuyouwa, betsubetsuni okuttahouga iidesuka.",
+        "zh": "供閱讀與供編輯的檔案，分開寄比較好嗎？",
+        "note": "「〜用」標示檔案用途。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "編集する人にだけ、元のファイルを送ってください。",
+        "reading": "へんしゅうする ひとにだけ、もとの ふぁいるお おくってください。",
+        "romaji": "henshuusuru hitonidake, motono fairuo okuttekudasai.",
+        "zh": "原始檔只寄給要編輯的人。",
+        "note": "「にだけ」限制寄送對象。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "では、チーム全員には閲覧用のリンクを送ります。",
+        "reading": "でわ、ちーむぜんいんにわ えつらんようの りんくお おくります。",
+        "romaji": "dewa, chiimuzen'inniwa etsuran'youno rinkuo okurimasu.",
+        "zh": "那就把供閱讀的連結寄給所有組員。",
+        "note": "「には」與上一句的特定收件人形成對比。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "送信前に、宛先が合っているかも見ておきましょう。",
+        "reading": "そうしんまえに、あてさきが あっているかも みておきましょう。",
+        "romaji": "soushinmaeni, atesakiga atteirukamo miteokimashou.",
+        "zh": "寄出前，也先確認收件人是否正確吧。",
+        "note": "「〜かも」此處的「か」是嵌入式疑問，「も」是也。",
+        "group": "寄檔前核對",
+        "level": "middle"
+      },
+      {
+        "jp": "音声が聞こえないのですが、私だけでしょうか。",
+        "reading": "おんせいが きこえないのですが、わたしだけでしょうか。",
+        "romaji": "onseiga kikoenainodesuga, watashidakedeshouka.",
+        "zh": "我聽不到聲音，只有我遇到這個問題嗎？",
+        "note": "「私だけでしょうか」先確認影響範圍。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "こちらからは、皆さんの声が聞こえています。",
+        "reading": "こちらからわ、みなさんの こえが きこえています。",
+        "romaji": "kochirakarawa, minasanno koega kikoeteimasu.",
+        "zh": "我這邊聽得到大家的聲音。",
+        "note": "用「こちらからは」明確說明自己端的狀況。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "一度入り直しますので、先に進めてください。",
+        "reading": "いちど はいりなおしますので、さきに すすめてください。",
+        "romaji": "ichido hairinaoshimasunode, sakini susumetekudasai.",
+        "zh": "我會重新加入一次，請你們先繼續。",
+        "note": "「直す」接在動詞後表示重新做。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "分かりました。戻ったらチャットで知らせてください。",
+        "reading": "わかりました。もどったら ちゃっとで しらせてください。",
+        "romaji": "wakarimashita. modottara chattode shirasetekudasai.",
+        "zh": "了解。回來後請在聊天室告知。",
+        "note": "「戻ったら」是回到會議後才做的事。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "今は聞こえます。最後の説明だけ、もう一度お願いできますか。",
+        "reading": "いまわ きこえます。さいごの せつめいだけ、もういちど おねがいできますか。",
+        "romaji": "imawa kikoemasu. saigono setsumeidake, mouichido onegaidekimasuka.",
+        "zh": "現在聽得到了。可以只請您重說最後的說明嗎？",
+        "note": "「〜だけ」把重講的範圍縮小。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。先ほどの画面に戻って、要点を説明します。",
+        "reading": "はい。さきほどの がめんに もどって、ようてんお せつめいします。",
+        "romaji": "hai. sakihodono gamenni modotte, youten'o setsumeishimasu.",
+        "zh": "好，我回到剛才的畫面說明重點。",
+        "note": "「画面に戻る」表示切回先前內容。",
+        "group": "線上會議的聲音問題",
+        "level": "middle"
+      },
+      {
+        "jp": "展示会の見学に来ました。受付はここで合っていますか。",
+        "reading": "てんじかいの けんがくに きました。うけつけわ ここで あっていますか。",
+        "romaji": "tenjikaino kengakuni kimashita. uketsukewa kokode atteimasuka.",
+        "zh": "我是來參觀展覽的，在這裡報到對嗎？",
+        "note": "「ここで合っていますか」用於確認地點。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。会社名とお名前をお聞きしてもいいですか。",
+        "reading": "はい。かいしゃめいと おなまえお おききしても いいですか。",
+        "romaji": "hai. kaishameito onamaeo okikishitemo iidesuka.",
+        "zh": "是的。可以請問公司名稱和您的姓名嗎？",
+        "note": "「お聞きしてもいいですか」先徵詢對方同意。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "会社名は申込書と違って、今は別の名前を使っています。",
+        "reading": "かいしゃめいわ もうしこみしょと ちがって、いまわ べつの なまえお つかっています。",
+        "romaji": "kaishameiwa moushikomishoto chigatte, imawa betsuno namaeo tsukatteimasu.",
+        "zh": "公司名稱跟報名表上的不同，現在用另一個名稱。",
+        "note": "「〜と違って」用於比較目前與原先資料。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "では、受付番号が分かるメールを見せていただけますか。",
+        "reading": "でわ、うけつけばんごうが わかる めーるお みせていただけますか。",
+        "romaji": "dewa, uketsukebangouga wakaru meeruo miseteitadakemasuka.",
+        "zh": "那能給我看一下有報到編號的電子郵件嗎？",
+        "note": "「分かる」在這裡是能找到、核對某項資訊。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "このメールです。入場証はどこで受け取りますか。",
+        "reading": "この めーるです。にゅうじょうしょうわ どこで うけとりますか。",
+        "romaji": "kono meerudesu. nyuujoushouwa dokode uketorimasuka.",
+        "zh": "是這封。入場證要到哪裡領取？",
+        "note": "「受け取る」表示接收或領取。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "こちらでお渡しします。終了後は出口の箱にお戻しください。",
+        "reading": "こちらで おわたしします。しゅうりょうごわ でぐちの はこに おもどしください。",
+        "romaji": "kochirade owatashishimasu. shuuryougowa deguchino hakoni omodoshikudasai.",
+        "zh": "在這裡交給您。結束後請歸還到出口的盒子裡。",
+        "note": "「お戻しください」禮貌說明歸還方式。",
+        "group": "展示會來賓登記",
+        "level": "middle"
+      },
+      {
+        "jp": "プリンターの用紙が残り少ないです。予備はありますか。",
+        "reading": "ぷりんたーの ようしが のこりすくないです。よびわ ありますか。",
+        "romaji": "purintaano youshiga nokorisukunaidesu. yobiwa arimasuka.",
+        "zh": "印表機的紙快用完了，有備用的嗎？",
+        "note": "「残り少ない」表示數量快不足，但尚未用完。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "棚の下段に、未開封のものが二包あります。",
+        "reading": "たなの げだんに、みかいふうの ものが ふたつつみ あります。",
+        "romaji": "tanano gedanni, mikaifuuno monoga futatsutsumi arimasu.",
+        "zh": "櫃子下層還有兩包沒拆封的。",
+        "note": "「未開封」是尚未開封的狀態。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "今使っているものと同じ大きさですか。",
+        "reading": "いま つかっている ものと おなじ おおきさですか。",
+        "romaji": "ima tsukatteiru monoto onaji ookisadesuka.",
+        "zh": "是跟現在用的一樣大嗎？",
+        "note": "「〜と同じ」用於核對規格。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。同じです。来週分も必要なら、今日注文できます。",
+        "reading": "はい。おなじです。らいしゅうぶんも ひつようなら、きょう ちゅうもんできます。",
+        "romaji": "hai. onajidesu. raishuubunmo hitsuyounara, kyou chuumondekimasu.",
+        "zh": "是，一樣。若下週也需要，今天還可以下單。",
+        "note": "「〜分」指某一時段所需的用量。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "今週は足りますが、来週の研修では多めに使います。",
+        "reading": "こんしゅうわ たりますが、らいしゅうの けんしゅうでわ おおめに つかいます。",
+        "romaji": "konshuuwa tarimasuga, raishuuno kenshuudewa oomeni tsukaimasu.",
+        "zh": "這週夠用，但下週的訓練會用比較多。",
+        "note": "「多めに」表示比一般所需多一些。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "それなら、研修用に一箱分を別に取っておきます。",
+        "reading": "それなら、けんしゅうように ひとはこぶんお べつに とっておきます。",
+        "romaji": "sorenara, kenshuuyouni hitohakobun'o betsuni totteokimasu.",
+        "zh": "那我會另外留一箱給訓練用。",
+        "note": "「取っておく」表示先留下以供之後使用。",
+        "group": "耗材補貨",
+        "level": "middle"
+      },
+      {
+        "jp": "案内の集合場所が、去年と同じままになっています。",
+        "reading": "あんないの しゅうごうばしょが、きょねんと おなじままに なっています。",
+        "romaji": "annaino shuugoubashoga, kyonento onajimamani natteimasu.",
+        "zh": "通知上的集合地點仍然是去年的寫法。",
+        "note": "「〜まま」指出原本狀態沒有被更新。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "今年は正面玄関ではなく、東口に集合です。",
+        "reading": "ことしわ しょうめんげんかんでわなく、ひがしぐちに しゅうごうです。",
+        "romaji": "kotoshiwa shoumengenkandewanaku, higashiguchini shuugoudesu.",
+        "zh": "今年不在正門入口集合，改在東側入口。",
+        "note": "「AではなくB」直接對照原本與正確資訊。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "集合時間も変わりますか。それとも場所だけですか。",
+        "reading": "しゅうごうじかんも かわりますか。それとも ばしょだけですか。",
+        "romaji": "shuugoujikanmo kawarimasuka. soretomo bashodakedesuka.",
+        "zh": "集合時間也會改嗎？還是只改地點？",
+        "note": "「それとも」呈現兩個可能的選項。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "時間は変わりません。訂正した案内を全員に送り直します。",
+        "reading": "じかんわ かわりません。ていせいした あんないお ぜんいんに おくりなおします。",
+        "romaji": "jikanwa kawarimasen. teiseishita annaio zen'inni okurinaoshimasu.",
+        "zh": "時間不變。我會把更正後的通知重寄給所有人。",
+        "note": "「送り直す」表示修正後再寄一次。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "件名にも「場所変更」と入れてもらえると分かりやすいです。",
+        "reading": "けんめいにも ばしょへんこうと いれてもらえると わかりやすいです。",
+        "romaji": "kenmeinimo bashohenkouto iretemoraeruto wakariyasuidesu.",
+        "zh": "主旨也加上「地點變更」會比較清楚。",
+        "note": "「〜てもらえると」是一種柔和的建議或請求。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "そうします。本文の先頭にも変更点を書いておきます。",
+        "reading": "そうします。ほんぶんの せんとうにも へんこうてんお かいておきます。",
+        "romaji": "soushimasu. honbunno sentounimo henkouten'o kaiteokimasu.",
+        "zh": "好。我也會在正文開頭寫明變更事項。",
+        "note": "「先頭」在文件或郵件中表示一開始的位置。",
+        "group": "更正內部活動通知",
+        "level": "middle"
+      },
+      {
+        "jp": "今日中に頼まれている仕事が二つあります。どちらから始めますか。",
+        "reading": "きょうじゅうに たのまれている しごとが ふたつ あります。どちらから はじめますか。",
+        "romaji": "kyoujuuni tanomareteiru shigotoga futatsu arimasu. dochirakara hajimemasuka.",
+        "zh": "有兩項被交代今天內完成的工作，先開始哪一項？",
+        "note": "「どちらから」詢問有兩個選項時的順序。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "外部に出す資料を先にまとめてください。",
+        "reading": "がいぶに だす しりょうお さきに まとめてください。",
+        "romaji": "gaibuni dasu shiryouo sakini matometekudasai.",
+        "zh": "請先整理要提供給外部的資料。",
+        "note": "「先に」說明工作順序。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "社内向けの資料は、明日の午前中でも間に合いますか。",
+        "reading": "しゃないむけの しりょうわ、あしたの ごぜんちゅうでも まにあいますか。",
+        "romaji": "shanaimukeno shiryouwa, ashitano gozenchuudemo maniaimasuka.",
+        "zh": "公司內部的資料，明天上午交也趕得上嗎？",
+        "note": "「〜でも」提出較晚的交付時間供確認。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。ただし、必要な数字だけは今日のうちに揃えてください。",
+        "reading": "はい。ただし、ひつような すうじだけわ きょうのうちに そろえてください。",
+        "romaji": "hai. tadashi, hitsuyouna suujidakewa kyounouchini soroetekudasai.",
+        "zh": "來得及。不過需要的數字今天先備齊。",
+        "note": "「ただし」加上例外條件。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "数字の確認は、チームの佐藤さんに頼んでもいいですか。",
+        "reading": "すうじの かくにんわ、ちーむの さとうさんに たのんでも いいですか。",
+        "romaji": "suujino kakuninwa, chiimuno satousanni tanondemo iidesuka.",
+        "zh": "數字確認這部分，可以請組裡的佐藤幫忙嗎？",
+        "note": "「〜に頼む」明確指出請誰協助。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "いいですよ。頼む範囲と締め切りを伝えておいてください。",
+        "reading": "いいですよ。たのむ はんいと しめきりお つたえておいてください。",
+        "romaji": "iidesuyo. tanomu han'ito shimekirio tsutaeteoitekudasai.",
+        "zh": "可以。請先把要幫忙的範圍和期限告訴他。",
+        "note": "「伝えておく」表示先說清楚以免後續誤會。",
+        "group": "分配共用工作",
+        "level": "middle"
+      },
+      {
+        "jp": "今週は、まず何から覚えればいいですか。",
+        "reading": "こんしゅうわ、まず なにから おぼえれば いいですか。",
+        "romaji": "konshuuwa, mazu nanikara oboereba iidesuka.",
+        "zh": "這週應該先學什麼？",
+        "note": "「何から〜ばいい」是詢問適合的起點。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "最初は、郵便物の仕分けと社内連絡をお願いします。",
+        "reading": "さいしょわ、ゆうびんぶつの しわけと しゃないれんらくお おねがいします。",
+        "romaji": "saishowa, yuubinbutsuno shiwaketo shanairenrakuo onegaishimasu.",
+        "zh": "一開始先麻煩你分類郵件和做公司內部聯絡。",
+        "note": "「最初は」限定現在的學習範圍。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "振り分け先が分からないものは、どうしましょうか。",
+        "reading": "ふりわけさきが わからない ものわ、どうしましょうか。",
+        "romaji": "furiwakesakiga wakaranai monowa, doushimashouka.",
+        "zh": "不知道要分給哪一個部門的東西，要怎麼處理？",
+        "note": "「〜ものは」先提出有疑問的那一類。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "無理に判断せず、私の机の横に置いてください。",
+        "reading": "むりに はんだんせず、わたしの つくえの よこに おいてください。",
+        "romaji": "murini handansezu, watashino tsukueno yokoni oitekudasai.",
+        "zh": "不用勉強判斷，請放在我桌旁。",
+        "note": "「せず」表示不要先自行採取某個動作。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "作業が終わったら、どこまでできたかを報告します。",
+        "reading": "さぎょうが おわったら、どこまで できたかお ほうこくします。",
+        "romaji": "sagyouga owattara, dokomade dekitakao houkokushimasu.",
+        "zh": "工作結束後，我會回報做到哪裡。",
+        "note": "「どこまで」指出已完成的程度。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "お願いします。分からなかったことも一緒に教えてください。",
+        "reading": "おねがいします。わからなかった ことも いっしょに おしえてください。",
+        "romaji": "onegaishimasu. wakaranakatta kotomo isshoni oshietekudasai.",
+        "zh": "好，也請一起告訴我哪些地方還不清楚。",
+        "note": "「〜ことも」把不懂的事項也加進回報內容。",
+        "group": "新同事第一週的任務說明",
+        "level": "middle"
+      },
+      {
+        "jp": "来週、大阪に出張するので、ホテルを探してもらえますか。",
+        "reading": "らいしゅう、おおさかに しゅっちょうするので、ほてるお さがしてもらえますか。",
+        "romaji": "raishuu, oosakani shutchousurunode, hoteruo sagashitemoraemasuka.",
+        "zh": "我下週要去大阪出差，可以幫我找旅館嗎？",
+        "note": "「〜ので」先交代原因，再接請求。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "会議は何時からで、会場はどこですか。",
+        "reading": "かいぎわ なんじからで、かいじょうわ どこですか。",
+        "romaji": "kaigiwa nanjikarade, kaijouwa dokodesuka.",
+        "zh": "會議幾點開始？會場在哪裡？",
+        "note": "用「からで」把開始時間和地點兩個問題接在一起。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "水曜日の午前九時からで、新大阪駅の近くです。",
+        "reading": "すいようびの ごぜん くじからで、しんおおさかえきの ちかくです。",
+        "romaji": "suiyoubino gozen kujikarade, shin'oosakaekino chikakudesu.",
+        "zh": "星期三早上九點開始，地點在新大阪站附近。",
+        "note": "九點念「くじ」，不是「きゅうじ」。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "それなら、火曜日の夜に着く予定にしましょうか。",
+        "reading": "それなら、かようびの よるに つく よていに しましょうか。",
+        "romaji": "sorenara, kayoubino yoruni tsuku yoteini shimashouka.",
+        "zh": "這樣的話，要不要安排星期二晚上抵達？",
+        "note": "「それなら」是接著對方提供的條件提出建議。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。駅から歩いて行けるホテルがいいです。",
+        "reading": "はい。えきから あるいて いける ほてるが いいです。",
+        "romaji": "hai. ekikara aruite ikeru hoteruga iidesu.",
+        "zh": "好。我想住從車站走路就能到的旅館。",
+        "note": "「歩いて行ける」重點是步行可達。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "条件に合うホテルを二つ選んで、今日中にお送りします。",
+        "reading": "じょうけんに あう ほてるお ふたつ えらんで、きょうじゅうに おおくりします。",
+        "romaji": "joukenni au hoteruo futatsu erande, kyoujuuni ookurishimasu.",
+        "zh": "我會挑兩家符合條件的旅館，今天之內傳給您。",
+        "note": "「今日中に」是今天結束前，不一定是下班前。",
+        "group": "出差行程安排",
+        "level": "middle"
+      },
+      {
+        "jp": "打ち合わせの記録をまとめました。誰に先に送ればいいですか。",
+        "reading": "うちあわせの きろくお まとめました。だれに さきに おくれば いいですか。",
+        "romaji": "uchiawaseno kirokuo matomemashita. dareni sakini okureba iidesuka.",
+        "zh": "我整理好討論紀錄了。應該先寄給誰？",
+        "note": "「〜すればいいですか」用來問下一步怎麼做。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "最初は、出席した人だけに送ってください。",
+        "reading": "さいしょわ、しゅっせきした ひとだけに おくってください。",
+        "romaji": "saishowa, shussekishita hitodakeni okuttekudasai.",
+        "zh": "第一輪只要寄給有出席的人。",
+        "note": "「だけに」限定第一輪的收件人。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "内容を確認する期限も、メールに書きますか。",
+        "reading": "ないようお かくにんする きげんも、めーるに かきますか。",
+        "romaji": "naiyouo kakuninsuru kigenmo, meeruni kakimasuka.",
+        "zh": "要在信裡也寫上確認內容的期限嗎？",
+        "note": "「期限」後面可接「までに」說明截止時間。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。修正点があれば金曜日の正午までに知らせてほしい、と書いてください。",
+        "reading": "はい。しゅうせいてんが あれば きんようびの しょうごまでに しらせてほしい、と かいてください。",
+        "romaji": "hai. shuuseitenga areba kin'youbino shougomadeni shirasetehoshii, to kaitekudasai.",
+        "zh": "要。請寫明如有需要修改的地方，請於星期五中午前告知。",
+        "note": "「修正点」指需要改的具體內容。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "修正がなければ、午後に全員に送ってもいいですか。",
+        "reading": "しゅうせいが なければ、ごごに ぜんいんに おくっても いいですか。",
+        "romaji": "shuuseiga nakereba, gogoni zen'inni okuttemo iidesuka.",
+        "zh": "如果不用修改，下午就可以寄給全體嗎？",
+        "note": "「〜なければ」表示沒有修改的情況。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "大丈夫です。件名に会議の日付を入れてください。",
+        "reading": "だいじょうぶです。けんめいに かいぎの ひづけお いれてください。",
+        "romaji": "daijoubudesu. kenmeini kaigino hizukeo iretekudasai.",
+        "zh": "可以。請在郵件主旨加上開會日期。",
+        "note": "加上日期，讓收件人能辨別是哪一場會議。",
+        "group": "發送會議紀錄",
+        "level": "middle"
+      },
+      {
+        "jp": "明日の午前中に、事務用品をお届けする予定です。",
+        "reading": "あしたの ごぜんちゅうに、じむようひんお おとどけする よていです。",
+        "romaji": "ashitano gozenchuuni, jimuyouhin'o otodokesuru yoteidesu.",
+        "zh": "預計明天上午將辦公用品送到。",
+        "note": "「午前中」是整個上午，不是固定時間。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "だいたい何時ごろになりそうですか。",
+        "reading": "だいたい なんじごろに なりそうですか。",
+        "romaji": "daitai nanjigoroni narisoudesuka.",
+        "zh": "大概會是幾點左右呢？",
+        "note": "「なりそう」請對方提供目前預估。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "十時から十一時の間に着く見込みです。",
+        "reading": "じゅうじから じゅういちじの あいだに つく みこみです。",
+        "romaji": "juujikara juuichijino aidani tsuku mikomidesu.",
+        "zh": "預計十點到十一點之間抵達。",
+        "note": "「〜の間に」表示某事會發生在這段時間內。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "荷物は正面ではなく、裏口の受付にお願いします。",
+        "reading": "にもつわ しょうめんでわなく、うらぐちの うけつけに おねがいします。",
+        "romaji": "nimotsuwa shoumendewanaku, uraguchino uketsukeni onegaishimasu.",
+        "zh": "貨物請送到後門的收貨櫃檯，不是正門。",
+        "note": "「AではなくB」清楚指出請走哪個入口。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "分かりました。到着したら、この番号に電話します。",
+        "reading": "わかりました。とうちゃくしたら、この ばんごうに でんわします。",
+        "romaji": "wakarimashita. touchakushitara, kono bangouni denwashimasu.",
+        "zh": "了解，到達後我會打這支電話。",
+        "note": "「着いたら／到着したら」表示抵達後接著做的事。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "ありがとうございます。担当者が受け取れるようにしておきます。",
+        "reading": "ありがとうございます。たんとうしゃが うけとれるように しておきます。",
+        "romaji": "arigatougozaimasu. tantoushaga uketoreruyouni shiteokimasu.",
+        "zh": "謝謝。我會先安排負責人收貨。",
+        "note": "「〜ようにしておく」表示事先安排好讓事情能做。",
+        "group": "確認廠商送貨時間",
+        "level": "middle"
+      },
+      {
+        "jp": "プロジェクトの共有フォルダーが開けません。",
+        "reading": "ぷろじぇくとの きょうゆうふぉるだーが あけません。",
+        "romaji": "purojekutono kyouyuuforudaaga akemasen.",
+        "zh": "我打不開專案的共享資料夾。",
+        "note": "「開けません」表示沒辦法開啟，不一定是帳號故障。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "ファイルを見るだけですか。それとも編集も必要ですか。",
+        "reading": "ふぁいるお みるだけですか。それとも へんしゅうも ひつようですか。",
+        "romaji": "fairuo mirudakedesuka. soretomo henshuumo hitsuyoudesuka.",
+        "zh": "您只是要看檔案，還是也需要編輯？",
+        "note": "「それとも」用來問兩種可能的需求。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "今のところ、ファイルを確認できれば十分です。",
+        "reading": "いまのところ、ふぁいるお かくにんできれば じゅうぶんです。",
+        "romaji": "imanotokoro, fairuo kakunindekireba juubundesu.",
+        "zh": "目前能查看檔案就夠了。",
+        "note": "這裡的「十分」念「じゅうぶん」，不是十分鐘。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "では、閲覧だけできるように申請してください。",
+        "reading": "でわ、えつらんだけ できるように しんせいしてください。",
+        "romaji": "dewa, etsurandake dekiruyouni shinseishitekudasai.",
+        "zh": "那就申請僅可檢視的權限。",
+        "note": "「閲覧」指查看內容，不含編輯。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "申請には、プロジェクト名も必要ですか。",
+        "reading": "しんせいにわ、ぷろじぇくとめいも ひつようですか。",
+        "romaji": "shinseiniwa, purojekutomeimo hitsuyoudesuka.",
+        "zh": "申請時也需要填專案名稱嗎？",
+        "note": "「申請には」指出在哪項流程中需要資訊。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。フォルダー名と利用する期間も入力してください。",
+        "reading": "はい。ふぉるだーめいと りようする きかんも にゅうりょくしてください。",
+        "romaji": "hai. forudaameito riyousuru kikanmo nyuuryokushitekudasai.",
+        "zh": "對，也請輸入資料夾名稱和使用期間。",
+        "note": "「期間」指使用多久，可用日期範圍填寫。",
+        "group": "工作帳號權限申請",
+        "level": "middle"
+      },
+      {
+        "jp": "支店に送る資料は、今日の便に間に合いますか。",
+        "reading": "してんに おくる しりょうわ、きょうの びんに まにあいますか。",
+        "romaji": "shitenni okuru shiryouwa, kyouno binni maniaimasuka.",
+        "zh": "要寄給分公司的資料，能趕上今天的配送班次嗎？",
+        "note": "「便」在這裡指配送批次，不一定是飛機航班。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "午後三時までに預かれば、今日中に発送できます。",
+        "reading": "ごご さんじまでに あずかれば、きょうじゅうに はっそうできます。",
+        "romaji": "gogo sanjimadeni azukareba, kyoujuuni hassoudekimasu.",
+        "zh": "如果下午三點前收到，我今天就能寄出。",
+        "note": "「預かれば」提出能安排寄出的條件。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "一部だけ印刷が終わっていません。先にほかの資料を渡してもいいですか。",
+        "reading": "いちぶだけ いんさつが おわっていません。さきに ほかの しりょうお わたしても いいですか。",
+        "romaji": "ichibudake insatsuga owatteimasen. sakini hokano shiryouo watashitemo iidesuka.",
+        "zh": "只有一份還沒印完，可以先把其他資料給您嗎？",
+        "note": "「一部」在文件情境可指一份，也可指一部分，視上下文判斷。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。最後の一部を受け取ってから、まとめて梱包します。",
+        "reading": "はい。さいごの いちぶお うけとってから、まとめて こんぽうします。",
+        "romaji": "hai. saigono ichibuo uketottekara, matomete konpoushimasu.",
+        "zh": "可以。收到最後一份後，我再一起包裝。",
+        "note": "「〜てから」明示先收齊再一起包裝。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "宛先の担当者名は、資料の表紙に書いてあります。",
+        "reading": "あてさきの たんとうしゃめいわ、しりょうの ひょうしに かいてあります。",
+        "romaji": "atesakino tantoushameiwa, shiryouno hyoushini kaitearimasu.",
+        "zh": "收件方承辦人姓名已寫在資料封面上。",
+        "note": "「書いてあります」表示關鍵資訊已經註記。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "分かりました。発送したら、追跡番号もお知らせします。",
+        "reading": "わかりました。はっそうしたら、ついせきばんごうも おしらせします。",
+        "romaji": "wakarimashita. hassoushitara, tsuisekibangoumo oshiraseshimasu.",
+        "zh": "了解。寄出後也會通知您物流追蹤號碼。",
+        "note": "「発送」指寄出，不等於已送達。",
+        "group": "寄送分公司文件",
+        "level": "middle"
+      },
+      {
+        "jp": "来月の表計算研修に参加したいのですが、まだ申し込めますか。",
+        "reading": "らいげつの ひょうけいさんけんしゅうに さんかしたいのですが、まだ もうしこめますか。",
+        "romaji": "raigetsuno hyoukeisankenshuuni sankashitainodesuga, mada moushikomemasuka.",
+        "zh": "我想參加下個月的試算表研習，現在還能報名嗎？",
+        "note": "「〜たいのですが」自然地說明目的並引出問題。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "午前の回は満席ですが、午後の回には空きがあります。",
+        "reading": "ごぜんの かいわ まんせきですが、ごごの かいにわ あきが あります。",
+        "romaji": "gozenno kaiwa mansekidesuga, gogono kainiwa akiga arimasu.",
+        "zh": "上午場已滿，下午場還有名額。",
+        "note": "「回」用於區分同一活動的不同場次。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "では、午後の回はどこから申し込めばいいですか。",
+        "reading": "でわ、ごごの かいわ どこから もうしこめば いいですか。",
+        "romaji": "dewa, gogono kaiwa dokokara moushikomeba iidesuka.",
+        "zh": "那下午場應該從哪裡報名？",
+        "note": "「どこから」可用來詢問網站或系統入口。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "社内サイトの申込フォームに、金曜日までに入力してください。",
+        "reading": "しゃないさいとの もうしこみふぉーむに、きんようびまでに にゅうりょくしてください。",
+        "romaji": "shanaisaitono moushikomifoomuni, kin'youbimadeni nyuuryokushitekudasai.",
+        "zh": "請在星期五之前填寫公司內部網站的報名表。",
+        "note": "「までに」表示填寫完成的截止時間。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "当日は、自分のパソコンを持っていく必要がありますか。",
+        "reading": "とうじつわ、じぶんの ぱそこんお もっていく ひつようが ありますか。",
+        "romaji": "toujitsuwa, jibunno pasokon'o motteiku hitsuyouga arimasuka.",
+        "zh": "當天需要自己帶電腦嗎？",
+        "note": "「必要がありますか」確認是否為必要條件。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。練習用のファイルも、前日までに受け取っておいてください。",
+        "reading": "はい。れんしゅうようの ふぁいるも、ぜんじつまでに うけとっておいてください。",
+        "romaji": "hai. renshuuyouno fairumo, zenjitsumadeni uketotteoitekudasai.",
+        "zh": "需要。也請在前一天之前先取得練習檔案。",
+        "note": "「〜ておく」表示事先準備好。",
+        "group": "公司內部研習報名",
+        "level": "middle"
+      },
+      {
+        "jp": "昨日の退勤時刻を入力し忘れました。後から直せますか。",
+        "reading": "きのうの たいきんじこくお にゅうりょくしわすれました。あとから なおせますか。",
+        "romaji": "kinouno taikinjikokuo nyuuryokushiwasuremashita. atokara naosemasuka.",
+        "zh": "我忘了輸入昨天的下班時間，可以事後補登嗎？",
+        "note": "「入力し忘れる」表示想做的事忘了做。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "この職場では、勤怠画面から修正を申請できます。",
+        "reading": "この しょくばでわ、きんたいがめんから しゅうせいお しんせいできます。",
+        "romaji": "kono shokubadewa, kintaigamenkara shuuseio shinseidekimasu.",
+        "zh": "我們這個工作場所，可以從出勤系統畫面申請更正。",
+        "note": "「この職場では」限定為這裡的作法。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "実際に退勤した時刻と、修正理由を書けばいいですか。",
+        "reading": "じっさいに たいきんした じこくと、しゅうせいりゆうお かけば いいですか。",
+        "romaji": "jissaini taikinshita jikokuto, shuuseiriyuuo kakeba iidesuka.",
+        "zh": "填實際下班的時間和更正原因就可以嗎？",
+        "note": "「実際に」強調發生的事實，不是預定時間。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。申請した後に、上司にも一言伝えておいてください。",
+        "reading": "はい。しんせいした あとに、じょうしにも ひとこと つたえておいてください。",
+        "romaji": "hai. shinseishita atoni, joushinimo hitokoto tsutaeteoitekudasai.",
+        "zh": "對。申請後也請先簡單通知主管一聲。",
+        "note": "「一言」表示一句簡短說明。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "修正されたかどうかは、どこで確認できますか。",
+        "reading": "しゅうせいされたかどうかわ、どこで かくにんできますか。",
+        "romaji": "shuuseisaretakadoukawa, dokode kakunindekimasuka.",
+        "zh": "要在哪裡確認是否已更正？",
+        "note": "「かどうか」指一件事是否發生。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "申請一覧に表示されるので、明日もう一度確認してください。",
+        "reading": "しんせいいちらんに ひょうじされるので、あした もういちど かくにんしてください。",
+        "romaji": "shinseiichiranni hyoujisarerunode, ashita mouichido kakuninshitekudasai.",
+        "zh": "會顯示在申請清單裡，明天請再確認一次。",
+        "note": "「一覧」就是把多筆資料列在一起的清單。",
+        "group": "考勤資料的補登",
+        "level": "middle"
+      },
+      {
+        "jp": "先週注文した商品は、もう発送されましたか。",
+        "reading": "せんしゅう ちゅうもんした しょうひんわ、もう はっそうされましたか。",
+        "romaji": "senshuu chuumonshita shouhinwa, mou hassousaremashitaka.",
+        "zh": "上星期訂購的商品已經寄出了嗎？",
+        "note": "「もう〜ましたか」確認某件事是否已經完成。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "状況を確認しますので、注文番号を教えていただけますか。",
+        "reading": "じょうきょうお かくにんしますので、ちゅうもんばんごうお おしえていただけますか。",
+        "romaji": "joukyouo kakuninshimasunode, chuumonbangouo oshieteitadakemasuka.",
+        "zh": "我幫您確認。可以告訴我訂單編號嗎？",
+        "note": "「〜ていただけますか」是對客戶提出請求的說法。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "注文番号は、確認メールのどこに書いてありますか。",
+        "reading": "ちゅうもんばんごうわ、かくにんめーるの どこに かいてありますか。",
+        "romaji": "chuumonbangouwa, kakuninmeeruno dokoni kaitearimasuka.",
+        "zh": "訂單編號寫在確認信的哪裡？",
+        "note": "「どこに書いてありますか」可用來找文件裡的資訊。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "メールの件名の末尾にあります。そちらの番号で確認できます。",
+        "reading": "めーるの けんめいの まつびに あります。そちらの ばんごうで かくにんできます。",
+        "romaji": "meeruno kenmeino matsubini arimasu. sochirano bangoude kakunindekimasu.",
+        "zh": "就在郵件主旨的最後，用那個編號就能查詢。",
+        "note": "「末尾」指最後一段或最後幾個字。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "ありがとうございます。番号が見つかりました。読み上げますね。",
+        "reading": "ありがとうございます。ばんごうが みつかりました。よみあげますね。",
+        "romaji": "arigatougozaimasu. bangouga mitsukarimashita. yomiagemasune.",
+        "zh": "謝謝，我找到編號了。我念給您聽。",
+        "note": "「読み上げる」是把文字或數字念出聲；念訂單編號時通常逐位念。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
+      },
+      {
+        "jp": "ご注文は確認できました。現在は出荷の準備中で、発送後にメールで通知します。",
+        "reading": "ごちゅうもんわ かくにんできました。げんざいわ しゅっかの じゅんびちゅうで、はっそうごに めーるで つうちします。",
+        "romaji": "gochuumonwa kakunindekimashita. genzaiwa shukkano junbichuude, hassougoni meerude tsuuchishimasu.",
+        "zh": "已查到您的訂單。目前正在準備出貨，寄出後會以電子郵件通知。",
+        "note": "「準備中」不是「発送済み」，不要誤告客戶已寄出。",
+        "group": "回覆客戶的訂單進度",
+        "level": "middle"
       }
     ]
   },
@@ -5957,6 +9413,1023 @@ window.JP_CAREER_V11 = {
         "note": "逐步區分可能的故障原因。",
         "group": "機械技術・報告實戰",
         "level": "pro"
+      },
+      {
+        "jp": "公差",
+        "reading": "こうさ",
+        "romaji": "kousa",
+        "zh": "公差",
+        "note": "圖面允許的尺寸變動範圍。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "測定位置",
+        "reading": "そくていいち",
+        "romaji": "sokuteiichi",
+        "zh": "量測位置",
+        "note": "比較數值之前，須先確認量測位置是否一致。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "再測定",
+        "reading": "さいそくてい",
+        "romaji": "saisokutei",
+        "zh": "重新量測",
+        "note": "不等於更改判定標準。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "搬送中",
+        "reading": "はんそうちゅう",
+        "romaji": "hansouchuu",
+        "zh": "搬送途中",
+        "note": "寫異常紀錄時可用於交代發生條件。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "警報履歴",
+        "reading": "けいほうりれき",
+        "romaji": "keihourireki",
+        "zh": "警報歷程",
+        "note": "設備記錄的警報清單，不等同原因分析。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "引継ぎ表",
+        "reading": "ひきつぎひょう",
+        "romaji": "hikitsugihyou",
+        "zh": "交接表",
+        "note": "記載已處理與尚待處理事項。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "製造番号",
+        "reading": "せいぞうばんごう",
+        "romaji": "seizoubangou",
+        "zh": "製造序號",
+        "note": "和表示機種的「型式」不同。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "取り寄せ",
+        "reading": "とりよせ",
+        "romaji": "toriyose",
+        "zh": "調貨、訂購調入",
+        "note": "通常表示目前無現貨。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "適合機種",
+        "reading": "てきごうきしゅ",
+        "romaji": "tekigoukishu",
+        "zh": "適用機型",
+        "note": "採購替換零件前必須確認的資訊。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "切替時刻",
+        "reading": "きりかえじこく",
+        "romaji": "kirikaejikoku",
+        "zh": "切換時間",
+        "note": "將變更前後的資料對齊時使用。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "対象ロット",
+        "reading": "たいしょうろっと",
+        "romaji": "taishourotto",
+        "zh": "涉及的批次",
+        "note": "必須以批號界定，不宜只說「這批」。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "作業日報",
+        "reading": "さぎょうにっぽう",
+        "romaji": "sagyounippou",
+        "zh": "作業日報",
+        "note": "可追查當日的操作與異動。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "改訂記号",
+        "reading": "かいていきごう",
+        "romaji": "kaiteikigou",
+        "zh": "改版代號",
+        "note": "與圖號一起查核，避免誤用舊版。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "適用範囲",
+        "reading": "てきようはんい",
+        "romaji": "tekiyouhan'i",
+        "zh": "適用範圍",
+        "note": "可用日期、序號或機型界定。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "単独作業",
+        "reading": "たんどくさぎょう",
+        "romaji": "tandokusagyou",
+        "zh": "獨立作業",
+        "note": "與指導員陪同下的練習不同。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "実地確認",
+        "reading": "じっちかくにん",
+        "romaji": "jitchikakunin",
+        "zh": "現場實地確認",
+        "note": "不僅確認是否讀過書面手順。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "仮説",
+        "reading": "かせつ",
+        "romaji": "kasetsu",
+        "zh": "假設",
+        "note": "用來說明目前的推測，與已證實的「事実」分開。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "運転条件",
+        "reading": "うんてんじょうけん",
+        "romaji": "untenjouken",
+        "zh": "運轉條件",
+        "note": "例如產線、包材與生產品項；記錄條件才能比較測試結果。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "併記",
+        "reading": "へいき",
+        "romaji": "heiki",
+        "zh": "並列記載",
+        "note": "例如同時記載結果、條件及待查事項。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "現品照合",
+        "reading": "げんぴんしょうごう",
+        "romaji": "genpinshougou",
+        "zh": "實品核對",
+        "note": "把倉儲實物與標籤、系統或台帳逐一比對。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "出荷保留",
+        "reading": "しゅっかほりゅう",
+        "romaji": "shukkahoryuu",
+        "zh": "暫緩出貨",
+        "note": "尚未獲放行時的狀態，不代表產品判定不合格。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "解除リスト",
+        "reading": "かいじょりすと",
+        "romaji": "kaijorisuto",
+        "zh": "解除保留清單",
+        "note": "只列具備授權或已達成解除條件的批次。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "検査成績書",
+        "reading": "けんさせいせきしょ",
+        "romaji": "kensaseisekisho",
+        "zh": "檢驗報告",
+        "note": "常附於交貨文件，記載測值與判定。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "端面",
+        "reading": "たんめん",
+        "romaji": "tanmen",
+        "zh": "端面",
+        "note": "說明量測起點、加工或裝配方向時常用。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "相違点",
+        "reading": "そういてん",
+        "romaji": "souiten",
+        "zh": "差異之處",
+        "note": "中性說法，適合比較紀錄、規格或認知。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "立会試験",
+        "reading": "たちあいしけん",
+        "romaji": "tachiaishiken",
+        "zh": "見證試驗",
+        "note": "由客戶或約定人員到場見證；不能直接等同最終驗收。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "検収要領書",
+        "reading": "けんしゅうようりょうしょ",
+        "romaji": "kenshuuyouryousho",
+        "zh": "驗收作業準則",
+        "note": "記載驗收項目、判定方法、紀錄和責任分工等。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "未完了",
+        "reading": "みかんりょう",
+        "romaji": "mikanryou",
+        "zh": "尚未完成",
+        "note": "描述進度；與「不合格」是兩種不同狀態。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "登録時刻",
+        "reading": "とうろくじこく",
+        "romaji": "tourokujikoku",
+        "zh": "資料登錄時間",
+        "note": "與事件實際發生時間可能不同。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "個体番号",
+        "reading": "こたいばんごう",
+        "romaji": "kotaibangou",
+        "zh": "單件識別號碼",
+        "note": "可追蹤到個別品項，不同於一整批共用的批號。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "未照合",
+        "reading": "みしょうごう",
+        "romaji": "mishougou",
+        "zh": "尚未核對",
+        "note": "表示核對工作未完成，不表示兩份紀錄已確定不符。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "版番号",
+        "reading": "はんばんごう",
+        "romaji": "hanbangou",
+        "zh": "版本編號",
+        "note": "辨認畫面與手冊各自的版次。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "適用版",
+        "reading": "てきようばん",
+        "romaji": "tekiyouban",
+        "zh": "適用版本",
+        "note": "針對特定機型或設備配置適用的正式版次。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "改訂日",
+        "reading": "かいていび",
+        "romaji": "kaiteibi",
+        "zh": "修訂日期",
+        "note": "修訂日期較新，不表示該份文件適用於現場設備。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "観察結果",
+        "reading": "かんさつけっか",
+        "romaji": "kansatsukekka",
+        "zh": "觀察結果",
+        "note": "只描述已看見的現象，不等於已完成長期驗證。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "未評価",
+        "reading": "みひょうか",
+        "romaji": "mihyouka",
+        "zh": "尚未評估",
+        "note": "不表示結果為不合格，而是缺乏評估資料。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "比較条件",
+        "reading": "ひかくじょうけん",
+        "romaji": "hikakujouken",
+        "zh": "比較條件",
+        "note": "比較改善前與改善後時，要交代哪些條件相同、哪些不同。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "不適合",
+        "reading": "ふてきごう",
+        "romaji": "futekigou",
+        "zh": "不符合事項",
+        "note": "表示未滿足要求，未必等同產品瑕疵。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "是正処置",
+        "reading": "ぜせいしょち",
+        "romaji": "zeseishochi",
+        "zh": "矯正措施",
+        "note": "著眼於處理原因與防止再發，不等於現場的立即處置。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "有効性",
+        "reading": "ゆうこうせい",
+        "romaji": "yuukousei",
+        "zh": "有效性",
+        "note": "判斷措施是否達到預期效果，不能只看是否執行。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "現行品",
+        "reading": "げんこうひん",
+        "romaji": "genkouhin",
+        "zh": "現行品",
+        "note": "指目前正在供應或已經採用的型號。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "後継品",
+        "reading": "こうけいひん",
+        "romaji": "koukeihin",
+        "zh": "後繼產品",
+        "note": "接續的產品型號；是否能替換要另行確認。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "互換性",
+        "reading": "ごかんせい",
+        "romaji": "gokansei",
+        "zh": "相容性、可互換性",
+        "note": "技術選型中用於描述能否直接替換，不等同尺寸相近。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "解除済み",
+        "reading": "かいじょずみ",
+        "romaji": "kaijozumi",
+        "zh": "已解除",
+        "note": "必須明示解除的是警報顯示、出貨管制或其他狀態。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "再稼働",
+        "reading": "さいかどう",
+        "romaji": "saikadou",
+        "zh": "恢復運轉",
+        "note": "僅描述設備再次運轉，不代表核准已取得。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "確認先",
+        "reading": "かくにんさき",
+        "romaji": "kakuninsaki",
+        "zh": "確認對象、聯絡窗口",
+        "note": "有歧義時可向此人或單位取得正式答覆。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "工場",
+        "reading": "こうじょう",
+        "romaji": "koujou",
+        "zh": "工廠",
+        "note": "製造商品的場所。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "集合場所",
+        "reading": "しゅうごうばしょ",
+        "romaji": "shuugoubasho",
+        "zh": "集合地點",
+        "note": "「集合場所はどこですか」可直接問路。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "更衣室",
+        "reading": "こういしつ",
+        "romaji": "kouishitsu",
+        "zh": "更衣室",
+        "note": "換衣服的地方。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "靴箱",
+        "reading": "くつばこ",
+        "romaji": "kutsubako",
+        "zh": "鞋櫃",
+        "note": "用來放鞋的櫃子。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "鍵",
+        "reading": "かぎ",
+        "romaji": "kagi",
+        "zh": "鑰匙",
+        "note": "「ロッカーの鍵」是置物櫃鑰匙。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "班長",
+        "reading": "はんちょう",
+        "romaji": "hanchou",
+        "zh": "班長",
+        "note": "帶班的同事。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "事務所",
+        "reading": "じむしょ",
+        "romaji": "jimusho",
+        "zh": "辦公室、辦事處",
+        "note": "工廠內部的辦公區也可以叫「事務所」。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "棚",
+        "reading": "たな",
+        "romaji": "tana",
+        "zh": "層架、架子",
+        "note": "用來放物品的架子。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "青い",
+        "reading": "あおい",
+        "romaji": "aoi",
+        "zh": "藍色的",
+        "note": "直接接名詞，例如「青い箱」。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "空の箱",
+        "reading": "からのはこ",
+        "romaji": "karanohako",
+        "zh": "空箱",
+        "note": "「空」在這裡念「から」。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "台",
+        "reading": "だい",
+        "romaji": "dai",
+        "zh": "台子、工作台",
+        "note": "「この台」指眼前這張台子。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "近く",
+        "reading": "ちかく",
+        "romaji": "chikaku",
+        "zh": "附近",
+        "note": "例如「ドアの近く」是門附近。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "トレー",
+        "reading": "とれー",
+        "romaji": "toree",
+        "zh": "托盤",
+        "note": "用來盛裝或整理物品。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "数",
+        "reading": "かず",
+        "romaji": "kazu",
+        "zh": "數量",
+        "note": "「数を書く」表示記下數量。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "用紙",
+        "reading": "ようし",
+        "romaji": "youshi",
+        "zh": "紙張、表單用紙",
+        "note": "在這裡指要填寫的表單。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "日付",
+        "reading": "ひづけ",
+        "romaji": "hizuke",
+        "zh": "日期",
+        "note": "和「時刻」不同。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "欄",
+        "reading": "らん",
+        "romaji": "ran",
+        "zh": "欄位",
+        "note": "例如「名前の欄」是姓名欄。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "来客",
+        "reading": "らいきゃく",
+        "romaji": "raikyaku",
+        "zh": "來訪者、訪客",
+        "note": "對來訪者說話時可稱「お客様」。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "奥",
+        "reading": "おく",
+        "romaji": "oku",
+        "zh": "裡面、深處",
+        "note": "「奥の部屋」是比較裡面的房間。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "貸出中",
+        "reading": "かしだしちゅう",
+        "romaji": "kashidashichuu",
+        "zh": "借出中",
+        "note": "目前由他人借用，不算可立即領取的數量。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "受取窓口",
+        "reading": "うけとりまどぐち",
+        "romaji": "uketorimadoguchi",
+        "zh": "領取窗口",
+        "note": "指領取零件、工具或文件的地點。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "棚卸し",
+        "reading": "たなおろし",
+        "romaji": "tanaoroshi",
+        "zh": "盤點",
+        "note": "清點實際的庫存數量。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "品名",
+        "reading": "ひんめい",
+        "romaji": "hinmei",
+        "zh": "品名",
+        "note": "產品名稱不一定能區分所有型號。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "型番",
+        "reading": "かたばん",
+        "romaji": "kataban",
+        "zh": "型號",
+        "note": "通常是用於識別產品型式的字母和數字組合。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "正面",
+        "reading": "しょうめん",
+        "romaji": "shoumen",
+        "zh": "正面",
+        "note": "可搭配「側面」「背面」指出標籤位置。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "通路側",
+        "reading": "つうろがわ",
+        "romaji": "tsuurogawa",
+        "zh": "靠通道的一側",
+        "note": "說明設備附近的位置時可用。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "水たまり",
+        "reading": "みずたまり",
+        "romaji": "mizutamari",
+        "zh": "積水、地上的水窪",
+        "note": "描述地面看到的水，不代表已找到來源。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "濡れた床",
+        "reading": "ぬれたゆか",
+        "romaji": "nuretayuka",
+        "zh": "濕了的地面",
+        "note": "「濡れた」是動詞「濡れる」的過去形，用來修飾「床」。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "振動音",
+        "reading": "しんどうおん",
+        "romaji": "shindouon",
+        "zh": "震動聲",
+        "note": "指震動引起的聲音；不等同直接量測到的震動。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "点検担当者",
+        "reading": "てんけんたんとうしゃ",
+        "romaji": "tenkentantousha",
+        "zh": "點檢負責人",
+        "note": "用於交接：說明誰會確認設備狀態。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "ときどき",
+        "reading": "ときどき",
+        "romaji": "tokidoki",
+        "zh": "偶爾、有時",
+        "note": "和「ずっと」持續不停的意思相反。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "目安",
+        "reading": "めやす",
+        "romaji": "meyasu",
+        "zh": "大致標準、預估時間",
+        "note": "用於估計數量、完成時間等，不代表固定值。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "途中経過",
+        "reading": "とちゅうけいか",
+        "romaji": "tochuukeika",
+        "zh": "目前進度、過程中的結果",
+        "note": "事情還沒做完時，也能先提供的資訊。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "残り",
+        "reading": "のこり",
+        "romaji": "nokori",
+        "zh": "剩餘部分",
+        "note": "例如「残り三個」表示還剩三個。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "外箱",
+        "reading": "そとばこ",
+        "romaji": "sotobako",
+        "zh": "外箱",
+        "note": "和內容物分別計算時要寫明。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "緩衝材",
+        "reading": "かんしょうざい",
+        "romaji": "kanshouzai",
+        "zh": "緩衝材料",
+        "note": "填在包裝內、減少碰撞的材料。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "記録表",
+        "reading": "きろくひょう",
+        "romaji": "kirokuhyou",
+        "zh": "記錄表",
+        "note": "依欄位填寫數值、箱號或時間。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "仮置き場",
+        "reading": "かりおきば",
+        "romaji": "kariokiba",
+        "zh": "暫放區",
+        "note": "短時間存放物料的位置，不等於正式庫位。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "札",
+        "reading": "ふだ",
+        "romaji": "fuda",
+        "zh": "牌子、標牌",
+        "note": "用顏色或文字區分不同批次。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "引き渡し",
+        "reading": "ひきわたし",
+        "romaji": "hikiwatashi",
+        "zh": "交付、移交",
+        "note": "重點是把物品或資料交給另一方。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "点検写真",
+        "reading": "てんけんしゃしん",
+        "romaji": "tenkenshashin",
+        "zh": "點檢照片",
+        "note": "記錄設備狀態；要能辨認是哪一台。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "銘板",
+        "reading": "めいばん",
+        "romaji": "meiban",
+        "zh": "設備銘牌",
+        "note": "標示製造商、型號或其他設備資訊的牌子。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "添付",
+        "reading": "てんぷ",
+        "romaji": "tenpu",
+        "zh": "附加、附件",
+        "note": "「メールに添付する」表示把檔案放進郵件附件。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "包装機",
+        "reading": "ほうそうき",
+        "romaji": "housouki",
+        "zh": "包裝機",
+        "note": "「包装材」是包材，「包装機」是設備本身。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "受付",
+        "reading": "うけつけ",
+        "romaji": "uketsuke",
+        "zh": "接待櫃台",
+        "note": "「受付で待つ」表示在櫃台等候。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "案内",
+        "reading": "あんない",
+        "romaji": "annai",
+        "zh": "引導、帶路",
+        "note": "「現場を案内する」是帶對方前往現場或介紹現場。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "欠品",
+        "reading": "けっぴん",
+        "romaji": "keppin",
+        "zh": "缺貨、品項短缺",
+        "note": "可說「一部欠品しています」說明目前只有部分缺貨。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "入荷日",
+        "reading": "にゅうかび",
+        "romaji": "nyuukabi",
+        "zh": "到貨日",
+        "note": "不要和「出荷日」混用。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "受け取り",
+        "reading": "うけとり",
+        "romaji": "uketori",
+        "zh": "收取、收貨",
+        "note": "「受け取り」不是品管驗收。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "空欄",
+        "reading": "くうらん",
+        "romaji": "kuuran",
+        "zh": "空白欄位",
+        "note": "「空欄のままにする」是先留白。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "記入",
+        "reading": "きにゅう",
+        "romaji": "kinyuu",
+        "zh": "填寫",
+        "note": "表單適用「記入」，鍵盤輸入常用「入力」。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "試運転",
+        "reading": "しうんてん",
+        "romaji": "shiunten",
+        "zh": "試運轉",
+        "note": "是否能開始要依正式通知，不是只有人到齊就可以開始。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "集合",
+        "reading": "しゅうごう",
+        "romaji": "shuugou",
+        "zh": "集合",
+        "note": "「二時半に集合」同時交代時間與動作。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "確認表",
+        "reading": "かくにんひょう",
+        "romaji": "kakuninhyou",
+        "zh": "確認表",
+        "note": "和一般「予定表」不同，用來對照須確認的項目。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "単位",
+        "reading": "たんい",
+        "romaji": "tan'i",
+        "zh": "單位",
+        "note": "數值之外，還需保留原紀錄中的單位。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "計器",
+        "reading": "けいき",
+        "romaji": "keiki",
+        "zh": "儀表、測量儀器",
+        "note": "可與「計器の番号」一起用來追查量測來源。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "備考",
+        "reading": "びこう",
+        "romaji": "bikou",
+        "zh": "備註",
+        "note": "「備考に記入する」指把補充資訊寫進備註欄。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "梱包明細",
+        "reading": "こんぽうめいさい",
+        "romaji": "konpoumeisai",
+        "zh": "裝箱清單",
+        "note": "通常用來對照各箱內容。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "出荷待ち",
+        "reading": "しゅっかまち",
+        "romaji": "shukkamachi",
+        "zh": "待出貨",
+        "note": "表示貨物暫未出貨，不等於已交給物流。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "通路",
+        "reading": "つうろ",
+        "romaji": "tsuuro",
+        "zh": "通道、走道",
+        "note": "「通路側」是靠走道的一側。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "柱",
+        "reading": "はしら",
+        "romaji": "hashira",
+        "zh": "柱子",
+        "note": "編了號的柱子可用來清楚描述所在位置。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "北側",
+        "reading": "きたがわ",
+        "romaji": "kitagawa",
+        "zh": "北側",
+        "note": "「北の入口」較口語，「北側の入口」更明確。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "作業の流れ",
+        "reading": "さぎょうのながれ",
+        "romaji": "sagyounonagare",
+        "zh": "作業流程",
+        "note": "多用於口頭介紹整體順序。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "見学",
+        "reading": "けんがく",
+        "romaji": "kengaku",
+        "zh": "參觀、現場觀摩",
+        "note": "不表示已完成實作訓練。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "声をかける",
+        "reading": "こえおかける",
+        "romaji": "koeokakeru",
+        "zh": "出聲通知、主動找對方說",
+        "note": "可指當面提醒，不一定是用電話。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "日報",
+        "reading": "にっぽう",
+        "romaji": "nippou",
+        "zh": "日報",
+        "note": "「日報に残す」是把資訊留在每日紀錄。",
+        "group": "下班前的交接短箋",
+        "level": "middle"
+      },
+      {
+        "jp": "二件",
+        "reading": "にけん",
+        "romaji": "niken",
+        "zh": "兩件事、兩筆案件",
+        "note": "「件」用來數事件或案件，而不是數零件。",
+        "group": "下班前的交接短箋",
+        "level": "middle"
       }
     ],
     "phrases": [
@@ -8664,6 +13137,2193 @@ window.JP_CAREER_V11 = {
         ],
         "group": "機械技術・報告實戰",
         "level": "pro"
+      },
+      {
+        "jp": "この寸法は公差の上限を超えていますか。",
+        "reading": "この すんぽうわ こうさの じょうげんお こえていますか。",
+        "romaji": "kono sunpouwa kousano jougen'o koeteimasuka.",
+        "zh": "這個尺寸超過公差上限了嗎？",
+        "note": "「上限を超える」指大於上限，不包含等於上限。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "図面上は百ミリですが、測定結果は百・二ミリです。",
+        "reading": "ずめんじょうわ ひゃくみりですが、そくていけっかわ ひゃくてんにみりです。",
+        "romaji": "zumenjouwa hyakumiridesuga, sokuteikekkawa hyakutennimiridesu.",
+        "zh": "圖面標示100毫米，但測量結果是100.2毫米。",
+        "note": "小數點念「てん」；「図面上」指圖面記載。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "測定位置は前回と同じですか。",
+        "reading": "そくていいちわ ぜんかいと おなじですか。",
+        "romaji": "sokuteiichiwa zenkaito onajidesuka.",
+        "zh": "量測位置和上次一樣嗎？",
+        "note": "「〜と同じ」用來比對基準。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "位置は同じですが、使った測定器が違います。",
+        "reading": "いちわ おなじですが、つかった そくていきが ちがいます。",
+        "romaji": "ichiwa onajidesuga, tsukatta sokuteikiga chigaimasu.",
+        "zh": "位置一樣，但使用的量測儀器不同。",
+        "note": "「使った」只描述已實際使用的儀器。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "同じ条件でもう一度測ってもらえますか。",
+        "reading": "おなじ じょうけんで もういちど はかってもらえますか。",
+        "romaji": "onaji joukende mouichido hakattemoraemasuka.",
+        "zh": "可以用相同條件再量一次嗎？",
+        "note": "「〜てもらえますか」是對同事的禮貌委託。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "再測定の結果が出るまで、判定は保留します。",
+        "reading": "さいそくていの けっかが でるまで、はんていわ ほりゅうします。",
+        "romaji": "saisokuteino kekkaga derumade, hanteiwa horyuushimasu.",
+        "zh": "重新量測結果出來前，先暫緩判定。",
+        "note": "「出るまで」表示等待期間。",
+        "group": "量測與判定",
+        "level": "advanced"
+      },
+      {
+        "jp": "どの工程で停止したか、分かりますか。",
+        "reading": "どの こうていで ていししたか、わかりますか。",
+        "romaji": "dono kouteide teishishitaka, wakarimasuka.",
+        "zh": "知道是在哪個製程停機的嗎？",
+        "note": "用「〜したか」嵌入已發生的疑問。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "搬送中に停止し、画面に警報が出ました。",
+        "reading": "はんそうちゅうに ていしし、がめんに けいほうが でました。",
+        "romaji": "hansouchuuni teishishi, gamenni keihouga demashita.",
+        "zh": "搬送途中停機，畫面顯示警報。",
+        "note": "「〜中に」用來交代異常發生時正在做什麼。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "警報が出る前に、何か変化はありましたか。",
+        "reading": "けいほうが でるまえに、なにか へんかわ ありましたか。",
+        "romaji": "keihouga derumaeni, nanika henkawa arimashitaka.",
+        "zh": "在警報出現前，有發現任何變化嗎？",
+        "note": "「前に」界定要回想的時段。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "速度を下げたことは確認できていますが、原因との関係は不明です。",
+        "reading": "そくどお さげたことわ かくにんできていますが、げんいんとの かんけいわ ふめいです。",
+        "romaji": "sokudoo sagetakotowa kakunindekiteimasuga, gen'intono kankeiwa fumeidesu.",
+        "zh": "已確認速度曾調低，但還不知道與原因有沒有關聯。",
+        "note": "「ことは確認できています」只承認已查證的事實。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "未確認の項目は引継ぎ表に残してください。",
+        "reading": "みかくにんの こうもくわ ひきつぎひょうに のこしてください。",
+        "romaji": "mikakuninno koumokuwa hikitsugihyouni nokoshitekudasai.",
+        "zh": "尚未確認的項目請記在交接表上。",
+        "note": "「残す」此處是留下書面紀錄。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "作業記録と警報履歴を添えて引き継ぎます。",
+        "reading": "さぎょうきろくと けいほうりれきお そえて ひきつぎます。",
+        "romaji": "sagyoukirokuto keihourirekio soete hikitsugimasu.",
+        "zh": "我會附上作業紀錄與警報歷程再交接。",
+        "note": "「添えて」表示隨交接資料檢附。",
+        "group": "異常與交班",
+        "level": "advanced"
+      },
+      {
+        "jp": "交換部品の在庫を確認していただけますか。",
+        "reading": "こうかんぶひんの ざいこお かくにんしていただけますか。",
+        "romaji": "koukanbuhinno zaikoo kakuninshiteitadakemasuka.",
+        "zh": "能否幫忙查一下替換零件的庫存？",
+        "note": "「在庫を確認する」不表示已下單。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "似た形の部品はありますが、末尾の番号が異なります。",
+        "reading": "にた かたちの ぶひんわ ありますが、まつびの ばんごうが ことなります。",
+        "romaji": "nita katachino buhinwa arimasuga, matsubino bangouga kotonarimasu.",
+        "zh": "有外形相近的零件，但末尾編號不同。",
+        "note": "「末尾」指編號或字串的尾端。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "型式と製造番号を照合してから回答してください。",
+        "reading": "かたしきと せいぞうばんごうお しょうごうしてから かいとうしてください。",
+        "romaji": "katashikito seizoubangouo shougoushitekara kaitoushitekudasai.",
+        "zh": "請先核對型號和製造序號再回覆。",
+        "note": "「照合」是將不同資料一一比對。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "該当する部品は取り寄せになります。",
+        "reading": "がいとうする ぶひんわ とりよせに なります。",
+        "romaji": "gaitousuru buhinwa toriyoseni narimasu.",
+        "zh": "符合的零件需要調貨。",
+        "note": "「取り寄せ」不等於本地有現貨。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "入荷予定日が決まり次第、現場にも共有をお願いします。",
+        "reading": "にゅうかよていびが きまりしだい、げんばにも きょうゆうお おねがいします。",
+        "romaji": "nyuukayoteibiga kimarishidai, genbanimo kyouyuuo onegaishimasu.",
+        "zh": "預計到貨日一確定，也麻煩通知現場。",
+        "note": "「決まり次第」是日期一確認就通知。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "発注前に、適合機種をメーカーに確認します。",
+        "reading": "はっちゅうまえに、てきごうきしゅお めーかーに かくにんします。",
+        "romaji": "hatchuumaeni, tekigoukishuo meekaani kakuninshimasu.",
+        "zh": "下單前，我會向原廠確認適用機型。",
+        "note": "「適合機種」指能和零件配用的機型。",
+        "group": "維修與零件確認",
+        "level": "advanced"
+      },
+      {
+        "jp": "条件を変更した時刻は記録されていますか。",
+        "reading": "じょうけんお へんこうした じこくわ きろくされていますか。",
+        "romaji": "jouken'o henkoushita jikokuwa kirokusareteimasuka.",
+        "zh": "有記錄變更條件的時間嗎？",
+        "note": "被動「記録されています」詢問是否已有紀錄。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "作業日報には切替時刻とロット番号が残っています。",
+        "reading": "さぎょうにっぽうにわ きりかえじこくと ろっとばんごうが のこっています。",
+        "romaji": "sagyounippouniwa kirikaejikokuto rottobangouga nokotteimasu.",
+        "zh": "作業日報上有切換時間和批號。",
+        "note": "「残っています」指留存的紀錄目前可查。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "切替前と切替後の製品は区別できますか。",
+        "reading": "きりかえまえと きりかえごの せいひんわ くべつできますか。",
+        "romaji": "kirikaemaeto kirikaegono seihinwa kubetsudekimasuka.",
+        "zh": "可以區分切換前後的產品嗎？",
+        "note": "「前／後」分別以切換時間為界。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "表示を見れば分かりますが、一部に未確認品があります。",
+        "reading": "ひょうじお みれば わかりますが、いちぶに みかくにんひんが あります。",
+        "romaji": "hyoujio mireba wakarimasuga, ichibuni mikakuninhinga arimasu.",
+        "zh": "看標示能辨認，但有一部分產品還沒確認。",
+        "note": "「一部に」保留例外，不把所有產品一概而論。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "確認できた分と未確認の分を分けてください。",
+        "reading": "かくにんできた ぶんと みかくにんの ぶんお わけてください。",
+        "romaji": "kakunindekita bunto mikakuninno bun'o waketekudasai.",
+        "zh": "請把已確認和未確認的部分分開。",
+        "note": "「分」指某一部分產品，不是時間單位。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "照合が済んだら、対象ロットの一覧を提出します。",
+        "reading": "しょうごうが すんだら、たいしょうろっとの いちらんお ていしゅつします。",
+        "romaji": "shougouga sundara, taishourottono ichiran'o teishutsushimasu.",
+        "zh": "核對完畢後，我會提交涉及的批號清單。",
+        "note": "「済んだら」設定交付前要完成的步驟。",
+        "group": "製程與批次",
+        "level": "advanced"
+      },
+      {
+        "jp": "現場にある図面と、設計部の図面番号が違います。",
+        "reading": "げんばに ある ずめんと、せっけいぶの ずめんばんごうが ちがいます。",
+        "romaji": "genbani aru zumento, sekkeibuno zumenbangouga chigaimasu.",
+        "zh": "現場圖面與設計部的圖號不同。",
+        "note": "「図面番号」是識別圖面的編號，不一定直接代表版本。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "図面番号に加えて、改訂記号も確認してください。",
+        "reading": "ずめんばんごうに くわえて、かいていきごうも かくにんしてください。",
+        "romaji": "zumenbangouni kuwaete, kaiteikigoumo kakuninshitekudasai.",
+        "zh": "除了圖號，也請確認改版代號。",
+        "note": "「に加えて」補上第二項查核資料。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "図面は改訂済みですが、この設備にも適用されますか。",
+        "reading": "ずめんわ かいていずみですが、この せつびにも てきようされますか。",
+        "romaji": "zumenwa kaiteizumidesuga, kono setsubinimo tekiyousaremasuka.",
+        "zh": "圖面已改版，但這台設備也適用嗎？",
+        "note": "「改訂済み」不代表所有設備都已更新。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "この改訂は、今月出荷した設備に限って適用します。",
+        "reading": "この かいていわ、こんげつ しゅっかした せつびに かぎって てきようします。",
+        "romaji": "kono kaiteiwa, kongetsu shukkashita setsubini kagitte tekiyoushimasu.",
+        "zh": "這次改版僅適用於本月出貨的設備。",
+        "note": "「に限って」明確限制適用範圍。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "では、対象の製造番号を一覧でいただけますか。",
+        "reading": "でわ、たいしょうの せいぞうばんごうお いちらんで いただけますか。",
+        "romaji": "dewa, taishouno seizoubangouo ichirande itadakemasuka.",
+        "zh": "那能否提供涉及的製造序號清單？",
+        "note": "「一覧で」說明希望收到的資料形式。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "製造履歴を確認し、対象設備を絞り込んでお知らせします。",
+        "reading": "せいぞうりれきお かくにんし、たいしょうせつびお しぼりこんで おしらせします。",
+        "romaji": "seizourirekio kakuninshi, taishousetsubio shiborikonde oshiraseshimasu.",
+        "zh": "我會查製造履歷、縮小設備範圍後再通知。",
+        "note": "「絞り込む」把不符合條件的對象排除。",
+        "group": "圖面與改版",
+        "level": "advanced"
+      },
+      {
+        "jp": "新人教育は、どの段階まで進んでいますか。",
+        "reading": "しんじんきょういくわ、どの だんかいまで すすんでいますか。",
+        "romaji": "shinjinkyouikuwa, dono dankaimade susundeimasuka.",
+        "zh": "新人訓練目前進行到哪個階段？",
+        "note": "「段階」比只問「終わりましたか」更能問出進度。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "手順の説明と見学は済んでいますが、単独作業はまだです。",
+        "reading": "てじゅんの せつめいと けんがくわ すんでいますが、たんどくさぎょうわ まだです。",
+        "romaji": "tejunno setsumeito kengakuwa sundeimasuga, tandokusagyouwa madadesu.",
+        "zh": "作業說明和觀摩已完成，但還沒獨立作業。",
+        "note": "前半用「済んでいる」表示已完成，後半用「まだ」區分。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "実地確認では、どの項目を重点的に見ますか。",
+        "reading": "じっちかくにんでわ、どの こうもくお じゅうてんてきに みますか。",
+        "romaji": "jitchikakunindewa, dono koumokuo juutentekini mimasuka.",
+        "zh": "現場實作確認時，會著重哪些項目？",
+        "note": "「重点的に」把必須特別留意的項目提出來。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "事前確認と、異常時に誰へ連絡するかを確認します。",
+        "reading": "じぜんかくにんと、いじょうじに だれえ れんらくするかお かくにんします。",
+        "romaji": "jizenkakuninto, ijoujini daree renrakusurukao kakuninshimasu.",
+        "zh": "我會確認事前查核，以及異常時該聯絡誰。",
+        "note": "「誰へ〜するか」用於確認通報對象。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "判断が難しかった項目は、記録に具体的に残してください。",
+        "reading": "はんだんが むずかしかった こうもくわ、きろくに ぐたいてきに のこしてください。",
+        "romaji": "handanga muzukashikatta koumokuwa, kirokuni gutaitekini nokoshitekudasai.",
+        "zh": "不易判斷的項目，請具體記錄下來。",
+        "note": "「具体的に」要求寫情況，而不是只勾選合格。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "はい。指導者が立ち会い、確認結果を教育記録に記入します。",
+        "reading": "はい。しどうしゃが たちあい、かくにんけっかお きょういくきろくに きにゅうします。",
+        "romaji": "hai. shidoushaga tachiai, kakuninkekkao kyouikukirokuni kinyuushimasu.",
+        "zh": "是的。會由指導員在場，並將確認結果填入訓練紀錄。",
+        "note": "「立ち会う」指到現場見證或陪同。",
+        "group": "教育與作業交付",
+        "level": "advanced"
+      },
+      {
+        "jp": "包装材を変えた直後なので、材料が原因と考えてよいですか。",
+        "reading": "ほうそうざいお かえた ちょくごなので、ざいりょうが げんいんと かんがえて よいですか。",
+        "romaji": "housouzaio kaeta chokugonanode, zairyouga gen'into kangaete yoidesuka.",
+        "zh": "換包材後馬上發生，可以認定是材料造成的嗎？",
+        "note": "「直後」說明時間先後，不能單憑這個詞判斷因果。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "現時点では、切り替えの後に停止したという事実しか確認できていません。",
+        "reading": "げんじてんでわ、きりかえの あとに ていししたという じじつしか かくにんできていません。",
+        "romaji": "genjitendewa, kirikaeno atoni teishishitatoiu jijitsushika kakunindekiteimasen.",
+        "zh": "目前只能確認切換後發生停機。",
+        "note": "「しか〜ていません」明確限定已確認的範圍。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "同じ包装材を使った別のラインでも、同じ現象は出ていますか。",
+        "reading": "おなじ ほうそうざいお つかった べつの らいんでも、おなじ げんしょうわ でていますか。",
+        "romaji": "onaji housouzaio tsukatta betsuno raindemo, onaji genshouwa deteimasuka.",
+        "zh": "使用同樣包材的其他產線，也有出現同樣的現象嗎？",
+        "note": "「別の〜でも」用在檢查現象是否只發生於一處。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "そちらでは再現していませんが、両ラインの運転条件は一致していません。",
+        "reading": "そちらでわ さいげんしていませんが、りょうらいんの うんてんじょうけんわ いっちしていません。",
+        "romaji": "sochiradewa saigenshiteimasenga, ryourainno untenjoukenwa itchishiteimasen.",
+        "zh": "另一條線未重現，但兩條產線的運轉條件並不相同。",
+        "note": "「一致していない」說明兩組資料目前不能直接比較。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "それでは、確定したことと仮説を分けて報告してもらえますか。",
+        "reading": "それでわ、かくていした ことと かせつお わけて ほうこくしてもらえますか。",
+        "romaji": "soredewa, kakuteishita kototo kasetsuo wakete houkokushitemoraemasuka.",
+        "zh": "那可以把已確認的事實與假設分開回報嗎？",
+        "note": "「〜と〜を分けて」適合要求報告區隔不同證據層級。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。確認した条件と、次に検証する項目を併記します。",
+        "reading": "しょうちしました。かくにんした じょうけんと、つぎに けんしょうする こうもくお へいきします。",
+        "romaji": "shouchishimashita. kakuninshita joukento, tsugini kenshousuru koumokuo heikishimasu.",
+        "zh": "了解。我會同時寫明已確認的條件和接下來要驗證的項目。",
+        "note": "「併記する」是在同一份資料並列寫出，不是混成同一結論。",
+        "group": "再現條件的切分",
+        "level": "pro"
+      },
+      {
+        "jp": "今朝の出荷分も、保留の対象に入りますか。",
+        "reading": "けさの しゅっかぶんも、ほりゅうの たいしょうに はいりますか。",
+        "romaji": "kesano shukkabunmo, horyuuno taishouni hairimasuka.",
+        "zh": "今天早上要出貨的貨也要列入暫緩範圍嗎？",
+        "note": "「〜分」指該批數量或品項；「対象に入る」是列入範圍。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "同じ時間帯に包装した分は、ロットの照合が済むまで出荷を見合わせてください。",
+        "reading": "おなじ じかんたいに ほうそうした ぶんわ、ろっとの しょうごうが すむまで しゅっかお みあわせてください。",
+        "romaji": "onaji jikantaini housoushita bunwa, rottono shougouga sumumade shukkao miawasetekudasai.",
+        "zh": "同一時段包裝的產品，請等批號核對完畢再出貨。",
+        "note": "「見合わせる」表示暫不進行，不等於永久取消。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "一部はすでに別の保管場所へ移してあります。",
+        "reading": "いちぶわ すでに べつの ほかんばしょえ うつしてあります。",
+        "romaji": "ichibuwa sudeni betsuno hokanbashoe utsushitearimasu.",
+        "zh": "其中一部分已移到其他存放區。",
+        "note": "「〜てあります」描述已完成後留下的狀態。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "移動先の一覧もいただければ、現品と記録を突き合わせます。",
+        "reading": "いどうさきの いちらんも いただければ、げんぴんと きろくお つきあわせます。",
+        "romaji": "idousakino ichiranmo itadakereba, genpinto kirokuo tsukiawasemasu.",
+        "zh": "如果也能給我移放地點清單，我會逐一比對實品與紀錄。",
+        "note": "「突き合わせる」指把兩份來源放在一起逐項核對。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "対象外と確認できた分から、出荷を再開できますか。",
+        "reading": "たいしょうがいと かくにんできた ぶんから、しゅっかお さいかいできますか。",
+        "romaji": "taishougaito kakunindekita bunkara, shukkao saikaidekimasuka.",
+        "zh": "可以從已確認不在影響範圍的產品先恢復出貨嗎？",
+        "note": "「〜分から」交代分批處理的起點。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "品質管理部門の承認が取れた分だけを、解除リストに載せます。",
+        "reading": "ひんしつかんりぶもんの しょうにんが とれた ぶんだけお、かいじょりすとに のせます。",
+        "romaji": "hinshitsukanribumonno shouninga toreta bundakeo, kaijorisutoni nosemasu.",
+        "zh": "只把已獲品管核准的產品列入解除保留清單。",
+        "note": "「〜だけを」界定解除的對象，不包含仍待確認品。",
+        "group": "批次追溯與出貨保留",
+        "level": "pro"
+      },
+      {
+        "jp": "御社の成績書では合格ですが、当社の受入検査で得られた値とは異なります。",
+        "reading": "おんしゃの せいせきしょでわ ごうかくですが、とうしゃの うけいれけんさで えられた あたいとわ ことなります。",
+        "romaji": "onshano seisekishodewa goukakudesuga, toushano ukeirekensade erareta ataitowa kotonarimasu.",
+        "zh": "貴公司的檢驗報告判定合格，但數值與我們進料檢驗的結果不同。",
+        "note": "「御社」常用於口語；「当社」指自己這一方的公司。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "差が出ているのは、どの測定項目ですか。",
+        "reading": "さが でているのわ、どの そくていこうもくですか。",
+        "romaji": "saga deteirunowa, dono sokuteikoumokudesuka.",
+        "zh": "有差異的是哪一項量測項目？",
+        "note": "「差が出る」是出現差異，不預設哪一方錯了。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "幅ではなく、端面から穴の中心までの距離です。",
+        "reading": "はばでわなく、たんめんから あなの ちゅうしんまでの きょりです。",
+        "romaji": "habadewanaku, tanmenkara anano chuushinmadeno kyoridesu.",
+        "zh": "不是寬度，是從端面到孔中心的距離。",
+        "note": "「〜から〜まで」說明量測的兩個基準點。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "図面の指示箇所を示したうえで、両社の測定記録を比較しましょう。",
+        "reading": "ずめんの しじかしょお しめした うえで、りょうしゃの そくていきろくお ひかくしましょう。",
+        "romaji": "zumenno shijikashoo shimeshita uede, ryoushano sokuteikirokuo hikakushimashou.",
+        "zh": "先指出圖面標示的位置，再比對雙方的量測紀錄。",
+        "note": "「〜したうえで」表示須完成前件才進行後件。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "今の資料だけで、どちらの結果を採用するかは決められませんね。",
+        "reading": "いまの しりょうだけで、どちらの けっかお さいようするか わ きめられませんね。",
+        "romaji": "imano shiryoudakede, dochirano kekkao saiyousuruka wa kimeraremasenne.",
+        "zh": "只憑現有資料，還無法決定採用哪一方的結果，對吧？",
+        "note": "「〜だけで」說明目前的證據不足以判定。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "はい。相違点を整理して、双方で合意した確認方法を記録に残します。",
+        "reading": "はい。そういてんお せいりして、そうほうで ごういした かくにんほうほうお きろくに のこします。",
+        "romaji": "hai. souiten'o seirishite, souhoude gouishita kakuninhouhouo kirokuni nokoshimasu.",
+        "zh": "是的。我會整理差異，並記錄雙方同意的確認方式。",
+        "note": "「相違点」適合正式文件；口頭較常說「違い」。",
+        "group": "供應商量測差異",
+        "level": "pro"
+      },
+      {
+        "jp": "出荷前の立会試験に合格していれば、現地での検収も完了扱いですか。",
+        "reading": "しゅっかまえの たちあいしけんに ごうかくしていれば、げんちでの けんしゅうも かんりょうあつかいですか。",
+        "romaji": "shukkamaeno tachiaishikenni goukakushiteireba, genchideno kenshuumo kanryouatsukaidesuka.",
+        "zh": "如果出廠前的見證試驗通過，到廠驗收也算完成嗎？",
+        "note": "「完了扱い」指程序上當成完成，不一定等於每個項目都已做。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "いいえ。現地でお客様の実製品を使う項目が残っています。",
+        "reading": "いいえ。げんちで おきゃくさまの じつせいひんお つかう こうもくが のこっています。",
+        "romaji": "iie. genchide okyakusamano jitsuseihin'o tsukau koumokuga nokotteimasu.",
+        "zh": "不算。還有項目需要在現場用客戶的實際產品確認。",
+        "note": "「項目が残る」可表達尚有未完成工作。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "その項目の評価方法は、どの文書で取り決めていますか。",
+        "reading": "その こうもくの ひょうかほうほうわ、どの ぶんしょで とりきめていますか。",
+        "romaji": "sono koumokuno hyoukahouhouwa, dono bunshode torikimeteimasuka.",
+        "zh": "那個項目的評估方法是在哪一份文件約定的？",
+        "note": "「取り決める」表示雙方事前訂定，不是單方面決定。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "双方署名済みの検収要領書に、判定方法と必要な記録が明記されています。",
+        "reading": "そうほう しょめいずみの けんしゅうようりょうしょに、はんていほうほうと ひつような きろくが めいきされています。",
+        "romaji": "souhou shomeizumino kenshuuyouryoushoni, hanteihouhouto hitsuyouna kirokuga meikisareteimasu.",
+        "zh": "雙方已簽署的驗收作業準則，明載判定方式及所需紀錄。",
+        "note": "「署名済み」表示已簽署；「明記」指明確載明。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "今日の議事録には、未完了の項目だけ追記すればよいですか。",
+        "reading": "きょうの ぎじろくにわ、みかんりょうの こうもくだけ ついきすれば よいですか。",
+        "romaji": "kyouno gijirokuniwa, mikanryouno koumokudake tsuikisureba yoidesuka.",
+        "zh": "今天的會議紀錄只要補上尚未完成的項目就好嗎？",
+        "note": "「〜すればよい」是在確認做到什麼程度就足夠。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "項目に加え、担当者と確認予定日まで記載してください。",
+        "reading": "こうもくに くわえ、たんとうしゃと かくにんよていびまで きさいしてください。",
+        "romaji": "koumokuni kuwae, tantoushato kakunin'yoteibimade kisaishitekudasai.",
+        "zh": "除了項目，也請記載負責人及預計確認日期。",
+        "note": "「〜に加え」適合用來追加必要條件或資料。",
+        "group": "設備驗收與未結案事項",
+        "level": "pro"
+      },
+      {
+        "jp": "生産システム上では、警報より後にも製造実績が残っています。",
+        "reading": "せいさんしすてむじょうでわ、けいほうより あとにも せいぞうじっせきが のこっています。",
+        "romaji": "seisanshisutemujoudewa, keihouyori atonimo seizoujissekiga nokotteimasu.",
+        "zh": "在生產系統上，警報之後也還有生產紀錄。",
+        "note": "「〜上では」把說法限定為某個系統或文件所顯示的內容。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "その実績に表示されているのは、製造時刻ですか、それとも登録時刻ですか。",
+        "reading": "その じっせきに ひょうじされているのわ、せいぞうじこくですか、それとも とうろくじこくですか。",
+        "romaji": "sono jissekini hyoujisareteirunowa, seizoujikokudesuka, soretomo tourokujikokudesuka.",
+        "zh": "紀錄顯示的是實際生產時間，還是資料登錄時間？",
+        "note": "「〜ですか、それとも〜ですか」可把不同定義問清楚。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "登録時刻でした。設備の画面に出る時刻とは基準が違いますね。",
+        "reading": "とうろくじこくでした。せつびの がめんに でる じこくとわ きじゅんが ちがいますね。",
+        "romaji": "tourokujikokudeshita. setsubino gamenni deru jikokutowa kijunga chigaimasune.",
+        "zh": "是登錄時間。它和設備畫面顯示的時間基準不一樣。",
+        "note": "「〜とは」比較兩者差異，不一定表示其中之一錯誤。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "両方の記録を元の形式で残し、照合に用いた時刻を別欄に示します。",
+        "reading": "りょうほうの きろくお もとの けいしきで のこし、しょうごうに もちいた じこくお べつらんに しめします。",
+        "romaji": "ryouhouno kirokuo motono keishikide nokoshi, shougouni mochiita jikokuo betsuranni shimeshimasu.",
+        "zh": "我會保留兩份原始格式的紀錄，並在另一欄標示比對所用的時間。",
+        "note": "「用いた」是「用いる」的過去式；公文比「使った」正式。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "時刻だけでは照合できない分も、報告に含めてください。",
+        "reading": "じこくだけでわ しょうごうできない ぶんも、ほうこくに ふくめてください。",
+        "romaji": "jikokudakedewa shougoudekinai bunmo, houkokuni fukumetekudasai.",
+        "zh": "僅靠時間無法核對的部分，也請列入報告。",
+        "note": "「〜だけでは」點出單一依據的限制。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。個体番号が確認できない記録は、未照合として分けておきます。",
+        "reading": "しょうちしました。こたいばんごうが かくにんできない きろくわ、みしょうごうとして わけておきます。",
+        "romaji": "shouchishimashita. kotaibangouga kakunindekinai kirokuwa, mishougoutoshite waketeokimasu.",
+        "zh": "了解。我會把無法確認單件序號的紀錄另列為尚未核對。",
+        "note": "「〜として」指出分類方式，不把不確定內容寫成確定結果。",
+        "group": "製程紀錄與時間戳",
+        "level": "pro"
+      },
+      {
+        "jp": "画面の項目名が、手元の操作手順書と一致しません。",
+        "reading": "がめんの こうもくめいが、てもとの そうさてじゅんしょと いっちしません。",
+        "romaji": "gamenno koumokumeiga, temotono sousatejunshoto itchishimasen.",
+        "zh": "畫面上的項目名稱與手上的操作手冊不一致。",
+        "note": "「手元の」指目前能拿到、能查閱的那份資料。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "画面と手順書、それぞれの版番号をお知らせいただけますか。",
+        "reading": "がめんと てじゅんしょ、それぞれの はんばんごうお おしらせいただけますか。",
+        "romaji": "gamento tejunsho, sorezoreno hanbangouo oshiraseitadakemasuka.",
+        "zh": "能否告知畫面和手冊各自的版本編號？",
+        "note": "「それぞれの」避免兩種版本被混成一組。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "画面は納入時の版のままで、手順書だけ差し替えられていました。",
+        "reading": "がめんわ のうにゅうじの はんの ままで、てじゅんしょだけ さしかえられていました。",
+        "romaji": "gamenwa nounyuujino hanno mamade, tejunshodake sashikaerareteimashita.",
+        "zh": "畫面仍是交機時的版本，只有手冊被換成新版。",
+        "note": "「〜のまま」指出原狀未變；「だけ」限定異動範圍。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "確認します。改訂日が新しい文書でも、対象機種や対象版が異なる場合があります。",
+        "reading": "かくにんします。かいていびが あたらしい ぶんしょでも、たいしょうきしゅや たいしょうばんが ことなる ばあいが あります。",
+        "romaji": "kakuninshimasu. kaiteibiga atarashii bunshodemo, taishoukishuya taishoubanga kotonaru baaiga arimasu.",
+        "zh": "我會確認。即使文件修訂日期較新，適用機型或版本也可能不同。",
+        "note": "「〜でも」提示看似合理的判斷仍有例外。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "適用する手順書が特定できるまでは、該当項目の作業を保留しておきます。",
+        "reading": "てきようする てじゅんしょが とくていできるまでわ、がいとうこうもくの さぎょうお ほりゅうしておきます。",
+        "romaji": "tekiyousuru tejunshoga tokuteidekirumadewa, gaitoukoumokuno sagyouo horyuushiteokimasu.",
+        "zh": "在確認適用手冊之前，先暫緩該項作業。",
+        "note": "「保留しておく」表示暫時維持不執行的狀態。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "適用版とその根拠を確認し、文書管理の窓口へ返信します。",
+        "reading": "てきようばんと その こんきょお かくにんし、ぶんしょかんりの まどぐちえ へんしんします。",
+        "romaji": "tekiyoubanto sono konkyoo kakuninshi, bunshokanrino madoguchie henshinshimasu.",
+        "zh": "我會確認適用版本及依據，再回覆文件管理窗口。",
+        "note": "「その根拠」要求說明為何採用該版本，不只提供版號。",
+        "group": "畫面與操作手冊版本不一致",
+        "level": "pro"
+      },
+      {
+        "jp": "試運転で不良が出なかったので、改善効果が確認できたと報告してよいですか。",
+        "reading": "しうんてんで ふりょうが でなかったので、かいぜんこうかが かくにんできたと ほうこくして よいですか。",
+        "romaji": "shiuntende furyouga denakattanode, kaizenkoukaga kakunindekitato houkokushite yoidesuka.",
+        "zh": "試運轉沒發現不良，可以回報「已確認改善成效」嗎？",
+        "note": "「〜と報告する」引出擬寫在報告上的內容。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "試運転の範囲では不良は出ていませんが、確認できたのは一品種だけです。",
+        "reading": "しうんてんの はんいでわ ふりょうわ でていませんが、かくにんできたのわ いちひんしゅだけです。",
+        "romaji": "shiuntenno han'idewa furyouwa deteimasenga, kakunindekitanowa ichihinshudakedesu.",
+        "zh": "試運轉範圍內沒有不良，但目前只驗證了一種產品。",
+        "note": "「範囲では」限定結論；「一品種」此處讀「いちひんしゅ」。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "通常の生産に近い条件で、どの結果を追加確認する必要がありますか。",
+        "reading": "つうじょうの せいさんに ちかい じょうけんで、どの けっかお ついかかくにんする ひつようが ありますか。",
+        "romaji": "tsuujouno seisanni chikai joukende, dono kekkao tsuikakakuninsuru hitsuyouga arimasuka.",
+        "zh": "要在接近正常生產的條件下追加確認哪些結果？",
+        "note": "「〜に近い」表示接近，不宣稱完全相同。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "品種や班によるばらつきを見てから、改善前後を比較する必要があります。",
+        "reading": "ひんしゅや はんに よる ばらつきお みてから、かいぜんぜんごお ひかくする ひつようが あります。",
+        "romaji": "hinshuya hanni yoru baratsukio mitekara, kaizenzengoo hikakusuru hitsuyouga arimasu.",
+        "zh": "需要先掌握品項及班別的變動，再做改善前後比較。",
+        "note": "「〜によるばらつき」用來說明可能隨某一因素變動。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "では、今回の結論は「試運転の範囲での観察結果」として扱いましょう。",
+        "reading": "でわ、こんかいの けつろんわ「しうんてんの はんいでの かんさつけっか」として あつかいましょう。",
+        "romaji": "dewa, konkaino ketsuronwa“shiuntenno han'ideno kansatsukekka”toshite atsukaimashou.",
+        "zh": "那麼這次就只當成「試運轉範圍內的觀察結果」。",
+        "note": "「〜として扱う」指出文件中的定位，不誇大證據。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "はい。確認した数量と時間帯を添え、未評価の条件も明示します。",
+        "reading": "はい。かくにんした すうりょうと じかんたいお そえ、みひょうかの じょうけんも めいじします。",
+        "romaji": "hai. kakuninshita suuryouto jikantaio soe, mihyoukano joukenmo meijishimasu.",
+        "zh": "好。我會附上已確認的數量和時段，也註明尚未評估的條件。",
+        "note": "「明示する」強調把限制明白寫出來。",
+        "group": "試運轉數據與改善判斷",
+        "level": "pro"
+      },
+      {
+        "jp": "前回の指摘と似ていますが、同じ不適合として扱っていますか。",
+        "reading": "ぜんかいの してきと にていますが、おなじ ふてきごうとして あつかっていますか。",
+        "romaji": "zenkaino shitekito niteimasuga, onaji futekigoutoshite atsukatteimasuka.",
+        "zh": "看起來和上次的稽核發現相似，有當成同一個不符合事項處理嗎？",
+        "note": "「似ている」只表達相似，不等於原因或分類相同。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "同じ分類ですが、発生した箇所が異なるため、別の記録として管理しています。",
+        "reading": "おなじ ぶんるいですが、はっせいした かしょが ことなるため、べつの きろくとして かんりしています。",
+        "romaji": "onaji bunruidesuga, hasseishita kashoga kotonarutame, betsuno kirokutoshite kanrishiteimasu.",
+        "zh": "同一分類，但發生位置不同，因此分開建檔管理。",
+        "note": "「〜ため」用來交代正式的判斷理由。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "是正処置が完了したと判断した根拠を見せていただけますか。",
+        "reading": "ぜせいしょちが かんりょうしたと はんだんした こんきょお みせていただけますか。",
+        "romaji": "zeseishochiga kanryoushitato handanshita konkyoo miseteitadakemasuka.",
+        "zh": "能否提供判定矯正措施已完成的依據？",
+        "note": "「〜と判断した根拠」問的是證據，而不是補問口頭結論。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "応急対応は完了していますが、是正処置の有効性はまだ確認中です。",
+        "reading": "おうきゅうたいおうわ かんりょうしていますが、ぜせいしょちの ゆうこうせいわ まだ かくにんちゅうです。",
+        "romaji": "oukyuutaiouwa kanryoushiteimasuga, zeseishochino yuukouseiwa mada kakuninchuudesu.",
+        "zh": "緊急處置已完成，但矯正措施是否有效還在確認。",
+        "note": "用「〜は…が、〜は…」清楚對照兩種不同進度。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "では、是正処置の期限と、完了を判断する条件を確認させてください。",
+        "reading": "でわ、ぜせいしょちの きげんと、かんりょうお はんだんする じょうけんお かくにんさせてください。",
+        "romaji": "dewa, zeseishochino kigento, kanryouo handansuru jouken'o kakuninsasetekudasai.",
+        "zh": "那請讓我確認矯正措施的期限和結案條件。",
+        "note": "「確認させてください」是正式且不先下判斷的追問。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "期限と判定条件は管理表に記載してあります。確認後は証拠資料もひも付けます。",
+        "reading": "きげんと はんていじょうけんわ かんりひょうに きさいしてあります。かくにんごわ しょうこしりょうも ひもづけます。",
+        "romaji": "kigento hanteijoukenwa kanrihyouni kisaishitearimasu. kakuningowa shoukoshiryoumo himozukemasu.",
+        "zh": "期限與判定條件已列在管制表上。確認後也會把佐證資料連結到該筆紀錄。",
+        "note": "「ひも付ける」在管理系統中意為建立對應關係。",
+        "group": "稽核追問與矯正證據",
+        "level": "pro"
+      },
+      {
+        "jp": "現行品の供給が終了した場合、定期保全の日程に影響しますか。",
+        "reading": "げんこうひんの きょうきゅうが しゅうりょうした ばあい、ていきほぜんの にっていに えいきょうしますか。",
+        "romaji": "genkouhinno kyoukyuuga shuuryoushita baai, teikihozenno nitteini eikyoushimasuka.",
+        "zh": "現行零件若停止供應，會影響定期保養的排程嗎？",
+        "note": "「〜した場合」用於正式討論可能情境。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "今の在庫なら次回分は確保できますが、その先の手当てが必要です。",
+        "reading": "いまの ざいこなら じかいぶんわ かくほできますが、そのさきの てあてが ひつようです。",
+        "romaji": "imano zaikonara jikaibunwa kakuhodekimasuga, sonosakino teatega hitsuyoudesu.",
+        "zh": "以現有庫存可保住下一次的用量，但再後面的需求還要安排。",
+        "note": "「手当て」此處指事先安排或備妥，不是醫療處理。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "メーカーの推奨する後継品はありますか。",
+        "reading": "めーかーの すいしょうする こうけいひんわ ありますか。",
+        "romaji": "meekaano suishousuru koukeihinwa arimasuka.",
+        "zh": "有原廠建議的後繼型號嗎？",
+        "note": "「後継品」指接替舊型號的產品，不保證完全相容。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "候補はあります。ただし、互換性は書面で確認できていません。",
+        "reading": "こうほわ あります。ただし、ごかんせいわ しょめんで かくにんできていません。",
+        "romaji": "kouhowa arimasu. tadashi, gokanseiwa shomende kakunindekiteimasen.",
+        "zh": "有候選品，不過尚未取得書面資料確認相容性。",
+        "note": "「ただし」引出限制；「互換性」是能否互相替換。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "評価と承認が済むまでは、正式な代替品として登録しないでください。",
+        "reading": "ひょうかと しょうにんが すむまでわ、せいしきな だいたいひんとして とうろくしないでください。",
+        "romaji": "hyoukato shouninga sumumadewa, seishikina daitaihintoshite tourokushinaidekudasai.",
+        "zh": "評估與核准前，請不要登錄為正式替代品。",
+        "note": "「〜までは」限制暫不得執行的期間。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。候補品の資料と回答期限を一覧にします。",
+        "reading": "しょうちしました。こうほひんの しりょうと かいとうきげんお いちらんに します。",
+        "romaji": "shouchishimashita. kouhohinno shiryouto kaitoukigen'o ichiranni shimasu.",
+        "zh": "了解。我會把候選品資料及回覆期限整理成表。",
+        "note": "「一覧にする」把多筆資訊整理成一份清單。",
+        "group": "備品停產與替代品核准",
+        "level": "pro"
+      },
+      {
+        "jp": "現地に、朝の警報は解除済みだと伝えていただけますか。",
+        "reading": "げんちに、あさの けいほうわ かいじょずみだと つたえていただけますか。",
+        "romaji": "genchini, asano keihouwa kaijozumidato tsutaeteitadakemasuka.",
+        "zh": "能請您轉告現場，早上的警報已解除嗎？",
+        "note": "「解除済み」指解除動作已完成；仍需確認解除的是什麼。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "恐れ入ります。「解除済み」とは、画面の警報表示についてでしょうか。",
+        "reading": "おそれいります。「かいじょずみ」とわ、がめんの けいほうひょうじに ついてでしょうか。",
+        "romaji": "osoreirimasu. “kaijozumi”towa, gamenno keihouhyoujini tsuitedeshouka.",
+        "zh": "不好意思，您說的「已解除」是指畫面上的警報顯示嗎？",
+        "note": "「〜とは」引用對方的用語以確認含義，不自行代為推論。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "はい。表示が消えたという意味で、再稼働を承認したわけではありません。",
+        "reading": "はい。ひょうじが きえたという いみで、さいかどうお しょうにんした わけでわ ありません。",
+        "romaji": "hai. hyoujiga kietatoiu imide, saikadouo shouninshita wakedewa arimasen.",
+        "zh": "是的，指的是顯示已消失，不代表已核准復機。",
+        "note": "「〜わけではありません」明確否定容易被誤解的推論。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "では、「警報表示なし、再稼働の承認は未了」と区別して伝えます。",
+        "reading": "でわ、「けいほうひょうじなし、さいかどうの しょうにんわ みりょう」と くべつして つたえます。",
+        "romaji": "dewa, “keihouhyoujinashi, saikadouno shouninwa miryou”to kubetsushite tsutaemasu.",
+        "zh": "那我會分開說明：「畫面無警報，但復機核准尚未完成。」",
+        "note": "「〜と区別して伝える」可用於重新確認即將轉述的內容。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "そのうえで、承認の窓口が現地の責任者であることも付け加えてください。",
+        "reading": "そのうえで、しょうにんの まどぐちが げんちの せきにんしゃで あることも つけくわえてください。",
+        "romaji": "sonouede, shouninno madoguchiga genchino sekininshade arukotomo tsukekuwaetekudasai.",
+        "zh": "另外，請補充說明，核准窗口是現場負責人。",
+        "note": "「そのうえで」接續前述內容，再加上另一層資訊。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "承知しました。口頭で伝えた内容と確認先を、会議メモにも残します。",
+        "reading": "しょうちしました。こうとうで つたえた ないようと かくにんさきお、かいぎめもにも のこします。",
+        "romaji": "shouchishimashita. koutoude tsutaeta naiyouto kakuninsakio, kaigimemonimo nokoshimasu.",
+        "zh": "了解。我也會把口頭轉達的內容和確認窗口記在會議備忘錄。",
+        "note": "「にも」表示除了口頭轉達，還另留書面紀錄。",
+        "group": "雙語視訊會議的確認與回報",
+        "level": "pro"
+      },
+      {
+        "jp": "工場の入口はどこですか。",
+        "reading": "こうじょうの いりぐちわ どこですか。",
+        "romaji": "koujouno iriguchiwa dokodesuka.",
+        "zh": "工廠的入口在哪裡？",
+        "note": "「工場の入口」指工廠入口。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "入口はこの建物の左です。",
+        "reading": "いりぐちわ この たてものの ひだりです。",
+        "romaji": "iriguchiwa kono tatemonono hidaridesu.",
+        "zh": "入口在這棟建築的左邊。",
+        "note": "「左」是左側，可對照「右」。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "集合場所も左ですか。",
+        "reading": "しゅうごうばしょも ひだりですか。",
+        "romaji": "shuugoubashomo hidaridesuka.",
+        "zh": "集合地點也在左邊嗎？",
+        "note": "「も」表示另一處是否也相同。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、入口のそばです。",
+        "reading": "はい、いりぐちの そばです。",
+        "romaji": "hai, iriguchino sobadesu.",
+        "zh": "對，就在入口旁邊。",
+        "note": "「〜のそば」表示離某處很近。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "何時に集まりますか。",
+        "reading": "なんじに あつまりますか。",
+        "romaji": "nanjini atsumarimasuka.",
+        "zh": "幾點集合？",
+        "note": "「何時に」詢問行動時間。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "八時にここに来てください。",
+        "reading": "はちじに ここに きてください。",
+        "romaji": "hachijini kokoni kitekudasai.",
+        "zh": "請八點到這裡。",
+        "note": "兩個「に」分別指時間和目的地。",
+        "group": "到工廠報到",
+        "level": "basic"
+      },
+      {
+        "jp": "更衣室はここですか。",
+        "reading": "こういしつわ ここですか。",
+        "romaji": "kouishitsuwa kokodesuka.",
+        "zh": "更衣室是這裡嗎？",
+        "note": "「ここ」指目前所在的地方。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "はい。靴箱は外にあります。",
+        "reading": "はい。くつばこわ そとに あります。",
+        "romaji": "hai. kutsubakowa sotoni arimasu.",
+        "zh": "對。鞋櫃在外面。",
+        "note": "「外にあります」表示東西位於外面。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "私のロッカーは何番ですか。",
+        "reading": "わたしの ろっかーわ なんばんですか。",
+        "romaji": "watashino rokkaawa nanbandesuka.",
+        "zh": "我的置物櫃是幾號？",
+        "note": "「私の」表示自己的。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "十番です。番号は上にあります。",
+        "reading": "じゅうばんです。ばんごうわ うえに あります。",
+        "romaji": "juubandesu. bangouwa ueni arimasu.",
+        "zh": "是十號。號碼標在上面。",
+        "note": "「十番」是第十號。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "この鍵でいいですか。",
+        "reading": "この かぎで いいですか。",
+        "romaji": "kono kagide iidesuka.",
+        "zh": "用這把鑰匙可以嗎？",
+        "note": "「〜でいいですか」用於確認選擇是否合適。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、その鍵です。",
+        "reading": "はい、その かぎです。",
+        "romaji": "hai, sono kagidesu.",
+        "zh": "對，就是那把鑰匙。",
+        "note": "對方拿著的東西，可用「その」。",
+        "group": "更衣室和置物櫃",
+        "level": "basic"
+      },
+      {
+        "jp": "今日の班長はだれですか。",
+        "reading": "きょうの はんちょうわ だれですか。",
+        "romaji": "kyouno hanchouwa daredesuka.",
+        "zh": "今天的班長是誰？",
+        "note": "「だれですか」詢問是哪個人。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "今日は高橋さんです。",
+        "reading": "きょうわ たかはしさんです。",
+        "romaji": "kyouwa takahashisandesu.",
+        "zh": "今天是高橋。",
+        "note": "「今日は」把話題限定在今天。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "高橋さんはどこにいますか。",
+        "reading": "たかはしさんわ どこに いますか。",
+        "romaji": "takahashisanwa dokoni imasuka.",
+        "zh": "高橋在哪裡？",
+        "note": "問人的所在，用「います」。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "今は事務所にいます。",
+        "reading": "いまわ じむしょに います。",
+        "romaji": "imawa jimushoni imasu.",
+        "zh": "現在在辦公室。",
+        "note": "「事務所に」指出所在處。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "ありがとうございます。行ってきます。",
+        "reading": "ありがとうございます。いってきます。",
+        "romaji": "arigatougozaimasu. ittekimasu.",
+        "zh": "謝謝。我去一趟就回來。",
+        "note": "「行ってきます」表示出發之後會回來。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、気をつけて。",
+        "reading": "はい、きお つけて。",
+        "romaji": "hai, kio tsukete.",
+        "zh": "好，路上小心。",
+        "note": "「気をつけて」是提醒對方注意。",
+        "group": "找到值班同事",
+        "level": "basic"
+      },
+      {
+        "jp": "箱はどの色ですか。",
+        "reading": "はこわ どの いろですか。",
+        "romaji": "hakowa dono irodesuka.",
+        "zh": "是哪種顏色的箱子？",
+        "note": "「どの色」問哪一種顏色。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "青い箱です。",
+        "reading": "あおい はこです。",
+        "romaji": "aoi hakodesu.",
+        "zh": "是藍色的箱子。",
+        "note": "「青い」要放在「箱」前面。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "下の棚にある箱ですか。",
+        "reading": "したの たなに ある はこですか。",
+        "romaji": "shitano tanani aru hakodesuka.",
+        "zh": "是下層架子上的箱子嗎？",
+        "note": "「〜にある箱」指位在某處的箱子。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、その箱です。",
+        "reading": "はい、その はこです。",
+        "romaji": "hai, sono hakodesu.",
+        "zh": "對，就是那個箱子。",
+        "note": "用「その」指對方找到的物品。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "中に何か入っていますか。",
+        "reading": "なかに なにか はいっていますか。",
+        "romaji": "nakani nanika haitteimasuka.",
+        "zh": "裡面有裝東西嗎？",
+        "note": "「入っています」表示裡面裝有某物。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "いいえ、空の箱です。",
+        "reading": "いいえ、からの はこです。",
+        "romaji": "iie, karano hakodesu.",
+        "zh": "沒有，是空箱。",
+        "note": "「空の箱」的「空」念「から」。",
+        "group": "確認箱子的顏色",
+        "level": "basic"
+      },
+      {
+        "jp": "この台に水があります。",
+        "reading": "この だいに みずが あります。",
+        "romaji": "kono daini mizuga arimasu.",
+        "zh": "這個台面上有水。",
+        "note": "「〜に水があります」只陳述看到的情況。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "どの台ですか。",
+        "reading": "どの だいですか。",
+        "romaji": "dono daidesuka.",
+        "zh": "是哪一個台子？",
+        "note": "「どの」要接名詞。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "ドアの近くの台です。",
+        "reading": "どあの ちかくの だいです。",
+        "romaji": "doano chikakuno daidesu.",
+        "zh": "是靠近門的那個台子。",
+        "note": "「〜の近く」表示在附近。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "いつ見つけましたか。",
+        "reading": "いつ みつけましたか。",
+        "romaji": "itsu mitsukemashitaka.",
+        "zh": "什麼時候發現的？",
+        "note": "「いつ」可問事件發生或發現的時間。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "さっきです。原因は分かりません。",
+        "reading": "さっきです。げんいんわ わかりません。",
+        "romaji": "sakkidesu. gen'inwa wakarimasen.",
+        "zh": "剛才。不知道原因。",
+        "note": "「分かりません」明確表示目前不知道。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "分かりました。班長に伝えます。",
+        "reading": "わかりました。はんちょうに つたえます。",
+        "romaji": "wakarimashita. hanchouni tsutaemasu.",
+        "zh": "知道了。我會告訴班長。",
+        "note": "「〜に伝えます」表示轉告某人。",
+        "group": "報告桌面有水",
+        "level": "basic"
+      },
+      {
+        "jp": "箱はいくつありますか。",
+        "reading": "はこわ いくつ ありますか。",
+        "romaji": "hakowa ikutsu arimasuka.",
+        "zh": "有幾個箱子？",
+        "note": "「いくつ」詢問物品數量。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "箱は四つあります。",
+        "reading": "はこわ よっつ あります。",
+        "romaji": "hakowa yottsu arimasu.",
+        "zh": "有四個箱子。",
+        "note": "「四つ」念「よっつ」。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "トレーも四つありますか。",
+        "reading": "とれーも よっつ ありますか。",
+        "romaji": "toreemo yottsu arimasuka.",
+        "zh": "托盤也有四個嗎？",
+        "note": "「も」問另一類物品是否為同樣數量。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "いいえ、トレーは二つです。",
+        "reading": "いいえ、とれーわ ふたつです。",
+        "romaji": "iie, toreewa futatsudesu.",
+        "zh": "不是，托盤有兩個。",
+        "note": "「二つ」念「ふたつ」。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "箱が四つ、トレーが二つですね。",
+        "reading": "はこが よっつ、とれーが ふたつですね。",
+        "romaji": "hakoga yottsu, toreega futatsudesune.",
+        "zh": "箱子四個，托盤兩個，對吧？",
+        "note": "用「ですね」把兩個數量都確認一次。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、ここに数を書いてください。",
+        "reading": "はい、ここに かずお かいてください。",
+        "romaji": "hai, kokoni kazuo kaitekudasai.",
+        "zh": "對，請把數量寫在這裡。",
+        "note": "「数」在這裡指物品的數量。",
+        "group": "數盒子和托盤",
+        "level": "basic"
+      },
+      {
+        "jp": "この用紙を見てください。",
+        "reading": "この ようしお みてください。",
+        "romaji": "kono youshio mitekudasai.",
+        "zh": "請看這張表。",
+        "note": "「〜を見てください」請對方看某物。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "はい。どこが分かりませんか。",
+        "reading": "はい。どこが わかりませんか。",
+        "romaji": "hai. dokoga wakarimasenka.",
+        "zh": "好。哪裡不懂？",
+        "note": "「どこが」在此問哪個部分。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "日付はどこに書きますか。",
+        "reading": "ひづけわ どこに かきますか。",
+        "romaji": "hizukewa dokoni kakimasuka.",
+        "zh": "日期要寫在哪裡？",
+        "note": "「どこに書きますか」問書寫位置。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "一番上の欄に書いてください。",
+        "reading": "いちばん うえの らんに かいてください。",
+        "romaji": "ichiban ueno ranni kaitekudasai.",
+        "zh": "請寫在最上面一欄。",
+        "note": "「一番上」指最上方。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "名前もその欄に書きますか。",
+        "reading": "なまえも その らんに かきますか。",
+        "romaji": "namaemo sono ranni kakimasuka.",
+        "zh": "名字也要寫在那一欄嗎？",
+        "note": "「同じ欄」也能表達同一欄。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "名前はその下に書きます。",
+        "reading": "なまえわ その したに かきます。",
+        "romaji": "namaewa sono shitani kakimasu.",
+        "zh": "名字寫在那一欄的下方。",
+        "note": "「その下」承接前面提到的位置。",
+        "group": "請同事一起看確認單",
+        "level": "basic"
+      },
+      {
+        "jp": "ここで待ってもいいですか。",
+        "reading": "ここで まっても いいですか。",
+        "romaji": "kokode mattemo iidesuka.",
+        "zh": "可以在這裡等嗎？",
+        "note": "「ここで」指等待的地方。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "はい、こちらの椅子をどうぞ。",
+        "reading": "はい、こちらの いすお どうぞ。",
+        "romaji": "hai, kochirano isuo douzo.",
+        "zh": "可以，這邊請坐。",
+        "note": "「どうぞ」是請對方使用或接受。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "奥の部屋にも入れますか。",
+        "reading": "おくの へやにも はいれますか。",
+        "romaji": "okuno heyanimo hairemasuka.",
+        "zh": "裡面的房間也可以進去嗎？",
+        "note": "「入れますか」在這裡詢問是否獲准進入。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "いいえ、入らないでください。",
+        "reading": "いいえ、はいらないでください。",
+        "romaji": "iie, hairanaidekudasai.",
+        "zh": "不可以，請不要進去。",
+        "note": "「〜ないでください」表示請勿做某事。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "では、ここで待ちます。",
+        "reading": "でわ、ここで まちます。",
+        "romaji": "dewa, kokode machimasu.",
+        "zh": "那我就在這裡等。",
+        "note": "「では」表示根據前一句來決定下一步。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "ありがとうございます。担当の人を呼びます。",
+        "reading": "ありがとうございます。たんとうの ひとお よびます。",
+        "romaji": "arigatougozaimasu. tantouno hitoo yobimasu.",
+        "zh": "謝謝。我去叫負責的人。",
+        "note": "「人を呼びます」表示去叫某人過來。",
+        "group": "到訪客休息區",
+        "level": "basic"
+      },
+      {
+        "jp": "この部品は今、倉庫に何個ありますか。",
+        "reading": "この ぶひんわ いま、そうこに なんこ ありますか。",
+        "romaji": "kono buhinwa ima, soukoni nanko arimasuka.",
+        "zh": "這個零件目前在倉庫有幾個？",
+        "note": "「倉庫に」表示物品所在的位置。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "システムでは三個ですが、棚も確認してみます。",
+        "reading": "しすてむでわ さんこですが、たなも かくにんしてみます。",
+        "romaji": "shisutemudewa sankodesuga, tanamo kakuninshitemimasu.",
+        "zh": "系統顯示有三個，我也去確認一下架上有多少。",
+        "note": "「では」把三個限定為目前系統上顯示的數量。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "二個あれば、次の班の作業に間に合います。",
+        "reading": "にこ あれば、つぎの はんの さぎょうに まにあいます。",
+        "romaji": "niko areba, tsugino hanno sagyouni maniaimasu.",
+        "zh": "如果有兩個，就趕得上下一班的作業。",
+        "note": "「〜あれば」表示足夠的條件；「間に合う」是趕得上時間。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "棚には二個あります。もう一個は貸出中です。",
+        "reading": "たなにわ にこ あります。もう いっこわ かしだしちゅうです。",
+        "romaji": "tananiwa niko arimasu. mou ikkowa kashidashichuudesu.",
+        "zh": "架上有兩個，另一個還在借出中。",
+        "note": "「もう一個」指另外那一個；「一個」念「いっこ」。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "では、二個とも夕方に取りに行ってもいいですか。",
+        "reading": "でわ、にこ とも ゆうがたに とりに いっても いいですか。",
+        "romaji": "dewa, niko tomo yuugatani torini ittemo iidesuka.",
+        "zh": "那我傍晚可以去領這兩個嗎？",
+        "note": "「二個とも」表示兩個都要；「取りに行く」是去某處拿東西。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。受け取るときに、こちらの用紙に記入してください。",
+        "reading": "はい。うけとる ときに、こちらの ようしに きにゅうしてください。",
+        "romaji": "hai. uketoru tokini, kochirano youshini kinyuushitekudasai.",
+        "zh": "可以。領取時請填寫這張表。",
+        "note": "「〜ときに」說明填表的時點。",
+        "group": "查詢備品庫存",
+        "level": "middle"
+      },
+      {
+        "jp": "箱には同じ品名が書いてありますが、本体の型番も同じですか。",
+        "reading": "はこにわ おなじ ひんめいが かいてありますが、ほんたいの かたばんも おなじですか。",
+        "romaji": "hakoniwa onaji hinmeiga kaitearimasuga, hontaino katabanmo onajidesuka.",
+        "zh": "外箱寫的是同一個品名，本體型號也一樣嗎？",
+        "note": "「〜てあります」說明已寫好、目前看得到的內容。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "正面のラベルには、型番の後ろに「ビー」が付いています。",
+        "reading": "しょうめんの らべるにわ、かたばんの うしろに「びー」が ついています。",
+        "romaji": "shoumenno raberuniwa, katabanno ushironi“bii”ga tsuiteimasu.",
+        "zh": "正面的標籤上，型號後面還有一個 B。",
+        "note": "日語英文字母 B 念「ビー」；「付いている」表示額外帶有某個標記。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "注文書にも「ビー」が付いているか、見ていただけますか。",
+        "reading": "ちゅうもんしょにも「びー」が ついているか、みていただけますか。",
+        "romaji": "chuumonshonimo“bii”ga tsuiteiruka, miteitadakemasuka.",
+        "zh": "能否看看訂單上的型號後面也有 B 嗎？",
+        "note": "「〜か、見ていただけますか」是請對方查明一件事的禮貌說法。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "注文書では「ビー」がなく、番号の部分だけが同じです。",
+        "reading": "ちゅうもんしょでわ「びー」が なく、ばんごうの ぶぶんだけが おなじです。",
+        "romaji": "chuumonshodewa“bii”ga naku, bangouno bubundakega onajidesu.",
+        "zh": "訂單上沒有 B，只有編號的部分一樣。",
+        "note": "「〜だけが」把相同的範圍限定在編號。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "念のため、ラベルの写真を担当者に送ります。",
+        "reading": "ねんのため、らべるの しゃしんお たんとうしゃに おくります。",
+        "romaji": "nennotame, raberuno shashin'o tantoushani okurimasu.",
+        "zh": "為了保險起見，我會把標籤照片傳給負責人。",
+        "note": "「念のため」表示多做一項確認，而非已判定有錯。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "回答が来るまで、この箱は別の棚に置いておきます。",
+        "reading": "かいとうが くるまで、この はこわ べつの たなに おいておきます。",
+        "romaji": "kaitouga kurumade, kono hakowa betsuno tanani oiteokimasu.",
+        "zh": "收到回覆前，這箱先放在另一個架上。",
+        "note": "「置いておく」把物品暫時放在某處，等後續處理。",
+        "group": "比對外箱與本體標籤",
+        "level": "middle"
+      },
+      {
+        "jp": "機械の横の床が濡れています。",
+        "reading": "きかいの よこの ゆかが ぬれています。",
+        "romaji": "kikaino yokono yukaga nureteimasu.",
+        "zh": "機器旁邊的地面濕了。",
+        "note": "「濡れています」描述目前的狀態，不說明水從何處來。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "水がどこから出ているか、見えますか。",
+        "reading": "みずが どこから でているか、みえますか。",
+        "romaji": "mizuga dokokara deteiruka, miemasuka.",
+        "zh": "看得到水是從哪裡流出來的嗎？",
+        "note": "「見える」是能看到；不是指刻意去查看的「見る」。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "通路側まで広がっていますが、出ている場所は見えません。",
+        "reading": "つうろがわまで ひろがっていますが、でている ばしょわ みえません。",
+        "romaji": "tsuurogawamade hirogatteimasuga, deteiru bashowa miemasen.",
+        "zh": "水已經擴散到通道側，但看不到出水點。",
+        "note": "「まで広がる」表示目前擴散到的界線。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "分かりました。近くを通る人にも知らせてください。",
+        "reading": "わかりました。ちかくお とおる ひとにも しらせてください。",
+        "romaji": "wakarimashita. chikakuo tooru hitonimo shirasetekudasai.",
+        "zh": "了解。也請通知會經過附近的人。",
+        "note": "「にも」表示除了接到回報的人，也要通知其他人。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "場所と時刻をメモしてから、保全の担当者に伝えます。",
+        "reading": "ばしょと じこくお めもしてから、ほぜんの たんとうしゃに つたえます。",
+        "romaji": "bashoto jikokuo memoshitekara, hozenno tantoushani tsutaemasu.",
+        "zh": "我先記下地點和時間，再告知維修保養的負責人。",
+        "note": "「〜してから」清楚交代兩個動作的順序。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "確認に来る人が決まったら、こちらから連絡します。",
+        "reading": "かくにんに くる ひとが きまったら、こちらから れんらくします。",
+        "romaji": "kakuninni kuru hitoga kimattara, kochirakara renrakushimasu.",
+        "zh": "確認由誰到場後，我這邊會再聯絡你。",
+        "note": "「決まったら」說明聯絡是在安排確定之後。",
+        "group": "回報地面漏水",
+        "level": "middle"
+      },
+      {
+        "jp": "振動はいつごろから出ていますか。",
+        "reading": "しんどうわ いつごろから でていますか。",
+        "romaji": "shindouwa itsugorokara deteimasuka.",
+        "zh": "震動大約從什麼時候開始出現？",
+        "note": "「いつごろから」問大致起始時間。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "運転を始めて少したってから、振動に気づきました。",
+        "reading": "うんてんお はじめて すこし たってから、しんどうに きづきました。",
+        "romaji": "unten'o hajimete sukoshi tattekara, shindouni kizukimashita.",
+        "zh": "開始運轉後過了一會兒，我才注意到震動。",
+        "note": "「気づく」搭配「に」，指開始注意到某個現象。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "ずっと続いていましたか。それとも、ときどきですか。",
+        "reading": "ずっと つづいていましたか。それとも、ときどきですか。",
+        "romaji": "zutto tsuzuiteimashitaka. soretomo, tokidokidesuka.",
+        "zh": "一直持續嗎？還是偶爾才出現？",
+        "note": "「それとも」用來接第二個選項。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "ときどきです。気づいた時刻はここに書いてあります。",
+        "reading": "ときどきです。きづいた じこくわ ここに かいてあります。",
+        "romaji": "tokidokidesu. kizuita jikokuwa kokoni kaitearimasu.",
+        "zh": "是偶爾才出現。我注意到的時間都記在這裡。",
+        "note": "「書いてあります」指已有紀錄可查看。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "このことは、もう班長に伝えましたか。",
+        "reading": "この ことわ、もう はんちょうに つたえましたか。",
+        "romaji": "kono kotowa, mou hanchouni tsutaemashitaka.",
+        "zh": "這件事已經告訴班長了嗎？",
+        "note": "「もう〜ましたか」確認是否已經做完某件事。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "伝えました。今は点検担当者からの連絡を待っています。",
+        "reading": "つたえました。いまわ てんけんたんとうしゃからの れんらくお まっています。",
+        "romaji": "tsutaemashita. imawa tenkentantoushakarano renrakuo matteimasu.",
+        "zh": "已經告知了。目前正在等點檢負責人聯絡。",
+        "note": "「〜からの連絡」表示聯絡是由誰發出。",
+        "group": "說明何時出現震動",
+        "level": "middle"
+      },
+      {
+        "jp": "再確認をお願いした十個のうち、今は何個まで終わりましたか。",
+        "reading": "さいかくにんお おねがいした じゅっこの うち、いまわ なんこまで おわりましたか。",
+        "romaji": "saikakunin'o onegaishita jukkono uchi, imawa nankomade owarimashitaka.",
+        "zh": "請您複查的十件樣品，目前完成了幾件？",
+        "note": "「〜のうち」表示整組中的一部分；「十個」念「じゅっこ」。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "七個は終わりましたが、残りはまだ確認中です。",
+        "reading": "ななこわ おわりましたが、のこりわ まだ かくにんちゅうです。",
+        "romaji": "nanakowa owarimashitaga, nokoriwa mada kakuninchuudesu.",
+        "zh": "七個已確認完成，剩下的還在確認。",
+        "note": "「残り」直接指尚未完成的數量。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "次の工程に伝えたいので、終わる時刻の目安を教えてください。",
+        "reading": "つぎの こうていに つたえたいので、おわる じこくの めやすお おしえてください。",
+        "romaji": "tsugino kouteini tsutaetainode, owaru jikokuno meyasuo oshietekudasai.",
+        "zh": "我想先通知下一道工序，請告訴我大約幾點會完成。",
+        "note": "「目安」表示估計值，不是保證時間。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "順調なら、午後三時ごろには結果をお知らせできます。",
+        "reading": "じゅんちょうなら、ごご さんじごろにわ けっかお おしらせできます。",
+        "romaji": "junchounara, gogo sanjigoroniwa kekkao oshirasedekimasu.",
+        "zh": "若順利，下午三點左右就可以通知結果。",
+        "note": "「順調なら」把預計時間放在有前提的情況下。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "三時を過ぎそうな場合は、途中経過だけ先に知らせてもらえますか。",
+        "reading": "さんじお すぎそうな ばあいわ、とちゅうけいかだけ さきに しらせてもらえますか。",
+        "romaji": "sanjio sugisouna baaiwa, tochuukeikadake sakini shirasetemoraemasuka.",
+        "zh": "如果看起來會超過三點，可以先告訴我目前進度嗎？",
+        "note": "「〜そうな場合」用於預先商量可能出現的狀況。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。その場合は、分かった範囲だけ先に連絡します。",
+        "reading": "はい。その ばあいわ、わかった はんいだけ さきに れんらくします。",
+        "romaji": "hai. sono baaiwa, wakatta han'idake sakini renrakushimasu.",
+        "zh": "可以。如果是那樣，我會先通知已確認的部分。",
+        "note": "「先に」表示先做一件，之後再補完整結果。",
+        "group": "確認複查進度與完成時間",
+        "level": "middle"
+      },
+      {
+        "jp": "この箱だけ、ほかの箱より少し重いです。",
+        "reading": "この はこだけ、ほかの はこより すこし おもいです。",
+        "romaji": "kono hakodake, hokano hakoyori sukoshi omoidesu.",
+        "zh": "只有這一箱比其他箱稍重一點。",
+        "note": "「〜より」標示比較對象。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "今の数値は、中身だけの重さですか。",
+        "reading": "いまの すうちわ、なかみだけの おもさですか。",
+        "romaji": "imano suuchiwa, nakamidakeno omosadesuka.",
+        "zh": "現在這個數字是只有內容物的重量嗎？",
+        "note": "「中身だけ」限定不含外箱及其他包材。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "いいえ、外箱と緩衝材も含めた重さです。",
+        "reading": "いいえ、そとばこと かんしょうざいも ふくめた おもさです。",
+        "romaji": "iie, sotobakoto kanshouzaimo fukumeta omosadesu.",
+        "zh": "不是，這個重量也包含外箱和緩衝材料。",
+        "note": "「含めた」說明哪些東西已算進數字。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "それなら、記録表の「箱込み」の欄に書いてください。",
+        "reading": "それなら、きろくひょうの「はこごみ」の らんに かいてください。",
+        "romaji": "sorenara, kirokuhyouno“hakogomi”no ranni kaitekudasai.",
+        "zh": "那請寫在記錄表的「含外箱」欄。",
+        "note": "「それなら」接續對方剛確認的條件再作回應。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "数値の横に、箱の番号も書いておきます。",
+        "reading": "すうちの よこに、はこの ばんごうも かいておきます。",
+        "romaji": "suuchino yokoni, hakono bangoumo kaiteokimasu.",
+        "zh": "我也會在數值旁邊先記下箱號。",
+        "note": "「書いておく」指先記下來，讓後續可以查用。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "ありがとうございます。あとでどの箱か分かりますね。",
+        "reading": "ありがとうございます。あとで どの はこか わかりますね。",
+        "romaji": "arigatougozaimasu. atode dono hakoka wakarimasune.",
+        "zh": "謝謝，這樣之後就知道是哪一箱了。",
+        "note": "「どの箱か」是把「哪一箱」嵌入句子裡。",
+        "group": "記錄包裝秤重結果",
+        "level": "middle"
+      },
+      {
+        "jp": "午前中に引き取る分は、今どこにありますか。",
+        "reading": "ごぜんちゅうに ひきとる ぶんわ、いま どこに ありますか。",
+        "romaji": "gozenchuuni hikitoru bunwa, ima dokoni arimasuka.",
+        "zh": "上午要提走的那一批目前放在哪裡？",
+        "note": "「引き取る分」指預定領走的那批貨。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "入口側から、奥の仮置き場に移しました。",
+        "reading": "いりぐちがわから、おくの かりおきばに うつしました。",
+        "romaji": "iriguchigawakara, okuno kariokibani utsushimashita.",
+        "zh": "已從靠近入口的位置移到裡面的暫放區。",
+        "note": "「〜から〜に移す」同時指出原處與新位置。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "午後の分も同じところに置いてありますか。",
+        "reading": "ごごの ぶんも おなじ ところに おいてありますか。",
+        "romaji": "gogono bunmo onaji tokoroni oitearimasuka.",
+        "zh": "下午要提的那一批也放在同一個地方嗎？",
+        "note": "「置いてあります」著重已放好、現在仍在那裡。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "午後の分は別です。青い札が付いたほうが午前の分です。",
+        "reading": "ごごの ぶんわ べつです。あおい ふだが ついた ほうが ごぜんの ぶんです。",
+        "romaji": "gogono bunwa betsudesu. aoi fudaga tsuita houga gozenno bundesu.",
+        "zh": "下午那批另放。掛藍色牌子的才是上午那一批。",
+        "note": "「〜が付いたほう」用特徵區分兩批物品。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "では、青い札の分から先に引き渡します。",
+        "reading": "でわ、あおい ふだの ぶんから さきに ひきわたします。",
+        "romaji": "dewa, aoi fudano bunkara sakini hikiwatashimasu.",
+        "zh": "那就先交付掛藍色牌子的那一批。",
+        "note": "「〜から先に」說明處理順序的起點。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "お願いします。終わったら、変更した場所も次の班に伝えてください。",
+        "reading": "おねがいします。おわったら、へんこうした ばしょも つぎの はんに つたえてください。",
+        "romaji": "onegaishimasu. owattara, henkoushita bashomo tsugino hanni tsutaetekudasai.",
+        "zh": "麻煩你。完成後，也請通知下一班變更後的位置。",
+        "note": "「〜も」補充除了交付結果，位置變更也要交接。",
+        "group": "棧板暫放與取貨順序",
+        "level": "middle"
+      },
+      {
+        "jp": "昨日の点検写真を送ってもらえますか。",
+        "reading": "きのうの てんけんしゃしんお おくってもらえますか。",
+        "romaji": "kinouno tenkenshashin'o okuttemoraemasuka.",
+        "zh": "可以把昨天的點檢照片傳給我嗎？",
+        "note": "「送ってもらえますか」是向同事請求協助的常用說法。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。全体を写したものと、銘板の文字が読めるものの二枚です。",
+        "reading": "はい。ぜんたいお うつした ものと、めいばんの もじが よめる ものの にまいです。",
+        "romaji": "hai. zentaio utsushita monoto, meibanno mojiga yomeru monono nimaidesu.",
+        "zh": "可以。有一張全景，還有一張能看清銘牌的，共兩張。",
+        "note": "平面的照片用「枚」計數；「二枚」念「にまい」。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "全体の写真は、どの設備を写したものですか。",
+        "reading": "ぜんたいの しゃしんわ、どの せつびお うつした ものですか。",
+        "romaji": "zentaino shashinwa, dono setsubio utsushita monodesuka.",
+        "zh": "全景照片拍的是哪一台設備？",
+        "note": "「写したもの」指拍攝所得的照片，不是設備本身。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "入口に近いほうです。設備名と日付をファイル名に入れます。",
+        "reading": "いりぐちに ちかい ほうです。せつびめいと ひづけお ふぁいるめいに いれます。",
+        "romaji": "iriguchini chikai houdesu. setsubimeito hizukeo fairumeini iremasu.",
+        "zh": "是比較靠近入口的那一台。我會把設備名稱和日期加到檔名裡。",
+        "note": "「〜に近いほう」可在兩個對象之間指出較靠近某處的一個。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "銘板の文字が読めるか、送る前にもう一度見てください。",
+        "reading": "めいばんの もじが よめるか、おくる まえに もう いちど みてください。",
+        "romaji": "meibanno mojiga yomeruka, okuru maeni mou ichido mitekudasai.",
+        "zh": "傳送前請再看一次，確認銘牌的字能否辨識。",
+        "note": "「読めるか」問是否看得清楚、讀得出來。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "確認しました。二枚とも、このメールに添付します。",
+        "reading": "かくにんしました。にまいとも、この めーるに てんぷします。",
+        "romaji": "kakuninshimashita. nimaitomo, kono meeruni tenpushimasu.",
+        "zh": "確認好了。我會把兩張都附在這封電子郵件。",
+        "note": "「このメールに添付する」表示把檔案附在這一封郵件裡。",
+        "group": "檢修照片與檔名",
+        "level": "middle"
+      },
+      {
+        "jp": "今日はどの設備を見に来ましたか。",
+        "reading": "きょうわ どのせつびお みにきましたか。",
+        "romaji": "kyouwa donosetsubio minikimashitaka.",
+        "zh": "今天是來看哪一台設備呢？",
+        "note": "「〜を見に来る」是來這裡查看某樣東西。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "第二工場の包装機を見に来ました。",
+        "reading": "だいにこうじょうの ほうそうきお みにきました。",
+        "romaji": "dainikoujouno housoukio minikimashita.",
+        "zh": "我來查看第二工廠的包裝機。",
+        "note": "「第二工場」和設備名稱一起說，地點更明確。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "現場の担当者が来るまで、受付でお待ちください。",
+        "reading": "げんばのたんとうしゃが くるまで、うけつけで おまちください。",
+        "romaji": "genbanotantoushaga kurumade, uketsukede omachikudasai.",
+        "zh": "現場承辦人來之前，請在櫃台等候。",
+        "note": "「〜まで」表示要等到哪個時點。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "持ってきた資料は、ここで渡せばいいですか。",
+        "reading": "もってきたしりょうわ、ここで わたせばいいですか。",
+        "romaji": "mottekitashiryouwa, kokode watasebaiidesuka.",
+        "zh": "我帶來的資料在這裡交就可以了嗎？",
+        "note": "「〜ばいいですか」用來確認做法。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "資料は、案内する担当者に渡してください。",
+        "reading": "しりょうわ、あんないするたんとうしゃに わたしてください。",
+        "romaji": "shiryouwa, annaisurutantoushani watashitekudasai.",
+        "zh": "資料請交給帶您過去的承辦人。",
+        "note": "「〜に渡す」的助詞「に」指出交付對象。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "わかりました。担当の方が来たら、会社名と名前を伝えます。",
+        "reading": "わかりました。たんとうのかたが きたら、かいしゃめいとなまえお つたえます。",
+        "romaji": "wakarimashita. tantounokataga kitara, kaishameitonamaeo tsutaemasu.",
+        "zh": "了解。承辦人到了，我會告知公司和姓名。",
+        "note": "「〜が来たら」表示等對方到了再做。",
+        "group": "廠商來訪與帶路",
+        "level": "middle"
+      },
+      {
+        "jp": "注文した部品は全部そろいましたか。",
+        "reading": "ちゅうもんしたぶひんわ ぜんぶそろいましたか。",
+        "romaji": "chuumonshitabuhinwa zenbusoroimashitaka.",
+        "zh": "訂購的零件都到齊了嗎？",
+        "note": "「そろう」強調應有的東西齊全，不等於只有其中一項到貨。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "一種類だけ欠品しています。残りは明日届きます。",
+        "reading": "ひとしゅるいだけ けっぴんしています。のこりわ あしたとどきます。",
+        "romaji": "hitoshuruidake keppinshiteimasu. nokoriwa ashitatodokimasu.",
+        "zh": "只有一種缺貨，其餘明天會到。",
+        "note": "「一種類」是品項種類，不是數量只有一件。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "そろっている分だけ先に受け取れますか。",
+        "reading": "そろっているぶんだけ さきにうけとれますか。",
+        "romaji": "sorotteirubundake sakiniuketoremasuka.",
+        "zh": "有貨的部分可以先收嗎？",
+        "note": "「〜分だけ」限定這一批要處理的範圍。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。欠品分は来週届く予定です。",
+        "reading": "はい。けっぴんぶんわ らいしゅうとどくよていです。",
+        "romaji": "hai. keppinbunwa raishuutodokuyoteidesu.",
+        "zh": "可以。缺貨的部分預計下週到。",
+        "note": "「予定」是目前排定的時間，還不等於已到貨。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "日が決まったら、現場にも知らせてもらえますか。",
+        "reading": "ひがきまったら、げんばにも しらせてもらえますか。",
+        "romaji": "higakimattara, genbanimo shirasetemoraemasuka.",
+        "zh": "日期確定後，也能通知現場嗎？",
+        "note": "「現場にも」表示不要只通知原本的收件人。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "わかりました。入荷日が決まったら、メールで連絡します。",
+        "reading": "わかりました。にゅうかびがきまったら、めーるでれんらくします。",
+        "romaji": "wakarimashita. nyuukabigakimattara, meeruderenrakushimasu.",
+        "zh": "了解。到貨日一確定，我就會以電子郵件聯絡。",
+        "note": "「入荷日」是貨進來的日期，與供應商的出貨日不同。",
+        "group": "缺貨與到貨追蹤",
+        "level": "middle"
+      },
+      {
+        "jp": "保守の作業は終わりましたが、記録の確認がまだです。",
+        "reading": "ほしゅのさぎょうわ おわりましたが、きろくのかくにんが まだです。",
+        "romaji": "hoshunosagyouwa owarimashitaga, kirokunokakuninga madadesu.",
+        "zh": "保養作業做完了，但紀錄還沒確認。",
+        "note": "「〜が、〜はまだ」用來區分完成與未完成的部分。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "確認が済んでいないのは、どの欄ですか。",
+        "reading": "かくにんが すんでいないのわ、どのらんですか。",
+        "romaji": "kakuninga sundeinainowa, donorandesuka.",
+        "zh": "哪一欄還沒有確認完呢？",
+        "note": "「済んでいない」著重於流程尚未完成。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "最後の欄です。担当者の名前が入っていません。",
+        "reading": "さいごのらんです。たんとうしゃのなまえが はいっていません。",
+        "romaji": "saigonorandesu. tantoushanonamaega haitteimasen.",
+        "zh": "最後一欄，還沒有填上承辦人的姓名。",
+        "note": "「名前が入っていない」是指欄位裡沒有姓名。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "その欄は、確認した人が記入することになっています。",
+        "reading": "そのらんわ、かくにんしたひとが きにゅうすることになっています。",
+        "romaji": "sonoranwa, kakuninshitahitoga kinyuusurukotoninatteimasu.",
+        "zh": "依規定，那一欄要由實際確認的人填寫。",
+        "note": "「〜ことになっている」可說明既有的規定。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "では、空欄のままで確認をお願いしてきます。",
+        "reading": "でわ、くうらんのままで かくにんお おねがいしてきます。",
+        "romaji": "dewa, kuurannomamade kakunin'o onegaishitekimasu.",
+        "zh": "那我先保留空白，去請對方確認。",
+        "note": "「〜のまま」表示保持現狀，沒有先代填。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "お願いします。確認後に、共有フォルダーへ保存してください。",
+        "reading": "おねがいします。かくにんごに、きょうゆうふぉるだーえ ほぞんしてください。",
+        "romaji": "onegaishimasu. kakuningoni, kyouyuuforudaae hozonshitekudasai.",
+        "zh": "麻煩你。確認後請存到共享資料夾。",
+        "note": "「〜後に」可清楚交代哪一步完成後才能做下一步。",
+        "group": "保養紀錄簽核",
+        "level": "middle"
+      },
+      {
+        "jp": "試運転は午後の予定ですが、品質担当の方も来られますか。",
+        "reading": "しうんてんわ ごごのよていですが、ひんしつたんとうのかたも こられますか。",
+        "romaji": "shiuntenwa gogonoyoteidesuga, hinshitsutantounokatamo koraremasuka.",
+        "zh": "試運轉預計在下午，品管負責人也能到場嗎？",
+        "note": "「来られますか」詢問對方能否出席。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "午後二時以降なら、現場に行けます。",
+        "reading": "ごごにじいこうなら、げんばにいけます。",
+        "romaji": "gogonijiikounara, genbaniikemasu.",
+        "zh": "下午兩點以後，我可以去現場。",
+        "note": "「二時以降」包含兩點整。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "では、二時半に集合する形でどうでしょうか。",
+        "reading": "でわ、にじはんに しゅうごうするかたちで どうでしょうか。",
+        "romaji": "dewa, nijihanni shuugousurukatachide doudeshouka.",
+        "zh": "那約兩點半集合，您覺得呢？",
+        "note": "「〜でどうでしょうか」用來提出可商量的方案。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "その時間で大丈夫です。確認表は誰が持ってきますか。",
+        "reading": "そのじかんで だいじょうぶです。かくにんひょうわ だれがもってきますか。",
+        "romaji": "sonojikande daijoubudesu. kakuninhyouwa daregamottekimasuka.",
+        "zh": "那個時間沒問題。確認表由誰帶來呢？",
+        "note": "「誰が」用於確認事情由誰負責。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "私が持っていきます。開始の連絡は班長から入ります。",
+        "reading": "わたしが もっていきます。かいしのれんらくわ はんちょうからはいります。",
+        "romaji": "watashiga motteikimasu. kaishinorenrakuwa hanchoukarahairimasu.",
+        "zh": "我會帶過去。開始通知由班長發出。",
+        "note": "「〜から連絡が入る」可表達通知會從誰那邊傳來。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "わかりました。予定が変わったら、早めに教えてください。",
+        "reading": "わかりました。よていがかわったら、はやめにおしえてください。",
+        "romaji": "wakarimashita. yoteigakawattara, hayamenioshietekudasai.",
+        "zh": "了解。如果時間有變，請提早告訴我。",
+        "note": "「早めに」比單說「早く」更適合請對方事先通知。",
+        "group": "試運轉的時間協調",
+        "level": "middle"
+      },
+      {
+        "jp": "この数値には、単位も書いたほうがいいですか。",
+        "reading": "このすうちにわ、たんいも かいたほうがいいですか。",
+        "romaji": "konosuuchiniwa, tan'imo kaitahougaiidesuka.",
+        "zh": "這個數值也要寫上單位嗎？",
+        "note": "「〜たほうがいい」可以詢問較妥當的做法。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。数値だけだと、あとで何を測ったかわかりません。",
+        "reading": "はい。すうちだけだと、あとで なにおはかったか わかりません。",
+        "romaji": "hai. suuchidakedato, atode naniohakattaka wakarimasen.",
+        "zh": "要。只寫數值的話，之後會不知道當時量的是什麼。",
+        "note": "「〜だけだと」說明只做某一項會有什麼問題。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "測った時刻と、計器の番号も書いておきます。",
+        "reading": "はかったじこくと、けいきのばんごうも かいておきます。",
+        "romaji": "hakattajikokuto, keikinobangoumo kaiteokimasu.",
+        "zh": "我也先把量測時間和儀表編號寫下來。",
+        "note": "「書いておく」表示先做好留存紀錄的動作。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "前の記録と比べるなら、同じ欄に並べると見やすいです。",
+        "reading": "まえのきろくとくらべるなら、おなじらんに ならべると みやすいです。",
+        "romaji": "maenokirokutokuraberunara, onajiranni naraberuto miyasuidesu.",
+        "zh": "如果要和前次比較，並排列在同一欄會比較好看懂。",
+        "note": "「〜なら」把建議建立在特定用途上。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "この行だけ時刻がわからないので、備考にそう書きます。",
+        "reading": "このぎょうだけ じこくがわからないので、びこうに そうかきます。",
+        "romaji": "konogyoudake jikokugawakaranainode, bikouni soukakimasu.",
+        "zh": "只有這一列不知道時間，我會照實寫在備註。",
+        "note": "「この行だけ」限定問題只在一列。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "それで大丈夫です。時刻は記録した人に確認しましょう。",
+        "reading": "それでだいじょうぶです。じこくわ きろくしたひとに かくにんしましょう。",
+        "romaji": "sorededaijoubudesu. jikokuwa kirokushitahitoni kakuninshimashou.",
+        "zh": "這樣可以。時間再向當時做紀錄的人確認吧。",
+        "note": "「〜に確認する」指出要向哪一位查證。",
+        "group": "儀表讀值與紀錄表",
+        "level": "middle"
+      },
+      {
+        "jp": "箱のラベルと梱包明細の品名が違います。",
+        "reading": "はこのらべると こんぽうめいさいのひんめいが ちがいます。",
+        "romaji": "hakonoraberuto konpoumeisainohinmeiga chigaimasu.",
+        "zh": "箱標和裝箱清單上的品名不同。",
+        "note": "「〜と〜が違う」指出哪兩份資料對不上。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "同じ注文番号の書類かどうか、確認しましたか。",
+        "reading": "おなじちゅうもんばんごうのしょるいかどうか、かくにんしましたか。",
+        "romaji": "onajichuumonbangounoshoruikadouka, kakuninshimashitaka.",
+        "zh": "有確認是否是同一訂單編號的文件嗎？",
+        "note": "「〜かどうか」表示尚待確認的兩種可能。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "注文番号は合っていますが、明細の日付が昨日のものです。",
+        "reading": "ちゅうもんばんごうわ あっていますが、めいさいのひづけが きのうのものです。",
+        "romaji": "chuumonbangouwa atteimasuga, meisainohizukega kinounomonodesu.",
+        "zh": "訂單編號對得上，但清單是昨天的。",
+        "note": "「〜もの」可指不同日期的版本。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "今日の版があるか、出荷担当に聞いてみます。",
+        "reading": "きょうのばんがあるか、しゅっかたんとうに きいてみます。",
+        "romaji": "kyounobangaaruka, shukkatantouni kiitemimasu.",
+        "zh": "我問一下出貨負責人有沒有今天的版本。",
+        "note": "「〜か聞く」用來問仍不確定的事。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "確認できるまで、この箱は出荷待ちにしておきます。",
+        "reading": "かくにんできるまで、このはこわ しゅっかまちにしておきます。",
+        "romaji": "kakunindekirumade, konohakowa shukkamachinishiteokimasu.",
+        "zh": "確認之前，這箱先放在待出貨狀態。",
+        "note": "「〜にしておく」表示先維持某狀態，不是取消出貨。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "お願いします。正しい明細がわかったら、もう一度照合しましょう。",
+        "reading": "おねがいします。ただしいめいさいがわかったら、もういちど しょうごうしましょう。",
+        "romaji": "onegaishimasu. tadashiimeisaigawakattara, mouichido shougoushimashou.",
+        "zh": "麻煩你。確認正確清單後，我們再核對一次。",
+        "note": "「照合する」是把兩項資料逐一核對。",
+        "group": "裝箱清單有出入",
+        "level": "middle"
+      },
+      {
+        "jp": "通路の床の表示が薄くなっています。",
+        "reading": "つうろのゆかのひょうじが うすくなっています。",
+        "romaji": "tsuuronoyukanohyoujiga usukunatteimasu.",
+        "zh": "通道地面的標示變淡了。",
+        "note": "「薄くなっている」描述和原本相比的變化。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "場所がわかるように、近くの柱も入れて撮れますか。",
+        "reading": "ばしょがわかるように、ちかくのはしらも いれてとれますか。",
+        "romaji": "bashogawakaruyouni, chikakunohashiramo iretetoremasuka.",
+        "zh": "能把附近的柱子也拍進去，讓人看得出位置嗎？",
+        "note": "「〜ように」交代做法背後的目的。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "はい。全体の写真と、薄くなった所の写真を送ります。",
+        "reading": "はい。ぜんたいのしゃしんと、うすくなったところのしゃしんお おくります。",
+        "romaji": "hai. zentainoshashinto, usukunattatokoronoshashin'o okurimasu.",
+        "zh": "可以，我會傳整體照和褪色處的近照。",
+        "note": "「全体」和局部照片各有用途。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "どちらの入口に近いかも書いてください。",
+        "reading": "どちらのいりぐちに ちかいかも かいてください。",
+        "romaji": "dochiranoiriguchini chikaikamo kaitekudasai.",
+        "zh": "也請寫上比較靠近哪一側的入口。",
+        "note": "「どちら」適合在兩個入口之間指出方位。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "北側の入口の近くです。柱の番号も確認しました。",
+        "reading": "きたがわのいりぐちのちかくです。はしらのばんごうも かくにんしました。",
+        "romaji": "kitagawanoiriguchinochikakudesu. hashiranobangoumo kakuninshimashita.",
+        "zh": "靠近北側入口。我也確認了柱子的編號。",
+        "note": "「北側」讀「きたがわ」，表示北邊這一側。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "その情報があれば、担当者に場所を伝えられます。",
+        "reading": "そのじょうほうがあれば、たんとうしゃに ばしょおつたえられます。",
+        "romaji": "sonojouhougaareba, tantoushani bashootsutaeraremasu.",
+        "zh": "有了這些資訊，就能向承辦人說明地點。",
+        "note": "「〜があれば」表示有這些資料就能做下一步。",
+        "group": "現場照片與位置說明",
+        "level": "middle"
+      },
+      {
+        "jp": "今日は、誰について仕事を覚えればいいですか。",
+        "reading": "きょうわ、だれについて しごとおおぼえればいいですか。",
+        "romaji": "kyouwa, darenitsuite shigotoooboerebaiidesuka.",
+        "zh": "今天我該跟著誰熟悉工作呢？",
+        "note": "「人について」在這裡是跟著某人學，不是關於某人。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "午前中は田中さんについて、作業の流れを見てください。",
+        "reading": "ごぜんちゅうわ たなかさんについて、さぎょうのながれお みてください。",
+        "romaji": "gozenchuuwa tanakasannitsuite, sagyounonagareo mitekudasai.",
+        "zh": "上午請跟著田中，先看作業流程。",
+        "note": "「作業の流れ」指工作先後順序與全貌。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "わからなかったことは、どこに書けばいいですか。",
+        "reading": "わからなかったことわ、どこに かけばいいですか。",
+        "romaji": "wakaranakattakotowa, dokoni kakebaiidesuka.",
+        "zh": "沒弄懂的地方要記在哪裡呢？",
+        "note": "「〜こと」可把沒有理解的事項當成一個項目。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "質問はこのノートにまとめて、昼休みの前に見せてください。",
+        "reading": "しつもんわ こののーとに まとめて、ひるやすみのまえに みせてください。",
+        "romaji": "shitsumonwa kononootoni matomete, hiruyasuminomaeni misetekudasai.",
+        "zh": "請先把問題整理在這本筆記，午休前拿給我看。",
+        "note": "「まとめて」指先整理後再交給對方。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "午後も同じ場所で見学する予定ですか。",
+        "reading": "ごごも おなじばしょで けんがくするよていですか。",
+        "romaji": "gogomo onajibashode kengakusuruyoteidesuka.",
+        "zh": "下午也預計在同一個地方觀摩嗎？",
+        "note": "「午後も」確認下午是否沿用上午的安排。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "午後は別の工程です。移動するときに声をかけます。",
+        "reading": "ごごわ べつのこうていです。いどうするときに こえおかけます。",
+        "romaji": "gogowa betsunokouteidesu. idousurutokini koeokakemasu.",
+        "zh": "下午是另一道製程。要移動時我會叫你一聲。",
+        "note": "「声をかける」在這裡是到時主動通知。",
+        "group": "新人現場交接",
+        "level": "middle"
+      },
+      {
+        "jp": "まだ終わっていない作業は、どこを見ればわかりますか。",
+        "reading": "まだおわっていないさぎょうわ、どこおみれば わかりますか。",
+        "romaji": "madaowatteinaisagyouwa, dokoomireba wakarimasuka.",
+        "zh": "還沒做完的工作，看哪裡可以知道呢？",
+        "note": "「どこを見れば」直接詢問資訊放在哪裡。",
+        "group": "下班前的交接短箋",
+        "level": "middle"
+      },
+      {
+        "jp": "日報の下にメモがあります。丸が付いている二件が残っています。",
+        "reading": "にっぽうのしたに めもがあります。まるがついている にけんが のこっています。",
+        "romaji": "nippounoshitani memogaarimasu. marugatsuiteiru nikenga nokotteimasu.",
+        "zh": "日報下方有備忘，圈起來的兩件還沒完成。",
+        "note": "「丸が付いている」表示已經用圈圈標出。",
+        "group": "下班前的交接短箋",
+        "level": "middle"
+      },
+      {
+        "jp": "わかりました。その二件を先に確認します。",
+        "reading": "わかりました。そのにけんお さきにかくにんします。",
+        "romaji": "wakarimashita. sononiken'o sakinikakuninshimasu.",
+        "zh": "了解，我先確認那兩件。",
+        "note": "「その二件」接指對方剛說的兩個項目。",
+        "group": "下班前的交接短箋",
+        "level": "middle"
       }
     ]
   }
