@@ -1,0 +1,543 @@
+CTFE V54 — Home photography
+Responsive display crop. Remote photographs linked. New 13 source pages, authors, licenses and dimensions checked; remote image delivery and visual crop not verified. Legacy metadata retained, not revalidated.
+
+河口湖・富士山
+Moyan Brenn — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_and_Mount_Fuji_at_sunset_during_the_Momijigari_period.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: assets/japan-fuji.jpg?v=1.0.54
+
+兵庫・姬路城與櫻花
+Seattleite7 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Himeji_Castle_with_cherry_blossoms_from_front.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Himeji_Castle_with_cherry_blossoms_from_front.jpg/1280px-Himeji_Castle_with_cherry_blossoms_from_front.jpg
+
+京都・清晨的八坂通
+Basile Morin — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg/1280px-Yasaka-dori_early_morning_with_street_lanterns_and_the_Tower_of_Yasaka_%28Hokan-ji_Temple%29%2C_Kyoto%2C_Japan.jpg
+
+京都・伏見稻荷大社
+Maarten Heerlien — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Torii_path_at_Fushimi_Inari-taisha_%2848885141203%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Torii_path_at_Fushimi_Inari-taisha_%2848885141203%29.jpg/1280px-Torii_path_at_Fushimi_Inari-taisha_%2848885141203%29.jpg
+
+京都・清水寺的紅葉
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Kiyomizudera_autumn.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kiyomizudera_autumn.jpg/1280px-Kiyomizudera_autumn.jpg
+
+廣島・嚴島神社夕陽
+Bernard Gagnon — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Itsukushima-jinja_torii_at_sunset.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Itsukushima-jinja_torii_at_sunset.jpg/1280px-Itsukushima-jinja_torii_at_sunset.jpg
+
+岐阜・白川鄉的雪夜
+tsuda — CC BY-SA 2.0
+Source: https://commons.wikimedia.org/wiki/File:Shirakawa-go_001.jpg
+License: https://creativecommons.org/licenses/by-sa/2.0/
+Image: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Shirakawa-go_001.jpg/1280px-Shirakawa-go_001.jpg
+
+京都・雪中的金閣寺
+Fg2 — Public domain
+Source: https://commons.wikimedia.org/wiki/File:Kinkaku-Snow-6.jpg
+License: https://commons.wikimedia.org/wiki/Commons:Public_domain
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Kinkaku-Snow-6.jpg/1280px-Kinkaku-Snow-6.jpg
+
+山梨・忠靈塔與富士山
+Manishprabhune — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/9/9e/Chureito_Pagoda_and_Mount_Fuji.jpg
+
+東京・淺草寺夜景
+Kakidai — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Sensoji_at_night.JPG
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sensoji_at_night.JPG/1280px-Sensoji_at_night.JPG
+
+京都・嵐山竹林小徑
+Raita Futo — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Arashiyama_bamboo_forest_%2851473622790%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Arashiyama_bamboo_forest_%2851473622790%29.jpg/1280px-Arashiyama_bamboo_forest_%2851473622790%29.jpg
+
+山形・銀山溫泉雪夜
+さかおり — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Night_in_Ginzan_Onsen_town_seen_from_the_guest_room_of_Kosekiya_Bekkan.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Night_in_Ginzan_Onsen_town_seen_from_the_guest_room_of_Kosekiya_Bekkan.jpg/1280px-Night_in_Ginzan_Onsen_town_seen_from_the_guest_room_of_Kosekiya_Bekkan.jpg
+
+東京・東京鐵塔夜景
+David Kernan — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:Tokyo_Tower%2C_Minato_City.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Tokyo_Tower%2C_Minato_City.jpg/1280px-Tokyo_Tower%2C_Minato_City.jpg
+
+長野・上高地與河童橋
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Kamikochi_-_Kamikochi6538.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Kamikochi_-_Kamikochi6538.jpg/1280px-Kamikochi_-_Kamikochi6538.jpg
+
+北海道・富良野薰衣草花田
+Blondinrikard Fröberg — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Lavender_fields%2C_Furano_%2848254611081%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Lavender_fields%2C_Furano_%2848254611081%29.jpg/1280px-Lavender_fields%2C_Furano_%2848254611081%29.jpg
+
+茨城・日立海濱公園粉蝶花
+Miyuki Meinaka — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Nemophila_and_a_Tree_in_Hitachi_Seaside_Park.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Nemophila_and_a_Tree_in_Hitachi_Seaside_Park.jpg/1280px-Nemophila_and_a_Tree_in_Hitachi_Seaside_Park.jpg
+
+靜岡・新幹線與富士山
+Manish Prabhune — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Shinkansen_passing_in_front_of_Mount_Fuji.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Shinkansen_passing_in_front_of_Mount_Fuji.jpg/1280px-Shinkansen_passing_in_front_of_Mount_Fuji.jpg
+
+長野・松本城與水中倒影
+Kelly Drewett — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_and_Reflection.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Matsumoto_Castle_and_Reflection.jpg/1280px-Matsumoto_Castle_and_Reflection.jpg
+
+北海道・美瑛白金青池
+MaedaAkihiko — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Biei_Blue-pond.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Biei_Blue-pond.jpg/1280px-Biei_Blue-pond.jpg
+
+大阪・大阪城與櫻花
+Luka Peternel — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg/1280px-Osaka-Castle-cherry-blossom-2018-Luka-Peternel.jpg
+
+和歌山・那智瀑布與三重塔
+Alpsdake — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Three-storied_Pagoda_of_Seiganto-ji_and_Nachi_Falls.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Three-storied_Pagoda_of_Seiganto-ji_and_Nachi_Falls.jpg/1280px-Three-storied_Pagoda_of_Seiganto-ji_and_Nachi_Falls.jpg
+
+栃木・華嚴瀑布與中禪寺湖的秋色
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Okunikko_-_Okunikko7887.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Okunikko_-_Okunikko7887.jpg/1280px-Okunikko_-_Okunikko7887.jpg
+
+金澤・雪中的兼六園
+yosi.nakao — CC BY-SA 2.1 JP
+Source: https://commons.wikimedia.org/wiki/File:Kenrokuen_in_winter_01.jpg
+License: https://creativecommons.org/licenses/by-sa/2.1/jp/
+Image: https://upload.wikimedia.org/wikipedia/commons/9/90/Kenrokuen_in_winter_01.jpg
+
+京都・天橋立
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Amanohashidate_View_Land04n4592.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Amanohashidate_View_Land04n4592.jpg/1280px-Amanohashidate_View_Land04n4592.jpg
+
+北海道・小樽運河夜景
+Haha169 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Otaru_Canal_Night.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Otaru_Canal_Night.jpg/1280px-Otaru_Canal_Night.jpg
+
+鳥取・砂丘夕陽
+Zairon — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:Tottori_Sunset_at_the_Tottori_Sand_Dunes_1.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Tottori_Sunset_at_the_Tottori_Sand_Dunes_1.jpg/1280px-Tottori_Sunset_at_the_Tottori_Sand_Dunes_1.jpg
+
+沖繩・宮古島與那霸前濱
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Yonahamaehama_Miyakojima_Okinawa_Japan06s3s4592.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Yonahamaehama_Miyakojima_Okinawa_Japan06s3s4592.jpg/1280px-Yonahamaehama_Miyakojima_Okinawa_Japan06s3s4592.jpg
+
+北海道・函館山百萬夜景
+MaedaAkihiko — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Mount-Hakodate_Night-view.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mount-Hakodate_Night-view.jpg/1280px-Mount-Hakodate_Night-view.jpg
+
+奈良・東大寺與鹿
+Photos of Japan — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Nara_deer_lounging_at_Todaiji.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Nara_deer_lounging_at_Todaiji.jpg/1280px-Nara_deer_lounging_at_Todaiji.jpg
+
+東京・澀谷十字路口夜景
+David Kernan — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:Shibuya_Crossing%2C_Aerial.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Shibuya_Crossing%2C_Aerial.jpg/1280px-Shibuya_Crossing%2C_Aerial.jpg
+
+宮崎・高千穗峽真名井瀑布
+Takasunrise0921 — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Takachiho-gorge.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Takachiho-gorge.jpg?width=1280
+
+青森・弘前城夜櫻
+掬茶 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420j.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Cherry_blossoms_along_the_moat_of_Hirosaki_Castle_at_night_20260420j.jpg?width=1280
+
+宮城・松島灣
+Cheng-en Cheng — CC BY-SA 2.0
+Source: https://commons.wikimedia.org/wiki/File:Matsushima_(Matsushima_Bay).jpg
+License: https://creativecommons.org/licenses/by-sa/2.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Matsushima_(Matsushima_Bay).jpg?width=1280
+
+熊本・熊本城櫻花
+STA3816 — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_31_March_2011_02.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Kumamoto_Castle_31_March_2011_02.jpg?width=1280
+
+靜岡・白糸瀑布與富士山
+Big Ben in Japan — CC BY-SA 2.0
+Source: https://commons.wikimedia.org/wiki/File:Shiraito_Falls_(34541900111).jpg
+License: https://creativecommons.org/licenses/by-sa/2.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Shiraito_Falls_(34541900111).jpg?width=1280
+
+大分・別府地獄溫泉蒸氣
+David Stanley — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Beppu_Hot_Springs_(31338411912).jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Beppu_Hot_Springs_(31338411912).jpg?width=1280
+
+山形・藏王樹冰
+Ymblanter — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Zao_snow_monsters.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Zao_snow_monsters.jpg?width=1280
+
+山口・錦帶橋與岩國城
+pastaitaken — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Kintai_bridge.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Kintai_bridge.jpg?width=1280
+
+東京・東京晴空塔夜景
+VaneTrz20 — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Tokyo_Skytree_at_night_view.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Tokyo_Skytree_at_night_view.jpg?width=1280
+
+長崎・稻佐山夜景
+STA3816 — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Nagasaki_panorama_from_Mount_Inasa_01.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Nagasaki_panorama_from_Mount_Inasa_01.jpg?width=1280
+
+奈良・吉野山的千本櫻
+Luka Peternel — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Yoshino-yama-hills-cherry-blossom-2018-Luka-Peternel.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Yoshino-yama-hills-cherry-blossom-2018-Luka-Peternel.jpg/1280px-Yoshino-yama-hills-cherry-blossom-2018-Luka-Peternel.jpg
+
+香川・栗林公園
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan02s3.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan02s3.jpg/1280px-150504_Ritsurin_Park_Takamatsu_Kagawa_pref_Japan02s3.jpg
+
+青森・奧入瀨溪流的秋色
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Oirase_Gorge_-_OiraseGorge7022.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Oirase_Gorge_-_OiraseGorge7022.jpg/1280px-Oirase_Gorge_-_OiraseGorge7022.jpg
+
+富山・立山雪之大谷
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:080504_Tateyama_otani-road_Tateyama_Japan02s3.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/080504_Tateyama_otani-road_Tateyama_Japan02s3.jpg/1280px-080504_Tateyama_otani-road_Tateyama_Japan02s3.jpg
+
+長野・妻籠宿
+DimiTalen — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Looking_down_the_Nakasend%C5%8D_in_the_central_part_of_the_village%2C_Tsumago-juku%2C_Nagiso%2C_2016.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Looking_down_the_Nakasend%C5%8D_in_the_central_part_of_the_village%2C_Tsumago-juku%2C_Nagiso%2C_2016.jpg/1280px-Looking_down_the_Nakasend%C5%8D_in_the_central_part_of_the_village%2C_Tsumago-juku%2C_Nagiso%2C_2016.jpg
+
+岡山・倉敷美觀地區夜景
+ノボホショコロトソ — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA%E5%A4%9C%E6%99%AF_01.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA%E5%A4%9C%E6%99%AF_01.jpg/1280px-%E5%80%89%E6%95%B7%E7%BE%8E%E8%A6%B3%E5%9C%B0%E5%8C%BA%E5%A4%9C%E6%99%AF_01.jpg
+
+福岡・河內藤園紫藤隧道
+Soramimi（そらみみ） — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Wisteria_Tunnel_in_Kawachi_Wisteria_Garden_20150509.JPG
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Wisteria_Tunnel_in_Kawachi_Wisteria_Garden_20150509.JPG/1280px-Wisteria_Tunnel_in_Kawachi_Wisteria_Garden_20150509.JPG
+
+大阪・道頓堀夜景
+Sakai Yayoi — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Osaka_Dotonbori_yoru.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Osaka_Dotonbori_yoru.jpg/1280px-Osaka_Dotonbori_yoru.jpg
+
+神奈川・蘆之湖與箱根神社鳥居
+Christophe95 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Hakone-jinja_torii_and_pirate_ship.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Hakone-jinja_torii_and_pirate_ship.jpg/1280px-Hakone-jinja_torii_and_pirate_ship.jpg
+
+神奈川・鎌倉大佛
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Kamakura_-_Kamakura916.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Kamakura_-_Kamakura916.jpg/1280px-Kamakura_-_Kamakura916.jpg
+
+山口・元乃隅神社的朱紅鳥居
+Zairon — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:Nagato_Motonosumi-Inari-jinja_Row_of_Torii_from_above_04.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nagato_Motonosumi-Inari-jinja_Row_of_Torii_from_above_04.jpg/1280px-Nagato_Motonosumi-Inari-jinja_Row_of_Torii_from_above_04.jpg
+
+三重・夫婦岩日出
+Alpsdake — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Meoto-iwa_and_sunrise.JPG
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Meoto-iwa_and_sunrise.JPG/1280px-Meoto-iwa_and_sunrise.JPG
+
+福島・雪中的大內宿
+くろふね — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E3%81%AE%E5%A4%A7%E5%86%85%E5%AE%BF02.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/%E9%9B%AA%E3%81%AE%E5%A4%A7%E5%86%85%E5%AE%BF02.jpg/1280px-%E9%9B%AA%E3%81%AE%E5%A4%A7%E5%86%85%E5%AE%BF02.jpg
+
+熊本・阿蘇草千里與馬群
+Raita Futo — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Aso_Kusasenri_horses_%2852133462269%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Aso_Kusasenri_horses_%2852133462269%29.jpg/1280px-Aso_Kusasenri_horses_%2852133462269%29.jpg
+
+山形・山寺的秋色
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Yamadera%2C_Part_I_-_Yamadera7478.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Yamadera%2C_Part_I_-_Yamadera7478.jpg/1280px-Yamadera%2C_Part_I_-_Yamadera7478.jpg
+
+兵庫・竹田城遺跡
+Drivephotographer — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Takeda_castle.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Takeda_castle.jpg/1280px-Takeda_castle.jpg
+
+長崎・九十九島
+Raita Futo — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Kujukushima_islands_%2849658793557%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Kujukushima_islands_%2849658793557%29.jpg/1280px-Kujukushima_islands_%2849658793557%29.jpg
+
+長崎・軍艦島
+Jordy Meow — CC BY 3.0
+Source: https://commons.wikimedia.org/wiki/File:Gunkanjima.jpg
+License: https://creativecommons.org/licenses/by/3.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Gunkanjima.jpg/1280px-Gunkanjima.jpg
+
+富山・黑部水壩
+Ippukucho — CC BY 3.0
+Source: https://commons.wikimedia.org/wiki/File:KurobeDam.JPG
+License: https://creativecommons.org/licenses/by/3.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/KurobeDam.JPG/1280px-KurobeDam.JPG
+
+東京・東京車站丸之內夜景
+MaedaAkihiko — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Tokyo-Station-Night.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Tokyo-Station-Night.jpg/1280px-Tokyo-Station-Night.jpg
+
+北海道・知床五湖
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Shiretoko_Goko_Lakes.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Shiretoko_Goko_Lakes.jpg?width=1280
+
+山梨・山中湖逆富士
+Fg2 — Public domain
+Source: https://commons.wikimedia.org/wiki/File:Lake_Yamanaka_and_Mount_Fuji.jpg
+License: https://commons.wikimedia.org/wiki/Commons:Public_domain
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake_Yamanaka_and_Mount_Fuji.jpg?width=1280
+
+香川・父母濱夕景
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Chichibugahama_beach_at_sunset.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Chichibugahama_beach_at_sunset.jpg?width=1280
+
+滋賀・白鬚神社與琵琶湖
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Shirahige_Shrine_torii_on_Lake_Biwa.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Shirahige_Shrine_torii_on_Lake_Biwa.jpg?width=1280
+
+德島・鳴門漩渦
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Naruto_whirlpools.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Naruto_whirlpools.jpg?width=1280
+
+佐賀・祐德稻荷神社
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Yutoku_Inari_Shrine_01.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Yutoku_Inari_Shrine_01.jpg?width=1280
+
+岩手・中尊寺金色堂覆堂
+掬茶 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Chuson-ji_Konjiki-do.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Chuson-ji_Konjiki-do.jpg?width=1280
+
+秋田・田澤湖與辰子像
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Lake_Tazawa_and_Tatsuko_statue.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake_Tazawa_and_Tatsuko_statue.jpg?width=1280
+
+新潟・清津峽溪谷
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Kiyotsu_Gorge.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Kiyotsu_Gorge.jpg?width=1280
+
+福井・東尋坊斷崖
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Tojinbo_Cliffs.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Tojinbo_Cliffs.jpg?width=1280
+
+青森・十和田湖（発荷峠）
+Marho — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Lake_Towada_seen_from_the_Hakka_Pass.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Lake_Towada_seen_from_the_Hakka_Pass.jpg?width=1280
+
+神奈川・横浜みなとみらい
+jeremydeades — CC BY-SA 2.0
+Source: https://commons.wikimedia.org/wiki/File:Yokohama_Minato_Mirai_area.jpg
+License: https://creativecommons.org/licenses/by-sa/2.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Yokohama_Minato_Mirai_area.jpg?width=1280
+
+兵庫・神戸夜景
+663highland — CC BY 2.5
+Source: https://commons.wikimedia.org/wiki/File:Kobe_Night_View_from_Nunobiki_Herb_Garden.jpg
+License: https://creativecommons.org/licenses/by/2.5/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Kobe_Night_View_from_Nunobiki_Herb_Garden.jpg?width=1280
+
+山梨・忍野八海
+Olaf2 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Oshino_Hakkai_01.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Oshino_Hakkai_01.jpg?width=1280
+
+京都・美山かやぶきの里
+Indiana jo — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Miyama_Kayabuki(Thatched)_Museum.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Miyama_Kayabuki(Thatched)_Museum.jpg?width=1280
+
+和歌山・高野山
+Barry Silver — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Koyasan.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Koyasan.jpg?width=1280
+
+沖縄・川平湾
+Papakuro — GFDL / CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Kabira.jpg
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://commons.wikimedia.org/wiki/Special:Redirect/file/Kabira.jpg?width=1280
+
+愛知・名古屋城與櫻花
+Manishprabhune — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Cherry_blossoms_at_Nagoya_Castle.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Cherry_blossoms_at_Nagoya_Castle.jpg/1280px-Cherry_blossoms_at_Nagoya_Castle.jpg
+
+北海道・五稜郭的櫻花
+Goryokaku-Tower — CC BY 4.0
+Source: https://commons.wikimedia.org/wiki/File:Hokkaido-Cherry_blossoms_are_fully_bloomed_in_Goryokaku_park-xl.jpg
+License: https://creativecommons.org/licenses/by/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Hokkaido-Cherry_blossoms_are_fully_bloomed_in_Goryokaku_park-xl.jpg/1280px-Hokkaido-Cherry_blossoms_are_fully_bloomed_in_Goryokaku_park-xl.jpg
+
+北海道・四季彩之丘
+lumoplank — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Shikisai-no-oka.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Shikisai-no-oka.jpg/1280px-Shikisai-no-oka.jpg
+
+群馬・草津溫泉湯畑夜景
+掬茶 — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Kusatsu_Yubatake_at_night_03.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kusatsu_Yubatake_at_night_03.jpg/1280px-Kusatsu_Yubatake_at_night_03.jpg
+
+石川・金澤東茶屋街
+Andrea Schaffer — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Higashi_Chaya_district%2C_Kanazawa_%283810704024%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Higashi_Chaya_district%2C_Kanazawa_%283810704024%29.jpg/1280px-Higashi_Chaya_district%2C_Kanazawa_%283810704024%29.jpg
+
+三重・伊勢神宮宇治橋鳥居
+MaedaAkihiko — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Ise-Shrine_Naiku-Ujibashi-Torii.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ise-Shrine_Naiku-Ujibashi-Torii.jpg/1280px-Ise-Shrine_Naiku-Ujibashi-Torii.jpg
+
+福岡・太宰府天滿宮
+Drivephotographer — CC0 1.0
+Source: https://commons.wikimedia.org/wiki/File:Dazaifu_Tenmangu.jpg
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Dazaifu_Tenmangu.jpg/1280px-Dazaifu_Tenmangu.jpg
+
+島根・松江城
+GanMed64 — CC BY 2.0
+Source: https://commons.wikimedia.org/wiki/File:Matsue_Castle_%286362323595%29.jpg
+License: https://creativecommons.org/licenses/by/2.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Matsue_Castle_%286362323595%29.jpg/1280px-Matsue_Castle_%286362323595%29.jpg
+
+愛媛・松山城
+Urashimataro — Public domain
+Source: https://commons.wikimedia.org/wiki/File:Matsuyama_Castle_Main.jpg
+License: https://commons.wikimedia.org/wiki/Commons:Public_domain
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Matsuyama_Castle_Main.jpg/1280px-Matsuyama_Castle_Main.jpg
+
+東京・彩虹大橋夜景
+Otto Domes — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Rainbow_Bridge%2C_Tokyo_at_Night.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Rainbow_Bridge%2C_Tokyo_at_Night.jpg/1280px-Rainbow_Bridge%2C_Tokyo_at_Night.jpg
+
+愛媛・道後溫泉本館
+Tordu01 — CC BY-SA 3.0
+Source: https://commons.wikimedia.org/wiki/File:Dogo_onsen.JPG
+License: https://creativecommons.org/licenses/by-sa/3.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Dogo_onsen.JPG/1280px-Dogo_onsen.JPG
+
+鹿兒島・櫻島
+Douglas Perkins — Public domain
+Source: https://commons.wikimedia.org/wiki/File:Sakurajima_from_kagoshima.jpg
+License: https://commons.wikimedia.org/wiki/Commons:Public_domain
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Sakurajima_from_kagoshima.jpg/1280px-Sakurajima_from_kagoshima.jpg
+
+香川・小豆島天使之路
+eWikiLearner — CC BY-SA 4.0
+Source: https://commons.wikimedia.org/wiki/File:Angel_Road_Shodoshima_Japan.jpg
+License: https://creativecommons.org/licenses/by-sa/4.0/
+Image: https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Angel_Road_Shodoshima_Japan.jpg/1280px-Angel_Road_Shodoshima_Japan.jpg
+

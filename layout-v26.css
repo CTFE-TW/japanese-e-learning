@@ -1,0 +1,46 @@
+/* V26: common phone gutter. Outer edges only; preserve padding inside cards. */
+@media (max-width:760px), (max-width:950px) and (orientation:landscape) and (pointer:coarse) {
+  :root {
+    --navi-gutter-left: max(8px, env(safe-area-inset-left, 0px));
+    --navi-gutter-right: max(8px, env(safe-area-inset-right, 0px));
+  }
+  body[data-section="japanese"] .app-header { padding-left:var(--navi-gutter-left); padding-right:var(--navi-gutter-right); }
+  .japanese-section-nav { width:calc(100% - var(--navi-gutter-left) - var(--navi-gutter-right)); padding-inline:0; margin-left:var(--navi-gutter-left); margin-right:var(--navi-gutter-right); }
+  body[data-section="japanese"] .main-content { width:100%; max-width:none; padding-left:var(--navi-gutter-left); padding-right:var(--navi-gutter-right); }
+  body[data-section="japanese"][data-route="home"] .main-content { padding-left:0; padding-right:0; }
+  body[data-route="home"] .home-page > :is(section:not(.japanese-editorial-hero), .section-heading, .info-strip, .cheers-card) {
+    width:calc(100% - var(--navi-gutter-left) - var(--navi-gutter-right)); margin-left:var(--navi-gutter-left); margin-right:var(--navi-gutter-right);
+  }
+  body[data-route="home"] .home-page > .japanese-editorial-hero { width:100%; margin-inline:0; }
+  /* Remove legacy nested gutters and negative margins on special pages. */
+  body[data-section="japanese"] :is(.particle-page,.kana-practice-page) { padding-inline:0; margin-inline:0; max-width:none; }
+  body[data-section="japanese"] .quiz-shell { max-width:none; }
+  /* Modal edges follow the same gutter; cards retain internal breathing room. */
+  #modalRoot .modal-backdrop { padding-left:var(--navi-gutter-left); padding-right:var(--navi-gutter-right); }
+  #modalRoot .modal { max-width:100%; min-width:0; }
+  #modalRoot :is(.modal-header,.modal-body) { padding-inline:12px; }
+  /* Restore compact three-column choices after legacy particle CSS. */
+  .particle-options { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  .particle-choice { min-width:0; padding:8px 4px; font-size:1.15rem; overflow-wrap:anywhere; }
+  .particle-tabs button { min-width:0; white-space:normal; }
+  .navi-ruby, .navi-long-reading, .navi-reading-cue { overflow-wrap:anywhere; }
+}
+
+/* Align the desktop particle page with the shared learning container. */
+body[data-section="japanese"] .particle-page {max-width:none;}
+/* V38: vocabulary examples must not force a grid wider than a narrow phone. */
+.vocab-study-main,.vocab-example,.vocab-example>strong {min-width:0;overflow-wrap:anywhere;}
+.vocab-example {grid-template-columns:minmax(0,1fr);}
+@media(max-width:360px){.vocab-example .navi-ruby{max-width:100%;white-space:normal;}.vocab-study-item{gap:8px;padding:10px;}}
+
+/* V54: original CT emblem and bilingual corporate masthead. */
+.app-header {background:#fff;}
+.app-header .brand{display:flex;gap:10px;min-width:0;align-self:center;text-align:left;}
+.app-header .ctfe-logo{display:block;width:clamp(38px,4.6vw,54px);height:auto;object-fit:contain;flex:none;}
+.app-header .ctfe-wordmark{flex:none;color:#103f51;font:800 clamp(28px,3vw,44px)/1 system-ui,Arial,sans-serif;letter-spacing:-.035em;}
+.app-header .brand-copy{display:grid;min-width:0;gap:4px;border-left:1px solid #d4dfdd;padding-left:10px;}
+.app-header .brand-copy strong{font-family:system-ui,"Noto Sans TC",sans-serif;color:#1d4d46;font-weight:700;font-size:clamp(13px,1.65vw,21px);line-height:1.2;letter-spacing:0;white-space:nowrap;}
+.app-header .brand-copy .ctfe-en{display:block;font-family:system-ui,sans-serif;font-size:clamp(10px,1.12vw,13px);font-weight:550;letter-spacing:.015em;line-height:1.2;color:#506158;white-space:nowrap;overflow:visible;max-width:none;text-overflow:clip;}
+@media (max-width:1000px) and (min-width:761px){.app-header{grid-template-columns:minmax(300px,1.2fr) minmax(0,1fr) auto;gap:12px;}.app-header .brand{gap:7px;}.app-header .brand-copy{padding-left:7px;}}
+@media(max-width:760px){.app-header .brand{gap:6px;}.app-header .ctfe-logo{width:38px;}.app-header .ctfe-wordmark{font-size:30px;}.app-header .brand-copy{padding-left:6px;gap:3px;}.app-header .brand-copy strong{font-size:clamp(12px,3.25vw,18px);}.app-header .brand-copy .ctfe-en{font-size:clamp(9px,2.4vw,12px);letter-spacing:0;}}
+@media(max-width:360px){.app-header .brand{gap:4px;}.app-header .ctfe-logo{width:30px;}.app-header .ctfe-wordmark{font-size:25px;}.app-header .brand-copy{padding-left:4px;}.app-header .brand-copy strong{font-size:11px;}.app-header .brand-copy .ctfe-en{font-size:9px;}}
