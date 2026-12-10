@@ -95,7 +95,7 @@
     if (state.status === 'paused') return '已暫停';
     if (state.status === 'offline') return '目前離線';
     if (state.status === 'error') return state.message || '電台暫時無法連線';
-    return '選擇電台，按下播放';
+    return '尚未播放';
   };
   const savePreference = () => {
     try {
@@ -114,6 +114,7 @@
       <div class="ctfe-radio-categories" role="group" aria-label="廣播類型">
         ${Object.entries(catalogs).map(([key,label]) => `<button type="button" data-radio-action="category" data-radio-category="${key}" aria-pressed="${key===state.catalog}">${label} <small>${catalogItems.filter(s=>s.category===key).length}</small></button>`).join('')}
       </div>
+      <p class="ctfe-radio-tap-hint">點一下電台即可收聽</p>
       <div class="radio-station-grid ctfe-radio-grid" role="group" aria-label="${catalogs[state.catalog]}">
         ${entries.map(station => {
           const selected=station.id===state.stationId;
@@ -157,7 +158,7 @@
         <header class="radio-dock-header">
           <div class="radio-dock-mark" style="--station-accent:${escapeHTML(station.accent)}" aria-hidden="true">${escapeHTML(station.icon)}</div>
           <div><span><i class="radio-live-dot" aria-hidden="true"></i>${escapeHTML(statusCopy())}</span><strong>線上廣播 <small>Radio</small></strong></div>
-          <button type="button" class="radio-dock-stop" data-radio-action="stop" aria-label="停止並收合廣播">×</button>
+          <button type="button" class="radio-dock-stop" data-radio-action="panel-close" aria-label="收合播放器，繼續播放">×</button>
         </header>
         <div class="radio-dock-current">
           <strong title="${escapeHTML(station.name)}">${escapeHTML(station.name)}</strong>
@@ -304,7 +305,6 @@
   async function play() {
     const generation = ++playGeneration;
     state.hasInteracted = true;
-    state.panelOpen = true;
     if (navigator.onLine === false) {
       state.wantsPlayback = false;
       state.status = 'offline';
@@ -365,15 +365,16 @@
     return isBusyOrPlaying() ? (pause(), false) : play();
   }
 
-  function selectStation(stationId, { continuePlayback = true } = {}) {
+  function selectStation(stationId, { continuePlayback = true, startPlayback = false } = {}) {
     if (!stationMap.has(stationId)) return false;
     const wasActive = isBusyOrPlaying() || state.wantsPlayback;
+    if (stationId === state.stationId && wasActive && (startPlayback || continuePlayback)) return true;
     state.stationId = stationId;
     state.catalog = currentStation().category;
     warmNews(currentStation());
     state.message = '';
     savePreference();
-    if (wasActive && continuePlayback) {
+    if (startPlayback || (wasActive && continuePlayback)) {
       play();
     } else {
       if (wasActive) pause();
@@ -451,7 +452,10 @@
       nextRoot?.querySelector(`[data-radio-category="${key}"]`)?.focus({preventScroll:true});
     } else if (action === 'toggle') toggle();
     else if (action === 'panel-toggle') togglePanel();
-    else if (action === 'select') selectStation(control.dataset.radioStation);
+    else if (action === 'panel-close') {
+      togglePanel(false);
+      document.querySelector('.radio-dock-handle')?.focus?.({ preventScroll: true });
+    } else if (action === 'select') selectStation(control.dataset.radioStation, { startPlayback: true });
     else if (action === 'previous') stepStation(-1);
     else if (action === 'next') stepStation(1);
     else if (action === 'stop') stop();

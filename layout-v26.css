@@ -184,3 +184,5 @@ body[data-route="home"] .home-page>.japanese-editorial-hero{
 .radio-dock-panel .ctfe-radio-grid .radio-station-chip{padding:5px}
 .radio-dock-panel .ctfe-radio-grid .radio-station-chip-mark{width:24px;height:24px;flex:none}
 @media(max-width:370px){.radio-dock-panel .ctfe-radio-grid{grid-template-columns:1fr}.radio-dock-panel .ctfe-radio-categories button{padding-inline:6px}}
+
+.ctfe-radio-tap-hint{margin:0 0 8px;color:var(--primary-dark);font-size:.92rem;font-weight:700}

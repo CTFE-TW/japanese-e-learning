@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  // CTFE is a Japanese-learning app: only Japanese-language programming.
+  // CTFE: Japanese-language talk and news, plus music from Japan or centered on Japanese music.
   const stations = [
     {
       id: 'listen-jpop', category: 'music',
@@ -31,6 +31,30 @@
       streamUrl:'https://radio.gotanno.love/;',
       sourceUrl:'https://gotanno.love/#how-to-listen',
       accent:'#885181', icon:'同'
+    },
+    {
+      id:'box-city-pop', category:'music', name:'BOX : Japan City Pop', shortName:'日本のシティポップ',
+      regionZh:'日本 City Pop・直播', programZh:'以日本都會流行音樂為主的電台',
+      streamUrl:'https://play.streamafrica.net/japancitypop', sourceUrl:'https://boxradio.net/jp/streams',
+      accent:'#a86633', icon:'城'
+    },
+    {
+      id:'vocaloid-radio', category:'music', name:'Vocaloid Radio', shortName:'Vocaloid Radio',
+      regionZh:'歌聲合成・電子音樂', programZh:'以 Vocaloid 等歌聲合成作品為主，也播放電子舞曲',
+      streamUrl:'https://vocaloid.radioca.st/stream', sourceUrl:'https://vocaloidradio.com/',
+      accent:'#26776f', icon:'聲'
+    },
+    {
+      id:'gensokyo-radio', category:'music', name:'Gensokyo Radio', shortName:'Gensokyo Radio',
+      regionZh:'東方 Project・同人編曲', programZh:'日本遊戲《東方 Project》的同人音樂與改編作品',
+      streamUrl:'https://stream.gensokyoradio.net/1', sourceUrl:'https://stream.gensokyoradio.net/',
+      accent:'#695c94', icon:'東'
+    },
+    {
+      id:'animeamaze', category:'music', name:'AnimeAMAZE', shortName:'AnimeAMAZE',
+      regionZh:'日本動畫歌曲・直播', programZh:'以日本動畫歌曲為主，不定時播放聽眾點播曲目',
+      streamUrl:'https://radio.animeamaze.net:8443/AnimeAMAZE64', sourceUrl:'https://www.animeamaze.net/',
+      accent:'#ae565e', icon:'曲'
     },
     {
       id: 'nhk-news', category: 'news', titlePrefix: 'ニュース',
@@ -97,7 +121,7 @@
   ].map(station => Object.freeze(station));
 
   window.MARKET_BASE_RADIO = Object.freeze({
-    version: '1.0.82',
+    version: '1.0.84',
     defaultStationId: 'listen-jpop',
     stations: Object.freeze(stations)
   });
