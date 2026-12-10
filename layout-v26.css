@@ -576,3 +576,60 @@ html[data-text-size="largest"] :is(.quiz-card,.reading-card,.lesson-card,.partic
   .study-method-strip span{padding-inline:4px}
   .dialogue-practice-card :is(.dialogue-hear,.dialogue-reply){border-radius:9px}
 }
+
+/* V95: reflow cards as text grows instead of squeezing the labels. */
+.learning-method-head{display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:.25em;margin-bottom:12px}
+.learning-method-head>div{width:100%;min-width:0}
+.learning-method-head>div>span{letter-spacing:.035em}
+#learningMethodTitle{max-width:100%;overflow-wrap:break-word;line-height:1.35}
+.learning-method-head>b{border:0;padding:0;color:#405c52;font-weight:650;font-size:.9375rem;white-space:normal;overflow-wrap:break-word}
+body[data-route="home"] .learning-concept-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));background:transparent;overflow:visible}
+body[data-route="home"] .learning-concept-grid .learning-concept-card{
+  min-height:0;min-width:0;border:1px solid var(--line);border-top:3px solid #769d8a;
+  gap:.3em;padding:12px;overflow-wrap:break-word;overflow:visible;
+}
+body[data-route="home"] .learning-concept-grid .learning-concept-card>strong{margin-top:0}
+body[data-route="home"] .learning-concept-grid .learning-concept-card>b{margin-top:.2em;padding-top:0}
+:is(.radio-home-card,.radio-dock-panel) .radio-station-grid.ctfe-radio-grid{
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));
+  grid-auto-flow:row;grid-auto-columns:auto;overflow:visible;scroll-snap-type:none;gap:7px;
+}
+:is(.radio-home-card,.radio-dock-panel) .ctfe-radio-grid .radio-station-chip{
+  display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;
+  min-height:56px;padding:9px 10px;gap:9px;line-height:1.35;overflow-wrap:break-word;
+}
+:is(.radio-home-card,.radio-dock-panel) .ctfe-radio-item-copy :is(strong,small),
+.radio-home-now :is(p,strong){
+  white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word;
+}
+.radio-dock-volume{grid-template-columns:max-content minmax(0,1fr)}
+.radio-dock-volume input{min-width:0}
+.study-method-strip{grid-template-columns:repeat(auto-fit,minmax(min(100%,7.5rem),1fr));gap:1px;border:0;background:var(--line)}
+.study-method-strip span{border:0!important;padding:8px;overflow-wrap:break-word;background:var(--surface)}
+.study-method-strip span.active{background:var(--primary-soft)}
+:is(.career-topics,.career-levels,.career-tabs,.career-training-links) button{height:auto;white-space:normal;overflow-wrap:break-word;min-width:0}
+@media(max-width:760px){
+  .learning-method,.radio-home-card{padding-inline:12px}
+  .radio-home-heading{grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:8px}
+  .radio-home-symbol{width:42px;height:42px}
+  .radio-home-title>span{letter-spacing:.02em;overflow-wrap:break-word}
+  .radio-home-title h2{overflow-wrap:break-word}
+  .kana-first-card{overflow:visible;align-items:start;grid-template-columns:44px minmax(0,1fr);column-gap:10px;padding:12px}
+  .kana-first-card .kana-first-mark{width:44px;height:44px;border-radius:10px;font-size:1.875rem}
+  .kana-first-card .kana-first-action{grid-column:1/-1;white-space:normal}
+  .kana-first-card .kana-first-meta span{white-space:normal}
+}
+@media(max-width:520px){
+  .navi-quick-strip{grid-template-columns:minmax(0,1fr);overflow:visible}
+  .navi-quick-strip button{min-height:56px}
+  .navi-quick-strip button+button{border-left:0;border-top:1px solid var(--line)}
+  .career-home{grid-template-columns:minmax(0,1fr)}
+  .career-home :is(p,button){overflow-wrap:break-word}
+  .lesson-card-top{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;row-gap:6px}
+  .lesson-card-top .lesson-card-tags{grid-column:2;display:flex;flex-wrap:wrap;gap:5px}
+  .lesson-card-tags .lesson-completion{white-space:normal}
+  .career-training-links{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
+}
+.radio-dock-header{grid-template-columns:auto minmax(0,1fr) 44px;gap:8px}
+.radio-dock-header>div:nth-child(2){min-width:0;overflow-wrap:break-word}
+.radio-dock-panel .radio-dock-stop{min-width:44px;min-height:44px}
