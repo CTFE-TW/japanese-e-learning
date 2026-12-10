@@ -10430,6 +10430,168 @@ window.JP_CAREER_V11 = {
         "note": "「件」用來數事件或案件，而不是數零件。",
         "group": "下班前的交接短箋",
         "level": "middle"
+      },
+      {
+        "jp": "ボルト",
+        "reading": "ボルト",
+        "romaji": "boruto",
+        "zh": "螺栓",
+        "note": "指搭配螺帽或鎖入螺孔的螺栓。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "六角レンチ",
+        "reading": "ろっかくレンチ",
+        "romaji": "rokkaku renchi",
+        "zh": "內六角扳手",
+        "note": "注意不是開口扳手。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "スパナ",
+        "reading": "スパナ",
+        "romaji": "supana",
+        "zh": "開口扳手",
+        "note": "指頭部有開口的扳手。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "台車",
+        "reading": "だいしゃ",
+        "romaji": "daisha",
+        "zh": "搬運推車",
+        "note": "用來移動箱子或物品的推車。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "安全靴",
+        "reading": "あんぜんぐつ",
+        "romaji": "anzengutsu",
+        "zh": "安全鞋",
+        "note": "用「履く」表示穿鞋。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "図面",
+        "reading": "ずめん",
+        "romaji": "zumen",
+        "zh": "工程圖、圖面",
+        "note": "可用來確認零件的尺寸與位置。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "引き出し",
+        "reading": "ひきだし",
+        "romaji": "hikidashi",
+        "zh": "抽屜",
+        "note": "如「上の引き出し」是上方抽屜。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "長さ",
+        "reading": "ながさ",
+        "romaji": "nagasa",
+        "zh": "長度",
+        "note": "例如螺栓的長度。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "締める",
+        "reading": "しめる",
+        "romaji": "shimeru",
+        "zh": "鎖緊",
+        "note": "例如「ネジを締める」。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "外す",
+        "reading": "はずす",
+        "romaji": "hazusu",
+        "zh": "拆下、取下",
+        "note": "例如「ボルトを外す」。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "空箱",
+        "reading": "からばこ",
+        "romaji": "karabako",
+        "zh": "空箱",
+        "note": "也可以說「空の箱（からのはこ）」。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "ナット",
+        "reading": "ナット",
+        "romaji": "natto",
+        "zh": "螺帽",
+        "note": "日語寫作「ナット」。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "ワッシャー",
+        "reading": "ワッシャー",
+        "romaji": "wasshā",
+        "zh": "墊圈、華司",
+        "note": "台灣現場常稱華司。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "ねじ山",
+        "reading": "ねじやま",
+        "romaji": "nejiyama",
+        "zh": "螺紋牙",
+        "note": "「山」在這裡不是指地形。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "ねじのピッチ",
+        "reading": "ねじのピッチ",
+        "romaji": "neji no pitchi",
+        "zh": "螺距",
+        "note": "指相鄰螺紋牙之間的距離。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "時刻",
+        "reading": "じこく",
+        "romaji": "jikoku",
+        "zh": "時刻",
+        "note": "指幾點幾分，不是經過的時間。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "配管",
+        "reading": "はいかん",
+        "romaji": "haikan",
+        "zh": "管路、配管",
+        "note": "本課用於指設備的管路。",
+        "level": "basic",
+        "group": "現場工具與零件"
+      },
+      {
+        "jp": "取っ手",
+        "reading": "とって",
+        "romaji": "totte",
+        "zh": "把手",
+        "note": "例如箱子或設備門上用手抓握的部分。",
+        "level": "basic",
+        "group": "現場工具與零件"
       }
     ],
     "phrases": [
@@ -14005,11 +14167,23 @@ window.JP_CAREER_V11 = {
       {
         "jp": "工場の入口はどこですか。",
         "reading": "こうじょうの いりぐちわ どこですか。",
-        "romaji": "koujouno iriguchiwa dokodesuka.",
+        "romaji": "koujouno iriguchiwa dokodesu ka.",
         "zh": "工廠的入口在哪裡？",
         "note": "「工場の入口」指工廠入口。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "工場",
+            "sound": "こうじょう",
+            "zh": "工廠"
+          },
+          {
+            "jp": "入口",
+            "sound": "いりぐち",
+            "zh": "入口"
+          }
+        ]
       },
       {
         "jp": "入口はこの建物の左です。",
@@ -14018,16 +14192,45 @@ window.JP_CAREER_V11 = {
         "zh": "入口在這棟建築的左邊。",
         "note": "「左」是左側，可對照「右」。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入口",
+            "sound": "いりぐち",
+            "zh": "入口"
+          },
+          {
+            "jp": "建物",
+            "sound": "たてもの",
+            "zh": "建築物"
+          },
+          {
+            "jp": "左",
+            "sound": "ひだり",
+            "zh": "左邊"
+          }
+        ]
       },
       {
         "jp": "集合場所も左ですか。",
         "reading": "しゅうごうばしょも ひだりですか。",
-        "romaji": "shuugoubashomo hidaridesuka.",
+        "romaji": "shuugoubashomo hidaridesu ka.",
         "zh": "集合地點也在左邊嗎？",
         "note": "「も」表示另一處是否也相同。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "集合場所",
+            "sound": "しゅうごうばしょ",
+            "zh": "集合地點"
+          },
+          {
+            "jp": "左",
+            "sound": "ひだり",
+            "zh": "左邊"
+          }
+        ]
       },
       {
         "jp": "はい、入口のそばです。",
@@ -14036,34 +14239,72 @@ window.JP_CAREER_V11 = {
         "zh": "對，就在入口旁邊。",
         "note": "「〜のそば」表示離某處很近。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入口",
+            "sound": "いりぐち",
+            "zh": "入口"
+          },
+          {
+            "jp": "そば",
+            "sound": "そば",
+            "zh": "旁邊"
+          }
+        ]
       },
       {
         "jp": "何時に集まりますか。",
         "reading": "なんじに あつまりますか。",
-        "romaji": "nanjini atsumarimasuka.",
+        "romaji": "nanjini atsumarimasu ka.",
         "zh": "幾點集合？",
         "note": "「何時に」詢問行動時間。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "何時",
+            "sound": "なんじ",
+            "zh": "幾點"
+          },
+          {
+            "jp": "集まります",
+            "sound": "あつまります",
+            "zh": "集合"
+          }
+        ]
       },
       {
         "jp": "八時にここに来てください。",
         "reading": "はちじに ここに きてください。",
-        "romaji": "hachijini kokoni kitekudasai.",
+        "romaji": "hachijini kokoni kite kudasai.",
         "zh": "請八點到這裡。",
         "note": "兩個「に」分別指時間和目的地。",
         "group": "到工廠報到",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "八時",
+            "sound": "はちじ",
+            "zh": "八點"
+          }
+        ]
       },
       {
         "jp": "更衣室はここですか。",
         "reading": "こういしつわ ここですか。",
-        "romaji": "kouishitsuwa kokodesuka.",
+        "romaji": "kouishitsuwa kokodesu ka.",
         "zh": "更衣室是這裡嗎？",
         "note": "「ここ」指目前所在的地方。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "更衣室",
+            "sound": "こういしつ",
+            "zh": "更衣室"
+          }
+        ]
       },
       {
         "jp": "はい。靴箱は外にあります。",
@@ -14072,16 +14313,35 @@ window.JP_CAREER_V11 = {
         "zh": "對。鞋櫃在外面。",
         "note": "「外にあります」表示東西位於外面。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "靴箱",
+            "sound": "くつばこ",
+            "zh": "鞋櫃"
+          }
+        ]
       },
       {
         "jp": "私のロッカーは何番ですか。",
         "reading": "わたしの ろっかーわ なんばんですか。",
-        "romaji": "watashino rokkaawa nanbandesuka.",
+        "romaji": "watashi no rokkaawa nanbandesu ka.",
         "zh": "我的置物櫃是幾號？",
         "note": "「私の」表示自己的。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ロッカー",
+            "sound": "ロッカー",
+            "zh": "置物櫃"
+          },
+          {
+            "jp": "何番",
+            "sound": "なんばん",
+            "zh": "幾號"
+          }
+        ]
       },
       {
         "jp": "十番です。番号は上にあります。",
@@ -14090,16 +14350,35 @@ window.JP_CAREER_V11 = {
         "zh": "是十號。號碼標在上面。",
         "note": "「十番」是第十號。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "十番",
+            "sound": "じゅうばん",
+            "zh": "十號"
+          },
+          {
+            "jp": "番号",
+            "sound": "ばんごう",
+            "zh": "號碼、編號"
+          }
+        ]
       },
       {
         "jp": "この鍵でいいですか。",
         "reading": "この かぎで いいですか。",
-        "romaji": "kono kagide iidesuka.",
+        "romaji": "kono kagide ii desu ka.",
         "zh": "用這把鑰匙可以嗎？",
         "note": "「〜でいいですか」用於確認選擇是否合適。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "鍵",
+            "sound": "かぎ",
+            "zh": "鑰匙"
+          }
+        ]
       },
       {
         "jp": "はい、その鍵です。",
@@ -14108,16 +14387,30 @@ window.JP_CAREER_V11 = {
         "zh": "對，就是那把鑰匙。",
         "note": "對方拿著的東西，可用「その」。",
         "group": "更衣室和置物櫃",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "鍵",
+            "sound": "かぎ",
+            "zh": "鑰匙"
+          }
+        ]
       },
       {
         "jp": "今日の班長はだれですか。",
         "reading": "きょうの はんちょうわ だれですか。",
-        "romaji": "kyouno hanchouwa daredesuka.",
+        "romaji": "kyouno hanchouwa daredesu ka.",
         "zh": "今天的班長是誰？",
         "note": "「だれですか」詢問是哪個人。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "班長",
+            "sound": "はんちょう",
+            "zh": "班長"
+          }
+        ]
       },
       {
         "jp": "今日は高橋さんです。",
@@ -14126,16 +14419,30 @@ window.JP_CAREER_V11 = {
         "zh": "今天是高橋。",
         "note": "「今日は」把話題限定在今天。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "高橋さん",
+            "sound": "たかはしさん",
+            "zh": "高橋先生／小姐"
+          }
+        ]
       },
       {
         "jp": "高橋さんはどこにいますか。",
         "reading": "たかはしさんわ どこに いますか。",
-        "romaji": "takahashisanwa dokoni imasuka.",
+        "romaji": "takahashisanwa dokoni imasu ka.",
         "zh": "高橋在哪裡？",
         "note": "問人的所在，用「います」。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "高橋さん",
+            "sound": "たかはしさん",
+            "zh": "高橋先生／小姐"
+          }
+        ]
       },
       {
         "jp": "今は事務所にいます。",
@@ -14144,7 +14451,14 @@ window.JP_CAREER_V11 = {
         "zh": "現在在辦公室。",
         "note": "「事務所に」指出所在處。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "事務所",
+            "sound": "じむしょ",
+            "zh": "辦公室"
+          }
+        ]
       },
       {
         "jp": "ありがとうございます。行ってきます。",
@@ -14153,7 +14467,14 @@ window.JP_CAREER_V11 = {
         "zh": "謝謝。我去一趟就回來。",
         "note": "「行ってきます」表示出發之後會回來。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "行ってきます",
+            "sound": "いってきます",
+            "zh": "我去一趟就回來"
+          }
+        ]
       },
       {
         "jp": "はい、気をつけて。",
@@ -14162,16 +14483,35 @@ window.JP_CAREER_V11 = {
         "zh": "好，路上小心。",
         "note": "「気をつけて」是提醒對方注意。",
         "group": "找到值班同事",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "気をつけて",
+            "sound": "きをつけて",
+            "zh": "請小心"
+          }
+        ]
       },
       {
-        "jp": "箱はどの色ですか。",
-        "reading": "はこわ どの いろですか。",
-        "romaji": "hakowa dono irodesuka.",
-        "zh": "是哪種顏色的箱子？",
-        "note": "「どの色」問哪一種顏色。",
+        "jp": "何色の箱ですか。",
+        "reading": "なにいろの はこですか。",
+        "romaji": "naniiro no hako desu ka.",
+        "zh": "是什麼顏色的箱子？",
+        "note": "「何色」詢問顏色，念「なにいろ」。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "何色",
+            "sound": "なにいろ",
+            "zh": "什麼顏色"
+          },
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          }
+        ]
       },
       {
         "jp": "青い箱です。",
@@ -14180,16 +14520,40 @@ window.JP_CAREER_V11 = {
         "zh": "是藍色的箱子。",
         "note": "「青い」要放在「箱」前面。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "青い",
+            "sound": "あおい",
+            "zh": "藍色的"
+          },
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          }
+        ]
       },
       {
         "jp": "下の棚にある箱ですか。",
         "reading": "したの たなに ある はこですか。",
-        "romaji": "shitano tanani aru hakodesuka.",
+        "romaji": "shitano tanani aru hakodesu ka.",
         "zh": "是下層架子上的箱子嗎？",
         "note": "「〜にある箱」指位在某處的箱子。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "下の棚",
+            "sound": "したのたな",
+            "zh": "下層架子"
+          },
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          }
+        ]
       },
       {
         "jp": "はい、その箱です。",
@@ -14198,25 +14562,51 @@ window.JP_CAREER_V11 = {
         "zh": "對，就是那個箱子。",
         "note": "用「その」指對方找到的物品。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "その箱",
+            "sound": "そのはこ",
+            "zh": "那個箱子"
+          }
+        ]
       },
       {
         "jp": "中に何か入っていますか。",
         "reading": "なかに なにか はいっていますか。",
-        "romaji": "nakani nanika haitteimasuka.",
+        "romaji": "nakani nanika haitte imasuka.",
         "zh": "裡面有裝東西嗎？",
         "note": "「入っています」表示裡面裝有某物。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入っています",
+            "sound": "はいっています",
+            "zh": "裝在裡面、放在裡面"
+          }
+        ]
       },
       {
         "jp": "いいえ、空の箱です。",
         "reading": "いいえ、からの はこです。",
-        "romaji": "iie, karano hakodesu.",
+        "romaji": "iie, kara no hako desu.",
         "zh": "沒有，是空箱。",
         "note": "「空の箱」的「空」念「から」。",
         "group": "確認箱子的顏色",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "空",
+            "sound": "から",
+            "zh": "空的（指容器內沒有東西）"
+          },
+          {
+            "jp": "空の箱",
+            "sound": "からのはこ",
+            "zh": "空箱"
+          }
+        ]
       },
       {
         "jp": "この台に水があります。",
@@ -14225,16 +14615,35 @@ window.JP_CAREER_V11 = {
         "zh": "這個台面上有水。",
         "note": "「〜に水があります」只陳述看到的情況。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "台",
+            "sound": "だい",
+            "zh": "工作台、台子（依情境）"
+          },
+          {
+            "jp": "水",
+            "sound": "みず",
+            "zh": "水"
+          }
+        ]
       },
       {
         "jp": "どの台ですか。",
         "reading": "どの だいですか。",
-        "romaji": "dono daidesuka.",
+        "romaji": "dono daidesu ka.",
         "zh": "是哪一個台子？",
         "note": "「どの」要接名詞。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "台",
+            "sound": "だい",
+            "zh": "工作台、台子（依情境）"
+          }
+        ]
       },
       {
         "jp": "ドアの近くの台です。",
@@ -14243,7 +14652,24 @@ window.JP_CAREER_V11 = {
         "zh": "是靠近門的那個台子。",
         "note": "「〜の近く」表示在附近。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ドア",
+            "sound": "ドア",
+            "zh": "門"
+          },
+          {
+            "jp": "近く",
+            "sound": "ちかく",
+            "zh": "附近"
+          },
+          {
+            "jp": "台",
+            "sound": "だい",
+            "zh": "工作台、台子（依情境）"
+          }
+        ]
       },
       {
         "jp": "いつ見つけましたか。",
@@ -14252,7 +14678,14 @@ window.JP_CAREER_V11 = {
         "zh": "什麼時候發現的？",
         "note": "「いつ」可問事件發生或發現的時間。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "見つけました",
+            "sound": "みつけました",
+            "zh": "找到了、發現了"
+          }
+        ]
       },
       {
         "jp": "さっきです。原因は分かりません。",
@@ -14261,7 +14694,24 @@ window.JP_CAREER_V11 = {
         "zh": "剛才。不知道原因。",
         "note": "「分かりません」明確表示目前不知道。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "さっき",
+            "sound": "さっき",
+            "zh": "剛才"
+          },
+          {
+            "jp": "原因",
+            "sound": "げんいん",
+            "zh": "原因"
+          },
+          {
+            "jp": "分かりません",
+            "sound": "わかりません",
+            "zh": "不知道、不明白"
+          }
+        ]
       },
       {
         "jp": "分かりました。班長に伝えます。",
@@ -14270,16 +14720,45 @@ window.JP_CAREER_V11 = {
         "zh": "知道了。我會告訴班長。",
         "note": "「〜に伝えます」表示轉告某人。",
         "group": "報告桌面有水",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "分かりました",
+            "sound": "わかりました",
+            "zh": "知道了、明白了"
+          },
+          {
+            "jp": "班長",
+            "sound": "はんちょう",
+            "zh": "班長"
+          },
+          {
+            "jp": "伝えます",
+            "sound": "つたえます",
+            "zh": "轉告、告知"
+          }
+        ]
       },
       {
         "jp": "箱はいくつありますか。",
         "reading": "はこわ いくつ ありますか。",
-        "romaji": "hakowa ikutsu arimasuka.",
+        "romaji": "hakowa ikutsu arimasu ka.",
         "zh": "有幾個箱子？",
         "note": "「いくつ」詢問物品數量。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "いくつ",
+            "sound": "いくつ",
+            "zh": "幾個"
+          }
+        ]
       },
       {
         "jp": "箱は四つあります。",
@@ -14288,16 +14767,40 @@ window.JP_CAREER_V11 = {
         "zh": "有四個箱子。",
         "note": "「四つ」念「よっつ」。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "四つ",
+            "sound": "よっつ",
+            "zh": "四個"
+          }
+        ]
       },
       {
         "jp": "トレーも四つありますか。",
         "reading": "とれーも よっつ ありますか。",
-        "romaji": "toreemo yottsu arimasuka.",
+        "romaji": "toreemo yottsu arimasu ka.",
         "zh": "托盤也有四個嗎？",
         "note": "「も」問另一類物品是否為同樣數量。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "トレー",
+            "sound": "トレー",
+            "zh": "托盤"
+          },
+          {
+            "jp": "四つ",
+            "sound": "よっつ",
+            "zh": "四個"
+          }
+        ]
       },
       {
         "jp": "いいえ、トレーは二つです。",
@@ -14306,7 +14809,19 @@ window.JP_CAREER_V11 = {
         "zh": "不是，托盤有兩個。",
         "note": "「二つ」念「ふたつ」。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "トレー",
+            "sound": "トレー",
+            "zh": "托盤"
+          },
+          {
+            "jp": "二つ",
+            "sound": "ふたつ",
+            "zh": "兩個"
+          }
+        ]
       },
       {
         "jp": "箱が四つ、トレーが二つですね。",
@@ -14315,61 +14830,145 @@ window.JP_CAREER_V11 = {
         "zh": "箱子四個，托盤兩個，對吧？",
         "note": "用「ですね」把兩個數量都確認一次。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "四つ",
+            "sound": "よっつ",
+            "zh": "四個"
+          },
+          {
+            "jp": "トレー",
+            "sound": "トレー",
+            "zh": "托盤"
+          },
+          {
+            "jp": "二つ",
+            "sound": "ふたつ",
+            "zh": "兩個"
+          }
+        ]
       },
       {
         "jp": "はい、ここに数を書いてください。",
         "reading": "はい、ここに かずお かいてください。",
-        "romaji": "hai, kokoni kazuo kaitekudasai.",
+        "romaji": "hai, kokoni kazuo kaite kudasai.",
         "zh": "對，請把數量寫在這裡。",
         "note": "「数」在這裡指物品的數量。",
         "group": "數盒子和托盤",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "数",
+            "sound": "かず",
+            "zh": "數量"
+          }
+        ]
       },
       {
         "jp": "この用紙を見てください。",
         "reading": "この ようしお みてください。",
-        "romaji": "kono youshio mitekudasai.",
+        "romaji": "kono youshio mite kudasai.",
         "zh": "請看這張表。",
         "note": "「〜を見てください」請對方看某物。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "用紙",
+            "sound": "ようし",
+            "zh": "表單、用紙"
+          },
+          {
+            "jp": "見てください",
+            "sound": "みてください",
+            "zh": "請看"
+          }
+        ]
       },
       {
-        "jp": "はい。どこが分かりませんか。",
-        "reading": "はい。どこが わかりませんか。",
-        "romaji": "hai. dokoga wakarimasenka.",
-        "zh": "好。哪裡不懂？",
-        "note": "「どこが」在此問哪個部分。",
+        "jp": "はい。どの欄ですか。",
+        "reading": "はい。どの らんですか。",
+        "romaji": "hai. dono ran desu ka.",
+        "zh": "好，是哪一欄？",
+        "note": "「どの」後面接名詞；「どの欄」指哪一欄。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "欄",
+            "sound": "らん",
+            "zh": "欄位"
+          }
+        ]
       },
       {
         "jp": "日付はどこに書きますか。",
         "reading": "ひづけわ どこに かきますか。",
-        "romaji": "hizukewa dokoni kakimasuka.",
+        "romaji": "hizukewa dokoni kakimasu ka.",
         "zh": "日期要寫在哪裡？",
         "note": "「どこに書きますか」問書寫位置。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "日付",
+            "sound": "ひづけ",
+            "zh": "日期"
+          },
+          {
+            "jp": "書きます",
+            "sound": "かきます",
+            "zh": "填寫"
+          }
+        ]
       },
       {
         "jp": "一番上の欄に書いてください。",
         "reading": "いちばん うえの らんに かいてください。",
-        "romaji": "ichiban ueno ranni kaitekudasai.",
+        "romaji": "ichiban ueno ranni kaite kudasai.",
         "zh": "請寫在最上面一欄。",
         "note": "「一番上」指最上方。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "一番上",
+            "sound": "いちばんうえ",
+            "zh": "最上方"
+          },
+          {
+            "jp": "欄",
+            "sound": "らん",
+            "zh": "欄位"
+          }
+        ]
       },
       {
         "jp": "名前もその欄に書きますか。",
         "reading": "なまえも その らんに かきますか。",
-        "romaji": "namaemo sono ranni kakimasuka.",
+        "romaji": "namaemo sono ranni kakimasu ka.",
         "zh": "名字也要寫在那一欄嗎？",
         "note": "「同じ欄」也能表達同一欄。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "名前",
+            "sound": "なまえ",
+            "zh": "姓名"
+          },
+          {
+            "jp": "欄",
+            "sound": "らん",
+            "zh": "欄位"
+          },
+          {
+            "jp": "書きます",
+            "sound": "かきます",
+            "zh": "填寫"
+          }
+        ]
       },
       {
         "jp": "名前はその下に書きます。",
@@ -14378,16 +14977,40 @@ window.JP_CAREER_V11 = {
         "zh": "名字寫在那一欄的下方。",
         "note": "「その下」承接前面提到的位置。",
         "group": "請同事一起看確認單",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "名前",
+            "sound": "なまえ",
+            "zh": "姓名"
+          },
+          {
+            "jp": "その下",
+            "sound": "そのした",
+            "zh": "那個位置的下方"
+          },
+          {
+            "jp": "書きます",
+            "sound": "かきます",
+            "zh": "填寫"
+          }
+        ]
       },
       {
         "jp": "ここで待ってもいいですか。",
         "reading": "ここで まっても いいですか。",
-        "romaji": "kokode mattemo iidesuka.",
+        "romaji": "kokode matte mo ii desu ka.",
         "zh": "可以在這裡等嗎？",
         "note": "「ここで」指等待的地方。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "待ってもいいですか",
+            "sound": "まってもいいですか",
+            "zh": "可以等候嗎"
+          }
+        ]
       },
       {
         "jp": "はい、こちらの椅子をどうぞ。",
@@ -14396,7 +15019,19 @@ window.JP_CAREER_V11 = {
         "zh": "可以，這邊請坐。",
         "note": "「どうぞ」是請對方使用或接受。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "椅子",
+            "sound": "いす",
+            "zh": "椅子"
+          },
+          {
+            "jp": "どうぞ",
+            "sound": "どうぞ",
+            "zh": "請（用於請對方使用或接受）"
+          }
+        ]
       },
       {
         "jp": "奥の部屋にも入れますか。",
@@ -14405,7 +15040,24 @@ window.JP_CAREER_V11 = {
         "zh": "裡面的房間也可以進去嗎？",
         "note": "「入れますか」在這裡詢問是否獲准進入。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "奥",
+            "sound": "おく",
+            "zh": "裡面、深處"
+          },
+          {
+            "jp": "部屋",
+            "sound": "へや",
+            "zh": "房間"
+          },
+          {
+            "jp": "入れます",
+            "sound": "はいれます",
+            "zh": "可以進入"
+          }
+        ]
       },
       {
         "jp": "いいえ、入らないでください。",
@@ -14414,7 +15066,14 @@ window.JP_CAREER_V11 = {
         "zh": "不可以，請不要進去。",
         "note": "「〜ないでください」表示請勿做某事。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入らないでください",
+            "sound": "はいらないでください",
+            "zh": "請不要進入"
+          }
+        ]
       },
       {
         "jp": "では、ここで待ちます。",
@@ -14423,7 +15082,14 @@ window.JP_CAREER_V11 = {
         "zh": "那我就在這裡等。",
         "note": "「では」表示根據前一句來決定下一步。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "待ちます",
+            "sound": "まちます",
+            "zh": "等候"
+          }
+        ]
       },
       {
         "jp": "ありがとうございます。担当の人を呼びます。",
@@ -14432,7 +15098,19 @@ window.JP_CAREER_V11 = {
         "zh": "謝謝。我去叫負責的人。",
         "note": "「人を呼びます」表示去叫某人過來。",
         "group": "到訪客休息區",
-        "level": "basic"
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "担当の人",
+            "sound": "たんとうのひと",
+            "zh": "負責人"
+          },
+          {
+            "jp": "呼びます",
+            "sound": "よびます",
+            "zh": "叫某人過來"
+          }
+        ]
       },
       {
         "jp": "この部品は今、倉庫に何個ありますか。",
@@ -15324,7 +16002,2625 @@ window.JP_CAREER_V11 = {
         "note": "「その二件」接指對方剛說的兩個項目。",
         "group": "下班前的交接短箋",
         "level": "middle"
+      },
+      {
+        "jp": "安全靴は必要ですか。",
+        "reading": "あんぜんぐつわ ひつようですか。",
+        "romaji": "anzengutsuwa hitsuyoudesu ka.",
+        "zh": "需要穿安全鞋嗎？",
+        "note": "「必要ですか」用來確認是否需要。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "安全靴",
+            "sound": "あんぜんぐつ",
+            "zh": "安全鞋"
+          },
+          {
+            "jp": "必要",
+            "sound": "ひつよう",
+            "zh": "需要、必要"
+          }
+        ]
+      },
+      {
+        "jp": "はい、安全靴を履いてください。",
+        "reading": "はい、あんぜんぐつお はいてください。",
+        "romaji": "hai, anzengutsuo haite kudasai.",
+        "zh": "要，請穿安全鞋。",
+        "note": "鞋子用「履く」。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "安全靴",
+            "sound": "あんぜんぐつ",
+            "zh": "安全鞋"
+          },
+          {
+            "jp": "履いてください",
+            "sound": "はいてください",
+            "zh": "請穿上（鞋、襪等）"
+          }
+        ]
+      },
+      {
+        "jp": "手袋はどこですか。",
+        "reading": "てぶくろわ どこですか。",
+        "romaji": "tebukurowa dokodesu ka.",
+        "zh": "手套在哪裡？",
+        "note": "「どこですか」詢問地點。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "手袋",
+            "sound": "てぶくろ",
+            "zh": "手套"
+          }
+        ]
+      },
+      {
+        "jp": "入り口の棚にあります。",
+        "reading": "いりぐちの たなに あります。",
+        "romaji": "iriguchino tanani arimasu.",
+        "zh": "在入口的架子上。",
+        "note": "「～にあります」說明物品的位置。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入り口",
+            "sound": "いりぐち",
+            "zh": "入口"
+          },
+          {
+            "jp": "棚",
+            "sound": "たな",
+            "zh": "層架、架子"
+          }
+        ]
+      },
+      {
+        "jp": "この手袋でいいですか。",
+        "reading": "この てぶくろで いいですか。",
+        "romaji": "kono tebukurode ii desu ka.",
+        "zh": "用這副手套可以嗎？",
+        "note": "「～でいいですか」用來確認所選物品。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "手袋",
+            "sound": "てぶくろ",
+            "zh": "手套"
+          }
+        ]
+      },
+      {
+        "jp": "作業の前に、班長に聞きましょう。",
+        "reading": "さぎょうの まえに、はんちょうに ききましょう。",
+        "romaji": "sagyouno maeni, hanchouni kikimashou.",
+        "zh": "作業前先問一下班長吧。",
+        "note": "「～の前に」表示先做的事。",
+        "group": "防護具確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "作業",
+            "sound": "さぎょう",
+            "zh": "作業"
+          },
+          {
+            "jp": "前に",
+            "sound": "まえに",
+            "zh": "在……之前"
+          },
+          {
+            "jp": "班長",
+            "sound": "はんちょう",
+            "zh": "班長"
+          },
+          {
+            "jp": "聞きましょう",
+            "sound": "ききましょう",
+            "zh": "我們問一下吧"
+          }
+        ]
+      },
+      {
+        "jp": "機械はどこから入れますか。",
+        "reading": "きかいわ どこから いれますか。",
+        "romaji": "kikaiwa dokokara iremasuka.",
+        "zh": "機器從哪裡搬進去？",
+        "note": "「どこから」問起點。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "機械",
+            "sound": "きかい",
+            "zh": "機器、設備"
+          },
+          {
+            "jp": "入れます（搬入）",
+            "sound": "いれます",
+            "zh": "把物品搬進去；不同於「入れます（はいれます）」＝可以進入"
+          }
+        ]
+      },
+      {
+        "jp": "奥のドアから入れます。",
+        "reading": "おくの ドアから いれます。",
+        "romaji": "okuno doakara iremasu.",
+        "zh": "從裡面的門搬進去。",
+        "note": "「奥」指離入口比較遠的地方。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "奥",
+            "sound": "おく",
+            "zh": "裡面、深處"
+          },
+          {
+            "jp": "入れます（搬入）",
+            "sound": "いれます",
+            "zh": "把物品搬進去；不同於「入れます（はいれます）」＝可以進入"
+          }
+        ]
+      },
+      {
+        "jp": "置く場所はここですか。",
+        "reading": "おく ばしょわ ここですか。",
+        "romaji": "oku bashowa kokodesu ka.",
+        "zh": "是放在這裡嗎？",
+        "note": "「置く場所」是放置地點。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "置く場所",
+            "sound": "おくばしょ",
+            "zh": "放置位置"
+          }
+        ]
+      },
+      {
+        "jp": "いいえ、右の白い線の内側です。",
+        "reading": "いいえ、みぎの しろい せんの うちがわです。",
+        "romaji": "iie, migino shiroi senno uchigawadesu.",
+        "zh": "不是，是右邊白線的內側。",
+        "note": "「内側」是裡面；「外側」是外面。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "右",
+            "sound": "みぎ",
+            "zh": "右邊"
+          },
+          {
+            "jp": "白い線",
+            "sound": "しろいせん",
+            "zh": "白線"
+          },
+          {
+            "jp": "内側",
+            "sound": "うちがわ",
+            "zh": "內側"
+          }
+        ]
+      },
+      {
+        "jp": "この箱は手前に置きますか。",
+        "reading": "この はこわ てまえに おきますか。",
+        "romaji": "kono hakowa temaeni okimasu ka.",
+        "zh": "這個箱子要放在靠近我們這邊嗎？",
+        "note": "「手前」指靠近自己的一側。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "手前",
+            "sound": "てまえ",
+            "zh": "靠近自己的一側"
+          },
+          {
+            "jp": "前に",
+            "sound": "まえに",
+            "zh": "在……之前"
+          }
+        ]
+      },
+      {
+        "jp": "通路は空けておいてください。",
+        "reading": "つうろわ あけておいてください。",
+        "romaji": "tsuurowa aketeoite kudasai.",
+        "zh": "請把通道空出來。",
+        "note": "這裡的「空ける」念「あける」。",
+        "group": "搬入位置確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "通路",
+            "sound": "つうろ",
+            "zh": "通道"
+          },
+          {
+            "jp": "空けておいてください",
+            "sound": "あけておいてください",
+            "zh": "請保持淨空"
+          }
+        ]
+      },
+      {
+        "jp": "スパナを借りてもいいですか。",
+        "reading": "スパナお かりても いいですか。",
+        "romaji": "supanao karitemo ii desu ka.",
+        "zh": "可以借一下開口扳手嗎？",
+        "note": "「借りてもいいですか」是借用前的問法。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "スパナ",
+            "sound": "スパナ",
+            "zh": "開口扳手"
+          },
+          {
+            "jp": "借りてもいいですか",
+            "sound": "かりてもいいですか",
+            "zh": "可以借用嗎"
+          }
+        ]
+      },
+      {
+        "jp": "上の引き出しに入っています。",
+        "reading": "うえの ひきだしに はいっています。",
+        "romaji": "ueno hikidashini haitte imasu.",
+        "zh": "放在上面的抽屜裡。",
+        "note": "「引き出し」是抽屜。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "引き出し",
+            "sound": "ひきだし",
+            "zh": "抽屜"
+          },
+          {
+            "jp": "入っています",
+            "sound": "はいっています",
+            "zh": "裝在裡面、放在裡面"
+          }
+        ]
+      },
+      {
+        "jp": "小さいほうはどれですか。",
+        "reading": "ちいさい ほうわ どれですか。",
+        "romaji": "chiisai houwa doredesu ka.",
+        "zh": "比較小的是哪一支？",
+        "note": "「小さいほう」用來比較兩個物品。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "小さいほう",
+            "sound": "ちいさいほう",
+            "zh": "比較小的那一個"
+          }
+        ]
+      },
+      {
+        "jp": "左にあるスパナです。",
+        "reading": "ひだりに ある スパナです。",
+        "romaji": "hidarini aru supanadesu.",
+        "zh": "是在左邊的那支開口扳手。",
+        "note": "「左にある」表示在左邊。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "左",
+            "sound": "ひだり",
+            "zh": "左邊"
+          },
+          {
+            "jp": "スパナ",
+            "sound": "スパナ",
+            "zh": "開口扳手"
+          }
+        ]
+      },
+      {
+        "jp": "どこに返せばいいですか。",
+        "reading": "どこに かえせば いいですか。",
+        "romaji": "dokoni kaeseba ii desu ka.",
+        "zh": "要還到哪裡呢？",
+        "note": "「返す」表示歸還。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "返せばいいですか",
+            "sound": "かえせばいいですか",
+            "zh": "要怎麼／在哪裡歸還"
+          }
+        ]
+      },
+      {
+        "jp": "使ったら、元の場所に戻してください。",
+        "reading": "つかったら、もとの ばしょに もどしてください。",
+        "romaji": "tsukattara, motono bashoni modoshite kudasai.",
+        "zh": "用完後，請放回原位。",
+        "note": "「元の場所」是原先的位置。",
+        "group": "找工具並歸還",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "元の場所",
+            "sound": "もとのばしょ",
+            "zh": "原位"
+          },
+          {
+            "jp": "戻してください",
+            "sound": "もどしてください",
+            "zh": "請放回去"
+          }
+        ]
+      },
+      {
+        "jp": "いつもと違う音がします。",
+        "reading": "いつもと ちがう おとが します。",
+        "romaji": "itsumoto chigau otoga shimasu.",
+        "zh": "聲音和平常不一樣。",
+        "note": "「音がします」表示聽見聲音。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "いつもと違う",
+            "sound": "いつもとちがう",
+            "zh": "和平常不一樣"
+          },
+          {
+            "jp": "違う音",
+            "sound": "ちがうおと",
+            "zh": "不一樣的聲音"
+          }
+        ]
+      },
+      {
+        "jp": "音はどこから聞こえますか。",
+        "reading": "おとわ どこから きこえますか。",
+        "romaji": "otowa dokokara kikoemasuka.",
+        "zh": "聲音從哪裡傳來？",
+        "note": "「聞こえます」指自然聽到。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "音",
+            "sound": "おと",
+            "zh": "聲音"
+          },
+          {
+            "jp": "聞こえます",
+            "sound": "きこえます",
+            "zh": "聽得到"
+          }
+        ]
+      },
+      {
+        "jp": "モーターの近くからです。",
+        "reading": "モーターの ちかくからです。",
+        "romaji": "mōtāno chikakukaradesu.",
+        "zh": "是從馬達附近傳來的。",
+        "note": "「近く」表示附近。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "モーター",
+            "sound": "モーター",
+            "zh": "馬達"
+          },
+          {
+            "jp": "近く",
+            "sound": "ちかく",
+            "zh": "附近"
+          }
+        ]
+      },
+      {
+        "jp": "今も聞こえますか。",
+        "reading": "いまも きこえますか。",
+        "romaji": "imamo kikoemasuka.",
+        "zh": "現在還聽得到嗎？",
+        "note": "「今も」表示現在仍然如此。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "聞こえます",
+            "sound": "きこえます",
+            "zh": "聽得到"
+          }
+        ]
+      },
+      {
+        "jp": "いいえ、今は聞こえません。",
+        "reading": "いいえ、いまわ きこえません。",
+        "romaji": "iie, imawa kikoemasen.",
+        "zh": "沒有，現在聽不到了。",
+        "note": "「聞こえません」是聽不到。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "聞こえません",
+            "sound": "きこえません",
+            "zh": "聽不到"
+          }
+        ]
+      },
+      {
+        "jp": "班長にもこの音のことを伝えましょう。",
+        "reading": "はんちょうにも この おとの ことお つたえましょう。",
+        "romaji": "hanchounimo kono otono kotoo tsutaemashou.",
+        "zh": "也把這個聲音的事告訴班長吧。",
+        "note": "「～にも」表示也告知另一位對象。",
+        "group": "回報不尋常的聲音",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "班長",
+            "sound": "はんちょう",
+            "zh": "班長"
+          },
+          {
+            "jp": "音",
+            "sound": "おと",
+            "zh": "聲音"
+          }
+        ]
+      },
+      {
+        "jp": "この画面の数字を見てください。",
+        "reading": "この がめんの すうじお みてください。",
+        "romaji": "kono gamenno suujio mite kudasai.",
+        "zh": "請看這個畫面上的數字。",
+        "note": "「数字を見てください」是請對方看數字。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "画面",
+            "sound": "がめん",
+            "zh": "畫面"
+          },
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          },
+          {
+            "jp": "見てください",
+            "sound": "みてください",
+            "zh": "請看"
+          }
+        ]
+      },
+      {
+        "jp": "上の数字ですか、下の数字ですか。",
+        "reading": "うえの すうじですか、したの すうじですか。",
+        "romaji": "ueno suujidesu ka, shitano suujidesu ka.",
+        "zh": "是上面的數字，還是下面的？",
+        "note": "「Aですか、Bですか」用於兩個選項。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          }
+        ]
+      },
+      {
+        "jp": "右上の数字を読んでください。",
+        "reading": "みぎうえの すうじお よんでください。",
+        "romaji": "migiue no sūji o yonde kudasai.",
+        "zh": "請讀出右上角的數字。",
+        "note": "「右上」指右上角；「読んでください」是請對方讀出來。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "右上",
+            "sound": "みぎうえ",
+            "zh": "右上角"
+          },
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          },
+          {
+            "jp": "読んでください",
+            "sound": "よんでください",
+            "zh": "請讀出來"
+          }
+        ]
+      },
+      {
+        "jp": "ここに書けばいいですか。",
+        "reading": "ここに かけば いいですか。",
+        "romaji": "kokoni kakeba ii desu ka.",
+        "zh": "寫在這裡就可以嗎？",
+        "note": "「～ばいいですか」用來問怎麼做。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "書けばいいですか",
+            "sound": "かけばいいですか",
+            "zh": "寫在……就可以嗎"
+          }
+        ]
+      },
+      {
+        "jp": "数字の横に、時刻も書いてください。",
+        "reading": "すうじの よこに、じこくも かいてください。",
+        "romaji": "sūji no yoko ni, jikoku mo kaite kudasai.",
+        "zh": "請在數字旁邊也記下時刻。",
+        "note": "「時刻」是幾點幾分，不是經過多久。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          },
+          {
+            "jp": "横",
+            "sound": "よこ",
+            "zh": "旁邊、側面"
+          },
+          {
+            "jp": "時刻",
+            "sound": "じこく",
+            "zh": "時刻、幾點幾分"
+          }
+        ]
+      },
+      {
+        "jp": "書いた数字を一緒に見てもらえますか。",
+        "reading": "かいた すうじお いっしょに みて もらえますか。",
+        "romaji": "kaita suujio isshoni mite moraemasuka.",
+        "zh": "可以一起看一下我記的數字嗎？",
+        "note": "「～てもらえますか」是請對方幫忙。",
+        "group": "看儀表並記錄",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          },
+          {
+            "jp": "一緒に",
+            "sound": "いっしょに",
+            "zh": "一起"
+          },
+          {
+            "jp": "見てもらえますか",
+            "sound": "みてもらえますか",
+            "zh": "可以請你幫我看一下嗎"
+          }
+        ]
+      },
+      {
+        "jp": "箱のラベルを見せてください。",
+        "reading": "はこの ラベルお みせてください。",
+        "romaji": "hakono raberuo misete kudasai.",
+        "zh": "請讓我看看箱上的標籤。",
+        "note": "「ラベル」是標籤。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "ラベル",
+            "sound": "ラベル",
+            "zh": "標籤"
+          },
+          {
+            "jp": "見せてください",
+            "sound": "みせてください",
+            "zh": "請讓我看看"
+          }
+        ]
+      },
+      {
+        "jp": "ラベルは箱の横にあります。",
+        "reading": "ラベルわ はこの よこに あります。",
+        "romaji": "raberuwa hakono yokoni arimasu.",
+        "zh": "標籤在箱子側面。",
+        "note": "「横」在這裡指箱子的側面。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ラベル",
+            "sound": "ラベル",
+            "zh": "標籤"
+          },
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "横",
+            "sound": "よこ",
+            "zh": "旁邊、側面"
+          }
+        ]
+      },
+      {
+        "jp": "この番号で合っていますか。",
+        "reading": "この ばんごうで あっていますか。",
+        "romaji": "kono bangoude atteimasu ka.",
+        "zh": "這個編號對嗎？",
+        "note": "「合っていますか」用來確認是否正確。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "この番号",
+            "sound": "このばんごう",
+            "zh": "這個號碼"
+          },
+          {
+            "jp": "合っています",
+            "sound": "あっています",
+            "zh": "正確、相符"
+          }
+        ]
+      },
+      {
+        "jp": "最後の数字が違います。",
+        "reading": "さいごの すうじが ちがいます。",
+        "romaji": "saigono suujiga chigaimasu.",
+        "zh": "最後一個數字不一樣。",
+        "note": "「違います」表示不相同。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "最後",
+            "sound": "さいご",
+            "zh": "最後"
+          },
+          {
+            "jp": "数字",
+            "sound": "すうじ",
+            "zh": "數字"
+          },
+          {
+            "jp": "違います",
+            "sound": "ちがいます",
+            "zh": "不同、不對"
+          }
+        ]
+      },
+      {
+        "jp": "もう一度、伝票を見ます。",
+        "reading": "もう いちど、でんぴょうお みます。",
+        "romaji": "mou ichido, denpyouo mimasu.",
+        "zh": "我再看一次單據。",
+        "note": "「もう一度」是再一次。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "もう一度",
+            "sound": "もういちど",
+            "zh": "再一次"
+          },
+          {
+            "jp": "伝票",
+            "sound": "でんぴょう",
+            "zh": "單據"
+          }
+        ]
+      },
+      {
+        "jp": "分かったら、教えてください。",
+        "reading": "わかったら、おしえてください。",
+        "romaji": "wakattara, oshiete kudasai.",
+        "zh": "知道結果後，請告訴我。",
+        "note": "「分かったら」是知道答案或結果之後。",
+        "group": "核對外箱標籤",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "分かったら",
+            "sound": "わかったら",
+            "zh": "知道結果之後"
+          },
+          {
+            "jp": "教えてください",
+            "sound": "おしえてください",
+            "zh": "請告訴我"
+          }
+        ]
+      },
+      {
+        "jp": "この台はもう拭きましたか。",
+        "reading": "この だいわ もう ふきましたか。",
+        "romaji": "kono daiwa mou fukimashitaka.",
+        "zh": "這張工作檯已經擦過了嗎？",
+        "note": "「拭く」是擦拭。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "台",
+            "sound": "だい",
+            "zh": "工作台、台子（依情境）"
+          },
+          {
+            "jp": "拭きました",
+            "sound": "ふきました",
+            "zh": "已擦拭"
+          }
+        ]
+      },
+      {
+        "jp": "いいえ、まだ拭いていません。",
+        "reading": "いいえ、まだ ふいていません。",
+        "romaji": "iie, mada fuite imasen.",
+        "zh": "沒有，還沒擦。",
+        "note": "「まだ～ていません」表示還沒做。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "まだ",
+            "sound": "まだ",
+            "zh": "還、尚未"
+          },
+          {
+            "jp": "拭いていません",
+            "sound": "ふいていません",
+            "zh": "還沒擦拭"
+          }
+        ]
+      },
+      {
+        "jp": "きれいな布はありますか。",
+        "reading": "きれいな ぬのわ ありますか。",
+        "romaji": "kireina nunowa arimasu ka.",
+        "zh": "有乾淨的布嗎？",
+        "note": "「布」是布。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "布",
+            "sound": "ぬの",
+            "zh": "布、抹布（本句）"
+          }
+        ]
+      },
+      {
+        "jp": "青いかごに入っています。",
+        "reading": "あおい かごに はいっています。",
+        "romaji": "aoi kagoni haitte imasu.",
+        "zh": "放在藍色的籃子裡。",
+        "note": "「かご」是籃子。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "青い",
+            "sound": "あおい",
+            "zh": "藍色的"
+          },
+          {
+            "jp": "かご",
+            "sound": "かご",
+            "zh": "籃子"
+          },
+          {
+            "jp": "入っています",
+            "sound": "はいっています",
+            "zh": "裝在裡面、放在裡面"
+          }
+        ]
+      },
+      {
+        "jp": "このごみはどこに捨てますか。",
+        "reading": "この ごみわ どこに すてますか。",
+        "romaji": "kono gomiwa dokoni sutemasuka.",
+        "zh": "這些垃圾要丟在哪裡？",
+        "note": "「捨てる」是丟掉。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ごみ",
+            "sound": "ごみ",
+            "zh": "垃圾"
+          },
+          {
+            "jp": "捨てます",
+            "sound": "すてます",
+            "zh": "丟掉"
+          }
+        ]
+      },
+      {
+        "jp": "先に分けてから捨ててください。",
+        "reading": "さきに わけてから すててください。",
+        "romaji": "sakini waketekara sutete kudasai.",
+        "zh": "請先分類再丟。",
+        "note": "「～てから」表示前一件事做完再做下一件。",
+        "group": "清潔後整理作業區",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "先に",
+            "sound": "さきに",
+            "zh": "先"
+          },
+          {
+            "jp": "分けてから",
+            "sound": "わけてから",
+            "zh": "分好之後"
+          }
+        ]
+      },
+      {
+        "jp": "今日の点検は終わりましたか。",
+        "reading": "きょうの てんけんわ おわりましたか。",
+        "romaji": "kyouno tenkenwa owarimashitaka.",
+        "zh": "今天的設備檢查做完了嗎？",
+        "note": "「点検」是檢查設備。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "点検",
+            "sound": "てんけん",
+            "zh": "設備檢查、點檢"
+          },
+          {
+            "jp": "終わりました",
+            "sound": "おわりました",
+            "zh": "結束了、做完了"
+          }
+        ]
+      },
+      {
+        "jp": "この機械だけ、まだです。",
+        "reading": "この きかいだけ、まだです。",
+        "romaji": "kono kikaidake, madadesu.",
+        "zh": "只有這台機器還沒做。",
+        "note": "「だけ」表示只有。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "機械",
+            "sound": "きかい",
+            "zh": "機器、設備"
+          },
+          {
+            "jp": "まだ",
+            "sound": "まだ",
+            "zh": "還、尚未"
+          }
+        ]
+      },
+      {
+        "jp": "どこまで終わりましたか。",
+        "reading": "どこまで おわりましたか。",
+        "romaji": "dokomade owarimashitaka.",
+        "zh": "已經做到哪一步了？",
+        "note": "「どこまで」問進度到哪裡。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "終わりました",
+            "sound": "おわりました",
+            "zh": "結束了、做完了"
+          }
+        ]
+      },
+      {
+        "jp": "外側の確認まで終わりました。",
+        "reading": "そとがわの かくにんまで おわりました。",
+        "romaji": "sotogawano kakuninmade owarimashita.",
+        "zh": "外側已經檢查完了。",
+        "note": "「～まで終わりました」用來交代做到哪一步。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "外側",
+            "sound": "そとがわ",
+            "zh": "外側"
+          },
+          {
+            "jp": "確認",
+            "sound": "かくにん",
+            "zh": "確認"
+          },
+          {
+            "jp": "終わりました",
+            "sound": "おわりました",
+            "zh": "結束了、做完了"
+          }
+        ]
+      },
+      {
+        "jp": "記録はどこにありますか。",
+        "reading": "きろくわ どこに ありますか。",
+        "romaji": "kirokuwa dokoni arimasu ka.",
+        "zh": "紀錄在哪裡？",
+        "note": "「記録」是紀錄。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "記録",
+            "sound": "きろく",
+            "zh": "紀錄"
+          }
+        ]
+      },
+      {
+        "jp": "このファイルの最後のページです。",
+        "reading": "この ファイルの さいごの ページです。",
+        "romaji": "kono fairuno saigono pējidesu.",
+        "zh": "在這個資料夾的最後一頁。",
+        "note": "「最後のページ」是最後一頁。",
+        "group": "交班前確認待辦",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ファイル",
+            "sound": "ファイル",
+            "zh": "資料夾、文件夾（本句）"
+          },
+          {
+            "jp": "最後",
+            "sound": "さいご",
+            "zh": "最後"
+          },
+          {
+            "jp": "ページ",
+            "sound": "ページ",
+            "zh": "頁"
+          }
+        ]
+      },
+      {
+        "jp": "ネジを締めます。",
+        "reading": "ネジお しめます。",
+        "romaji": "neji o shimemasu.",
+        "zh": "我要把螺絲鎖緊。",
+        "note": "「締める」是鎖緊。",
+        "group": "鎖緊與拆下零件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ネジ",
+            "sound": "ネジ",
+            "zh": "螺絲"
+          },
+          {
+            "jp": "締めます",
+            "sound": "しめます",
+            "zh": "鎖緊"
+          }
+        ]
+      },
+      {
+        "jp": "ボルトを外してください。",
+        "reading": "ボルトお はずしてください。",
+        "romaji": "boruto o hazushite kudasai.",
+        "zh": "請拆下螺栓。",
+        "note": "「外す」是拆下。",
+        "group": "鎖緊與拆下零件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ボルト",
+            "sound": "ボルト",
+            "zh": "螺栓"
+          },
+          {
+            "jp": "外してください",
+            "sound": "はずしてください",
+            "zh": "請拆下"
+          }
+        ]
+      },
+      {
+        "jp": "どのボルトを外しますか。",
+        "reading": "どの ボルトお はずしますか。",
+        "romaji": "dono borutoo hazushimasu ka.",
+        "zh": "要拆哪一顆螺栓？",
+        "note": "「どの」放在要確認的物品前面。",
+        "group": "鎖緊與拆下零件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ボルト",
+            "sound": "ボルト",
+            "zh": "螺栓"
+          },
+          {
+            "jp": "外します",
+            "sound": "はずします",
+            "zh": "拆下"
+          }
+        ]
+      },
+      {
+        "jp": "右側のボルトです。",
+        "reading": "みぎがわの ボルトです。",
+        "romaji": "migigawano borutodesu.",
+        "zh": "是右側的螺栓。",
+        "note": "「側」念「がわ」，表示某一側。",
+        "group": "鎖緊與拆下零件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "右側",
+            "sound": "みぎがわ",
+            "zh": "右側"
+          },
+          {
+            "jp": "ボルト",
+            "sound": "ボルト",
+            "zh": "螺栓"
+          }
+        ]
+      },
+      {
+        "jp": "このサイズのボルトは持っていますか？",
+        "reading": "この サイズの ボルトわ もっていますか？",
+        "romaji": "kono saizu no boruto wa motte imasu ka?",
+        "zh": "請問有這個尺寸的螺栓嗎？",
+        "note": "「持っていますか」是問對方手邊有沒有，不是問倉庫的庫存。",
+        "group": "確認螺栓的尺寸",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "サイズ",
+            "sound": "サイズ",
+            "zh": "尺寸"
+          },
+          {
+            "jp": "ボルト",
+            "sound": "ボルト",
+            "zh": "螺栓"
+          },
+          {
+            "jp": "持っています",
+            "sound": "もっています",
+            "zh": "手邊有、持有"
+          }
+        ]
+      },
+      {
+        "jp": "同じサイズならあります。",
+        "reading": "おなじ サイズなら あります。",
+        "romaji": "onaji saizu nara arimasu.",
+        "zh": "這個尺寸的有。",
+        "note": "「なら」提出條件；這裡表示「如果是這個尺寸」。",
+        "group": "確認螺栓的尺寸",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "同じサイズ",
+            "sound": "おなじサイズ",
+            "zh": "相同尺寸"
+          }
+        ]
+      },
+      {
+        "jp": "二本貸してください。",
+        "reading": "にほん かしてください。",
+        "romaji": "nihon kashite kudasai.",
+        "zh": "請借我兩顆螺栓。",
+        "note": "日語在這裡用「本」數螺栓，「二本」念「にほん」；中文可說「兩顆」。",
+        "group": "確認螺栓的尺寸",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "二本",
+            "sound": "にほん",
+            "zh": "兩支；螺栓在此用「本」計數"
+          },
+          {
+            "jp": "貸してください",
+            "sound": "かしてください",
+            "zh": "請借給我"
+          }
+        ]
+      },
+      {
+        "jp": "長さも確認してください。",
+        "reading": "ながさも かくにんしてください。",
+        "romaji": "nagasa mo kakunin shite kudasai.",
+        "zh": "也請確認一下長度。",
+        "note": "「長さ」是長度。",
+        "group": "確認螺栓的尺寸",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "長さ",
+            "sound": "ながさ",
+            "zh": "長度"
+          },
+          {
+            "jp": "確認",
+            "sound": "かくにん",
+            "zh": "確認"
+          }
+        ]
+      },
+      {
+        "jp": "部品はいくつ必要ですか。",
+        "reading": "ぶひんわ いくつ ひつようですか。",
+        "romaji": "buhinwa ikutsu hitsuyoudesu ka.",
+        "zh": "需要幾個零件？",
+        "note": "「いくつ」是幾個。",
+        "group": "確認數量與缺件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "部品",
+            "sound": "ぶひん",
+            "zh": "零件"
+          },
+          {
+            "jp": "いくつ",
+            "sound": "いくつ",
+            "zh": "幾個"
+          },
+          {
+            "jp": "必要",
+            "sound": "ひつよう",
+            "zh": "需要、必要"
+          }
+        ]
+      },
+      {
+        "jp": "六つ必要です。",
+        "reading": "むっつ ひつようです。",
+        "romaji": "muttsu hitsuyoudesu.",
+        "zh": "需要六個。",
+        "note": "「六つ」念「むっつ」。",
+        "group": "確認數量與缺件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "六つ",
+            "sound": "むっつ",
+            "zh": "六個"
+          },
+          {
+            "jp": "必要",
+            "sound": "ひつよう",
+            "zh": "需要、必要"
+          }
+        ]
+      },
+      {
+        "jp": "箱には五つしかありません。",
+        "reading": "はこにわ いつつしか ありません。",
+        "romaji": "hakoniwa itsutsushika arimasen.",
+        "zh": "箱子裡只有五個。",
+        "note": "「しか～ありません」是只有。",
+        "group": "確認數量與缺件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "五つ",
+            "sound": "いつつ",
+            "zh": "五個"
+          },
+          {
+            "jp": "しかありません",
+            "sound": "しかありません",
+            "zh": "只有……（後面用否定形）"
+          }
+        ]
+      },
+      {
+        "jp": "一つ足りません。",
+        "reading": "ひとつ たりません。",
+        "romaji": "hitotsu tarimasen.",
+        "zh": "少一個。",
+        "note": "「足りません」表示不夠。",
+        "group": "確認數量與缺件",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "一つ",
+            "sound": "ひとつ",
+            "zh": "一個"
+          },
+          {
+            "jp": "足りません",
+            "sound": "たりません",
+            "zh": "不夠、短缺"
+          }
+        ]
+      },
+      {
+        "jp": "予備の部品は届きましたか。",
+        "reading": "よびの ぶひんわ とどきましたか。",
+        "romaji": "yobino buhinwa todokimashitaka.",
+        "zh": "備用零件到貨了嗎？",
+        "note": "「届く」表示東西送到。",
+        "group": "查問到貨",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "予備",
+            "sound": "よび",
+            "zh": "備用"
+          },
+          {
+            "jp": "部品",
+            "sound": "ぶひん",
+            "zh": "零件"
+          },
+          {
+            "jp": "届きました",
+            "sound": "とどきました",
+            "zh": "已送達"
+          }
+        ]
+      },
+      {
+        "jp": "まだ届いていません。",
+        "reading": "まだ とどいていません。",
+        "romaji": "mada todoite imasen.",
+        "zh": "還沒到。",
+        "note": "「まだ～ていません」表示尚未完成。",
+        "group": "查問到貨",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "まだ",
+            "sound": "まだ",
+            "zh": "還、尚未"
+          },
+          {
+            "jp": "届いていません",
+            "sound": "とどいていません",
+            "zh": "還沒送達"
+          }
+        ]
+      },
+      {
+        "jp": "いつ届く予定ですか。",
+        "reading": "いつ とどく よていですか。",
+        "romaji": "itsu todoku yoteidesu ka.",
+        "zh": "預計什麼時候到？",
+        "note": "「予定」是預計安排。",
+        "group": "查問到貨",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "予定",
+            "sound": "よてい",
+            "zh": "預計、安排"
+          }
+        ]
+      },
+      {
+        "jp": "明日の午前中に届く予定です。",
+        "reading": "あしたの ごぜんちゅうに とどく よていです。",
+        "romaji": "ashitano gozenchuuni todoku yoteidesu.",
+        "zh": "預計明天上午到。",
+        "note": "「午前中」表示上午這段時間。",
+        "group": "查問到貨",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "午前中",
+            "sound": "ごぜんちゅう",
+            "zh": "上午"
+          },
+          {
+            "jp": "予定",
+            "sound": "よてい",
+            "zh": "預計、安排"
+          }
+        ]
+      },
+      {
+        "jp": "六角レンチを取ってください。",
+        "reading": "ろっかくレンチお とってください。",
+        "romaji": "rokkakurenchio totte kudasai.",
+        "zh": "請幫我拿內六角扳手。",
+        "note": "「取ってください」在這裡是請對方拿工具。",
+        "group": "拿取與放回工具",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "六角レンチ",
+            "sound": "ろっかくレンチ",
+            "zh": "內六角扳手"
+          }
+        ]
+      },
+      {
+        "jp": "この長いレンチですか。",
+        "reading": "この ながい レンチですか。",
+        "romaji": "kono nagai renchidesu ka.",
+        "zh": "是這把長的扳手嗎？",
+        "note": "「この」指出手邊的物品。",
+        "group": "拿取與放回工具",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "長い",
+            "sound": "ながい",
+            "zh": "長的"
+          },
+          {
+            "jp": "レンチ",
+            "sound": "レンチ",
+            "zh": "扳手"
+          }
+        ]
+      },
+      {
+        "jp": "いいえ、となりの短いほうです。",
+        "reading": "いいえ、となりの みじかい ほうです。",
+        "romaji": "iie, tonarino mijikai houdesu.",
+        "zh": "不是，是旁邊短的那把。",
+        "note": "「となり」是正旁邊。",
+        "group": "拿取與放回工具",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "となり",
+            "sound": "となり",
+            "zh": "隔壁、旁邊"
+          },
+          {
+            "jp": "短いほう",
+            "sound": "みじかいほう",
+            "zh": "比較短的那一把"
+          }
+        ]
+      },
+      {
+        "jp": "終わったら工具箱に戻してください。",
+        "reading": "おわったら こうぐばこに もどしてください。",
+        "romaji": "owattara kōgubako ni modoshite kudasai.",
+        "zh": "用完後請放回工具箱。",
+        "note": "「戻す」是放回原來的位置。",
+        "group": "拿取與放回工具",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "工具箱",
+            "sound": "こうぐばこ",
+            "zh": "工具箱"
+          },
+          {
+            "jp": "戻してください",
+            "sound": "もどしてください",
+            "zh": "請放回去"
+          }
+        ]
+      },
+      {
+        "jp": "もう少し左に寄せてください。",
+        "reading": "もう すこし ひだりに よせてください。",
+        "romaji": "mou sukoshi hidarini yosete kudasai.",
+        "zh": "請再往左靠一點。",
+        "note": "「寄せる」是把東西移近某一側。",
+        "group": "搬運的簡單口令",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "左",
+            "sound": "ひだり",
+            "zh": "左邊"
+          },
+          {
+            "jp": "寄せてください",
+            "sound": "よせてください",
+            "zh": "請往某一側移近"
+          }
+        ]
+      },
+      {
+        "jp": "この位置で止めますか。",
+        "reading": "この いちで とめますか。",
+        "romaji": "kono ichide tomemasuka.",
+        "zh": "要停在這個位置嗎？",
+        "note": "「この位置で」指定停的位置。",
+        "group": "搬運的簡單口令",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "位置",
+            "sound": "いち",
+            "zh": "位置"
+          },
+          {
+            "jp": "止めます",
+            "sound": "とめます",
+            "zh": "使設備或搬運物停下"
+          }
+        ]
+      },
+      {
+        "jp": "はい、そこまでで大丈夫です。",
+        "reading": "はい、そこまでで だいじょうぶです。",
+        "romaji": "hai, sokomadede daijoubudesu.",
+        "zh": "好，到那裡就可以。",
+        "note": "「そこまで」指出停止的範圍。",
+        "group": "搬運的簡單口令",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "そこ",
+            "sound": "そこ",
+            "zh": "那裡"
+          },
+          {
+            "jp": "大丈夫",
+            "sound": "だいじょうぶ",
+            "zh": "可以、沒問題"
+          }
+        ]
+      },
+      {
+        "jp": "台車はあとで戻します。",
+        "reading": "だいしゃわ あとで もどします。",
+        "romaji": "daishawa atode modoshimasu.",
+        "zh": "等等我把推車放回去。",
+        "note": "「戻す」是放回。",
+        "group": "搬運的簡單口令",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "台車",
+            "sound": "だいしゃ",
+            "zh": "手推車、搬運推車"
+          },
+          {
+            "jp": "戻します",
+            "sound": "もどします",
+            "zh": "放回去"
+          }
+        ]
+      },
+      {
+        "jp": "点検は今からですか。",
+        "reading": "てんけんわ いまからですか。",
+        "romaji": "tenkenwa imakaradesu ka.",
+        "zh": "現在就要開始點檢嗎？",
+        "note": "「今から」表示從現在開始。",
+        "group": "點檢前的確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "点検",
+            "sound": "てんけん",
+            "zh": "設備檢查、點檢"
+          },
+          {
+            "jp": "今から",
+            "sound": "いまから",
+            "zh": "現在開始"
+          }
+        ]
+      },
+      {
+        "jp": "あと五分待ってください。",
+        "reading": "あと ごふん まってください。",
+        "romaji": "ato gofun matte kudasai.",
+        "zh": "請再等五分鐘。",
+        "note": "「あと～」表示再等多久。",
+        "group": "點檢前的確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "五分",
+            "sound": "ごふん",
+            "zh": "五分鐘"
+          }
+        ]
+      },
+      {
+        "jp": "準備ができたら知らせます。",
+        "reading": "じゅんびが できたら しらせます。",
+        "romaji": "junbiga dekitara shirasemasu.",
+        "zh": "準備好後我會通知。",
+        "note": "「知らせます」是通知。",
+        "group": "點檢前的確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "準備",
+            "sound": "じゅんび",
+            "zh": "準備"
+          },
+          {
+            "jp": "知らせます",
+            "sound": "しらせます",
+            "zh": "通知"
+          }
+        ]
+      },
+      {
+        "jp": "始める前に、私にも声をかけてください。",
+        "reading": "はじめる まえに、わたしにも こえお かけてください。",
+        "romaji": "hajimeru maeni, watashinimo koeo kakete kudasai.",
+        "zh": "開始前也請跟我說一聲。",
+        "note": "「声をかける」在這裡是告知一聲。",
+        "group": "點檢前的確認",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "声をかけてください",
+            "sound": "こえをかけてください",
+            "zh": "請說一聲、請通知我"
+          }
+        ]
+      },
+      {
+        "jp": "機械が急に止まりました。",
+        "reading": "きかいが きゅうに とまりました。",
+        "romaji": "kikaiga kyuuni tomarimashita.",
+        "zh": "機器突然停了。",
+        "note": "「急に」是突然。",
+        "group": "報告設備停機",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "機械",
+            "sound": "きかい",
+            "zh": "機器、設備"
+          },
+          {
+            "jp": "急に",
+            "sound": "きゅうに",
+            "zh": "突然"
+          },
+          {
+            "jp": "止まりました",
+            "sound": "とまりました",
+            "zh": "停下來了"
+          }
+        ]
+      },
+      {
+        "jp": "何時ごろ止まりましたか。",
+        "reading": "なんじごろ とまりましたか。",
+        "romaji": "nanjigoro tomarimashitaka.",
+        "zh": "大約幾點停的？",
+        "note": "「何時ごろ」是大約幾點。",
+        "group": "報告設備停機",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "何時ごろ",
+            "sound": "なんじごろ",
+            "zh": "大約幾點"
+          },
+          {
+            "jp": "止まりました",
+            "sound": "とまりました",
+            "zh": "停下來了"
+          }
+        ]
+      },
+      {
+        "jp": "さっき、作業の途中で止まりました。",
+        "reading": "さっき、さぎょうの とちゅうで とまりました。",
+        "romaji": "sakki, sagyouno tochuude tomarimashita.",
+        "zh": "剛才在作業途中停了。",
+        "note": "「途中」表示進行到一半。",
+        "group": "報告設備停機",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "さっき",
+            "sound": "さっき",
+            "zh": "剛才"
+          },
+          {
+            "jp": "作業",
+            "sound": "さぎょう",
+            "zh": "作業"
+          },
+          {
+            "jp": "途中",
+            "sound": "とちゅう",
+            "zh": "途中、進行中"
+          },
+          {
+            "jp": "止まりました",
+            "sound": "とまりました",
+            "zh": "停下來了"
+          }
+        ]
+      },
+      {
+        "jp": "画面の表示を教えてください。",
+        "reading": "がめんの ひょうじお おしえてください。",
+        "romaji": "gamenno hyoujio oshiete kudasai.",
+        "zh": "請告訴我畫面上顯示什麼。",
+        "note": "「表示」是畫面顯示的內容。",
+        "group": "報告設備停機",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "画面",
+            "sound": "がめん",
+            "zh": "畫面"
+          },
+          {
+            "jp": "表示",
+            "sound": "ひょうじ",
+            "zh": "顯示的內容"
+          },
+          {
+            "jp": "教えてください",
+            "sound": "おしえてください",
+            "zh": "請告訴我"
+          }
+        ]
+      },
+      {
+        "jp": "配管の下に水が落ちています。",
+        "reading": "はいかんの したに みずが おちています。",
+        "romaji": "haikanno shitani mizuga ochiteimasu.",
+        "zh": "管路下面有水滴下來。",
+        "note": "「配管」是管路。",
+        "group": "回報漏水位置",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "配管",
+            "sound": "はいかん",
+            "zh": "管路"
+          },
+          {
+            "jp": "水が落ちています",
+            "sound": "みずがおちています",
+            "zh": "有水滴落"
+          }
+        ]
+      },
+      {
+        "jp": "どの配管の近くですか。",
+        "reading": "どの はいかんの ちかくですか。",
+        "romaji": "dono haikanno chikakudesu ka.",
+        "zh": "是哪根管路附近？",
+        "note": "「～の近く」是某物附近。",
+        "group": "回報漏水位置",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "配管",
+            "sound": "はいかん",
+            "zh": "管路"
+          },
+          {
+            "jp": "近く",
+            "sound": "ちかく",
+            "zh": "附近"
+          }
+        ]
+      },
+      {
+        "jp": "出口に近い配管です。",
+        "reading": "でぐちに ちかい はいかんです。",
+        "romaji": "deguchini chikai haikandesu.",
+        "zh": "是靠近出口的那根管路。",
+        "note": "「～に近い」表示離某處很近。",
+        "group": "回報漏水位置",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "出口",
+            "sound": "でぐち",
+            "zh": "出口"
+          },
+          {
+            "jp": "配管",
+            "sound": "はいかん",
+            "zh": "管路"
+          }
+        ]
+      },
+      {
+        "jp": "場所が分かる写真を撮ってください。",
+        "reading": "ばしょが わかる しゃしんお とってください。",
+        "romaji": "bashoga wakaru shashino totte kudasai.",
+        "zh": "請拍一張看得出位置的照片。",
+        "note": "「写真を撮る」是拍照。",
+        "group": "回報漏水位置",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "写真",
+            "sound": "しゃしん",
+            "zh": "照片"
+          },
+          {
+            "jp": "撮ってください",
+            "sound": "とってください",
+            "zh": "請拍攝"
+          }
+        ]
+      },
+      {
+        "jp": "箱を開けてもいいですか。",
+        "reading": "はこお あけても いいですか。",
+        "romaji": "hakoo akete mo ii desu ka.",
+        "zh": "可以打開箱子嗎？",
+        "note": "「～てもいいですか」是詢問許可。",
+        "group": "確認箱內與外觀",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "開けてもいいですか",
+            "sound": "あけてもいいですか",
+            "zh": "可以打開嗎"
+          }
+        ]
+      },
+      {
+        "jp": "中身を先に確認しましょう。",
+        "reading": "なかみお さきに かくにんしましょう。",
+        "romaji": "nakamio sakini kakunin shimashō.",
+        "zh": "我們先確認內容物吧。",
+        "note": "「中身」是裡面的東西。",
+        "group": "確認箱內與外觀",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "中身",
+            "sound": "なかみ",
+            "zh": "內容物"
+          },
+          {
+            "jp": "先に",
+            "sound": "さきに",
+            "zh": "先"
+          },
+          {
+            "jp": "確認",
+            "sound": "かくにん",
+            "zh": "確認"
+          }
+        ]
+      },
+      {
+        "jp": "箱の角がつぶれています。",
+        "reading": "はこの かどが つぶれています。",
+        "romaji": "hakono kadoga tsubureteimasu.",
+        "zh": "箱子的角被壓扁了。",
+        "note": "「つぶれている」表示被壓扁的狀態。",
+        "group": "確認箱內與外觀",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "角",
+            "sound": "かど",
+            "zh": "角落、箱角"
+          },
+          {
+            "jp": "つぶれています",
+            "sound": "つぶれています",
+            "zh": "被壓扁、變形了"
+          }
+        ]
+      },
+      {
+        "jp": "この箱はほかの箱と分けておきます。",
+        "reading": "この はこわ ほかの はこと わけておきます。",
+        "romaji": "kono hakowa hokano hakoto waketeokimasu.",
+        "zh": "我先把這箱和其他箱子分開。",
+        "note": "「分けておく」表示先行分開。",
+        "group": "確認箱內與外觀",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "箱",
+            "sound": "はこ",
+            "zh": "箱子"
+          },
+          {
+            "jp": "分けておきます",
+            "sound": "わけておきます",
+            "zh": "先分開放"
+          }
+        ]
+      },
+      {
+        "jp": "長いケーブルはありますか。",
+        "reading": "ながい ケーブルわ ありますか。",
+        "romaji": "nagai kēburuwa arimasu ka.",
+        "zh": "有長一點的線嗎？",
+        "note": "「ケーブル」是線材。",
+        "group": "整理電線與接頭",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "長い",
+            "sound": "ながい",
+            "zh": "長的"
+          },
+          {
+            "jp": "ケーブル",
+            "sound": "ケーブル",
+            "zh": "電線、線材"
+          }
+        ]
+      },
+      {
+        "jp": "これより長いものはありません。",
+        "reading": "これより ながい ものわ ありません。",
+        "romaji": "koreyori nagai monowa arimasen.",
+        "zh": "沒有比這條更長的。",
+        "note": "「～より」用來比較。",
+        "group": "整理電線與接頭",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "これより",
+            "sound": "これより",
+            "zh": "比這個更……"
+          },
+          {
+            "jp": "長い",
+            "sound": "ながい",
+            "zh": "長的"
+          }
+        ]
+      },
+      {
+        "jp": "この二本は同じ種類ですか。",
+        "reading": "この にほんわ おなじ しゅるいですか。",
+        "romaji": "kono nihonwa onaji shuruidesu ka.",
+        "zh": "這兩條是同一種嗎？",
+        "note": "「種類」是種類。",
+        "group": "整理電線與接頭",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "二本",
+            "sound": "にほん",
+            "zh": "兩支；螺栓在此用「本」計數"
+          },
+          {
+            "jp": "種類",
+            "sound": "しゅるい",
+            "zh": "種類"
+          }
+        ]
+      },
+      {
+        "jp": "使わないケーブルはまとめてください。",
+        "reading": "つかわない ケーブルわ まとめてください。",
+        "romaji": "tsukawanai kēburuwa matomete kudasai.",
+        "zh": "請把不用的線整理在一起。",
+        "note": "「まとめる」是整理、集中。",
+        "group": "整理電線與接頭",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "ケーブル",
+            "sound": "ケーブル",
+            "zh": "電線、線材"
+          },
+          {
+            "jp": "まとめてください",
+            "sound": "まとめてください",
+            "zh": "請集中整理"
+          }
+        ]
+      },
+      {
+        "jp": "古い部品と新しい部品を並べます。",
+        "reading": "ふるい ぶひんと あたらしい ぶひんお ならべます。",
+        "romaji": "furui buhinto atarashii buhino narabemasu.",
+        "zh": "我把舊零件和新零件並排放。",
+        "note": "「並べる」是並排。",
+        "group": "比對舊件與備品",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "古い部品",
+            "sound": "ふるいぶひん",
+            "zh": "舊零件"
+          },
+          {
+            "jp": "新しい部品",
+            "sound": "あたらしいぶひん",
+            "zh": "新零件"
+          },
+          {
+            "jp": "並べます",
+            "sound": "ならべます",
+            "zh": "並排放"
+          }
+        ]
+      },
+      {
+        "jp": "この二つは形が同じですか。",
+        "reading": "この ふたつわ かたちが おなじですか。",
+        "romaji": "kono futatsuwa katachiga onajidesu ka.",
+        "zh": "這兩個形狀一樣嗎？",
+        "note": "「形」念「かたち」。",
+        "group": "比對舊件與備品",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "形",
+            "sound": "かたち",
+            "zh": "形狀"
+          },
+          {
+            "jp": "二つ",
+            "sound": "ふたつ",
+            "zh": "兩個"
+          }
+        ]
+      },
+      {
+        "jp": "穴の位置が少し違います。",
+        "reading": "あなの いちが すこし ちがいます。",
+        "romaji": "anano ichiga sukoshi chigaimasu.",
+        "zh": "孔的位置有點不同。",
+        "note": "「少し違います」表示略有差異。",
+        "group": "比對舊件與備品",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "穴",
+            "sound": "あな",
+            "zh": "孔、洞"
+          },
+          {
+            "jp": "位置",
+            "sound": "いち",
+            "zh": "位置"
+          },
+          {
+            "jp": "違います",
+            "sound": "ちがいます",
+            "zh": "不同、不對"
+          }
+        ]
+      },
+      {
+        "jp": "取り付ける前に図面を見ましょう。",
+        "reading": "とりつける まえに ずめんお みましょう。",
+        "romaji": "toritsukeru maeni zumeno mimashou.",
+        "zh": "安裝前先看圖面吧。",
+        "note": "「取り付ける」是裝上、安裝。",
+        "group": "比對舊件與備品",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "取り付ける",
+            "sound": "とりつける",
+            "zh": "安裝、裝上"
+          },
+          {
+            "jp": "前に",
+            "sound": "まえに",
+            "zh": "在……之前"
+          },
+          {
+            "jp": "図面",
+            "sound": "ずめん",
+            "zh": "圖面、工程圖"
+          }
+        ]
+      },
+      {
+        "jp": "新しい図面はどれですか。",
+        "reading": "あたらしい ずめんわ どれですか。",
+        "romaji": "atarashii zumenwa doredesu ka.",
+        "zh": "哪張是新的圖面？",
+        "note": "「図面」是圖面。",
+        "group": "看圖面與方向",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "図面",
+            "sound": "ずめん",
+            "zh": "圖面、工程圖"
+          }
+        ]
+      },
+      {
+        "jp": "この図面が最新です。",
+        "reading": "この ずめんが さいしんです。",
+        "romaji": "kono zumen ga saishin desu.",
+        "zh": "這張是最新版的圖面。",
+        "note": "「最新」表示最新版本；「が」指出是哪張。",
+        "group": "看圖面與方向",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "図面",
+            "sound": "ずめん",
+            "zh": "圖面、工程圖"
+          },
+          {
+            "jp": "最新",
+            "sound": "さいしん",
+            "zh": "最新"
+          }
+        ]
+      },
+      {
+        "jp": "正面はどちらですか。",
+        "reading": "しょうめんわ どちらですか。",
+        "romaji": "shoumenwa dochiradesu ka.",
+        "zh": "哪一面是正面？",
+        "note": "「正面」是正面。",
+        "group": "看圖面與方向",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "正面",
+            "sound": "しょうめん",
+            "zh": "正面"
+          }
+        ]
+      },
+      {
+        "jp": "取っ手があるほうが正面です。",
+        "reading": "とってが ある ほうが しょうめんです。",
+        "romaji": "tottega aru houga shoumendesu.",
+        "zh": "有把手的那一面是正面。",
+        "note": "「～があるほう」指有某個特徵的一側。",
+        "group": "看圖面與方向",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "取っ手",
+            "sound": "とって",
+            "zh": "把手"
+          },
+          {
+            "jp": "正面",
+            "sound": "しょうめん",
+            "zh": "正面"
+          }
+        ]
+      },
+      {
+        "jp": "担当の方は席にいますか。",
+        "reading": "たんとうの かたわ せきに いますか。",
+        "romaji": "tantouno katawa sekini imasu ka.",
+        "zh": "負責的人在座位上嗎？",
+        "note": "「担当の方」是對負責人的客氣稱呼。",
+        "group": "現場留便條",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "担当の方",
+            "sound": "たんとうのかた",
+            "zh": "負責人（較客氣）"
+          },
+          {
+            "jp": "席",
+            "sound": "せき",
+            "zh": "座位"
+          }
+        ]
+      },
+      {
+        "jp": "今は現場に出ています。",
+        "reading": "いまわ げんばに でています。",
+        "romaji": "imawa genbani deteimasu.",
+        "zh": "他現在去現場了。",
+        "note": "「現場に出る」在這裡指去了現場。",
+        "group": "現場留便條",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "現場",
+            "sound": "げんば",
+            "zh": "現場"
+          },
+          {
+            "jp": "現場に出ています",
+            "sound": "げんばにでています",
+            "zh": "現在人在現場，暫時不在座位上"
+          }
+        ]
+      },
+      {
+        "jp": "机にメモを置いておきます。",
+        "reading": "つくえに メモお おいておきます。",
+        "romaji": "tsukueni memoo oiteokimasu.",
+        "zh": "我先在桌上留張便條。",
+        "note": "「置いておきます」是先放在那裡。",
+        "group": "現場留便條",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "机",
+            "sound": "つくえ",
+            "zh": "桌子"
+          },
+          {
+            "jp": "メモ",
+            "sound": "メモ",
+            "zh": "便條、筆記"
+          }
+        ]
+      },
+      {
+        "jp": "連絡先も一緒に書いてください。",
+        "reading": "れんらくさきも いっしょに かいてください。",
+        "romaji": "renrakusakimo isshoni kaite kudasai.",
+        "zh": "請把聯絡方式也一起寫上。",
+        "note": "「連絡先」是聯絡方式。",
+        "group": "現場留便條",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "連絡先",
+            "sound": "れんらくさき",
+            "zh": "聯絡方式"
+          },
+          {
+            "jp": "一緒に",
+            "sound": "いっしょに",
+            "zh": "一起"
+          }
+        ]
+      },
+      {
+        "jp": "今日の作業は順調ですか。",
+        "reading": "きょうの さぎょうわ じゅんちょうですか。",
+        "romaji": "kyouno sagyouwa junchoudesu ka.",
+        "zh": "今天的工作順利嗎？",
+        "note": "「順調」是順利。",
+        "group": "回報工作進度",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "作業",
+            "sound": "さぎょう",
+            "zh": "作業"
+          },
+          {
+            "jp": "順調",
+            "sound": "じゅんちょう",
+            "zh": "順利"
+          }
+        ]
+      },
+      {
+        "jp": "組み立ては終わりました。",
+        "reading": "くみたてわ おわりました。",
+        "romaji": "kumitatewa owarimashita.",
+        "zh": "組裝已經完成。",
+        "note": "「組み立て」是組裝。",
+        "group": "回報工作進度",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "組み立て",
+            "sound": "くみたて",
+            "zh": "組裝"
+          },
+          {
+            "jp": "終わりました",
+            "sound": "おわりました",
+            "zh": "結束了、做完了"
+          }
+        ]
+      },
+      {
+        "jp": "残っている作業は何ですか。",
+        "reading": "のこっている さぎょうわ なんですか。",
+        "romaji": "nokotteiru sagyouwa nandesu ka.",
+        "zh": "還剩下什麼工作？",
+        "note": "「残っている」表示仍未完成。",
+        "group": "回報工作進度",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "残っている作業",
+            "sound": "のこっているさぎょう",
+            "zh": "還沒完成的工作"
+          }
+        ]
+      },
+      {
+        "jp": "最後に掃除をします。",
+        "reading": "さいごに そうじお します。",
+        "romaji": "saigoni soujio shimasu.",
+        "zh": "最後做清潔。",
+        "note": "「最後に」表示最後一步。",
+        "group": "回報工作進度",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "最後",
+            "sound": "さいご",
+            "zh": "最後"
+          },
+          {
+            "jp": "掃除",
+            "sound": "そうじ",
+            "zh": "打掃、清潔"
+          }
+        ]
+      },
+      {
+        "jp": "受付はこの建物にありますか。",
+        "reading": "うけつけわ この たてものに ありますか。",
+        "romaji": "uketsuke wa kono tatemono ni arimasu ka.",
+        "zh": "接待櫃台在這棟建築裡嗎？",
+        "note": "「〜にありますか」用來詢問某物的位置。",
+        "group": "協助廠商入場",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "受付",
+            "sound": "うけつけ",
+            "zh": "接待處、櫃台"
+          },
+          {
+            "jp": "建物",
+            "sound": "たてもの",
+            "zh": "建築物"
+          }
+        ]
+      },
+      {
+        "jp": "はい、入口の左側です。",
+        "reading": "はい、いりぐちの ひだりがわです。",
+        "romaji": "hai, iriguchino hidarigawadesu.",
+        "zh": "是，在入口左側。",
+        "note": "「左側」念「ひだりがわ」。",
+        "group": "協助廠商入場",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "入口",
+            "sound": "いりぐち",
+            "zh": "入口"
+          },
+          {
+            "jp": "左側",
+            "sound": "ひだりがわ",
+            "zh": "左側"
+          }
+        ]
+      },
+      {
+        "jp": "ここで待てばいいですか。",
+        "reading": "ここで まてば いいですか。",
+        "romaji": "kokode mateba ii desu ka.",
+        "zh": "在這裡等就可以嗎？",
+        "note": "「ここで」指等候地點；「待てばいいですか」是在確認自己該怎麼做。",
+        "group": "協助廠商入場",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "待てばいいですか",
+            "sound": "まてばいいですか",
+            "zh": "在這裡等就可以嗎"
+          }
+        ]
+      },
+      {
+        "jp": "担当者が迎えに来ます。",
+        "reading": "たんとうしゃが むかえに きます。",
+        "romaji": "tantoushaga mukaeni kimasu.",
+        "zh": "負責人會來接您。",
+        "note": "「迎えに来る」是過來接人。",
+        "group": "協助廠商入場",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "担当者",
+            "sound": "たんとうしゃ",
+            "zh": "負責人"
+          },
+          {
+            "jp": "迎えに来ます",
+            "sound": "むかえにきます",
+            "zh": "會來接人"
+          }
+        ]
+      },
+      {
+        "jp": "どちらを先に運びますか。",
+        "reading": "どちらお さきに はこびますか。",
+        "romaji": "dochirao sakini hakobimasu ka.",
+        "zh": "要先搬哪一個？",
+        "note": "「先に」表示先做。",
+        "group": "確認現場的作業順序",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "先に",
+            "sound": "さきに",
+            "zh": "先"
+          },
+          {
+            "jp": "運びます",
+            "sound": "はこびます",
+            "zh": "搬運"
+          }
+        ]
+      },
+      {
+        "jp": "この台からお願いします。",
+        "reading": "この だいから おねがいします。",
+        "romaji": "kono daikara onegaishimasu.",
+        "zh": "請先從這一台開始。",
+        "note": "「～から」指出開始的對象。",
+        "group": "確認現場的作業順序",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "台",
+            "sound": "だい",
+            "zh": "工作台、台子（依情境）"
+          }
+        ]
+      },
+      {
+        "jp": "残りはあとで運びます。",
+        "reading": "のこりわ あとで はこびます。",
+        "romaji": "nokoriwa atode hakobimasu.",
+        "zh": "剩下的等等再搬。",
+        "note": "「残り」是剩下的部分。",
+        "group": "確認現場的作業順序",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "残り",
+            "sound": "のこり",
+            "zh": "剩餘的部分"
+          },
+          {
+            "jp": "運びます",
+            "sound": "はこびます",
+            "zh": "搬運"
+          }
+        ]
+      },
+      {
+        "jp": "順番が変わったら教えてください。",
+        "reading": "じゅんばんが かわったら おしえてください。",
+        "romaji": "junbanga kawattara oshiete kudasai.",
+        "zh": "順序有變的話請告訴我。",
+        "note": "「順番」是順序。",
+        "group": "確認現場的作業順序",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "順番",
+            "sound": "じゅんばん",
+            "zh": "順序"
+          },
+          {
+            "jp": "教えてください",
+            "sound": "おしえてください",
+            "zh": "請告訴我"
+          }
+        ]
+      },
+      {
+        "jp": "すみません、最後のところが聞き取れませんでした。",
+        "reading": "すみません、さいごの ところが ききとれませんでした。",
+        "romaji": "sumimasen, saigono tokoroga kikitoremasendeshita.",
+        "zh": "不好意思，最後一段我沒聽清楚。",
+        "note": "「聞き取れませんでした」表示沒聽清楚。",
+        "group": "請對方再說一次",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "最後",
+            "sound": "さいご",
+            "zh": "最後"
+          },
+          {
+            "jp": "聞き取れませんでした",
+            "sound": "ききとれませんでした",
+            "zh": "沒聽清楚"
+          }
+        ]
+      },
+      {
+        "jp": "じゃあ、番号をゆっくり言います。",
+        "reading": "じゃあ、ばんごうお ゆっくり いいます。",
+        "romaji": "jaa, bangouo yukkuri iimasu.",
+        "zh": "那我慢慢說編號。",
+        "note": "「ゆっくり」是慢慢地。",
+        "group": "請對方再說一次",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "番号",
+            "sound": "ばんごう",
+            "zh": "號碼、編號"
+          },
+          {
+            "jp": "ゆっくり",
+            "sound": "ゆっくり",
+            "zh": "慢慢地"
+          }
+        ]
+      },
+      {
+        "jp": "番号を紙に書いてもらえますか。",
+        "reading": "ばんごうお かみに かいて もらえますか。",
+        "romaji": "bangouo kamini kaite moraemasuka.",
+        "zh": "可以把編號寫在紙上嗎？",
+        "note": "「～てもらえますか」用於請求協助。",
+        "group": "請對方再說一次",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "番号",
+            "sound": "ばんごう",
+            "zh": "號碼、編號"
+          },
+          {
+            "jp": "紙",
+            "sound": "かみ",
+            "zh": "紙"
+          }
+        ]
+      },
+      {
+        "jp": "はい。この番号です。",
+        "reading": "はい。この ばんごうです。",
+        "romaji": "hai. kono bangō desu.",
+        "zh": "好，就是這個號碼。",
+        "note": "「この」指出眼前所示的編號。",
+        "group": "請對方再說一次",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "この番号",
+            "sound": "このばんごう",
+            "zh": "這個號碼"
+          }
+        ]
+      },
+      {
+        "jp": "終わったら誰に連絡しますか。",
+        "reading": "おわったら だれに れんらくしますか。",
+        "romaji": "owattara dareni renrakushimasu ka.",
+        "zh": "完成後要聯絡誰？",
+        "note": "「誰に」詢問聯絡對象。",
+        "group": "安排完成後的通知",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "連絡",
+            "sound": "れんらく",
+            "zh": "聯絡"
+          }
+        ]
+      },
+      {
+        "jp": "まずリーダーに連絡してください。",
+        "reading": "まず リーダーに れんらくしてください。",
+        "romaji": "mazu rīdāni renrakushite kudasai.",
+        "zh": "請先聯絡組長。",
+        "note": "「まず」是首先。",
+        "group": "安排完成後的通知",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "リーダー",
+            "sound": "リーダー",
+            "zh": "帶班人員、組長（依現場稱呼）"
+          },
+          {
+            "jp": "連絡",
+            "sound": "れんらく",
+            "zh": "聯絡"
+          }
+        ]
+      },
+      {
+        "jp": "電話で伝えてもいいですか。",
+        "reading": "でんわで つたえても いいですか。",
+        "romaji": "denwade tsutaete mo ii desu ka.",
+        "zh": "可以用電話告知嗎？",
+        "note": "「電話で」表示使用電話。",
+        "group": "安排完成後的通知",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "電話",
+            "sound": "でんわ",
+            "zh": "電話"
+          }
+        ]
+      },
+      {
+        "jp": "はい。終わった時間も伝えてください。",
+        "reading": "はい。おわった じかんも つたえてください。",
+        "romaji": "hai. owatta jikan mo tsutaete kudasai.",
+        "zh": "可以，也請告知幾點完成。",
+        "note": "「終わった時間」在這裡是幾點完成，不是花了多久。",
+        "group": "安排完成後的通知",
+        "level": "basic",
+        "gloss": [
+          {
+            "jp": "時間",
+            "sound": "じかん",
+            "zh": "時間；本句指完成的時刻"
+          },
+          {
+            "jp": "伝えてください",
+            "sound": "つたえてください",
+            "zh": "請轉告、請告知"
+          }
+        ]
       }
-    ]
+    ],
+    "phraseAliases": {
+      "箱はどの色ですか。": "何色の箱ですか。",
+      "はい。どこが分かりませんか。": "はい。どの欄ですか。",
+      "右上の数字を読みます。": "右上の数字を読んでください。",
+      "数字の横に、時間も書いてください。": "数字の横に、時刻も書いてください。",
+      "終わったら工具箱に置いてください。": "終わったら工具箱に戻してください。",
+      "日付が新しいのはこの図面です。": "この図面が最新です。",
+      "受付はこの建物ですか。": "受付はこの建物にありますか。"
+    }
   }
 };

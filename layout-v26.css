@@ -707,3 +707,25 @@ body[data-route="home"] .learning-concept-grid .learning-concept-card>b{margin-t
 .ctfe-secret-coin:hover{background:#f3e5c5}
 .ctfe-secret-found{font-size:.9rem;color:#315345}
 @media(min-width:620px){.workshop-reveal .workshop-card{grid-template-columns:1.2fr 1fr;align-items:center}}
+
+/* Identical controls and touch targets for long lesson, word and reference lists. */
+.ctfe-list-pager{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:.45rem;margin:.55rem 0;padding:.5rem;border:1px solid #c8d7cc;border-radius:.65rem;background:#f1f6ef;color:#244c41;scroll-margin-top:calc(var(--app-header-h, 118px) + 28px)}
+.ctfe-page-count{font-weight:700;min-width:0}
+.ctfe-page-actions{display:flex;justify-content:flex-end;gap:.35rem;flex-wrap:wrap}
+.ctfe-page-actions .button{min-height:44px;height:auto;white-space:normal}
+.ctfe-page-actions button[disabled]{opacity:.45}
+.home-page>.ctfe-list-pager,.home-page>.lesson-grid{width:calc(100% - 24px);max-width:var(--max,1450px);margin-inline:auto}
+.ctfe-mini-review{box-sizing:border-box;width:min(calc(100vw - 22px),660px);max-height:calc(100dvh - 24px);padding:1rem;color:#223931;background:#fdfcf7;border:1px solid #bfd2c6;border-radius:1rem;overflow:auto}
+.ctfe-mini-review header{display:flex;align-items:start;justify-content:space-between;gap:.7rem}
+.ctfe-mini-review h2,.ctfe-mini-review h3{margin:.2rem 0 .65rem}
+.ctfe-mini-review::backdrop{background:#142c2b88}
+.ctfe-study-navigation{position:fixed;z-index:35;left:max(.55rem,env(safe-area-inset-left));bottom:calc(.6rem + env(safe-area-inset-bottom));display:flex;gap:.35rem}
+.ctfe-study-navigation .button{min-height:44px;color:#18483e;background:#fffef9;border:1px solid #8fac9d;box-shadow:0 2px 8px #12372b33;white-space:nowrap}
+.ctfe-study-navigation [hidden]{display:none!important}
+body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
+@media(max-width:600px){.ctfe-list-pager{scroll-margin-top:170px}.ctfe-page-actions{justify-content:flex-start}}
+.ctfe-page-jump{min-height:44px;padding:.3rem .55rem;max-width:100%;color:#18483e;background:#fffefa;border:1px solid #759c8b;border-radius:.4rem;font-size:1rem}
+
+.ctfe-study-coins{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .65rem;margin:.75rem 0;max-width:100%}
+.ctfe-study-coins small{font-size:.95em;line-height:1.45}
+.ctfe-study-coins button{max-width:100%;white-space:normal}

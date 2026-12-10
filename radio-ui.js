@@ -327,6 +327,7 @@
       sync();
       return false;
     }
+    window.dispatchEvent(new Event('ctfe-reader-stop'));
     window.speechSynthesis?.cancel?.();
     const selected = currentStation();
     const resumeNews = isRecorded(selected) && audio && state.sourceStationId === state.stationId && state.status === 'paused';
