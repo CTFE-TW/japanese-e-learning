@@ -172,6 +172,51 @@
   const TOOL_CHARACTER_TYPES = new Set(["adjustable", "cablecutter", "caliper", "circularsaw", "combination", "cutter", "drill", "drillbit", "extra-01", "extra-02", "extra-03", "extra-04", "extra-05", "extra-06", "extra-07", "extra-08", "extra-09", "extra-10", "extra-11", "extra-12", "extra-13", "extra-14", "extra-15", "extra-16", "extra-17", "extra-18", "extra-19", "extra-20", "extra-21", "extra-22", "extra-23", "extra-24", "extra-25", "extra-26", "extra-27", "extra-28", "extra-29", "extra-30", "feeler", "hammer", "hex", "impact", "impact-makita", "longnose", "multimeter", "nailer", "nipper", "pipecutter", "pliers", "ratchet", "riveter", "ruler", "saw", "screwdriver", "solder", "spanner", "stripper", "tape", "toolbox", "torque"]);
   const isToolArtReady = tool => TOOL_CHARACTER_TYPES.has(tool.type) || Object.hasOwn(TOOL_SERIES_TWO,tool.type);
 
+  // Taiwan DGPA calendar and Tourism Administration festival dates:
+  // https://www.dgpa.gov.tw/information?pid=12983&uid=2, https://www.tad.gov.tw/m1.aspx?sNo=0001020
+  const FESTIVALS = [
+    ['newyear','元旦','01-01'], ['spring','春節',[1,1],'02-06'], ['lantern','元宵節',[1,15],'02-20'],
+    ['children','兒童節','04-04'], ['labor','勞動節','05-01'], ['mother','母親節','may-sunday'],
+    ['dragon','端午節',[5,5],'06-09'], ['qixi','七夕',[7,7],'08-08'], ['moon','中秋節',[8,15],'09-15'],
+    ['teacher','教師節','09-28'], ['october','雙十節','10-10'], ['winter','聖誕節','12-25']
+  ].map(([id,title,date,verified])=>({id,title,date,verified}));
+  const FESTIVAL_GIFTS = [
+    ['newyear-rise','newyear','初日捲尺','初日の出の巻尺','tape','畫出第一道曙光','在山頂等日出','新的一年，從一小步開始。','sun','#8d4427','#ffd675'],
+    ['newyear-time','newyear','跨年棘輪','年越しラチェット','ratchet','準時敲響倒數','收集老時鐘','三、二、一，新年快樂！','clock','#243c69','#ffdf88'],
+    ['spring','spring','招福扳手','福を招くスパナ','spanner','送出好運紅包','逛年貨大街','新年快樂！把好運收進工具箱。','envelope','#922d2b','#ffd58b'],
+    ['spring-lion','spring','舞獅鐵鎚','獅子舞のハンマー','hammer','敲出舞獅鼓點','跟著鼓聲練舞','鼓聲一響，好運就跟著來。','lion','#82242c','#fed779'],
+    ['lantern-riddle','lantern','猜燈謎電鑽','なぞ解き提灯のドリル','drill','用光影出燈謎','沿街賞花燈','提一盞花燈，猜一道燈謎。','lantern','#775088','#ffe39d'],
+    ['children-kit','children','玩具工具箱','おもちゃの工具箱','toolbox','把紙箱變成遊樂園','做迷你模型','今天想拿工具做什麼呢？','blocks','#326985','#f9b35d'],
+    ['labor-mender','labor','維修職人扳手','整備職人のレンチ','adjustable','修好卡住的小機關','整理工作桌','辛苦了。今天也別忘了休息。','glove','#426654','#eec875'],
+    ['mother-bloom','mother','花束尖嘴鉗','花束のラジオペンチ','longnose','把花枝排成圓形','寫手作卡片','把平常沒說出口的謝謝，放進花束裡。','flowers','#914461','#f9b6bd'],
+    ['dragon-boat','dragon','龍舟螺絲起子','龍舟のドライバー','screwdriver','把划槳節奏帶到同一拍','練龍舟鼓','跟著鼓聲，一起把龍舟划過終點。','boat','#176c67','#f6d473'],
+    ['dragon-zongzi','dragon','綁粽工具鉗','ちまき結びのプライヤー','pliers','把粽繩打成不鬆的結','研究不同的粽子餡料','粽葉一拆開，就聞到端午的香氣。','zongzi','#476537','#d9c786'],
+    ['qixi-stars','qixi','星橋六角扳手','星の橋の六角棒レンチ','hex','用星星接成一座橋','找夏夜的星座','抬頭看看，今天的銀河就在那裡。','stars','#423664','#f6cf79'],
+    ['moon','moon','賞月工作燈','月見のワークライト','extra-26','點亮賞月小徑','提燈賞月','中秋節快樂！今晚提著燈，一起去賞月。','moonlantern','#283f66','#f7d98b'],
+    ['moon-rabbit','moon','月兔游標卡尺','月うさぎのノギス','caliper','把月餅切得一樣大','畫月亮的形狀','月亮圓了，月餅也分好了。','rabbit','#514370','#f5d28d'],
+    ['teacher-note','teacher','老師的削筆美工刀','先生の鉛筆削りカッター','cutter','削好寫評語的鉛筆','收集學生的卡片','老師，謝謝您教我把難題想明白。','book','#654431','#f1c97d'],
+    ['october-ribbon','october','雙十彩帶扭力扳手','双十節のリボンレンチ','torque','把彩帶拉到剛剛好','看遊行','今天的街頭，多了一點熱鬧的色彩。','ribbon','#294c77','#f6c886'],
+    ['winter-star','winter','星光修飾鋸','星の飾りを作るノコギリ','saw','鋸出木星星','替小樹掛飾品','給寒冷的夜晚，留一點暖光。','tree','#27634d','#ffd479']
+  ].map(([id,event,name,jp,art,skill,hobby,line,prop,ink,glow])=>({id,event,name,jp,art,skill,hobby,line,prop,ink,glow}));
+  const FESTIVAL_PROPS = {
+    sun:'<path d="M4 64h72M13 75h54M20 59a20 20 0 1 1 40 0M40 11v9M15 23l6 7M65 23l-6 7M6 44l9 4m59-4-9 4" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
+    clock:'<circle cx="40" cy="46" r="29" fill="currentColor"/><circle cx="40" cy="46" r="24" fill="#202b49"/><path d="M40 27v19l-11 8" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M15 17l10-9M55 8l10 9M22 72l-5 10m41-10 5 10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+    envelope:'<path fill="#9f3428" stroke="currentColor" stroke-width="2" d="M14 8h52v79H14z"/><path fill="#c74b39" stroke="currentColor" stroke-width="2" d="m14 12 26 30 26-30"/><path fill="currentColor" d="m40 46 14 14-14 14-14-14z"/><path d="M36 60h8m-4-4v8" stroke="#a83525" stroke-width="2" stroke-linecap="round"/>',
+    lion:'<path d="M10 33q-7-18 13-18 17-12 33 0 20 0 14 18v31q-28 27-60 0z" fill="#cc442f" stroke="currentColor" stroke-width="3"/><path d="M21 48q19-12 38 0v16q-19 16-38 0z" fill="currentColor"/><circle cx="24" cy="36" r="9" fill="#fff4d4"/><circle cx="56" cy="36" r="9" fill="#fff4d4"/><circle cx="26" cy="36" r="4" fill="#362123"/><circle cx="54" cy="36" r="4" fill="#362123"/><path d="M32 53q8-8 16 0-2 7-8 7t-8-7" fill="#842e28"/>',
+    lantern:'<path d="M40 20V6m-9 61h18l-9 22z" fill="none" stroke="currentColor" stroke-width="4"/><path d="M18 25h44l9 20-9 21H18L9 45z" fill="#a2437b" stroke="currentColor" stroke-width="3"/><path d="M30 25l-6 20 6 21m20-41 6 20-6 21M40 25v41" fill="none" stroke="currentColor" stroke-width="2"/>',
+    blocks:'<rect x="6" y="46" width="29" height="30" rx="5" fill="#cf695c"/><rect x="44" y="48" width="29" height="29" rx="5" fill="currentColor"/><rect x="28" y="20" width="29" height="29" rx="5" fill="#78bbc2"/><path d="m20 54 8 14H13zm27-18a5 5 0 1 0-10 0 5 5 0 1 0 10 0m4 22h14v11H51z" fill="#fff7df"/>',
+    glove:'<path d="M18 69 8 48q-3-10 4-10 4 0 12 9V22q0-6 5-6t5 6v17-25q0-6 5-6t5 6v25-22q0-6 5-6t5 6v24-14q0-6 5-6t5 6v34q0 20-19 20H24z" fill="currentColor" stroke="#5e543e" stroke-width="2"/><path d="M22 70h37m-32 6h25" stroke="#947241" stroke-width="3"/>',
+    flowers:'<path d="m15 49 49 2-12 31-18 5z" fill="currentColor"/><path d="m31 73 26-5M43 63 31 32m12 31 16-41m-16 41L19 42" stroke="#43725a" stroke-width="4" fill="none"/><circle cx="29" cy="27" r="10" fill="#bf495e"/><circle cx="58" cy="22" r="12" fill="#da6983"/><circle cx="17" cy="40" r="8" fill="#fff2d5"/><path d="M27 27h4m25-5h4" stroke="#fff2cb" stroke-width="4" stroke-linecap="round"/>',
+    boat:'<path d="M6 65q7 12 23 12h28q12 0 18-12l-5-32-11 5 5 12-8 8H10z" fill="#bd5933" stroke="currentColor" stroke-width="2"/><path d="m58 33 8-11 6 6m-10-2 1-8M3 85q8-6 16 0t16 0 16 0 16 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="68" cy="38" r="2" fill="#262722"/><path d="m17 56 13-22m9 22 13-22" stroke="#ffe3a0" stroke-width="4"/>',
+    zongzi:'<path d="M39 13 72 62 43 85 8 64z" fill="#66945c" stroke="currentColor" stroke-width="2"/><path d="m39 13 4 72M8 64l33-8 31 6M23 32l11 25m24-24-8 23" stroke="#365947" stroke-width="2" fill="none"/><path d="m15 52 48 15m1-19L18 70m22-9c-22-9-12-22 0 0 9-21 24-10 0 0z" stroke="currentColor" stroke-width="3" fill="none"/>',
+    stars:'<path d="m39 10 5 17 17 5-17 5-5 17-5-17-17-5 17-5zm25 37 3 10 11 3-11 3-3 11-3-11-10-3 10-3zM15 51l3 10 11 3-11 3-3 11-3-11-10-3 10-3z" fill="currentColor"/><path d="M8 86Q41 64 72 86" fill="none" stroke="currentColor" stroke-width="2"/>',
+    moonlantern:'<path d="M40 19V7m0 69v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><ellipse cx="40" cy="47" rx="33" ry="26" fill="#ed8956" stroke="currentColor" stroke-width="2"/><ellipse cx="40" cy="47" rx="22" ry="26" fill="none" stroke="#fff0b5" stroke-width="2"/><ellipse cx="40" cy="47" rx="9" ry="26" fill="none" stroke="#fff0b5" stroke-width="2"/><path d="M28 21h24m-24 52h24" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+    rabbit:'<circle cx="45" cy="47" r="33" fill="currentColor"/><path d="M23 62q-1-11 9-15l-2-23q0-5 5-5t6 5l3 18 4-20q1-5 6-4t5 6l-3 25q8 3 9 13-2 18-22 18T23 62" fill="#f9f0df" stroke="#786378" stroke-width="2"/><circle cx="55" cy="59" r="2" fill="#564352"/><circle cx="35" cy="59" r="2" fill="#564352"/><path d="m42 65 3 3 3-3" fill="none" stroke="#9e5870" stroke-width="2"/>',
+    book:'<path d="M40 24q-17-15-34-6v47q19-9 34 6 16-15 34-6V18q-18-9-34 6z" fill="currentColor" stroke="#604d3d" stroke-width="2"/><path d="M40 24v47M13 32q10-3 20 3m-20 8q10-3 20 3m-20 8q10-3 20 3m34-25q-10-3-20 3m20 8q-10-3-20 3" fill="none" stroke="#8d7048" stroke-width="2"/><path d="m55 80 16-39 6 3-17 41-8 5z" fill="#a13a37" stroke="#6a4139"/>',
+    ribbon:'<path d="M13 23q30-18 55 2l-8 12q-24-17-45 3l13 9q20-16 41 5l-9 12q-25-19-38 0l12 8-9 10q-25-9-17-28 3-5 9-9-16-12-4-24z" fill="#bd484e" stroke="currentColor" stroke-width="2"/><path d="M16 30q22-12 39 0M15 60q24-15 41-2" stroke="#fff3de" stroke-width="3" fill="none"/>',
+    tree:'<path d="M40 9 23 31h10L15 49h13L8 70h27v13h10V70h27L52 49h13L47 31h10z" fill="#5a9364" stroke="currentColor" stroke-width="3"/><path d="m40 1 3 6 7 1-5 4 1 7-6-4-6 4 1-7-5-4 7-1z" fill="currentColor"/><circle cx="29" cy="58" r="4" fill="#e2805f"/><circle cx="49" cy="43" r="4" fill="#ffe8a0"/><circle cx="46" cy="62" r="4" fill="#e2805f"/>'
+  };
+
   const DEFAULT_STATE = {
     lessonStats: {},
     review: [],
@@ -194,6 +239,7 @@
     grammarReview: [],
     vocabStats: {},
     extraMastery: {career:{}, particles:[]},
+    festivalGifts: [],
     toolCollection: { schemaVersion: 3, unlocked: [], earned: [], highestScore: 0, reveal: null }
   };
 
@@ -388,6 +434,7 @@
         grammarReview: Array.isArray(saved.grammarReview) ? saved.grammarReview.filter(id => (DATA.grammarRules || []).some(rule => rule.id === id)) : [],
         vocabStats: saved.vocabStats || {},
         extraMastery: {career: saved.extraMastery?.career && typeof saved.extraMastery.career==='object' ? saved.extraMastery.career : {}, particles: Array.isArray(saved.extraMastery?.particles)?saved.extraMastery.particles:[]},
+        festivalGifts: normalizeFestivalGifts(saved.festivalGifts),
         toolCollection: normalizeToolState(saved.toolCollection, true)
       };
     } catch (error) {
@@ -1302,10 +1349,17 @@
   function gachaHTML(collection,revealed,freshDraw=false){
     const pending=!!state.toolCollection.reveal;
     const done=collection.unlocked.length===collection.total;
-    return `<section class="gacha-panel" aria-label="日本工具扭蛋">
-      <div class="gacha-machine" aria-hidden="true"><svg viewBox="0 0 180 210"><rect x="28" y="5" width="124" height="14" rx="7" fill="#b62e35"/><rect x="34" y="19" width="112" height="104" rx="14" fill="#d9eef4" stroke="#9db6c3" stroke-width="2"/><g stroke="#fff" stroke-width="2">${[[53,101,'#e9ad43'],[84,101,'#7eb7ae'],[115,101,'#e4938c'],[70,74,'#7fa8df'],[101,74,'#e9ad43'],[88,45,'#e4938c']].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="16" fill="${c}"/><path d="M${x-15} ${y}h30"/>`).join('')}</g><rect x="28" y="120" width="124" height="84" rx="10" fill="#b62e35"/><rect x="41" y="133" width="98" height="50" rx="8" fill="#fff4df"/><circle cx="90" cy="154" r="17" fill="#d4d9db" stroke="#56616b" stroke-width="2"/><path d="M77 154h26" stroke="#52616c" stroke-width="8" stroke-linecap="round" transform="rotate(-27 90 154)"/><rect x="74" y="184" width="32" height="12" rx="4" fill="#363e47"/></svg></div>
-      <div class="gacha-copy"><span class="gacha-kicker">JAPAN TOOL GACHA</span><h3>日本工具扭蛋</h3><p>每達成一個學習目標，就得到一次扭蛋機會。只會抽到尚未收藏的工具角色！</p><strong class="gacha-credit">可抽 ${collection.available} 次</strong>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次機會已保留，待新角色登場即可使用。</p>`:''}<div class="gacha-collection-count">已收藏 ${collection.unlocked.length} / ${collection.total}</div>
-      ${pending?`<div class="gacha-capsule${freshDraw?' is-fresh':''}" aria-hidden="true"><span></span></div><button class="button primary" data-action="gacha-reveal">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><div class="gacha-prize-figure">${toolIcon(revealed.type)}</div></div><div><strong>恭喜！獲得新工具</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4><span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
+    return `<section class="gacha-panel gacha-stage-v86${freshDraw?' is-drawing':revealed?' is-prize':''}" aria-label="日本工具扭蛋">
+      <div class="gacha-machine" aria-hidden="true"><div class="gacha-machine-deck">
+      <svg viewBox="0 0 180 210" focusable="false"><defs>
+      <linearGradient id="g86Cabinet" x1="0" x2="1" y2="1"><stop stop-color="#f3bb64"/><stop offset=".31" stop-color="#c96b48"/><stop offset=".72" stop-color="#9b392e"/><stop offset="1" stop-color="#682a22"/></linearGradient>
+      <linearGradient id="g86Glass" x1="0" x2="1" y2="1"><stop stop-color="#f0f8ea"/><stop offset=".35" stop-color="#b9dfcd"/><stop offset="1" stop-color="#689a92"/></linearGradient>
+      <linearGradient id="g86Steel" x1="0" x2="1" y2="1"><stop stop-color="#fff6d6"/><stop offset=".4" stop-color="#c1ccc1"/><stop offset="1" stop-color="#617970"/></linearGradient></defs><rect x="28" y="5" width="124" height="14" rx="7" fill="url(#g86Cabinet)" stroke="#f4c780" stroke-width="1.5"/><rect x="34" y="19" width="112" height="104" rx="14" fill="url(#g86Glass)" stroke="#dff4d7" stroke-width="2"/><g class="gacha-machine-globe" stroke="#fff2dd" stroke-width="1.35">${[[53,101,'#e9ad43'],[84,101,'#7eb7ae'],[115,101,'#e4938c'],[70,74,'#7fa8df'],[101,74,'#e9ad43'],[88,45,'#e4938c']].map(([x,y,c])=>`<g><circle cx="${x}" cy="${y}" r="16" fill="${c}"/><path d="M${x-15} ${y}q15 4 30 0"/><ellipse cx="${x-4}" cy="${y-7}" rx="6" ry="3" fill="#fff" stroke="none" opacity=".45"/></g>`).join('')}</g><path d="M46 31q12-8 26-5M130 37v64" stroke="#fff" stroke-width="3" opacity=".57" stroke-linecap="round" fill="none"/><rect x="28" y="120" width="124" height="84" rx="10" fill="url(#g86Cabinet)" stroke="#f4c780" stroke-width="1.5"/><rect x="41" y="133" width="98" height="50" rx="8" fill="#ffe2a2" stroke="#74372b" stroke-width="2"/><path d="M49 146h13m-13 5h13m56-5h13m-13 5h13" stroke="#a86d46" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="90" cy="154" r="18" fill="url(#g86Steel)" stroke="#36514a" stroke-width="2"/><g class="gacha-machine-handle"><g transform="rotate(-27 90 154)"><path d="M77 154h26" stroke="#304b43" stroke-width="8" stroke-linecap="round"/><path d="M77 151h26" stroke="#f5f5de" stroke-width="3" stroke-linecap="round"/><circle cx="104" cy="154" r="4.5" fill="#a74531" stroke="#f8c87e"/></g></g><rect x="74" y="184" width="32" height="12" rx="4" fill="#19312b" stroke="#f3c57d"/><path d="M80 190h20" stroke="#061c18" stroke-width="3" stroke-linecap="round"/></svg>
+      ${pending?'<div class="gacha-capsule gacha-capsule-v86"><span></span></div>':''}
+      </div><span class="gacha-machine-lights"><i></i><i></i></span></div>
+      <div class="gacha-copy"><span class="gacha-kicker">JAPAN TOOL GACHA</span><h3>日本工具扭蛋</h3><p>每達成一個學習目標，就得到一次扭蛋機會。只會抽到尚未收藏的工具角色！</p><strong class="gacha-credit">可抽 ${collection.available} 次</strong>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次機會已保留，待新角色登場即可使用。</p>`:''}<div class="gacha-collection-count">已收藏 ${Math.max(0,collection.unlocked.length-(pending?1:0))} / ${collection.total}</div>
+      ${pending?`<button type="button" class="button primary" data-action="gacha-reveal">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><div class="gacha-prize-figure">${toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>恭喜！獲得新工具</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4><span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
       ${!pending?`<button class="button primary" data-action="gacha-draw" ${collection.available?'':'disabled'}>${done?'已集滿全部工具':collection.available?'轉動扭蛋機':collection.banked?'新角色準備中・機會已保留':'完成學習後再來抽'}</button>`:''}
       ${done&&!pending?'<div class="gacha-complete" role="status">🏆 日本工具收藏・全制霸紀念章</div>':''}</div></section>`;
   }
@@ -1353,7 +1407,7 @@
   function toolIcon(type, compact = false) {
     if (Object.hasOwn(TOOL_SERIES_TWO,type)) return seriesTwoArt(type,false,compact);
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.84" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.86" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function progressBar(percent) {
@@ -1457,7 +1511,7 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.84" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.86" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
@@ -1576,7 +1630,7 @@
             ${progressBar(toolbox.score)}
             <small class="toolbox-next">${toolbox.available?`目前可抽 ${toolbox.available} 次！`:toolbox.unlocked.length===toolbox.total?'工具箱完成！':'繼續學習，獲得新的扭蛋機會。'}</small>
           </div>
-          <button class="button primary toolbox-open-button" type="button" data-action="open-toolbox" aria-haspopup="dialog" aria-controls="toolboxModal">查看工具箱 →</button>
+          <button class="button primary toolbox-open-button" type="button" data-action="open-toolbox" aria-haspopup="dialog" aria-controls="toolboxModal">${availableFestivalGifts().length?'拆節日禮物 →':'查看工具箱 →'}</button>
         </section>
         <section class="ctfe-latest-tool" aria-labelledby="ctfeLatestToolTitle">${latestToolCardHTML()}</section>
       </div>`;
@@ -1614,7 +1668,83 @@
       </button>`;
   }
 
-  function openToolboxModal(revealed=null,{freshDraw=false}={}) {
+  const FESTIVAL_DAY_MS=86400000;
+  function taipeiDay(epoch) {
+    return new Date(epoch+8*60*60*1000).toISOString().slice(0,10);
+  }
+  function festivalWindow(event, epoch) {
+    const today=Date.parse(taipeiDay(epoch)+'T00:00:00Z');
+    let lunar;
+    for(let delta=-3;delta<=3;delta++){
+      const candidate=today+delta*FESTIVAL_DAY_MS;
+      const day=new Date(candidate).toISOString().slice(0,10);
+      let match=false;
+      if(event.date==='may-sunday'){
+        match=day.slice(5,7)==='05' && +day.slice(8)>=8 && +day.slice(8)<=14 && new Date(candidate).getUTCDay()===0;
+      }else if(typeof event.date==='string'){
+        match=day.slice(5)===event.date;
+      }else if(day.startsWith('2027-')&&event.verified){
+        match=day.slice(5)===event.verified;
+      }else{
+        try {
+          lunar ||= new Intl.DateTimeFormat('en-US-u-ca-chinese-nu-latn',{timeZone:'Asia/Taipei',month:'numeric',day:'numeric'});
+          if(lunar.resolvedOptions().calendar!=='chinese')continue;
+          const parts=lunar.formatToParts(candidate+12*60*60*1000);
+          match=parts.find(p=>p.type==='month')?.value===String(event.date[0]) && parts.find(p=>p.type==='day')?.value===String(event.date[1]);
+        } catch { continue; }
+      }
+      if(match){
+        const until=new Date(candidate+3*FESTIVAL_DAY_MS).toISOString().slice(0,10);
+        return {until,label:Number(until.slice(5,7))+' 月 '+Number(until.slice(8))+' 日'};
+      }
+    }
+    return null;
+  }
+  function normalizeFestivalGifts(ids){
+    return [...new Set((Array.isArray(ids)?ids:[]).filter(id=>FESTIVAL_GIFTS.some(gift=>gift.id===id)))];
+  }
+  function availableFestivalGifts(){
+    const epoch=Date.now();
+    return FESTIVALS.flatMap(event=>{
+      const gifts=FESTIVAL_GIFTS.filter(gift=>gift.event===event.id&&!state.festivalGifts.includes(gift.id));
+      if(!gifts.length)return [];
+      const period=festivalWindow(event,epoch);
+      return period?[{event,gifts,period}]:[];
+    });
+  }
+  function festivalGiftCard(gift, isNew=false) {
+    const event=FESTIVALS.find(e=>e.id===gift.event);
+    return `<article class="ctfe-festival-card ctfe-festival-${event.id}${isNew?' is-new':''}" style="--gift-dark:${gift.ink};--gift-light:${gift.ink};--gift-glow:${gift.glow}" ${isNew?'data-festival-result tabindex="-1"':''} aria-labelledby="festivalPrize-${gift.id}">
+      <div class="ctfe-festival-art" aria-hidden="true"><span class="ctfe-festival-halo"></span>${toolIcon(gift.art)}<span class="ctfe-festival-accessory"><svg viewBox="0 0 80 96" aria-hidden="true">${FESTIVAL_PROPS[gift.prop]}</svg></span></div>
+      <div class="ctfe-festival-copy"><small>${isNew?'收到了！ · ':''}${event.title}限定</small><h3 id="festivalPrize-${gift.id}">${gift.name}</h3><p lang="ja">${gift.jp}</p><p>${gift.line}</p><dl><div><dt>特技</dt><dd>${gift.skill}</dd></div><div><dt>興趣</dt><dd>${gift.hobby}</dd></div></dl></div>
+    </article>`;
+  }
+  function festivalShelfHTML(revealedGifts=[]){
+    const available=availableFestivalGifts();
+    const claimed=state.festivalGifts.map(id=>FESTIVAL_GIFTS.find(gift=>gift.id===id)).filter(Boolean).reverse();
+    if(!available.length&&!claimed.length)return '';
+    const cards=claimed.map(gift=>festivalGiftCard(gift,revealedGifts.includes(gift.id))).join('');
+    const offers=available.map(({event,gifts,period})=>`<article class="ctfe-festival-offer ctfe-festival-${event.id}" style="--gift-dark:${gifts[0].ink};--gift-light:${gifts[0].ink};--gift-glow:${gifts[0].glow}"><span class="ctfe-festival-box" aria-hidden="true"><i></i></span><div><h3>${event.title}禮物到了！</h3><p>台灣時間 ${period.label} 23:59 前可領取${gifts.length>1?`，裡面有 ${gifts.length} 個角色`:''}。</p></div><button type="button" class="button primary" data-action="festival-claim" data-gift="${event.id}" aria-label="拆開${event.title}禮物">拆開禮物</button></article>`).join('');
+    return `<section class="ctfe-festival-shelf" aria-labelledby="ctfeFestivalTitle"><h2 id="ctfeFestivalTitle">節日禮物</h2>${offers}${claimed.length?`<details class="ctfe-festival-album" ${revealedGifts.length?'open':''}><summary>已收藏的節日禮物（${claimed.length}）</summary><div class="ctfe-festival-gallery">${cards}</div></details>`:''}</section>`;
+  }
+  function claimFestivalGift(id){
+    const offer=availableFestivalGifts().find(({event})=>event.id===id);
+    if(!offer){
+      openToolboxModal();
+      toast('這份禮物已領取，或領取時間已結束。');
+      return;
+    }
+    const previous=state.festivalGifts;
+    const revealedGifts=offer.gifts.map(gift=>gift.id);
+    state.festivalGifts=[...previous,...revealedGifts];
+    try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}
+    catch{state.festivalGifts=previous;toast('無法保存禮物，請確認瀏覽器儲存設定。');return;}
+    const homeGiftButton=main?.querySelector('.toolbox-open-button');
+    if(homeGiftButton)homeGiftButton.textContent=availableFestivalGifts().length?'拆節日禮物 →':'查看工具箱 →';
+    openToolboxModal(null,{revealedGifts});
+  }
+
+  function openToolboxModal(revealed=null,{freshDraw=false,revealedGifts=[]}={}) {
     const collection = toolCollectionSummary();
     const unlockedIds = new Set(collection.unlocked.map(tool => tool.id).filter(id=>id!==state.toolCollection.reveal));
     const parts = collection.route!=='classic' ? [['kana','假名・音變化'],['lessons','職業會話答對（15句）'],['vocabulary','職業單字答對（15個）'],['phrases','一句日語（8張卡）'],['grammar','助詞答對（20題）'],['stars','職業答對合計（30題）']] : [
@@ -1633,6 +1763,7 @@
         <section id="toolboxModal" class="modal wide-modal toolbox-modal" role="dialog" aria-modal="true" aria-labelledby="toolboxModalTitle" aria-describedby="toolboxModalDescription" data-modal-panel>
           <header class="modal-header"><div><div class="toolbox-modal-kicker">日本工具收藏</div><h2 id="toolboxModalTitle" tabindex="-1">我的日本工具箱</h2></div><button class="modal-close" type="button" data-action="close-modal" aria-label="關閉工具箱">×</button></header>
           <div class="modal-body">
+            ${festivalShelfHTML(revealedGifts)}
             ${latestCard ? `<section class="ctfe-latest-tool" aria-labelledby="${latestTitleId}">${latestCard}</section>` : ''}
             ${gachaHTML(collection,revealed,freshDraw)}
             <section class="toolbox-modal-summary">
@@ -1669,7 +1800,12 @@
       </div>`;
     document.body.style.overflow = 'hidden';
     $('#app')?.setAttribute('inert', '');
-    requestAnimationFrame(() => $(revealed ? '.gacha-prize' : freshDraw ? '[data-action="gacha-reveal"]' : '#toolboxModalTitle', modalRoot)?.focus());
+    requestAnimationFrame(() => {
+      if(freshDraw){
+        $('.gacha-stage-v86',modalRoot)?.scrollIntoView({block:'start',behavior:'instant'});
+        $('[data-action="gacha-reveal"]',modalRoot)?.focus({preventScroll:true});
+      }else $(revealedGifts.length?'[data-festival-result]':revealed?'.gacha-prize':'#toolboxModalTitle',modalRoot)?.focus();
+    });
   }
 
   function renderWordbook() {
@@ -2694,7 +2830,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.84')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.86')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group"><h3>個人學習設定</h3><button class="button secondary" type="button" data-action="edit-profile">變更暱稱、性別與職業</button></section><section class="setting-group"><h3>讀音顯示</h3><p>可依程度逐步隱藏輔助資訊。</p>
               ${settingSwitch('showReading','假名／振假名','最優先的日語讀音',state.settings.showReading)}
@@ -2971,6 +3107,7 @@
         break;
       }
       case 'open-toolbox': openToolboxModal(); break;
+      case 'festival-claim': claimFestivalGift(actionEl.dataset.gift); break;
       case 'gacha-draw': drawToolGacha(); break;
       case 'gacha-reveal': revealToolGacha(); break;
       case 'open-word-goal': openWordGoalModal(); break;
