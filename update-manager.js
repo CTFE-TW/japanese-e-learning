@@ -4,9 +4,10 @@
   const button=document.getElementById('updateButton');
   const supported=/^https?:$/.test(location.protocol);
   const scope=supported?new URL('./',location.href):null;
-  const neededIdle=8000;
+  const neededIdle=8000, retryCooldown=120000;
   let checking=null, pending='', lastCheck=0, lastInput=0, timer=0, applying=false, manualInProgress=false, reloading=false;
-  const tried=new Set();
+  const tried=new Map();
+  let workerCheck=null, fallbackCheck=null;
   const message=msg=>window.dispatchEvent(new CustomEvent('app-toast',{detail:msg}));
   const newer=(a,b)=>{const x=a.split('.').map(Number),y=b.split('.').map(Number);for(let i=0;i<Math.max(x.length,y.length);i++){const d=(x[i]||0)-(y[i]||0);if(d)return d>0;}return false;};
   async function network(url){
@@ -19,8 +20,12 @@
   }
   async function updateWorker(){
     if(!('serviceWorker' in navigator))return;
-    const reg=await navigator.serviceWorker.register(new URL('sw.js',scope),{scope:scope.href,updateViaCache:'none'});
-    await reg.update().catch(()=>{});
+    if(workerCheck)return workerCheck;
+    workerCheck=(async()=>{
+      const reg=await navigator.serviceWorker.register(new URL('sw.js',scope),{scope:scope.href,updateViaCache:'none'});
+      await reg.update().catch(()=>{});
+    })().catch(()=>{}).finally(()=>{workerCheck=null;});
+    return workerCheck;
   }
   function rename(version){
     if(!button)return;
@@ -33,16 +38,21 @@
     const url=new URL(location.href);url.searchParams.set('_rev',version);url.searchParams.set('_refresh',Date.now().toString());location.replace(url.href);
   }
   function alreadyTried(version){
-    if(tried.has(version))return true;
-    try{return Boolean(sessionStorage.getItem('jp-update-attempt:'+scope.pathname+':'+version));}catch{return new URL(location.href).searchParams.get('_rev')===version;}
+    const key='jp-update-attempt:'+scope.pathname+':'+version;
+    let last=tried.get(version)||0;
+    try{const saved=Number(sessionStorage.getItem(key));if(saved>1000000)last=Math.max(last,saved);}catch{}
+    const url=new URL(location.href);
+    if(url.searchParams.get('_rev')===version)last=Math.max(last,Number(url.searchParams.get('_refresh'))||0);
+    return last>0&&Date.now()-last<retryCooldown;
   }
   function recordAttempt(version){
-    tried.add(version);
-    try{sessionStorage.setItem('jp-update-attempt:'+scope.pathname+':'+version,'1');}catch{}
+    const now=Date.now();
+    tried.set(version,now);
+    try{sessionStorage.setItem('jp-update-attempt:'+scope.pathname+':'+version,String(now));}catch{}
   }
   function blocked(){
     if(!supported||navigator.onLine===false||document.hidden||document.body?.dataset.route!=='home')return true;
-    if(document.getElementById('modalRoot')?.childElementCount)return true;
+    if(document.getElementById('modalRoot')?.childElementCount||document.querySelector('dialog[open]'))return true;
     if(document.activeElement?.matches('input,select,textarea,[contenteditable="true"]'))return true;
     if(window.speechSynthesis?.speaking||window.speechSynthesis?.pending)return true;
     const radio=window.RadioUI?.getState?.();
@@ -52,20 +62,38 @@
     const index=new URL('index.html',scope);
     const correct=text=>text.includes('name="app-version" content="'+version+'"');
     if('serviceWorker' in navigator&&window.caches){
-      const key='japanese-tw-navi-scope:'+scope.pathname+':'+version;
-      if((await caches.keys()).includes(key)){
-        const cached=await (await caches.open(key)).match(index);
-        if(cached&&correct(await cached.text()))return true;
-      }
-      return false;
+      try{
+        const key='japanese-tw-navi-scope:'+scope.pathname+':'+version;
+        if((await caches.keys()).includes(key)){
+          const cached=await (await caches.open(key)).match(index);
+          if(cached&&correct(await cached.text()))return true;
+        }
+      }catch{/* Cache storage may be disabled independently of the network. */}
     }
-    index.searchParams.set('_check',String(Date.now()));
-    return correct(await network(index));
+    // A usable network release is enough, even if this device cannot build a worker cache.
+    if(fallbackCheck?.version===version&&Date.now()-fallbackCheck.time<12000)return fallbackCheck.promise;
+    const promise=(async()=>{
+      index.searchParams.set('_check',String(Date.now()));
+      const html=await network(index);
+      if(!correct(html))return false;
+      const doc=new DOMParser().parseFromString(html,'text/html');
+      const links=[...doc.querySelectorAll('script[src],link[rel="stylesheet"][href]')]
+        .map(el=>new URL(el.getAttribute(el.tagName==='SCRIPT'?'src':'href'),index))
+        .filter(url=>url.origin===scope.origin&&url.pathname.startsWith(scope.pathname));
+      if(!links.some(url=>url.pathname===new URL('app.js',scope).pathname)||links.some(url=>url.searchParams.get('v')!==version))return false;
+      // Updating must not navigate to an index while required JS or CSS is still deploying.
+      return (await Promise.all(links.map(async url=>{
+        url.searchParams.set('_check',String(Date.now()));
+        try{const text=await network(url);return Boolean(text.trim())&&!/^\s*</.test(text);}catch{return false;}
+      }))).every(Boolean);
+    })().catch(()=>false);
+    fallbackCheck={version,time:Date.now(),promise};
+    return promise;
   }
   function schedule(delay=600){
     clearTimeout(timer);
-    if(!pending||reloading||alreadyTried(pending))return;
-    timer=setTimeout(applyIfSafe,delay);
+    if(!pending||reloading)return;
+    timer=setTimeout(applyIfSafe,alreadyTried(pending)?Math.max(delay,retryCooldown):delay);
   }
   async function applyIfSafe(){
     const version=pending;
@@ -95,8 +123,8 @@
       const latest=await fetchVersion();
       pending=newer(latest,current)?latest:'';
       rename(pending);
-      await updateWorker().catch(()=>{});
       schedule();
+      void updateWorker();
     }catch{/* Offline or incomplete publication: keep the open lesson. */}
     finally{checking=null;}})();
     return checking;
@@ -108,8 +136,13 @@
     manualInProgress=true;button.disabled=true;button.textContent='確認中';
     try{
       const latest=await fetchVersion();
-      await updateWorker().catch(()=>{});
-      if(newer(latest,current)){recordAttempt(latest);reload(latest);return;}
+      void updateWorker();
+      if(newer(latest,current)){
+        pending=latest;
+        if(await ready(latest)){recordAttempt(latest);reload(latest);return;}
+        message('新版正在準備中，目前教材與學習紀錄都已保留。');
+        return;
+      }
       message('目前已是最新版 V'+current.split('.').at(-1)+'。');
     }catch{message('無法確認最新版，已保留目前教材與學習紀錄。');}
     finally{manualInProgress=false;button.disabled=false;if(!reloading){rename(pending);schedule();}}
