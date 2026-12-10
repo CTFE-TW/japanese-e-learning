@@ -729,3 +729,16 @@ body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
 .ctfe-study-coins{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .65rem;margin:.75rem 0;max-width:100%}
 .ctfe-study-coins small{font-size:.95em;line-height:1.45}
 .ctfe-study-coins button{max-width:100%;white-space:normal}
+
+.app-header .header-actions #updateButton[data-update-available]{
+  background:#ffda4c;color:#2d2304;border:1px solid #987009;
+  grid-auto-rows:max-content;align-content:center;row-gap:3px;
+  min-width:72px;height:auto;min-height:48px;padding:5px 7px;
+}
+.app-header #updateButton[data-update-available]:hover{background:#ffcb2b}
+.app-header #updateButton[data-update-available]:focus-visible{outline:2px solid #3b2c02;outline-offset:2px}
+.app-header #updateButton .ctfe-update-kicker{font-size:clamp(11px,.7rem,14px);line-height:1.08;font-weight:750}
+.app-header #updateButton .ctfe-update-cta{font-size:clamp(14px,.9rem,18px);line-height:1.12;font-weight:850;color:inherit}
+@media(max-width:380px){
+  .app-header .header-actions #updateButton[data-update-available]{min-width:66px;padding-inline:4px}
+}

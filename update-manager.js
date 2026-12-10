@@ -29,13 +29,39 @@
   }
   function rename(version){
     if(!button)return;
-    button.textContent=version?'有新版':'更新';
-    button.title=version?'目前 '+current+'；最新 '+version:'目前版本 '+current;
-    if(version)button.dataset.updateAvailable=version;else delete button.dataset.updateAvailable;
+    if(version){
+      const badge=document.createElement('span');badge.className='ctfe-update-kicker';badge.textContent='有新版';
+      const cta=document.createElement('strong');cta.className='ctfe-update-cta';cta.textContent='點此更新';
+      button.replaceChildren(badge,cta);
+      button.dataset.updateAvailable=version;
+      button.setAttribute('aria-label','有新版，點此更新');
+      button.title='點此更新；目前 '+current+'，最新 '+version;
+    }else{
+      button.textContent='更新';
+      delete button.dataset.updateAvailable;
+      button.removeAttribute('aria-label');
+      button.title='目前版本 '+current;
+    }
   }
-  function reload(version){
+  const receiptKey=()=> 'ctfe-manual-update:'+scope.pathname;
+  function completedManualVersion(){
+    if(!supported)return '';
+    try{
+      const url=new URL(location.href), stamp=Number(url.searchParams.get('_refresh'));
+      const r=JSON.parse(sessionStorage.getItem(receiptKey())||'null');
+      return r?.version===current&&r.stamp===stamp&&stamp>0&&Date.now()-stamp>=0&&Date.now()-stamp<300000&&url.searchParams.get('_rev')===current?current:'';
+    }catch{return '';}
+  }
+  function clearManualReceipt(){
+    if(!supported)return;
+    try{sessionStorage.removeItem(receiptKey());}catch{}
+  }
+  function reload(version,manual=false){
     reloading=true;
-    const url=new URL(location.href);url.searchParams.set('_rev',version);url.searchParams.set('_refresh',Date.now().toString());location.replace(url.href);
+    const stamp=Date.now();
+    const url=new URL(location.href);url.searchParams.set('_rev',version);url.searchParams.set('_refresh',stamp.toString());
+    if(manual){try{sessionStorage.setItem(receiptKey(),JSON.stringify({version,stamp}));}catch{}}
+    location.replace(url.href);
   }
   function alreadyTried(version){
     const key='jp-update-attempt:'+scope.pathname+':'+version;
@@ -133,13 +159,13 @@
     if(!button||button.disabled||reloading)return;
     if(!supported){message('請使用 Safari 或 Chrome 開啟網頁後更新。');return;}
     if(navigator.onLine===false){message('目前離線，連線後再更新。');return;}
-    manualInProgress=true;button.disabled=true;button.textContent='確認中';
+    manualInProgress=true;button.disabled=true;button.textContent='確認中';button.setAttribute('aria-label','正在確認新版');
     try{
       const latest=await fetchVersion();
       void updateWorker();
       if(newer(latest,current)){
         pending=latest;
-        if(await ready(latest)){recordAttempt(latest);reload(latest);return;}
+        if(await ready(latest)){recordAttempt(latest);reload(latest,true);return;}
         message('新版正在準備中，目前教材與學習紀錄都已保留。');
         return;
       }
@@ -147,7 +173,7 @@
     }catch{message('無法確認最新版，已保留目前教材與學習紀錄。');}
     finally{manualInProgress=false;button.disabled=false;if(!reloading){rename(pending);schedule();}}
   }
-  window.JPUpdate={manual,check};
+  window.JPUpdate={manual,check,completedManualVersion,clearManualReceipt};
   if(supported){
     const activity=()=>{lastInput=Date.now();if(pending)schedule(neededIdle);};
     const resume=()=>{if(document.hidden)return;if(Date.now()-lastCheck>15000)void check();else schedule();};

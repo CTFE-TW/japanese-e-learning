@@ -77,7 +77,7 @@
   const HIDDEN_COINS = new Set(['dictionary','writing','review','progress','toolbox']);
   const GACHA_STUDY_LABELS = Object.freeze({lesson:'情境會話',vocab:'單字',grammar:'文法',phrase:'短句',career:'職業日語',particle:'助詞',reading:'漢字讀音',kana:'假名整行書寫'});
   const TOOL_SERIES_THREE = Object.freeze({"ctfe-series3-01":[1,"雙手快轉","修理腳踏車","M1 5h33v8H22v35h4v10H11V48h4V13H1z"],"ctfe-series3-02":[2,"轉進窄角","解立體拼圖","M4 5h8v18h17v25h-8V31H4z M20 47h10v10H20z"],"ctfe-series3-03":[3,"直探深處","收集筆芯","M11 4h14v12h-4v32h7v11H8V48h7V16h-4z"],"ctfe-series3-04":[4,"轉彎傳力","摺紙","M5 3h13l6 12-4 12-8 6-8-9 5-9z M17 34l10-8 8 12-5 6 5 12-12 5-6-14z"],"ctfe-series3-05":[5,"取出斷螺絲","解繩結","M10 4h16v12l-3 3v7l4 3-5 5 4 5-6 5 3 6-7 9-6-9 5-7-5-4 6-7-6-3 5-7-5-4z"],"ctfe-series3-06":[6,"省力旋轉","玩陀螺","M3 6h22l8 8-7 11H17v24l-6 10H6V22H3z"],"ctfe-series3-07":[7,"精準扣環","串珠","M6 3h5l5 21h3L24 3h5l-3 27 8 25-8 4-8-22-8 22-8-4 7-25z"],"ctfe-series3-08":[8,"剪開束帶","整理工具櫃","M2 7l12-2 7 18 11-3 3 6-14 10 13 15-7 8-13-20-7 20-7-4 8-25z"],"ctfe-series3-09":[9,"弧口剪切","修理風箏","M6 5q13-6 17 8L13 24l8 3 7-16 6 4-3 16 7 22-8 4-10-18-9 18-8-4 7-22z"],"ctfe-series3-10":[10,"瞬間夾合","夾照片","M2 7l12-4 5 18L25 3l11 4-8 22 7 23-9 6-7-17-9 17-8-6 7-23z"],"ctfe-series3-11":[11,"固定邊角","做金工小物","M0 3h13v8H7v12h18V11h-7V3h17v28H24l8 24-8 4-9-24-6 21-8-3 7-23H0z"],"ctfe-series3-12":[12,"遠距撿螺絲","收集磁鐵","M6 5h21v15H6z M14 19h5v23h5v17H9V42h5z"],"ctfe-series3-13":[13,"看見微小位移","修理掛鐘","M18 2A16 16 0 0 1 22 34v17h-2v9h-4v-9h-2V34A16 16 0 0 1 18 2z"],"ctfe-series3-14":[14,"量出細微厚度","觀察硬幣","M18 3h13v9H18Q7 12 7 26t11 15h13v9H18Q0 50 0 26T18 3z M17 19h18v14H17z"],"ctfe-series3-15":[15,"直讀深度","量貝殼","M1 3h34v12H22v44H13V15H1z"],"ctfe-series3-16":[16,"氣泡找平","掛畫","M4 3h22l7 9v39l-7 8H4z M12 21h13v19H12z"],"ctfe-series3-17":[17,"隔空測溫","看天氣","M1 5h28l6 7v15H21l-2 17-9 14H2l5-31H1z"],"ctfe-series3-18":[18,"找出直角","排方塊","M2 3h10v43h23v12H2z"],"ctfe-series3-19":[19,"修順弧面","磨光小木件","M17 2l7 4v33h4v18H7V39h6V6z"],"ctfe-series3-20":[20,"柔和敲合","組木製玩具","M0 5l7-4h23l7 6v18l-7 4H23v30H13V29H7l-7-4z"],"ctfe-series3-21":[21,"準確找中心","畫圓","M8 3h19v11l-3 5v26l-7 13-6-13V19l-3-5z"],"ctfe-series3-22":[22,"定點滴油","照顧老機器","M1 33l11-7h10l6-19 7-4 3 6-7 5-3 12 7 8v21H1z"],"ctfe-series3-23":[23,"平整刮除","整理工作檯","M1 3h34v13l-10 10h-5v13h6v18H9V39h5V26H10L1 16z"],"ctfe-series3-24":[24,"等距畫線","畫設計草圖","M8 3h11v15h17v10H19v26l-7 5-4-8V28H0V18h8z"],"ctfe-series3-25":[25,"熱風收縮","做標籤","M1 7h28l8 8v13H21l-2 25-5 7H5l5-31H1z M29 12h8v11h-8z"],"ctfe-series3-26":[26,"快速打亮","擦亮金屬牌","M2 5h27l6 9-5 10H19v18h9l8 7v8H0v-8l9-7h3V24H2z"],"ctfe-series3-27":[27,"窄處微修","做小模型","M8 1h16l6 8-4 31-7 5v4h14v9H0v-9h12v-4l-7-5L2 10z"],"ctfe-series3-28":[28,"電動快轉","整理套筒架","M22 2q14 0 14 12l-9 10h-6L16 58H2l5-16 7-22q-5-14 8-18z"],"ctfe-series3-29":[29,"細部研磨","刻迷你印章","M12 1h13v9l-3 10h7v34l-6 6H9l-3-7V20h8l1-10h-3z"],"ctfe-series3-30":[30,"補足氣壓","騎單車","M1 25h20V10l6-7h9v6h-7l-2 5v13l7 5v23H1z"]});
-  const TOOL_MILESTONES = Object.freeze([{"id":"ctfe-series3-01","section":"turn","brand":"CTFE 原創","nameZh":"T 型套筒扳手","nameJa":"T形ボックスレンチ","type":"ctfe-series3-01","note":"用雙手轉動 T 形握把，快速旋轉螺帽。","achievement":"firstKana","target":1,"condition":"試做一次あ行／ア行練習","unit":"次"},{"id":"ctfe-series3-02","section":"turn","brand":"CTFE 原創","nameZh":"偏位起子","nameJa":"オフセットドライバー","type":"ctfe-series3-02","note":"彎折的桿身能轉動窄處的螺絲。","achievement":"firstRadio","target":1,"condition":"第一次收聽日語廣播 10 秒","unit":"次"},{"id":"ctfe-series3-03","section":"turn","brand":"CTFE 原創","nameZh":"套筒延長桿","nameJa":"エクステンションバー","type":"ctfe-series3-03","note":"延伸棘輪扳手的長度，方便轉動深處的螺栓。","achievement":"visitStreak","target":3,"condition":"連續 3 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-04","section":"turn","brand":"CTFE 原創","nameZh":"萬向接頭","nameJa":"ユニバーサルジョイント","type":"ctfe-series3-04","note":"連接扳手與套筒，在有角度的位置轉動螺栓。","achievement":"visitStreak","target":7,"condition":"連續 7 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-05","section":"turn","brand":"CTFE 原創","nameZh":"螺絲取出器","nameJa":"エキストラクター","type":"ctfe-series3-05","note":"協助取出斷在孔內的螺絲。","achievement":"visitStreak","target":14,"condition":"連續 14 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-06","section":"turn","brand":"CTFE 原創","nameZh":"快速旋鈕扳手","nameJa":"スピンナーハンドル","type":"ctfe-series3-06","note":"在手部容易施力的位置轉動套筒。","achievement":"visitStreak","target":30,"condition":"連續 30 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-07","section":"grip","brand":"CTFE 原創","nameZh":"扣環鉗","nameJa":"スナップリングプライヤー","type":"ctfe-series3-07","note":"夾住扣環兩端的小孔，方便裝卸扣環。","achievement":"studySessions","target":3,"condition":"完成 3 次學習練習","unit":"次"},{"id":"ctfe-series3-08","section":"grip","brand":"CTFE 原創","nameZh":"手動鋼帶剪","nameJa":"帯鉄カッター","type":"ctfe-series3-08","note":"剪開固定包裝的薄鋼帶。","achievement":"studySessions","target":10,"condition":"完成 10 次學習練習","unit":"次"},{"id":"ctfe-series3-09","section":"grip","brand":"CTFE 原創","nameZh":"鋼絲剪","nameJa":"ワイヤーロープカッター","type":"ctfe-series3-09","note":"用弧形刀口剪斷鋼索。","achievement":"studySessions","target":20,"condition":"完成 20 次學習練習","unit":"次"},{"id":"ctfe-series3-10","section":"grip","brand":"CTFE 原創","nameZh":"彈簧夾","nameJa":"スプリングクランプ","type":"ctfe-series3-10","note":"靠彈簧快速固定薄片或小物。","achievement":"studySessions","target":25,"condition":"完成 25 次學習練習","unit":"次"},{"id":"ctfe-series3-11","section":"grip","brand":"CTFE 原創","nameZh":"焊接定位鉗","nameJa":"溶接用グリッププライヤー","type":"ctfe-series3-11","note":"把兩塊材料暫時夾在一起，方便對齊。","achievement":"studySessions","target":30,"condition":"完成 30 次學習練習","unit":"次"},{"id":"ctfe-series3-12","section":"grip","brand":"CTFE 原創","nameZh":"磁性拾取棒","nameJa":"マグネットピックアップツール","type":"ctfe-series3-12","note":"用磁鐵取回掉在狹窄處的螺絲。","achievement":"studySessions","target":35,"condition":"完成 35 次學習練習","unit":"次"},{"id":"ctfe-series3-13","section":"measure","brand":"CTFE 原創","nameZh":"百分錶","nameJa":"ダイヤルゲージ","type":"ctfe-series3-13","note":"用指針顯示很小的位移變化。","achievement":"studySessions","target":40,"condition":"完成 40 次學習練習","unit":"次"},{"id":"ctfe-series3-14","section":"measure","brand":"CTFE 原創","nameZh":"外徑分厘卡","nameJa":"外側マイクロメーター","type":"ctfe-series3-14","note":"量測零件外徑或薄板厚度。","achievement":"studySessions","target":45,"condition":"完成 45 次學習練習","unit":"次"},{"id":"ctfe-series3-15","section":"measure","brand":"CTFE 原創","nameZh":"深度尺","nameJa":"デプスゲージ","type":"ctfe-series3-15","note":"量孔、槽或台階的深度。","achievement":"studySessions","target":50,"condition":"完成 50 次學習練習","unit":"次"},{"id":"ctfe-series3-16","section":"measure","brand":"CTFE 原創","nameZh":"水平尺","nameJa":"水平器","type":"ctfe-series3-16","note":"看氣泡的位置，確認表面是否水平。","achievement":"studySessions","target":60,"condition":"完成 60 次學習練習","unit":"次"},{"id":"ctfe-series3-17","section":"measure","brand":"CTFE 原創","nameZh":"紅外線測溫槍","nameJa":"赤外線温度計","type":"ctfe-series3-17","note":"不碰到物件，也能量到表面溫度。","achievement":"studySessions","target":70,"condition":"完成 70 次學習練習","unit":"次"},{"id":"ctfe-series3-18","section":"measure","brand":"CTFE 原創","nameZh":"直角尺","nameJa":"スコヤ","type":"ctfe-series3-18","note":"確認兩個表面是否形成直角。","achievement":"studySessions","target":80,"condition":"完成 80 次學習練習","unit":"次"},{"id":"ctfe-series3-19","section":"repair","brand":"CTFE 原創","nameZh":"圓銼","nameJa":"丸やすり","type":"ctfe-series3-19","note":"修整圓孔或內側弧面。","achievement":"studySessions","target":90,"condition":"完成 90 次學習練習","unit":"次"},{"id":"ctfe-series3-20","section":"repair","brand":"CTFE 原創","nameZh":"橡膠槌","nameJa":"ゴムハンマー","type":"ctfe-series3-20","note":"敲擊時較不容易在零件表面留下痕跡。","achievement":"studySessions","target":100,"condition":"完成 100 次學習練習","unit":"次"},{"id":"ctfe-series3-21","section":"repair","brand":"CTFE 原創","nameZh":"中心沖","nameJa":"センターポンチ","type":"ctfe-series3-21","note":"在需要鑽孔的位置打上小凹點。","achievement":"studySessions","target":115,"condition":"完成 115 次學習練習","unit":"次"},{"id":"ctfe-series3-22","section":"repair","brand":"CTFE 原創","nameZh":"注油壺","nameJa":"オイラー","type":"ctfe-series3-22","note":"把少量潤滑油滴在需要的位置。","achievement":"studySessions","target":130,"condition":"完成 130 次學習練習","unit":"次"},{"id":"ctfe-series3-23","section":"repair","brand":"CTFE 原創","nameZh":"刮刀","nameJa":"スクレーパー","type":"ctfe-series3-23","note":"刮除表面殘膠或鬆動的塗料。","achievement":"studySessions","target":145,"condition":"完成 145 次學習練習","unit":"次"},{"id":"ctfe-series3-24","section":"repair","brand":"CTFE 原創","nameZh":"游標畫線規","nameJa":"けがきゲージ","type":"ctfe-series3-24","note":"依照刻度設定距離，沿材料邊緣劃線。","achievement":"studySessions","target":160,"condition":"完成 160 次學習練習","unit":"次"},{"id":"ctfe-series3-25","section":"power","brand":"CTFE 原創","nameZh":"熱風槍","nameJa":"ヒートガン","type":"ctfe-series3-25","note":"用熱風吹縮熱縮管或軟化材料。","achievement":"studySessions","target":180,"condition":"完成 180 次學習練習","unit":"次"},{"id":"ctfe-series3-26","section":"power","brand":"CTFE 原創","nameZh":"電動拋光機","nameJa":"ポリッシャー","type":"ctfe-series3-26","note":"搭配拋光墊整理表面。","achievement":"studySessions","target":200,"condition":"完成 200 次學習練習","unit":"次"},{"id":"ctfe-series3-27","section":"power","brand":"CTFE 原創","nameZh":"多功能震動工具","nameJa":"マルチツール","type":"ctfe-series3-27","note":"更換配件後，可在窄處切割或打磨。","achievement":"studySessions","target":225,"condition":"完成 225 次學習練習","unit":"次"},{"id":"ctfe-series3-28","section":"power","brand":"CTFE 原創","nameZh":"充電式棘輪扳手","nameJa":"充電式ラチェットレンチ","type":"ctfe-series3-28","note":"以電動方式旋轉套筒，方便在狹窄空間操作。","achievement":"studySessions","target":250,"condition":"完成 250 次學習練習","unit":"次"},{"id":"ctfe-series3-29","section":"power","brand":"CTFE 原創","nameZh":"電動刻磨機","nameJa":"ハンドグラインダー","type":"ctfe-series3-29","note":"以小型磨頭修整細部或去除毛邊。","achievement":"firstUpdate","target":1,"condition":"第一次使用「更新」按鈕","unit":"次"},{"id":"ctfe-series3-30","section":"power","brand":"CTFE 原創","nameZh":"電動打氣機","nameJa":"充電式空気入れ","type":"ctfe-series3-30","note":"為輪胎或球類打氣。","achievement":"studySessions","target":300,"condition":"完成 300 次學習練習","unit":"次"}]);
+  const TOOL_MILESTONES = Object.freeze([{"id":"ctfe-series3-01","section":"turn","brand":"CTFE 原創","nameZh":"T 型套筒扳手","nameJa":"T形ボックスレンチ","type":"ctfe-series3-01","note":"用雙手轉動 T 形握把，快速旋轉螺帽。","achievement":"firstKana","target":1,"condition":"試做一次あ行／ア行練習","unit":"次"},{"id":"ctfe-series3-02","section":"turn","brand":"CTFE 原創","nameZh":"偏位起子","nameJa":"オフセットドライバー","type":"ctfe-series3-02","note":"彎折的桿身能轉動窄處的螺絲。","achievement":"firstRadio","target":1,"condition":"第一次收聽日語廣播 10 秒","unit":"次"},{"id":"ctfe-series3-03","section":"turn","brand":"CTFE 原創","nameZh":"套筒延長桿","nameJa":"エクステンションバー","type":"ctfe-series3-03","note":"延伸棘輪扳手的長度，方便轉動深處的螺栓。","achievement":"visitStreak","target":3,"condition":"連續 3 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-04","section":"turn","brand":"CTFE 原創","nameZh":"萬向接頭","nameJa":"ユニバーサルジョイント","type":"ctfe-series3-04","note":"連接扳手與套筒，在有角度的位置轉動螺栓。","achievement":"visitStreak","target":7,"condition":"連續 7 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-05","section":"turn","brand":"CTFE 原創","nameZh":"螺絲取出器","nameJa":"エキストラクター","type":"ctfe-series3-05","note":"協助取出斷在孔內的螺絲。","achievement":"visitStreak","target":14,"condition":"連續 14 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-06","section":"turn","brand":"CTFE 原創","nameZh":"快速旋鈕扳手","nameJa":"スピンナーハンドル","type":"ctfe-series3-06","note":"在手部容易施力的位置轉動套筒。","achievement":"visitStreak","target":30,"condition":"連續 30 天開啟 CTFE","unit":"天"},{"id":"ctfe-series3-07","section":"grip","brand":"CTFE 原創","nameZh":"扣環鉗","nameJa":"スナップリングプライヤー","type":"ctfe-series3-07","note":"夾住扣環兩端的小孔，方便裝卸扣環。","achievement":"studySessions","target":3,"condition":"完成 3 次學習練習","unit":"次"},{"id":"ctfe-series3-08","section":"grip","brand":"CTFE 原創","nameZh":"手動鋼帶剪","nameJa":"帯鉄カッター","type":"ctfe-series3-08","note":"剪開固定包裝的薄鋼帶。","achievement":"studySessions","target":10,"condition":"完成 10 次學習練習","unit":"次"},{"id":"ctfe-series3-09","section":"grip","brand":"CTFE 原創","nameZh":"鋼絲剪","nameJa":"ワイヤーロープカッター","type":"ctfe-series3-09","note":"用弧形刀口剪斷鋼索。","achievement":"studySessions","target":20,"condition":"完成 20 次學習練習","unit":"次"},{"id":"ctfe-series3-10","section":"grip","brand":"CTFE 原創","nameZh":"彈簧夾","nameJa":"スプリングクランプ","type":"ctfe-series3-10","note":"靠彈簧快速固定薄片或小物。","achievement":"studySessions","target":25,"condition":"完成 25 次學習練習","unit":"次"},{"id":"ctfe-series3-11","section":"grip","brand":"CTFE 原創","nameZh":"焊接定位鉗","nameJa":"溶接用グリッププライヤー","type":"ctfe-series3-11","note":"把兩塊材料暫時夾在一起，方便對齊。","achievement":"studySessions","target":30,"condition":"完成 30 次學習練習","unit":"次"},{"id":"ctfe-series3-12","section":"grip","brand":"CTFE 原創","nameZh":"磁性拾取棒","nameJa":"マグネットピックアップツール","type":"ctfe-series3-12","note":"用磁鐵取回掉在狹窄處的螺絲。","achievement":"studySessions","target":35,"condition":"完成 35 次學習練習","unit":"次"},{"id":"ctfe-series3-13","section":"measure","brand":"CTFE 原創","nameZh":"百分錶","nameJa":"ダイヤルゲージ","type":"ctfe-series3-13","note":"用指針顯示很小的位移變化。","achievement":"studySessions","target":40,"condition":"完成 40 次學習練習","unit":"次"},{"id":"ctfe-series3-14","section":"measure","brand":"CTFE 原創","nameZh":"外徑分厘卡","nameJa":"外側マイクロメーター","type":"ctfe-series3-14","note":"量測零件外徑或薄板厚度。","achievement":"studySessions","target":45,"condition":"完成 45 次學習練習","unit":"次"},{"id":"ctfe-series3-15","section":"measure","brand":"CTFE 原創","nameZh":"深度尺","nameJa":"デプスゲージ","type":"ctfe-series3-15","note":"量孔、槽或台階的深度。","achievement":"studySessions","target":50,"condition":"完成 50 次學習練習","unit":"次"},{"id":"ctfe-series3-16","section":"measure","brand":"CTFE 原創","nameZh":"水平尺","nameJa":"水平器","type":"ctfe-series3-16","note":"看氣泡的位置，確認表面是否水平。","achievement":"studySessions","target":60,"condition":"完成 60 次學習練習","unit":"次"},{"id":"ctfe-series3-17","section":"measure","brand":"CTFE 原創","nameZh":"紅外線測溫槍","nameJa":"赤外線温度計","type":"ctfe-series3-17","note":"不碰到物件，也能量到表面溫度。","achievement":"studySessions","target":70,"condition":"完成 70 次學習練習","unit":"次"},{"id":"ctfe-series3-18","section":"measure","brand":"CTFE 原創","nameZh":"直角尺","nameJa":"スコヤ","type":"ctfe-series3-18","note":"確認兩個表面是否形成直角。","achievement":"studySessions","target":80,"condition":"完成 80 次學習練習","unit":"次"},{"id":"ctfe-series3-19","section":"repair","brand":"CTFE 原創","nameZh":"圓銼","nameJa":"丸やすり","type":"ctfe-series3-19","note":"修整圓孔或內側弧面。","achievement":"studySessions","target":90,"condition":"完成 90 次學習練習","unit":"次"},{"id":"ctfe-series3-20","section":"repair","brand":"CTFE 原創","nameZh":"橡膠槌","nameJa":"ゴムハンマー","type":"ctfe-series3-20","note":"敲擊時較不容易在零件表面留下痕跡。","achievement":"studySessions","target":100,"condition":"完成 100 次學習練習","unit":"次"},{"id":"ctfe-series3-21","section":"repair","brand":"CTFE 原創","nameZh":"中心沖","nameJa":"センターポンチ","type":"ctfe-series3-21","note":"在需要鑽孔的位置打上小凹點。","achievement":"studySessions","target":115,"condition":"完成 115 次學習練習","unit":"次"},{"id":"ctfe-series3-22","section":"repair","brand":"CTFE 原創","nameZh":"注油壺","nameJa":"オイラー","type":"ctfe-series3-22","note":"把少量潤滑油滴在需要的位置。","achievement":"studySessions","target":130,"condition":"完成 130 次學習練習","unit":"次"},{"id":"ctfe-series3-23","section":"repair","brand":"CTFE 原創","nameZh":"刮刀","nameJa":"スクレーパー","type":"ctfe-series3-23","note":"刮除表面殘膠或鬆動的塗料。","achievement":"studySessions","target":145,"condition":"完成 145 次學習練習","unit":"次"},{"id":"ctfe-series3-24","section":"repair","brand":"CTFE 原創","nameZh":"游標畫線規","nameJa":"けがきゲージ","type":"ctfe-series3-24","note":"依照刻度設定距離，沿材料邊緣劃線。","achievement":"studySessions","target":160,"condition":"完成 160 次學習練習","unit":"次"},{"id":"ctfe-series3-25","section":"power","brand":"CTFE 原創","nameZh":"熱風槍","nameJa":"ヒートガン","type":"ctfe-series3-25","note":"用熱風吹縮熱縮管或軟化材料。","achievement":"studySessions","target":180,"condition":"完成 180 次學習練習","unit":"次"},{"id":"ctfe-series3-26","section":"power","brand":"CTFE 原創","nameZh":"電動拋光機","nameJa":"ポリッシャー","type":"ctfe-series3-26","note":"搭配拋光墊整理表面。","achievement":"studySessions","target":200,"condition":"完成 200 次學習練習","unit":"次"},{"id":"ctfe-series3-27","section":"power","brand":"CTFE 原創","nameZh":"多功能震動工具","nameJa":"マルチツール","type":"ctfe-series3-27","note":"更換配件後，可在窄處切割或打磨。","achievement":"studySessions","target":225,"condition":"完成 225 次學習練習","unit":"次"},{"id":"ctfe-series3-28","section":"power","brand":"CTFE 原創","nameZh":"充電式棘輪扳手","nameJa":"充電式ラチェットレンチ","type":"ctfe-series3-28","note":"以電動方式旋轉套筒，方便在狹窄空間操作。","achievement":"studySessions","target":250,"condition":"完成 250 次學習練習","unit":"次"},{"id":"ctfe-series3-29","section":"power","brand":"CTFE 原創","nameZh":"電動刻磨機","nameJa":"ハンドグラインダー","type":"ctfe-series3-29","note":"以小型磨頭修整細部或去除毛邊。","achievement":"firstUpdate","target":1,"condition":"首次手動完成新版更新","unit":"次"},{"id":"ctfe-series3-30","section":"power","brand":"CTFE 原創","nameZh":"電動打氣機","nameJa":"充電式空気入れ","type":"ctfe-series3-30","note":"為輪胎或球類打氣。","achievement":"studySessions","target":300,"condition":"完成 300 次學習練習","unit":"次"}]);
   const TOOL_COLLECTION = Object.freeze([
     { id:'ktc-spanner', section:'turn', threshold:0, brand:'KTC', nameZh:'雙頭開口扳手', nameJa:'スパナ', type:'spanner', note:'用來轉動固定尺寸的六角螺帽。' },
     { id:'vessel-driver', section:'turn', threshold:4, brand:'VESSEL', nameZh:'十字螺絲起子', nameJa:'ドライバー', type:'screwdriver', note:'鎖緊或鬆開十字螺絲。' },
@@ -256,6 +256,7 @@
     festivalGifts: [],
     workshop: [],
     hiddenCoins: [],
+    manualUpdateClaims:[],
     careerCoinRewards: {items:[],scenes:[],mini:[],miniSets:[],tests:[]},
     gachaMilestones: {study:0,radio:false,update:false,visitDate:"",streak:0,bestStreak:0,studyDate:"",studyDays:0,firstModes:[]},
     toolCollection: { schemaVersion: 3, unlocked: [], earned: [], highestScore: 0, reveal: null }
@@ -662,6 +663,7 @@
         workshop: WORKSHOP.status(0,saved.workshop).unlocked,
         hiddenCoins: [...new Set((Array.isArray(saved.hiddenCoins)?saved.hiddenCoins:[]).filter(id=>HIDDEN_COINS.has(id)))],
         gachaMilestones: normalizeMilestones(saved.gachaMilestones),
+        manualUpdateClaims: normalizeManualUpdates(saved.manualUpdateClaims),
         careerCoinRewards: normalizeCareerCoins(saved.careerCoinRewards),
         toolCollection: normalizeToolState(saved.toolCollection, true)
       };
@@ -1412,19 +1414,8 @@
   }
 
   async function forceAppUpdate() {
-    let bonus=0;
-    if(!state.gachaMilestones.update){
-      const prior=gachaCoinBalance(state.toolCollection);
-      state.gachaMilestones.update=true;
-      saveState();
-      bonus=checkMilestoneReward(false,prior);
-    }
-    try{
-      if(window.JPUpdate)return await window.JPUpdate.manual();
-      toast('請重新開啟網頁以檢查更新。');
-    }finally{
-      if(bonus)toast(`目標達成！獲得 ${bonus} 枚扭蛋幣。`);
-    }
+    if(window.JPUpdate)return await window.JPUpdate.manual();
+    toast('請重新開啟網頁以檢查更新。');
   }
 
   function setRoute(route, { replace = false, scroll = true } = {}) {
@@ -1667,6 +1658,24 @@
     }
     return GACHA_COST;
   }
+  function normalizeManualUpdates(raw){
+    return [...new Map((Array.isArray(raw)?raw:[]).filter(x=>x&&/^\d+\.\d+\.\d+$/.test(x.version)&&typeof x.extra==='boolean').map(x=>[x.version,{version:x.version,extra:x.extra}])).values()];
+  }
+  function awardManualUpdate(){
+    const version=window.JPUpdate?.completedManualVersion?.();
+    if(!version)return;
+    const claims=state.manualUpdateClaims;
+    if(claims.some(x=>x.version===version)){window.JPUpdate.clearManualReceipt();return;}
+    const old=state.gachaMilestones.update;
+    const before=gachaCoinBalance(state.toolCollection);
+    // A first successful update already pays through the original milestone.
+    claims.push({version,extra:old});
+    state.gachaMilestones.update=true;
+    try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}
+    catch{claims.pop();state.gachaMilestones.update=old;return;}
+    window.JPUpdate.clearManualReceipt();
+    if(checkMilestoneReward(false,before))toast('已更新至 V'+version.split('.').at(-1)+'！獲得 1 枚扭蛋幣。');
+  }
   function normalizeCareerCoins(raw) {
     const keys=(v)=>[...new Set((Array.isArray(v)?v:[]).filter(x=>typeof x==='string'&&x.length>0&&x.length<=4000))];
     return {items:keys(raw?.items),scenes:keys(raw?.scenes),mini:keys(raw?.mini),miniSets:keys(raw?.miniSets),tests:keys(raw?.tests)};
@@ -1696,7 +1705,7 @@
     const draws=unlocked instanceof Set?unlocked.size:unlocked.length;
     const m=state.gachaMilestones;
     const rewardCoins=TOOL_COLLECTION.reduce((sum,t)=>sum+(ids.has(t.id)?gachaCoinsFor(t):0),0);
-    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards))-draws*GACHA_COST);
+    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards)+state.manualUpdateClaims.filter(x=>x.extra).length)-draws*GACHA_COST);
   }
   function achievementCounts(progress) {
     const saved=readKanaModuleProgress();
@@ -1894,7 +1903,7 @@
   function toolIcon(type, compact = false) {
     if (Object.hasOwn(TOOL_SERIES_TWO,type)||Object.hasOwn(TOOL_SERIES_THREE,type)) return seriesTwoArt(type,false,compact);
     if(!TOOL_CHARACTER_TYPES.has(type)) return `<span class="tool-art-pending" aria-label="新角色準備中">?</span>`;
-    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.104" alt="" aria-hidden="true" decoding="async">`;
+    return `<img class="tool-character ${compact?'compact':''}" src="assets/tool-characters/${type}.webp?v=1.0.105" alt="" aria-hidden="true" decoding="async">`;
   }
 
   function gachaHomeGoal(c) {
@@ -1956,6 +1965,7 @@
     const all=TOOL_MILESTONES.map(t=>`<li>${earned.has(t.id)?'✓ 已達成｜':''}${t.condition} · ${gachaCoinsFor(t)} 枚</li>`).join('');
     return `<section class="gacha-milestones" aria-labelledby="gachaMilestoneTitle">
       <h3 id="gachaMilestoneTitle">扭蛋幣怎麼拿？</h3>
+      <p>看到黃色「點此更新」時，手動完成新版更新可得 1 枚；每個版本限領一次，自動更新不計。</p>
       <p>職業日語：每學完 5 個新短句或單字可得 2 枚，完成一段新對話可得 2 枚。每頁小練習首次答對至少 2 道未計獎的題目可得 3 枚；每門職業課程、每個程度首次通過 10 題測驗可再得 3 枚。</p>
       <ul class="milestone-grid" data-gacha-milestones>${milestoneCardRows(c)}</ul>
       <details><summary>找找隱藏扭蛋幣</summary><p data-secret-found>已找到 ${state.hiddenCoins.length} / ${HIDDEN_COINS.size} 枚</p><p>有些畫面藏著小小的扭蛋幣圖案。點一下就能收下，每個地方只領一次。</p></details>
@@ -2068,7 +2078,7 @@
 
     main.innerHTML = `
       <div class="page home-page">
-        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.104" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
+        <section class="hero japanese-editorial-hero"><img class="navi-hero-photo" src="assets/japan-fuji.jpg?v=1.0.105" alt="河口湖與富士山的秋景" fetchpriority="high"><div class="navi-hero-shade" aria-hidden="true"></div>
           <div class="japanese-hero-copy"><span class="navi-hero-label">台灣人的日語學習</span>
 
             <h1>生活與工作日語</h1>
@@ -3469,7 +3479,7 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal">
         <section class="modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle" data-modal-panel>
-          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.104')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
+          <header class="modal-header"><div><h2 id="settingsTitle">顯示與語音設定</h2><p class="settings-version">版本 ${escapeHTML(document.querySelector('meta[name="app-version"]')?.content || '1.0.105')}</p></div><button class="modal-close" type="button" data-action="close-modal">×</button></header>
           <div class="modal-body">
             <section class="setting-group ctfe-text-size"><h3 id="textSizeHeading">文字大小</h3>
               <fieldset aria-labelledby="textSizeHeading"><legend class="sr-only">文字大小</legend>
@@ -4068,4 +4078,5 @@
   try { history.replaceState(viewState.route, '', routeToHash(viewState.route)); } catch (error) { location.hash = routeToHash(viewState.route); }
   render();
   if(!profile&&!$("#careerProfileForm")) openProfile(true);
+  awardManualUpdate();
 })();
