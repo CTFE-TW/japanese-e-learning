@@ -131,7 +131,7 @@
     const active = isBusyOrPlaying();
     return `<div class="radio-home-heading">
       <div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div>
-      <div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>音樂、日語新聞與生活對談，共 ${catalogItems.length} 個選擇。</p></div>
+      <div class="radio-home-title"><h2 id="radioHomeTitle">日本廣播</h2></div>
       <button type="button" class="radio-home-play${active ? ' is-playing' : ''}" data-radio-action="toggle" aria-label="${active ? '暫停' : '播放'} ${escapeHTML(station.name)}">
         <span aria-hidden="true">${active ? 'Ⅱ' : '▶'}</span><b>${active ? '暫停' : state.status === 'paused' ? '繼續播放' : '播放電台'}</b>
       </button>
@@ -157,7 +157,7 @@
       <div id="radioDockPanel" class="radio-dock-panel"${state.panelOpen ? '' : ' inert aria-hidden="true"'}>
         <header class="radio-dock-header">
           <div class="radio-dock-mark" style="--station-accent:${escapeHTML(station.accent)}" aria-hidden="true">${escapeHTML(station.icon)}</div>
-          <div><span><i class="radio-live-dot" aria-hidden="true"></i>${escapeHTML(statusCopy())}</span><strong>線上廣播 <small>Radio</small></strong></div>
+          <div><span><i class="radio-live-dot" aria-hidden="true"></i>${escapeHTML(statusCopy())}</span><strong>日本廣播</strong></div>
           <button type="button" class="radio-dock-stop" data-radio-action="panel-close" aria-label="收合播放器，繼續播放">×</button>
         </header>
         <div class="radio-dock-current">
@@ -243,6 +243,21 @@
   }
 
   function bindAudioEvents(element) {
+    let lastPosition=null, playedSeconds=0, milestoneSent=false;
+    const resetPosition=()=>{lastPosition=null;};
+    ['seeking','pause','waiting','stalled'].forEach(type=>element.addEventListener(type,resetPosition));
+    element.addEventListener('timeupdate', () => {
+      if(element!==audio || milestoneSent || !state.wantsPlayback || state.status!=='playing' || element.paused || element.seeking || element.muted || element.volume===0){resetPosition();return;}
+      const pos=element.currentTime;
+      if(!Number.isFinite(pos)){resetPosition();return;}
+      const delta=lastPosition===null?0:pos-lastPosition;
+      lastPosition=pos;
+      if(delta>0&&delta<=2)playedSeconds+=delta;
+      if(playedSeconds>=10){
+        milestoneSent=true;
+        window.dispatchEvent(new CustomEvent('ctfe-radio-listened'));
+      }
+    });
     element.addEventListener('loadstart', () => {
       if (element !== audio || !state.wantsPlayback) return;
       state.status = 'loading';

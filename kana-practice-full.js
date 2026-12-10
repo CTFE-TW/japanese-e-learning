@@ -60,7 +60,12 @@ class AkigusaKanaPractice extends HTMLElement{
    if(!this.state.hasInk){this.state.notice=this.ui.draw_first;this.render();return;}
    const row=this.row;
    const item=this.item;
-   this.completeItem(this.state.mode,item);
+   const mode=this.state.mode;
+   const prior=new Set(this.rowRecord()[mode]||[]);
+   this.completeItem(mode,item);
+   if(['trace','free'].includes(mode)&&!row.items.every(x=>prior.has(x.id))&&row.items.every(x=>(this.rowRecord()[mode]||[]).includes(x.id))){
+     this.emit('kana-row-complete',{scriptId:this.state.scriptId,rowId:row.id,mode});
+   }
    this.state.hasInk=false;
    if(this.state.index<row.items.length-1){this.state.index++;this.state.notice='';this.render();return;}
    const next=this.nextRow();

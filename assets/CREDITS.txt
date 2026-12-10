@@ -1,5 +1,4 @@
-CTFE V54 — Home photography
-Responsive display crop. Remote photographs linked. New 13 source pages, authors, licenses and dimensions checked; remote image delivery and visual crop not verified. Legacy metadata retained, not revalidated.
+照片與授權
 
 河口湖・富士山
 Moyan Brenn — CC BY 2.0

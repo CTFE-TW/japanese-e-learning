@@ -633,3 +633,77 @@ body[data-route="home"] .learning-concept-grid .learning-concept-card>b{margin-t
 .radio-dock-header{grid-template-columns:auto minmax(0,1fr) 44px;gap:8px}
 .radio-dock-header>div:nth-child(2){min-width:0;overflow-wrap:break-word}
 .radio-dock-panel .radio-dock-stop{min-width:44px;min-height:44px}
+
+/* Keep optional rules and credits compact without reducing text size. */
+.toolbox-modal .gacha-rules summary,.toolbox-collection-note summary{cursor:pointer;padding-block:8px}
+.toolbox-modal .gacha-rules ul{margin:3px 0;padding-inline-start:1.35em}
+.toolbox-modal .gacha-rules p,.toolbox-collection-note p{margin:4px 0 8px}
+.toolbox-collection-note{text-align:start}
+
+/* The same icon box and text start position on both home shortcut rows. */
+.navi-quick-strip{--ctfe-shortcut-icon:48px}
+.navi-quick-strip button{
+  display:grid;
+  grid-template-columns:var(--ctfe-shortcut-icon) minmax(0,1fr) 1ch;
+  align-items:center;
+  column-gap:10px;
+}
+.navi-quick-strip button>.navi-quick-icon{
+  display:grid;place-items:center;
+  width:var(--ctfe-shortcut-icon);height:var(--ctfe-shortcut-icon);
+  min-width:0;margin:0;overflow:hidden;
+}
+.navi-quick-strip button>.navi-quick-icon :is(.tool-character,.tool-svg){
+  display:block;box-sizing:border-box;width:100%;height:100%;
+  max-width:100%;max-height:100%;object-fit:contain;margin:0;
+}
+.navi-quick-strip button>span:nth-child(2){min-width:0;overflow-wrap:break-word}
+.navi-quick-strip button>b{justify-self:end}
+
+/* Milestone preview makes the next reward visible without opening any task list. */
+.gacha-milestones{margin-block:1rem;padding:clamp(.6rem,2vw,1rem);background:#f1f7f2;border:1px solid #bfd2c5;border-radius:.85rem;min-width:0}
+.gacha-milestones h3{margin:0 0 .7rem;font-size:1.25rem}
+.gacha-milestones p{margin:.6rem 0;color:#304e43;font-size:1rem;line-height:1.65}
+.gacha-milestones summary{display:list-item;padding:.6rem 0;cursor:pointer;font-weight:750;color:#214e42}
+.gacha-milestones .milestone-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));list-style:none;padding:0;margin:0;gap:.55rem}
+.milestone-grid li{display:grid;align-content:start;gap:.18rem;min-width:0;padding:.62rem .7rem;background:#fff;border:1px solid #ccdbd1;border-radius:.6rem;font-size:1rem;line-height:1.55;overflow-wrap:anywhere}
+.milestone-grid li.is-done{background:#e5f1e7}
+.milestone-grid li span{color:#31554a;font-weight:650}
+.milestone-list{padding-inline-start:1.45rem;margin-block:.4rem .6rem}
+.milestone-list li{margin-block:.25rem}
+.navi-quick-strip [data-gacha-next]{margin-top:.15em;color:#305646;white-space:normal;overflow-wrap:anywhere}
+
+/* Keep workshop storage and rewards visually separate from the main draw. */
+.workshop-shelf{margin-block:1rem;color:#233e37;border:1px solid #c1d3c8;border-radius:1rem;background:#f7faf6;min-width:0}
+.workshop-shelf>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.85rem;cursor:pointer;background:#e8f1e8;border-radius:inherit}
+.workshop-shelf>summary::-webkit-details-marker{display:none}
+.workshop-shelf>summary span{display:grid;gap:.18rem;min-width:0}
+.workshop-shelf>summary strong{font-size:1.18rem}
+.workshop-shelf>summary small{font-size:.95rem;color:#3a554b}
+.workshop-shelf>summary b{display:flex;align-items:center;flex-wrap:wrap;justify-content:end;gap:.2rem .48rem}
+.workshop-shelf>summary b::after{content:'▾';font-size:.9rem}
+.workshop-shelf[open]>summary b::after{content:'▴'}
+.workshop-body{padding:clamp(.6rem,2vw,1.1rem)}
+.workshop-goal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem .5rem;margin:.75rem 0}
+.workshop-goal span{color:#355247}
+.workshop-groups h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .5rem;margin:1.2rem 0 .5rem;font-size:1.12rem}
+.workshop-groups h3 span{margin-inline-start:auto}
+.workshop-groups h3 small{font-size:.88em;font-weight:500;color:#355148}
+.workshop-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.5rem;padding:0;margin:0}
+.workshop-grid li{padding:.3rem;border:1px solid #ced9d0;border-radius:.6rem;min-width:0;background:white}
+.workshop-grid li.workshop-locked{display:grid;place-items:center;background:#f0f0ee}
+.workshop-card{display:grid;gap:.45rem;padding:.4rem;min-width:0}
+.workshop-card h4,.workshop-card p{margin:.2rem 0;overflow-wrap:anywhere}
+.workshop-card strong{font-size:1rem}
+.workshop-art{display:grid;place-items:center}
+.workshop-portrait{display:block;width:100%;max-width:170px;height:auto}
+.workshop-reveal{max-width:36rem;margin-inline:auto;margin-bottom:.8rem;padding:.5rem 1rem;border:1px solid #a49a66;background:#fffef8;border-radius:1rem}
+.workshop-reveal .workshop-portrait{max-width:245px;max-height:none}
+.workshop-reveal h3{margin:.3rem 0;color:#594921}
+.ctfe-secret-spot{display:flex;justify-content:flex-end;max-width:var(--max,1180px);margin:.1rem auto;padding-inline:1rem}
+.ctfe-secret-coin{display:inline-grid;place-items:center;width:44px;height:44px;padding:11px;margin:2px 0;border:0;border-radius:50%;background:transparent;color:#795716;cursor:pointer}
+.ctfe-secret-coin svg{width:22px;height:22px}
+.ctfe-secret-coin:focus-visible,.workshop-shelf>summary:focus-visible{outline:2px solid #245f4b;outline-offset:2px}
+.ctfe-secret-coin:hover{background:#f3e5c5}
+.ctfe-secret-found{font-size:.9rem;color:#315345}
+@media(min-width:620px){.workshop-reveal .workshop-card{grid-template-columns:1.2fr 1fr;align-items:center}}
