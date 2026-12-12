@@ -996,3 +996,10 @@ body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
 .gacha-stage-v86.is-prize .gacha-prize-figure{box-sizing:border-box;padding-block:7px}
 .gacha-stage-v86.is-prize .gacha-prize-figure .ctfe-portrait-plate{height:100%;max-height:100%;min-height:0;grid-template-rows:minmax(0,1fr)}
 .gacha-stage-v86.is-prize .gacha-prize-figure .ctfe-maker-plaque{bottom:6%}
+
+/* Blend the light matte into the stage as one layer; don't alter source portraits. */
+.gacha-stage-v86.is-prize .gacha-prize-stage{
+  background:radial-gradient(ellipse at 50% 45%,#fffdf2 10%,#fff1bd 60%,#b37630 100%);
+}
+.gacha-stage-v86.is-prize .gacha-prize-figure{mix-blend-mode:darken}
+.gacha-stage-v86.is-prize .gacha-prize-stage .tool-character{mix-blend-mode:normal}
