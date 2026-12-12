@@ -121,7 +121,7 @@
   ].map(station => Object.freeze(station));
 
   window.MARKET_BASE_RADIO = Object.freeze({
-    version: '1.0.109',
+    version: '1.0.111',
     defaultStationId: 'listen-jpop',
     stations: Object.freeze(stations)
   });

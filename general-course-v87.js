@@ -1,6 +1,6 @@
 window.JP_GENERAL_V87 = {
   "title": "一般會話",
-  "desc": "在臺灣接待日本訪客・到日本旅行",
+  "desc": "日常會話・日本旅行與出差・在臺灣接待日本訪客",
   "lessons": [],
   "units": [],
   "words": [
@@ -2895,6 +2895,2248 @@ window.JP_GENERAL_V87 = {
       "audiences": [
         "common"
       ]
+    },
+    {
+      "jp": "候補日",
+      "reading": "こうほび",
+      "romaji": "kouhobi",
+      "zh": "備選日期",
+      "note": "",
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "訪問の候補日は、火曜と木曜です。",
+      "exampleReading": "ほうもんのこうほびわ、かようともくようです。",
+      "exampleRomaji": "houmonnokouhobiwa, kayoutomokuyoudesu.",
+      "exampleZh": "拜訪日期有週二和週四兩個選項。"
+    },
+    {
+      "jp": "都合",
+      "reading": "つごう",
+      "romaji": "tsugou",
+      "zh": "時間上是否方便",
+      "note": "",
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "火曜は都合が悪いのですが、木曜なら大丈夫です。",
+      "exampleReading": "かようわつごうがわるいのですが、もくようならだいじょうぶです。",
+      "exampleRomaji": "kayouwatsugougawaruinodesuga, mokuyounaradaijoubudesu.",
+      "exampleZh": "週二不太方便，週四可以。"
+    },
+    {
+      "jp": "入館",
+      "reading": "にゅうかん",
+      "romaji": "nyuukan",
+      "zh": "進入大樓",
+      "note": "",
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "入館には事前の登録が必要でしょうか。",
+      "exampleReading": "にゅうかんにはじぜんのとうろくがひつようでしょうか。",
+      "exampleRomaji": "nyuukannihajizennotourokugahitsuyoudeshouka.",
+      "exampleZh": "進大樓需要事先登記嗎？"
+    },
+    {
+      "jp": "受付",
+      "reading": "うけつけ",
+      "romaji": "uketsuke",
+      "zh": "接待櫃台",
+      "note": "",
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "はい、受付でお名前を確認します。",
+      "exampleReading": "はい、うけつけでおなまえをかくにんします。",
+      "exampleRomaji": "hai, uketsukedeonamaeokakuninshimasu.",
+      "exampleZh": "需要，櫃台會核對您的姓名。"
+    },
+    {
+      "jp": "到着便",
+      "reading": "とうちゃくびん",
+      "romaji": "touchakubin",
+      "zh": "抵達的航班",
+      "note": "",
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "到着便が変わりましたので、ご連絡しました。",
+      "exampleReading": "とうちゃくびんがかわりましたので、ごれんらくしました。",
+      "exampleRomaji": "touchakubingakawarimashitanode, gorenrakushimashita.",
+      "exampleZh": "抵達航班改了，所以聯絡您。"
+    },
+    {
+      "jp": "到着口",
+      "reading": "とうちゃくぐち",
+      "romaji": "touchakuguchi",
+      "zh": "入境出口",
+      "note": "",
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "到着口までお迎えに上がります。",
+      "exampleReading": "とうちゃくぐちまでおむかえにあがります。",
+      "exampleRomaji": "touchakuguchimadeomukaeniagarimasu.",
+      "exampleZh": "我會到入境出口接您。"
+    },
+    {
+      "jp": "食事制限",
+      "reading": "しょくじせいげん",
+      "romaji": "shokujiseigen",
+      "zh": "飲食限制",
+      "note": "",
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "食事制限などがございましたら、お知らせください。",
+      "exampleReading": "しょくじせいげんなどがございましたら、おしらせください。",
+      "exampleRomaji": "shokujiseigennadogagozaimashitara, oshirasekudasai.",
+      "exampleZh": "如有飲食限制，請告訴我。"
+    },
+    {
+      "jp": "飲食店",
+      "reading": "いんしょくてん",
+      "romaji": "inshokuten",
+      "zh": "餐飲店",
+      "note": "",
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "乳製品を使わないメニューがある飲食店を探します。",
+      "exampleReading": "にゅうせいひんをつかわないめにゅーがあるいんしょくてんをさがします。",
+      "exampleRomaji": "nyuuseihinotsukawanaimenyuugaaruinshokutenosagashimasu.",
+      "exampleZh": "我會找有不含乳製品餐點的餐廳。"
+    },
+    {
+      "jp": "差し支え",
+      "reading": "さしつかえ",
+      "romaji": "sashitsukae",
+      "zh": "不便",
+      "note": "",
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "差し支えなければ、午後に変更していただけますか。",
+      "exampleReading": "さしつかえなければ、ごごにへんこうしていただけますか。",
+      "exampleRomaji": "sashitsukaenakereba, gogonihenkoushiteitadakemasuka.",
+      "exampleZh": "如果不造成不便，可以改到下午嗎？"
+    },
+    {
+      "jp": "前の用件",
+      "reading": "まえのようけん",
+      "romaji": "maenoyouken",
+      "zh": "上一個行程",
+      "note": "",
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "前の用件が長引く見込みです。",
+      "exampleReading": "まえのようけんがながびくみこみです。",
+      "exampleRomaji": "maenoyoukenganagabikumikomidesu.",
+      "exampleZh": "上一個行程預計會拖延。"
+    },
+    {
+      "jp": "入国審査",
+      "reading": "にゅうこくしんさ",
+      "romaji": "nyuukokushinsa",
+      "zh": "入境查驗",
+      "note": "",
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "まだ入国審査を待っています。",
+      "exampleReading": "まだにゅうこくしんさをまっています。",
+      "exampleRomaji": "madanyuukokushinsaomatteimasu.",
+      "exampleZh": "還在等候入境查驗。"
+    },
+    {
+      "jp": "集合時間",
+      "reading": "しゅうごうじかん",
+      "romaji": "shuugoujikan",
+      "zh": "集合時間",
+      "note": "",
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "集合時間は、後ろにずらせます。",
+      "exampleReading": "しゅうごうじかんわ、あとろにずらせます。",
+      "exampleRomaji": "shuugoujikanwa, atoronizurasemasu.",
+      "exampleZh": "集合時間可以往後延。"
+    },
+    {
+      "jp": "運転見合わせ",
+      "reading": "うんてんみあわせ",
+      "romaji": "untenmiawase",
+      "zh": "暫停行駛",
+      "note": "",
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "運転見合わせと聞きました。別の行き方はありますか。",
+      "exampleReading": "うんてんみあわせとききました。べつのいきかたわありますか。",
+      "exampleRomaji": "untenmiawasetokikimashita.betsunoikikatawaarimasuka.",
+      "exampleZh": "聽說列車暫停行駛，有其他走法嗎？"
+    },
+    {
+      "jp": "経由",
+      "reading": "けいゆ",
+      "romaji": "keiyu",
+      "zh": "經由",
+      "note": "",
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "地下鉄で大手町を経由すると着けます。",
+      "exampleReading": "ちかてつでおおてまちをけいゆするとつけます。",
+      "exampleRomaji": "chikatetsudeootemachiokeiyusurutotsukemasu.",
+      "exampleZh": "搭地鐵經由大手町就能到。"
+    },
+    {
+      "jp": "宛名",
+      "reading": "あてな",
+      "romaji": "atena",
+      "zh": "收據抬頭",
+      "note": "",
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "宛名はこちらの名刺の表記でよろしいですか。",
+      "exampleReading": "あてなはこちらのめいしのひょうきでよろしいですか。",
+      "exampleRomaji": "atenahakochiranomeishinohyoukideyoroshiidesuka.",
+      "exampleZh": "抬頭照這張名片寫可以嗎？"
+    },
+    {
+      "jp": "領収書",
+      "reading": "りょうしゅうしょ",
+      "romaji": "ryoushuusho",
+      "zh": "收據",
+      "note": "",
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "会社名で領収書を発行していただけますか。",
+      "exampleReading": "かいしゃめいでりょうしゅうしょをはっこうしていただけますか。",
+      "exampleRomaji": "kaishameideryoushuushoohakkoushiteitadakemasuka.",
+      "exampleZh": "能開公司抬頭的收據嗎？"
+    },
+    {
+      "jp": "予約名義",
+      "reading": "よやくめいぎ",
+      "romaji": "yoyakumeigi",
+      "zh": "訂房登記人",
+      "note": "",
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "予約名義が別になっているかもしれません。",
+      "exampleReading": "よやくめいぎがべつになっているかもしれません。",
+      "exampleRomaji": "yoyakumeigigabetsuninatteirukamoshiremasen.",
+      "exampleZh": "兩間可能是用不同姓名預訂的。"
+    },
+    {
+      "jp": "確認メール",
+      "reading": "かくにんめーる",
+      "romaji": "kakuninmeeru",
+      "zh": "確認信",
+      "note": "",
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "こちらが同行者の確認メールです。",
+      "exampleReading": "こちらがどうこうしゃのかくにんめーるです。",
+      "exampleRomaji": "kochiragadoukoushanokakuninmeerudesu.",
+      "exampleZh": "這是同行同事的確認信。"
+    },
+    {
+      "jp": "降車場所",
+      "reading": "こうしゃばしょ",
+      "romaji": "koushabasho",
+      "zh": "下車地點",
+      "note": "",
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "ホテルの降車場所は、正面玄関ですか。",
+      "exampleReading": "ほてるのこうしゃばしょわ、しょうめんげんかんですか。",
+      "exampleRomaji": "hoterunokoushabashowa, shoumengenkandesuka.",
+      "exampleZh": "飯店是在正門下車嗎？"
+    },
+    {
+      "jp": "立ち寄る",
+      "reading": "たちよる",
+      "romaji": "tachiyoru",
+      "zh": "順路停靠",
+      "note": "",
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "途中でホテルにも立ち寄れますか。",
+      "exampleReading": "とちゅうでほてるにもたちよれますか。",
+      "exampleRomaji": "tochuudehoterunimotachiyoremasuka.",
+      "exampleZh": "路上也能順便停飯店嗎？"
+    },
+    {
+      "jp": "乗車時",
+      "reading": "じょうしゃじ",
+      "romaji": "joushaji",
+      "zh": "搭車時",
+      "note": "",
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "乗車時にカードをタッチすればいいですか。",
+      "exampleReading": "じょうしゃじにかーどをたっちすればいいですか。",
+      "exampleRomaji": "joushajinikaadootatchisurebaiidesuka.",
+      "exampleZh": "上車時刷卡就好嗎？"
+    },
+    {
+      "jp": "残高",
+      "reading": "ざんだか",
+      "romaji": "zandaka",
+      "zh": "餘額",
+      "note": "",
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "カードの残高が足りるか心配です。",
+      "exampleReading": "かーどのざんだかがたりるかしんぱいです。",
+      "exampleRomaji": "kaadonozandakagatarirukashinpaidesu.",
+      "exampleZh": "我擔心卡片餘額不夠。"
+    },
+    {
+      "jp": "荷物預かり",
+      "reading": "にもつあずかり",
+      "romaji": "nimotsuazukari",
+      "zh": "行李寄放",
+      "note": "",
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "はい。荷物預かり所で承ります。",
+      "exampleReading": "はい。にもつあずかりじょでうけたまわります。",
+      "exampleRomaji": "hai.nimotsuazukarijodeuketamawarimasu.",
+      "exampleZh": "可以，行李寄放櫃台會為您辦理。"
+    },
+    {
+      "jp": "引換券",
+      "reading": "ひきかえけん",
+      "romaji": "hikikaeken",
+      "zh": "領取憑證",
+      "note": "",
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "こちらの引換券をお持ちください。",
+      "exampleReading": "こちらのひきかえけんをおもちください。",
+      "exampleRomaji": "kochiranohikikaekenoomochikudasai.",
+      "exampleZh": "請帶著這張領取憑證。"
+    },
+    {
+      "jp": "取り次ぐ",
+      "reading": "とりつぐ",
+      "romaji": "toritsugu",
+      "zh": "轉達、請對方接洽",
+      "note": "",
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "十一時の約束です。台湾から参りました陳です。お取り次ぎをお願いできますか。",
+      "exampleReading": "じゅういちじのやくそくです。たいわんからまいりましたちんです。おとりつぎをおねがいできますか。",
+      "exampleRomaji": "juuichijinoyakusokudesu.taiwankaramairimashitachindesu.otoritsugioonegaidekimasuka.",
+      "exampleZh": "約十一點。我姓陳，從臺灣來，能麻煩您轉達嗎？"
+    },
+    {
+      "jp": "面会",
+      "reading": "めんかい",
+      "romaji": "menkai",
+      "zh": "會面",
+      "note": "",
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "営業部の山田様との面会で伺いました。",
+      "exampleReading": "えいぎょうぶのやまださまとのめんかいでうかがいました。",
+      "exampleRomaji": "eigyoubunoyamadasamatonomenkaideukagaimashita.",
+      "exampleZh": "我是來與業務部山田先生會面的。"
+    },
+    {
+      "jp": "議題",
+      "reading": "ぎだい",
+      "romaji": "gidai",
+      "zh": "議題",
+      "note": "",
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "本日の議題を先に確認してもよろしいですか。",
+      "exampleReading": "ほんじつのぎだいをさきにかくにんしてもよろしいですか。",
+      "exampleRomaji": "honjitsunogidaiosakinikakuninshitemoyoroshiidesuka.",
+      "exampleZh": "可以先確認今天的議題嗎？"
+    },
+    {
+      "jp": "意見交換",
+      "reading": "いけんこうかん",
+      "romaji": "ikenkoukan",
+      "zh": "交換意見",
+      "note": "",
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "その後、今後の協力について意見交換しましょう。",
+      "exampleReading": "そのあと、こんごのきょうりょくについていけんこうかんしましょう。",
+      "exampleRomaji": "sonoato, kongonokyouryokunitsuiteikenkoukanshimashou.",
+      "exampleZh": "之後再就未來合作交換意見吧。"
+    },
+    {
+      "jp": "提出期限",
+      "reading": "ていしゅつきげん",
+      "romaji": "teishutsukigen",
+      "zh": "繳交期限",
+      "note": "",
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "月末が提出期限という理解でよろしいでしょうか。",
+      "exampleReading": "げつまつがていしゅつきげんというりかいでよろしいでしょうか。",
+      "exampleRomaji": "getsumatsugateishutsukigentoiurikaideyoroshiideshouka.",
+      "exampleZh": "我的理解是月底為繳交期限，對嗎？"
+    },
+    {
+      "jp": "締め切り",
+      "reading": "しめきり",
+      "romaji": "shimekiri",
+      "zh": "截止時間",
+      "note": "",
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "では、締め切りは別に決めましょう。",
+      "exampleReading": "では、しめきりわべつにきめましょう。",
+      "exampleRomaji": "deha, shimekiriwabetsunikimemashou.",
+      "exampleZh": "那就另外訂截止時間吧。"
+    },
+    {
+      "jp": "該当箇所",
+      "reading": "がいとうかしょ",
+      "romaji": "gaitoukasho",
+      "zh": "相關段落",
+      "note": "",
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "該当箇所をもう少しゆっくりお願いできますか。",
+      "exampleReading": "がいとうかしょをもうすこしゆっくりおねがいできますか。",
+      "exampleRomaji": "gaitoukashoomousukoshiyukkurionegaidekimasuka.",
+      "exampleZh": "相關段落可以再說慢一點嗎？"
+    },
+    {
+      "jp": "言い換える",
+      "reading": "いいかえる",
+      "romaji": "iikaeru",
+      "zh": "換個說法",
+      "note": "",
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "条件のところですね。言い換えてご説明します。",
+      "exampleReading": "じょうけんのところですね。いいかえてごせつめいします。",
+      "exampleRomaji": "joukennotokorodesune.iikaetegosetsumeishimasu.",
+      "exampleZh": "是條件那一段吧。我換個說法來說明。"
+    },
+    {
+      "jp": "持ち帰る",
+      "reading": "もちかえる",
+      "romaji": "mochikaeru",
+      "zh": "帶回去討論",
+      "note": "",
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "私一人では判断できないので、持ち帰ってもよろしいでしょうか。",
+      "exampleReading": "わたしひとりでははんだんできないので、もちかえってもよろしいでしょうか。",
+      "exampleRomaji": "watashihitoridehahandandekinainode, mochikaettemoyoroshiideshouka.",
+      "exampleZh": "我不能單獨決定，可以帶回去討論嗎？"
+    },
+    {
+      "jp": "回答期限",
+      "reading": "かいとうきげん",
+      "romaji": "kaitoukigen",
+      "zh": "回覆期限",
+      "note": "",
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "回答期限の目安を教えていただけますか。",
+      "exampleReading": "かいとうきげんのめやすをおしえていただけますか。",
+      "exampleRomaji": "kaitoukigennomeyasuooshieteitadakemasuka.",
+      "exampleZh": "可以告訴我大概什麼時候能回覆嗎？"
+    },
+    {
+      "jp": "分担",
+      "reading": "ぶんたん",
+      "romaji": "buntan",
+      "zh": "分工",
+      "note": "",
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "最後に作業の分担を確認させてください。",
+      "exampleReading": "さいごにさぎょうのぶんたんをかくにんさせてください。",
+      "exampleRomaji": "saigonisagyounobuntanokakuninsasetekudasai.",
+      "exampleZh": "最後請讓我確認一下工作分配。"
+    },
+    {
+      "jp": "取りまとめる",
+      "reading": "とりまとめる",
+      "romaji": "torimatomeru",
+      "zh": "彙整",
+      "note": "",
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "こちらで確認事項を取りまとめます。",
+      "exampleReading": "こちらでかくにんじこうをとりまとめます。",
+      "exampleRomaji": "kochiradekakuninjikouotorimatomemasu.",
+      "exampleZh": "我們這邊會彙整待確認事項。"
+    },
+    {
+      "jp": "見どころ",
+      "reading": "みどころ",
+      "romaji": "midokoro",
+      "zh": "值得一看的地方",
+      "note": "",
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "半日なら、どの見どころを回るといいですか。",
+      "exampleReading": "はんにちなら、どのみどころをまわるといいですか。",
+      "exampleRomaji": "hannichinara, donomidokoroomawarutoiidesuka.",
+      "exampleZh": "只有半天，適合去哪幾個地方？"
+    },
+    {
+      "jp": "街並み",
+      "reading": "まちなみ",
+      "romaji": "machinami",
+      "zh": "街景",
+      "note": "",
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "台湾らしい街並みを見られる場所はありますか。",
+      "exampleReading": "たいわんらしいまちなみをみられるばしょわありますか。",
+      "exampleRomaji": "taiwanrashiimachinamiomirarerubashowaarimasuka.",
+      "exampleZh": "有能看到臺灣特色街景的地方嗎？"
+    },
+    {
+      "jp": "原材料",
+      "reading": "げんざいりょう",
+      "romaji": "genzairyou",
+      "zh": "原料",
+      "note": "",
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "原材料と調理器具について、お店に確認します。",
+      "exampleReading": "げんざいりょうとちょうりきぐについて、おみせにかくにんします。",
+      "exampleRomaji": "genzairyoutochourikigunitsuite, omisenikakuninshimasu.",
+      "exampleZh": "我會向店家確認原料和烹調器具。"
+    },
+    {
+      "jp": "調理器具",
+      "reading": "ちょうりきぐ",
+      "romaji": "chourikigu",
+      "zh": "烹調器具",
+      "note": "",
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "原材料と調理器具について、お店に確認します。",
+      "exampleReading": "げんざいりょうとちょうりきぐについて、おみせにかくにんします。",
+      "exampleRomaji": "genzairyoutochourikigunitsuite, omisenikakuninshimasu.",
+      "exampleZh": "我會向店家確認原料和烹調器具。"
+    },
+    {
+      "jp": "取り分ける",
+      "reading": "とりわける",
+      "romaji": "toriwakeru",
+      "zh": "分菜到各自盤中",
+      "note": "",
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "大皿で来ますので、みんなで取り分けます。",
+      "exampleReading": "おおざらできますので、みんなでとりわけます。",
+      "exampleRomaji": "oozaradekimasunode, minnadetoriwakemasu.",
+      "exampleZh": "會用大盤上菜，大家分著吃。"
+    },
+    {
+      "jp": "目安",
+      "reading": "めやす",
+      "romaji": "meyasu",
+      "zh": "大致標準",
+      "note": "",
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "四人だと何品くらいが目安ですか。",
+      "exampleReading": "よにんだとなんぴんくらいがめやすですか。",
+      "exampleRomaji": "yonindatonanpinkuraigameyasudesuka.",
+      "exampleZh": "四個人大概要點幾道？"
+    },
+    {
+      "jp": "具材",
+      "reading": "ぐざい",
+      "romaji": "guzai",
+      "zh": "內餡或配料",
+      "note": "",
+      "group": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-22",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "形は似ていますが、朝食では塩気のある具材をよく入れます。",
+      "exampleReading": "かたちわにていますが、ちょうしょくではしおけのあるぐざいをよくいれます。",
+      "exampleRomaji": "katachiwaniteimasuga, choushokudehashiokenoaruguzaioyokuiremasu.",
+      "exampleZh": "外形相似，但早餐蛋餅常會加鹹的配料。"
+    },
+    {
+      "jp": "雨天",
+      "reading": "うてん",
+      "romaji": "uten",
+      "zh": "雨天",
+      "note": "",
+      "group": "臺灣接待｜下雨時為訪客換成室內行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-23",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "雨天でも、予定どおり歩けそうですか。",
+      "exampleReading": "うてんでも、よていどおりあるけそうですか。",
+      "exampleRomaji": "utendemo, yoteidooriarukesoudesuka.",
+      "exampleZh": "下雨也能照原定計畫步行嗎？"
+    },
+    {
+      "jp": "呼び方",
+      "reading": "よびかた",
+      "romaji": "yobikata",
+      "zh": "稱呼方式",
+      "note": "",
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "台湾では、都市を走るMRTの呼び方です。",
+      "exampleReading": "たいわんでは、としをはしるえむあーるてぃーのよびかたです。",
+      "exampleRomaji": "taiwandeha, toshiohashiruemuaarutiinoyobikatadesu.",
+      "exampleZh": "在臺灣，這是行駛於城市中的 MRT 的稱呼。"
+    },
+    {
+      "jp": "路線図",
+      "reading": "ろせんず",
+      "romaji": "rosenzu",
+      "zh": "路線圖",
+      "note": "",
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "利用の感覚は近いです。路線図で一緒に見てみましょう。",
+      "exampleReading": "りようのかんかくわちかいです。ろせんずでいっしょにみてみましょう。",
+      "exampleRomaji": "riyounokankakuwachikaidesu.rosenzudeisshonimitemimashou.",
+      "exampleZh": "使用起來的感覺很接近，我們一起看路線圖吧。"
+    },
+    {
+      "jp": "割く",
+      "reading": "さく",
+      "romaji": "saku",
+      "zh": "撥出時間",
+      "note": "",
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "本日はお時間を割いていただき、ありがとうございました。",
+      "exampleReading": "ほんじつわおじかんをさいていただき、ありがとうございました。",
+      "exampleRomaji": "honjitsuwaojikanosaiteitadaki, arigatougozaimashita.",
+      "exampleZh": "謝謝您今天特地撥空。"
+    },
+    {
+      "jp": "お礼",
+      "reading": "おれい",
+      "romaji": "orei",
+      "zh": "道謝",
+      "note": "",
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "取り急ぎお礼まで、詳しい内容は改めてお送りします。",
+      "exampleReading": "とりいそぎおれいまで、くわしいないようわあらためておおくりします。",
+      "exampleRomaji": "toriisogioreimade, kuwashiinaiyouwaaratameteookurishimasu.",
+      "exampleZh": "先向您道謝，詳細內容會再寄給您。"
+    },
+    {
+      "jp": "確認事項",
+      "reading": "かくにんじこう",
+      "romaji": "kakuninjikou",
+      "zh": "待確認事項",
+      "note": "",
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "本日の確認事項をまとめてお送りします。",
+      "exampleReading": "ほんじつのかくにんじこうをまとめておおくりします。",
+      "exampleRomaji": "honjitsunokakuninjikouomatometeookurishimasu.",
+      "exampleZh": "我把今天的確認事項彙整後寄給您。"
+    },
+    {
+      "jp": "認識違い",
+      "reading": "にんしきちがい",
+      "romaji": "ninshikichigai",
+      "zh": "理解有出入",
+      "note": "",
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "はい。認識違いがあれば、お知らせください。",
+      "exampleReading": "はい。にんしきちがいがあれば、おしらせください。",
+      "exampleRomaji": "hai.ninshikichigaigaareba, oshirasekudasai.",
+      "exampleZh": "可以，如有理解出入，請告訴我。"
+    },
+    {
+      "jp": "差し替え",
+      "reading": "さしかえ",
+      "romaji": "sashikae",
+      "zh": "替換檔案",
+      "note": "",
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "まだ確認していませんので、差し替えをお願いします。",
+      "exampleReading": "まだかくにんしていませんので、さしかえをおねがいします。",
+      "exampleRomaji": "madakakuninshiteimasennode, sashikaeoonegaishimasu.",
+      "exampleZh": "我還沒有看，麻煩您寄替換檔。"
+    },
+    {
+      "jp": "添付",
+      "reading": "てんぷ",
+      "romaji": "tenpu",
+      "zh": "附檔",
+      "note": "",
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "先ほどのメールには古い資料を添付してしまいました。",
+      "exampleReading": "さきほどのめーるにはふるいしりょうをてんぷしてしまいました。",
+      "exampleRomaji": "sakihodonomeerunihafuruishiryouotenpushiteshimaimashita.",
+      "exampleZh": "剛才的郵件不小心附上了舊資料。"
+    },
+    {
+      "jp": "念のため",
+      "reading": "ねんのため",
+      "romaji": "nennotame",
+      "zh": "以防萬一、再次確認",
+      "note": "",
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "念のため、先日の件について確認のご連絡です。",
+      "exampleReading": "ねんのため、せんじつのけんについてかくにんのごれんらくです。",
+      "exampleRomaji": "nennotame, senjitsunokennitsuitekakuninnogorenrakudesu.",
+      "exampleZh": "想再確認一下前幾天談到的事情，所以聯絡您。"
+    },
+    {
+      "jp": "見通し",
+      "reading": "みとおし",
+      "romaji": "mitooshi",
+      "zh": "預期情況",
+      "note": "",
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "回答の見通しだけでもお知らせいただけますか。",
+      "exampleReading": "かいとうのみとおしだけでもおしらせいただけますか。",
+      "exampleRomaji": "kaitounomitooshidakedemooshiraseitadakemasuka.",
+      "exampleZh": "能否先告知大概何時能回覆？"
+    },
+    {
+      "jp": "合意",
+      "reading": "ごうい",
+      "romaji": "goui",
+      "zh": "達成共識",
+      "note": "",
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "結論から言うと、日程については合意できました。",
+      "exampleReading": "けつろんからいうと、にっていについてわごういできました。",
+      "exampleRomaji": "ketsuronkaraiuto, nitteinitsuitewagouidekimashita.",
+      "exampleZh": "先說結論，日期方面已達成共識。"
+    },
+    {
+      "jp": "保留",
+      "reading": "ほりゅう",
+      "romaji": "horyuu",
+      "zh": "暫不決定",
+      "note": "",
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "費用は保留です。先方が来週回答します。",
+      "exampleReading": "ひようわほりゅうです。せんぽうがらいしゅうかいとうします。",
+      "exampleRomaji": "hiyouwahoryuudesu.senpougaraishuukaitoushimasu.",
+      "exampleZh": "費用暫不決定，對方下週會回覆。"
+    },
+    {
+      "jp": "帰国後",
+      "reading": "きこくご",
+      "romaji": "kikokugo",
+      "zh": "回國後",
+      "note": "",
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "どうぞお気をつけて。帰国後に改めてご連絡します。",
+      "exampleReading": "どうぞおきをつけて。きこくごにあらためてごれんらくします。",
+      "exampleRomaji": "douzookiotsukete.kikokugoniaratametegorenrakushimasu.",
+      "exampleZh": "請一路小心。我會等您回國後再與您聯絡。"
+    },
+    {
+      "jp": "改めて",
+      "reading": "あらためて",
+      "romaji": "aratamete",
+      "zh": "改日、再一次",
+      "note": "",
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "どうぞお気をつけて。帰国後に改めてご連絡します。",
+      "exampleReading": "どうぞおきをつけて。きこくごにあらためてごれんらくします。",
+      "exampleRomaji": "douzookiotsukete.kikokugoniaratametegorenrakushimasu.",
+      "exampleZh": "請一路小心。我會等您回國後再與您聯絡。"
+    },
+    {
+      "jp": "優先する",
+      "reading": "ゆうせんする",
+      "romaji": "yuusensuru",
+      "zh": "優先處理",
+      "note": "",
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "では午後を優先し、午前の打ち合わせは前半だけ遠隔で参加します。",
+      "exampleReading": "ではごごをゆうせんし、ごぜんのうちあわせわぜんはんだけえんかくでさんかします。",
+      "exampleRomaji": "dehagogooyuusenshi, gozennouchiawasewazenhandakeenkakudesankashimasu.",
+      "exampleZh": "那就優先保留下午；上午的會議只遠端參加前半段。"
+    },
+    {
+      "jp": "前半",
+      "reading": "ぜんはん",
+      "romaji": "zenhan",
+      "zh": "前半段",
+      "note": "",
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "では午後を優先し、午前の打ち合わせは前半だけ遠隔で参加します。",
+      "exampleReading": "ではごごをゆうせんし、ごぜんのうちあわせわぜんはんだけえんかくでさんかします。",
+      "exampleRomaji": "dehagogooyuusenshi, gozennouchiawasewazenhandakeenkakudesankashimasu.",
+      "exampleZh": "那就優先保留下午；上午的會議只遠端參加前半段。"
+    },
+    {
+      "jp": "段差",
+      "reading": "だんさ",
+      "romaji": "dansa",
+      "zh": "高低落差",
+      "note": "",
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "送迎車が出せなくなりました。段差の少ない移動手段を探します。",
+      "exampleReading": "そうげいしゃがだせなくなりました。だんさのすくないいどうしゅだんをさがします。",
+      "exampleRomaji": "sougeishagadasenakunarimashita.dansanosukunaiidoushudanosagashimasu.",
+      "exampleZh": "接駁車無法出車了，我會找高低落差較少的交通方式。"
+    },
+    {
+      "jp": "手配",
+      "reading": "てはい",
+      "romaji": "tehai",
+      "zh": "安排",
+      "note": "",
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "では、乗り降りしやすい車を手配します。到着まではロビーでお待ちください。",
+      "exampleReading": "では、のりおりしやすいくるまをてはいします。とうちゃくまではろびーでおまちください。",
+      "exampleRomaji": "deha, noriorishiyasuikurumaotehaishimasu.touchakumadeharobiideomachikudasai.",
+      "exampleZh": "我會安排容易上下車的車輛，車到之前請在大廳等候。"
+    },
+    {
+      "jp": "有効",
+      "reading": "ゆうこう",
+      "romaji": "yuukou",
+      "zh": "仍可使用",
+      "note": "",
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "この切符は別の列車でも有効ですか。",
+      "exampleReading": "このきっぷわべつのれっしゃでもゆうこうですか。",
+      "exampleRomaji": "konokippuwabetsunoresshademoyuukoudesuka.",
+      "exampleZh": "這張票也能搭別班車嗎？"
+    },
+    {
+      "jp": "差額",
+      "reading": "さがく",
+      "romaji": "sagaku",
+      "zh": "差價",
+      "note": "",
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "差額を払えば済むのか、買い直しが必要なのかも教えてください。",
+      "exampleReading": "さがくをはらえばすむのか、かいなおしがひつようなのかもおしえてください。",
+      "exampleRomaji": "sagakuoharaebasumunoka, kainaoshigahitsuyounanokamooshietekudasai.",
+      "exampleZh": "也麻煩告知是補差價就好，還是得重新買票。"
+    },
+    {
+      "jp": "代替案",
+      "reading": "だいたいあん",
+      "romaji": "daitaian",
+      "zh": "備案",
+      "note": "",
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "午後は天候が崩れそうなので、代替案を用意しました。",
+      "exampleReading": "ごごわてんこうがくずれそうなので、だいたいあんをよういしました。",
+      "exampleRomaji": "gogowatenkougakuzuresounanode, daitaianoyouishimashita.",
+      "exampleZh": "下午天氣可能轉差，所以準備了備案。"
+    },
+    {
+      "jp": "判断",
+      "reading": "はんだん",
+      "romaji": "handan",
+      "zh": "判斷",
+      "note": "",
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "どの時点で判断しますか。",
+      "exampleReading": "どのじてんではんだんしますか。",
+      "exampleRomaji": "donojitendehandanshimasuka.",
+      "exampleZh": "何時決定是否改行程？"
+    },
+    {
+      "jp": "照会番号",
+      "reading": "しょうかいばんごう",
+      "romaji": "shoukaibangou",
+      "zh": "查詢編號",
+      "note": "",
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "こちらで受付をし、照会番号をお渡しします。",
+      "exampleReading": "こちらでうけつけをし、しょうかいばんごうをおわたしします。",
+      "exampleRomaji": "kochiradeuketsukeoshi, shoukaibangouoowatashishimasu.",
+      "exampleZh": "我會在這裡受理並提供查詢編號。"
+    },
+    {
+      "jp": "配送先",
+      "reading": "はいそうさき",
+      "romaji": "haisousaki",
+      "zh": "配送地址",
+      "note": "",
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "見つかった場合に備えて、配送先をホテルにしてもいいですか。",
+      "exampleReading": "みつかったばあいにそなえて、はいそうさきをほてるにしてもいいですか。",
+      "exampleRomaji": "mitsukattabaainisonaete, haisousakiohoterunishitemoiidesuka.",
+      "exampleZh": "為了行李找到時能寄送，配送地址可以填飯店嗎？"
+    },
+    {
+      "jp": "合流",
+      "reading": "ごうりゅう",
+      "romaji": "gouryuu",
+      "zh": "會合",
+      "note": "",
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "共通の説明は午後にし、後から来る方はそこで合流していただきます。",
+      "exampleReading": "きょうつうのせつめいわごごにし、あとからくるかたわそこでごうりゅうしていただきます。",
+      "exampleRomaji": "kyoutsuunosetsumeiwagogonishi, atokarakurukatawasokodegouryuushiteitadakimasu.",
+      "exampleZh": "共通說明改到下午，請晚到的人在那時會合。"
+    },
+    {
+      "jp": "共通",
+      "reading": "きょうつう",
+      "romaji": "kyoutsuu",
+      "zh": "共同",
+      "note": "",
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "共通の説明は午後にし、後から来る方はそこで合流していただきます。",
+      "exampleReading": "きょうつうのせつめいわごごにし、あとからくるかたわそこでごうりゅうしていただきます。",
+      "exampleRomaji": "kyoutsuunosetsumeiwagogonishi, atokarakurukatawasokodegouryuushiteitadakimasu.",
+      "exampleZh": "共通說明改到下午，請晚到的人在那時會合。"
+    },
+    {
+      "jp": "両立",
+      "reading": "りょうりつ",
+      "romaji": "ryouritsu",
+      "zh": "兼顧兩者",
+      "note": "",
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "現状の範囲のままでは、両立が難しいです。",
+      "exampleReading": "げんじょうのはんいのままでは、りょうりつがむずかしいです。",
+      "exampleRomaji": "genjounohan'inomamadeha, ryouritsugamuzukashiidesu.",
+      "exampleZh": "若維持目前的範圍，就很難兩者兼顧。"
+    },
+    {
+      "jp": "範囲",
+      "reading": "はんい",
+      "romaji": "han'i",
+      "zh": "範圍",
+      "note": "",
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "現状の範囲のままでは、両立が難しいです。",
+      "exampleReading": "げんじょうのはんいのままでは、りょうりつがむずかしいです。",
+      "exampleRomaji": "genjounohan'inomamadeha, ryouritsugamuzukashiidesu.",
+      "exampleZh": "若維持目前的範圍，就很難兩者兼顧。"
+    },
+    {
+      "jp": "試行",
+      "reading": "しこう",
+      "romaji": "shikou",
+      "zh": "試辦",
+      "note": "",
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "いきなり拡大するのではなく、一部で試行するのはいかがでしょうか。",
+      "exampleReading": "いきなりかくだいするのではなく、いちぶでしこうするのはいかがでしょうか。",
+      "exampleRomaji": "ikinarikakudaisurunodehanaku, ichibudeshikousurunohaikagadeshouka.",
+      "exampleZh": "與其一開始就擴大，要不要先在一部分試辦？"
+    },
+    {
+      "jp": "拡大",
+      "reading": "かくだい",
+      "romaji": "kakudai",
+      "zh": "擴大",
+      "note": "",
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "いきなり拡大するのではなく、一部で試行するのはいかがでしょうか。",
+      "exampleReading": "いきなりかくだいするのではなく、いちぶでしこうするのはいかがでしょうか。",
+      "exampleRomaji": "ikinarikakudaisurunodehanaku, ichibudeshikousurunohaikagadeshouka.",
+      "exampleZh": "與其一開始就擴大，要不要先在一部分試辦？"
+    },
+    {
+      "jp": "方針",
+      "reading": "ほうしん",
+      "romaji": "houshin",
+      "zh": "方針",
+      "note": "",
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "この方針であれば、来月から始められると考えています。",
+      "exampleReading": "このほうしんであれば、らいげつからはじめられるとかんがえています。",
+      "exampleRomaji": "konohoushindeareba, raigetsukarahajimerarerutokangaeteimasu.",
+      "exampleZh": "我們認為照這個方針，下個月就能開始。"
+    },
+    {
+      "jp": "懸念",
+      "reading": "けねん",
+      "romaji": "kenen",
+      "zh": "顧慮",
+      "note": "",
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "方針に異論はありませんが、準備期間に懸念があります。",
+      "exampleReading": "ほうしんにいろんわありませんが、じゅんびきかんにけねんがあります。",
+      "exampleRomaji": "houshinniironwaarimasenga, junbikikannikenengaarimasu.",
+      "exampleZh": "我不反對方針，但對準備時間有疑慮。"
+    },
+    {
+      "jp": "開示",
+      "reading": "かいじ",
+      "romaji": "kaiji",
+      "zh": "對外揭露",
+      "note": "",
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "第三者の情報を含むため、そのままの開示は控えさせてください。",
+      "exampleReading": "だいさんしゃのじょうほうをふくむため、そのままのかいじわひかえさせてください。",
+      "exampleRomaji": "daisanshanojouhouofukumutame, sonomamanokaijiwahikaesasetekudasai.",
+      "exampleZh": "因為含有第三方資訊，恕我們無法原樣提供。"
+    },
+    {
+      "jp": "概要",
+      "reading": "がいよう",
+      "romaji": "gaiyou",
+      "zh": "概要",
+      "note": "",
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "傾向だけわかる概要でも十分です。",
+      "exampleReading": "けいこうだけわかるがいようでもじゅうぶんです。",
+      "exampleRomaji": "keikoudakewakarugaiyoudemojuubundesu.",
+      "exampleZh": "只要有能看出趨勢的概要就夠了。"
+    },
+    {
+      "jp": "当初",
+      "reading": "とうしょ",
+      "romaji": "tousho",
+      "zh": "原先",
+      "note": "",
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "一覧は当初の範囲にないため、追加依頼として確認させてください。",
+      "exampleReading": "いちらんわとうしょのはんいにないため、ついかいらいとしてかくにんさせてください。",
+      "exampleRomaji": "ichiranwatoushonohan'ininaitame, tsuikairaitoshitekakuninsasetekudasai.",
+      "exampleZh": "清單不在原先範圍內，請讓我當成追加項目確認。"
+    },
+    {
+      "jp": "追加依頼",
+      "reading": "ついかいらい",
+      "romaji": "tsuikairai",
+      "zh": "追加委託",
+      "note": "",
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "一覧は当初の範囲にないため、追加依頼として確認させてください。",
+      "exampleReading": "いちらんわとうしょのはんいにないため、ついかいらいとしてかくにんさせてください。",
+      "exampleRomaji": "ichiranwatoushonohan'ininaitame, tsuikairaitoshitekakuninsasetekudasai.",
+      "exampleZh": "清單不在原先範圍內，請讓我當成追加項目確認。"
+    },
+    {
+      "jp": "共通点",
+      "reading": "きょうつうてん",
+      "romaji": "kyoutsuuten",
+      "zh": "共同點",
+      "note": "",
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "問題なく始めたいというのが共通点です。どこで折り合いをつけられるか考えましょう。",
+      "exampleReading": "もんだいなくはじめたいというのがきょうつうてんです。どこでおりあいをつけられるかかんがえましょう。",
+      "exampleRomaji": "mondainakuhajimetaitoiunogakyoutsuutendesu.dokodeoriaiotsukerarerukakangaemashou.",
+      "exampleZh": "雙方都希望順利開始。我們想想看哪裡可以取得妥協。"
+    },
+    {
+      "jp": "折り合い",
+      "reading": "おりあい",
+      "romaji": "oriai",
+      "zh": "妥協點",
+      "note": "",
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "問題なく始めたいというのが共通点です。どこで折り合いをつけられるか考えましょう。",
+      "exampleReading": "もんだいなくはじめたいというのがきょうつうてんです。どこでおりあいをつけられるかかんがえましょう。",
+      "exampleRomaji": "mondainakuhajimetaitoiunogakyoutsuutendesu.dokodeoriaiotsukerarerukakangaemashou.",
+      "exampleZh": "雙方都希望順利開始。我們想想看哪裡可以取得妥協。"
+    },
+    {
+      "jp": "撮影",
+      "reading": "さつえい",
+      "romaji": "satsuei",
+      "zh": "拍攝",
+      "note": "",
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "撮影しても差し支えない範囲を教えていただけますか。",
+      "exampleReading": "さつえいしてもさしつかえないはんいをおしえていただけますか。",
+      "exampleRomaji": "satsueishitemosashitsukaenaihan'iooshieteitadakemasuka.",
+      "exampleZh": "可以告訴我哪些範圍可以拍攝嗎？"
+    },
+    {
+      "jp": "掲示物",
+      "reading": "けいじぶつ",
+      "romaji": "keijibutsu",
+      "zh": "張貼物",
+      "note": "",
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "この部屋は撮影できますが、壁の掲示物は写さないようお願いします。",
+      "exampleReading": "このへやわさつえいできますが、かべのけいじぶつわうつさないようおねがいします。",
+      "exampleRomaji": "konoheyawasatsueidekimasuga, kabenokeijibutsuwautsusanaiyouonegaishimasu.",
+      "exampleZh": "這個房間可以拍，但請不要拍到牆上的張貼物。"
+    },
+    {
+      "jp": "地域差",
+      "reading": "ちいきさ",
+      "romaji": "chiikisa",
+      "zh": "地區差異",
+      "note": "",
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "地域差がありますし、家庭によっても習慣が異なります。",
+      "exampleReading": "ちいきさがありますし、かていによってもしゅうかんがことなります。",
+      "exampleRomaji": "chiikisagaarimasushi, kateiniyottemoshuukangakotonarimasu.",
+      "exampleZh": "有地區差異，各家庭的習慣也不一樣。"
+    },
+    {
+      "jp": "習慣",
+      "reading": "しゅうかん",
+      "romaji": "shuukan",
+      "zh": "習慣",
+      "note": "",
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "地域差がありますし、家庭によっても習慣が異なります。",
+      "exampleReading": "ちいきさがありますし、かていによってもしゅうかんがことなります。",
+      "exampleRomaji": "chiikisagaarimasushi, kateiniyottemoshuukangakotonarimasu.",
+      "exampleZh": "有地區差異，各家庭的習慣也不一樣。"
+    },
+    {
+      "jp": "進行役",
+      "reading": "しんこうやく",
+      "romaji": "shinkouyaku",
+      "zh": "主持人",
+      "note": "",
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "本日は、台湾側の進行役を務めます。",
+      "exampleReading": "ほんじつわ、たいわんがわのしんこうやくをつとめます。",
+      "exampleRomaji": "honjitsuwa, taiwangawanoshinkouyakuotsutomemasu.",
+      "exampleZh": "今天由我擔任臺灣方面的主持人。"
+    },
+    {
+      "jp": "補足",
+      "reading": "ほそく",
+      "romaji": "hosoku",
+      "zh": "補充",
+      "note": "",
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "目的は、お互いの取り組みを知ることです。実例は林から補足します。",
+      "exampleReading": "もくてきわ、おたがいのとりくみをしることです。じつれいわりんからほそくします。",
+      "exampleRomaji": "mokutekiwa, otagainotorikumioshirukotodesu.jitsureiwarinkarahosokushimasu.",
+      "exampleZh": "目的是認識彼此的做法。實例由林來補充。"
+    },
+    {
+      "jp": "個別",
+      "reading": "こべつ",
+      "romaji": "kobetsu",
+      "zh": "個別",
+      "note": "",
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "個別のメニューに変更できるか、店に聞きましょうか。",
+      "exampleReading": "こべつのめにゅーにへんこうできるか、みせにききましょうか。",
+      "exampleRomaji": "kobetsunomenyuunihenkoudekiruka, misenikikimashouka.",
+      "exampleZh": "要不要問店家能否各自換不同的餐點？"
+    },
+    {
+      "jp": "一律",
+      "reading": "いちりつ",
+      "romaji": "ichiritsu",
+      "zh": "一律",
+      "note": "",
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "食事の条件が異なるので、一律には決められません。",
+      "exampleReading": "しょくじのじょうけんがことなるので、いちりつにはきめられません。",
+      "exampleRomaji": "shokujinojoukengakotonarunode, ichiritsunihakimeraremasen.",
+      "exampleZh": "飲食條件不一樣，不能一律這樣決定。"
+    },
+    {
+      "jp": "途中退席",
+      "reading": "とちゅうたいせき",
+      "romaji": "tochuutaiseki",
+      "zh": "中途離席",
+      "note": "",
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "お誘いありがとうございます。途中退席でもよろしければ、短時間だけ伺えます。",
+      "exampleReading": "おさそいありがとうございます。とちゅうたいせきでもよろしければ、たんじかんだけうかがえます。",
+      "exampleRomaji": "osasoiarigatougozaimasu.tochuutaisekidemoyoroshikereba, tanjikandakeukagaemasu.",
+      "exampleZh": "感謝邀請。若可以中途離席，我能短暫出席。"
+    },
+    {
+      "jp": "短時間",
+      "reading": "たんじかん",
+      "romaji": "tanjikan",
+      "zh": "短時間",
+      "note": "",
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "お誘いありがとうございます。途中退席でもよろしければ、短時間だけ伺えます。",
+      "exampleReading": "おさそいありがとうございます。とちゅうたいせきでもよろしければ、たんじかんだけうかがえます。",
+      "exampleRomaji": "osasoiarigatougozaimasu.tochuutaisekidemoyoroshikereba, tanjikandakeukagaemasu.",
+      "exampleZh": "感謝邀請。若可以中途離席，我能短暫出席。"
+    },
+    {
+      "jp": "振替",
+      "reading": "ふりかえ",
+      "romaji": "furikae",
+      "zh": "改到替代安排",
+      "note": "",
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "別の会場に振替ができますか。",
+      "exampleReading": "べつのかいじょうにふりかえができますか。",
+      "exampleRomaji": "betsunokaijounifurikaegadekimasuka.",
+      "exampleZh": "可以改到別的場地嗎？"
+    },
+    {
+      "jp": "確定次第",
+      "reading": "かくていしだい",
+      "romaji": "kakuteishidai",
+      "zh": "一確定就",
+      "note": "",
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "候補はありますが、まだ確定していません。確定次第ご案内します。",
+      "exampleReading": "こうほわありますが、まだかくていしていません。かくていしだいごあんないします。",
+      "exampleRomaji": "kouhowaarimasuga, madakakuteishiteimasen.kakuteishidaigoannaishimasu.",
+      "exampleZh": "已有備選場地，但還沒確定。一確定就通知您。"
+    },
+    {
+      "jp": "訂正",
+      "reading": "ていせい",
+      "romaji": "teisei",
+      "zh": "更正",
+      "note": "",
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "先ほどの説明を訂正させてください。",
+      "exampleReading": "さきほどのせつめいをていせいさせてください。",
+      "exampleRomaji": "sakihodonosetsumeioteiseisasetekudasai.",
+      "exampleZh": "請讓我更正剛才的說明。"
+    },
+    {
+      "jp": "本実施",
+      "reading": "ほんじっし",
+      "romaji": "honjisshi",
+      "zh": "正式實施",
+      "note": "",
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "本実施ではなく、試行を提案しているという意味です。",
+      "exampleReading": "ほんじっしではなく、しこうをていあんしているといういみです。",
+      "exampleRomaji": "honjisshidehanaku, shikouoteianshiteirutoiuimidesu.",
+      "exampleZh": "原意不是正式實施，而是提議試辦。"
+    },
+    {
+      "jp": "条件付き",
+      "reading": "じょうけんつき",
+      "romaji": "joukentsuki",
+      "zh": "附帶條件",
+      "note": "",
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "つまり、確定ではなく条件付きの合意ですね。",
+      "exampleReading": "つまり、かくていではなくじょうけんつきのごういですね。",
+      "exampleRomaji": "tsumari, kakuteidehanakujoukentsukinogouidesune.",
+      "exampleZh": "也就是說，還沒確定，而是有條件的共識。"
+    },
+    {
+      "jp": "事前承認",
+      "reading": "じぜんしょうにん",
+      "romaji": "jizenshounin",
+      "zh": "事先核准",
+      "note": "",
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "事前承認が得られることを条件に、賛成しています。",
+      "exampleReading": "じぜんしょうにんがえられることをじょうけんに、さんせいしています。",
+      "exampleRomaji": "jizenshouningaerarerukotoojoukenni, sanseishiteimasu.",
+      "exampleZh": "在取得事先核准的條件下，他們贊成。"
+    },
+    {
+      "jp": "必須",
+      "reading": "ひっす",
+      "romaji": "hissu",
+      "zh": "必須",
+      "note": "",
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "来週中は必須の期限ですか。それとも目標日でしょうか。",
+      "exampleReading": "らいしゅうちゅうはひっすのきげんですか。それとももくひょうびでしょうか。",
+      "exampleRomaji": "raishuuchuuhahissunokigendesuka.soretomomokuhyoubideshouka.",
+      "exampleZh": "下週內是硬性期限，還是期望的日期？"
+    },
+    {
+      "jp": "目標日",
+      "reading": "もくひょうび",
+      "romaji": "mokuhyoubi",
+      "zh": "目標日期",
+      "note": "",
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "来週中は必須の期限ですか。それとも目標日でしょうか。",
+      "exampleReading": "らいしゅうちゅうはひっすのきげんですか。それとももくひょうびでしょうか。",
+      "exampleRomaji": "raishuuchuuhahissunokigendesuka.soretomomokuhyoubideshouka.",
+      "exampleZh": "下週內是硬性期限，還是期望的日期？"
+    },
+    {
+      "jp": "未回答",
+      "reading": "みかいとう",
+      "romaji": "mikaitou",
+      "zh": "尚未回覆",
+      "note": "",
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "会場の件は回答済みですが、参加人数は未回答です。",
+      "exampleReading": "かいじょうのけんわかいとうずみですが、さんかにんずうわみかいとうです。",
+      "exampleRomaji": "kaijounokenwakaitouzumidesuga, sankaninzuuwamikaitoudesu.",
+      "exampleZh": "場地已回覆，但參加人數還沒回覆。"
+    },
+    {
+      "jp": "引き継ぐ",
+      "reading": "ひきつぐ",
+      "romaji": "hikitsugu",
+      "zh": "接手",
+      "note": "",
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "未回答の分は誰が引き継ぎますか。",
+      "exampleReading": "みかいとうのぶんわだれがひきつぎますか。",
+      "exampleRomaji": "mikaitounobunwadaregahikitsugimasuka.",
+      "exampleZh": "尚未回覆的部分由誰接手？"
+    },
+    {
+      "jp": "記載",
+      "reading": "きさい",
+      "romaji": "kisai",
+      "zh": "書面記載",
+      "note": "",
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "文書には「実施する」と記載されています。",
+      "exampleReading": "ぶんしょには「じっしする」ときさいされています。",
+      "exampleRomaji": "bunshonihajisshisurutokisaisareteimasu.",
+      "exampleZh": "文件上寫著「會實施」。"
+    },
+    {
+      "jp": "文言",
+      "reading": "もんごん",
+      "romaji": "mongon",
+      "zh": "用語、措辭",
+      "note": "",
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "そうでした。文言を「実施を検討する」に修正します。",
+      "exampleReading": "そうでした。もんごんを「じっしをけんとうする」にしゅうせいします。",
+      "exampleRomaji": "soudeshita.mongonojisshiokentousurunishuuseishimasu.",
+      "exampleZh": "沒錯。我會把用語改為「考慮實施」。"
+    },
+    {
+      "jp": "未決",
+      "reading": "みけつ",
+      "romaji": "miketsu",
+      "zh": "尚未決定",
+      "note": "",
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "確定したのは次回の日程です。予算は未決です。",
+      "exampleReading": "かくていしたのはじかいのにっていです。よさんわみけつです。",
+      "exampleRomaji": "kakuteishitanohajikainonitteidesu.yosanwamiketsudesu.",
+      "exampleZh": "已確定的是下次日期，預算還沒決定。"
+    },
+    {
+      "jp": "持ち越す",
+      "reading": "もちこす",
+      "romaji": "mochikosu",
+      "zh": "延到下一次",
+      "note": "",
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "予算は次回に持ち越すということですか。",
+      "exampleReading": "よさんわじかいにもちこすということですか。",
+      "exampleRomaji": "yosanwajikainimochikosutoiukotodesuka.",
+      "exampleZh": "預算是留到下次再談嗎？"
+    },
+    {
+      "jp": "不足分",
+      "reading": "ふそくぶん",
+      "romaji": "fusokubun",
+      "zh": "缺少的部分",
+      "note": "",
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "はい。不足分は明日の午後にお送りします。",
+      "exampleReading": "はい。ふそくぶんわあしたのごごにおおくりします。",
+      "exampleRomaji": "hai.fusokubunwaashitanogogoniookurishimasu.",
+      "exampleZh": "可以，缺少的部分明天下午寄給您。"
+    },
+    {
+      "jp": "暫定",
+      "reading": "ざんてい",
+      "romaji": "zantei",
+      "zh": "暫定",
+      "note": "",
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "今ある資料で暫定の案を作り、そろい次第見直します。",
+      "exampleReading": "いまあるしりょうでざんていのあんをつくり、そろいしだいみなおします。",
+      "exampleRomaji": "imaarushiryoudezanteinoanotsukuri, soroishidaiminaoshimasu.",
+      "exampleZh": "我先用現有資料做暫定方案，收齊後再檢視。"
+    },
+    {
+      "jp": "行き違い",
+      "reading": "いきちがい",
+      "romaji": "ikichigai",
+      "zh": "訊息沒對上",
+      "note": "",
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "案内の行き違いで、申し訳ありません。変更のご連絡が漏れていました。",
+      "exampleReading": "あんないのいきちがいで、もうしわけありません。へんこうのごれんらくがもれていました。",
+      "exampleRomaji": "annainoikichigaide, moushiwakearimasen.henkounogorenrakugamoreteimashita.",
+      "exampleZh": "抱歉，指引沒對上，我們漏了通知入口變更。"
+    },
+    {
+      "jp": "案内係",
+      "reading": "あんないがかり",
+      "romaji": "annaigakari",
+      "zh": "引導人員",
+      "note": "",
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "はい、案内係が五分ほどで迎えに伺います。",
+      "exampleReading": "はい、あんないがかりがごふんほどでむかえにうかがいます。",
+      "exampleRomaji": "hai, annaigakarigagofunhododemukaeniukagaimasu.",
+      "exampleZh": "是的，引導人員大約五分鐘後會來接您。"
+    },
+    {
+      "jp": "取消料",
+      "reading": "とりけしりょう",
+      "romaji": "torikeshiryou",
+      "zh": "取消費",
+      "note": "",
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "取消料がかかる場合はどうしますか。",
+      "exampleReading": "とりけしりょうがかかるばあいわどうしますか。",
+      "exampleRomaji": "torikeshiryougakakarubaaiwadoushimasuka.",
+      "exampleZh": "如果有取消費，要怎麼處理？"
+    },
+    {
+      "jp": "負担",
+      "reading": "ふたん",
+      "romaji": "futan",
+      "zh": "承擔",
+      "note": "",
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "まず金額と条件を確認し、負担について双方で相談しましょう。",
+      "exampleReading": "まずきんがくとじょうけんをかくにんし、ふたんについてそうほうでそうだんしましょう。",
+      "exampleRomaji": "mazukingakutojoukenokakuninshi, futannitsuitesouhoudesoudanshimashou.",
+      "exampleZh": "先確認金額和條件，再由雙方討論如何分擔。"
+    },
+    {
+      "jp": "掲載",
+      "reading": "けいさい",
+      "romaji": "keisai",
+      "zh": "刊登",
+      "note": "",
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "明日、写真と報告を掲載してもよろしいでしょうか。",
+      "exampleReading": "あした、しゃしんとほうこくをけいさいしてもよろしいでしょうか。",
+      "exampleRomaji": "ashita, shashintohoukokuokeisaishitemoyoroshiideshouka.",
+      "exampleZh": "明天可以刊登照片和報導嗎？"
+    },
+    {
+      "jp": "了承",
+      "reading": "りょうしょう",
+      "romaji": "ryoushou",
+      "zh": "同意",
+      "note": "",
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "文章は確認済みですが、写真は全員の了承が取れていません。",
+      "exampleReading": "ぶんしょうわかくにんずみですが、しゃしんわぜんいんのりょうしょうがとれていません。",
+      "exampleRomaji": "bunshouwakakuninzumidesuga, shashinwazen'innoryoushougatoreteimasen.",
+      "exampleZh": "文章已確認，但照片還沒取得所有人同意。"
+    },
+    {
+      "jp": "発送",
+      "reading": "はっそう",
+      "romaji": "hassou",
+      "zh": "寄出",
+      "note": "",
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "金曜までと伺いましたが、発送が金曜ならよろしいですか。",
+      "exampleReading": "きんようまでとうかがいましたが、はっそうがきんようならよろしいですか。",
+      "exampleRomaji": "kin'youmadetoukagaimashitaga, hassougakin'younarayoroshiidesuka.",
+      "exampleZh": "聽說期限到週五，週五寄出就可以嗎？"
+    },
+    {
+      "jp": "必着",
+      "reading": "ひっちゃく",
+      "romaji": "hitchaku",
+      "zh": "務必送達",
+      "note": "",
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "こちらは金曜必着のつもりでした。",
+      "exampleReading": "こちらはきんようひっちゃくのつもりでした。",
+      "exampleRomaji": "kochirahakin'youhitchakunotsumorideshita.",
+      "exampleZh": "我們原本的意思是週五一定要收到。"
+    },
+    {
+      "jp": "期限",
+      "reading": "きげん",
+      "romaji": "kigen",
+      "zh": "期限",
+      "note": "",
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "その期限で問題ありません。確認メールにも書いておいてください。",
+      "exampleReading": "そのきげんでもんだいありません。かくにんめーるにもかいておいてください。",
+      "exampleRomaji": "sonokigendemondaiarimasen.kakuninmeerunimokaiteoitekudasai.",
+      "exampleZh": "期限沒有問題，請也寫在確認信裡。"
+    },
+    {
+      "jp": "行き違いを防ぐ",
+      "reading": "いきちがいをふせぐ",
+      "romaji": "ikichigaiofusegu",
+      "zh": "避免誤解",
+      "note": "",
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "exampleJp": "行き違いを防ぐため、次の対応を確認してもよろしいでしょうか。",
+      "exampleReading": "いきちがいをふせぐため、つぎのたいおうをかくにんしてもよろしいでしょうか。",
+      "exampleRomaji": "ikichigaiofusegutame, tsuginotaiouokakuninshitemoyoroshiideshouka.",
+      "exampleZh": "為避免誤解，可以確認一下接下來的處理方式嗎？"
     }
   ],
   "phrases": [
@@ -8534,12 +10776,4818 @@ window.JP_GENERAL_V87 = {
       "audiences": [
         "common"
       ]
+    },
+    {
+      "jp": "訪問の候補日は、火曜と木曜です。",
+      "reading": "ほうもんのこうほびわ、かようともくようです。",
+      "romaji": "houmonnokouhobiwa, kayoutomokuyoudesu.",
+      "zh": "拜訪日期有週二和週四兩個選項。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "候補日",
+          "sound": "こうほび",
+          "reading": "こうほび",
+          "romaji": "kouhobi",
+          "zh": "備選日期"
+        }
+      ],
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "火曜は都合が悪いのですが、木曜なら大丈夫です。",
+      "reading": "かようわつごうがわるいのですが、もくようならだいじょうぶです。",
+      "romaji": "kayouwatsugougawaruinodesuga, mokuyounaradaijoubudesu.",
+      "zh": "週二不太方便，週四可以。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "都合",
+          "sound": "つごう",
+          "reading": "つごう",
+          "romaji": "tsugou",
+          "zh": "時間上是否方便"
+        }
+      ],
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、木曜の午前中でいかがでしょうか。",
+      "reading": "では、もくようのごぜんちゅうでいかがでしょうか。",
+      "romaji": "deha, mokuyounogozenchuudeikagadeshouka.",
+      "zh": "那週四上午如何？",
+      "note": "用「ご都合のよい方」請對方選方便的日期。",
+      "gloss": [],
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "十時でしたらお会いできます。",
+      "reading": "じゅうじでしたらおあいできます。",
+      "romaji": "juujideshitaraoaidekimasu.",
+      "zh": "十點的話可以見面。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜拜訪時間的候選日",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-01",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "入館には事前の登録が必要でしょうか。",
+      "reading": "にゅうかんにはじぜんのとうろくがひつようでしょうか。",
+      "romaji": "nyuukannihajizennotourokugahitsuyoudeshouka.",
+      "zh": "進大樓需要事先登記嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "入館",
+          "sound": "にゅうかん",
+          "reading": "にゅうかん",
+          "romaji": "nyuukan",
+          "zh": "進入大樓"
+        }
+      ],
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい、受付でお名前を確認します。",
+      "reading": "はい、うけつけでおなまえをかくにんします。",
+      "romaji": "hai, uketsukedeonamaeokakuninshimasu.",
+      "zh": "需要，櫃台會核對您的姓名。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "受付",
+          "sound": "うけつけ",
+          "reading": "うけつけ",
+          "romaji": "uketsuke",
+          "zh": "接待櫃台"
+        }
+      ],
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "同行者の名前もお送りします。",
+      "reading": "どうこうしゃのなまえもおおくりします。",
+      "romaji": "doukoushanonamaemoookurishimasu.",
+      "zh": "我也會把同行者的姓名寄給您。",
+      "note": "用「～は必要でしょうか」禮貌確認是否必要。",
+      "gloss": [],
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "ありがとうございます。受付に伝えておきます。",
+      "reading": "ありがとうございます。うけつけにつたえておきます。",
+      "romaji": "arigatougozaimasu.uketsukenitsutaeteokimasu.",
+      "zh": "謝謝，我會先通知櫃台。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "受付",
+          "sound": "うけつけ",
+          "reading": "うけつけ",
+          "romaji": "uketsuke",
+          "zh": "接待櫃台"
+        }
+      ],
+      "group": "日本出差｜詢問訪客入館方式",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-02",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "到着便が変わりましたので、ご連絡しました。",
+      "reading": "とうちゃくびんがかわりましたので、ごれんらくしました。",
+      "romaji": "touchakubingakawarimashitanode, gorenrakushimashita.",
+      "zh": "抵達航班改了，所以聯絡您。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "到着便",
+          "sound": "とうちゃくびん",
+          "reading": "とうちゃくびん",
+          "romaji": "touchakubin",
+          "zh": "抵達的航班"
+        }
+      ],
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "到着便と到着予定時刻を教えていただけますか。",
+      "reading": "とうちゃくびんととうちゃくよていじこくをおしえていただけますか。",
+      "romaji": "touchakubintotouchakuyoteijikokuooshieteitadakemasuka.",
+      "zh": "可以告訴我航班和預計抵達時間嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "到着便",
+          "sound": "とうちゃくびん",
+          "reading": "とうちゃくびん",
+          "romaji": "touchakubin",
+          "zh": "抵達的航班"
+        }
+      ],
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "午後四時頃の到着です。便名はメールでお送りします。",
+      "reading": "ごごよじごろのとうちゃくです。びんめいわめーるでおおくりします。",
+      "romaji": "gogoyojigoronotouchakudesu.binmeiwameerudeookurishimasu.",
+      "zh": "大約下午四點抵達，航班編號我會寄給您。",
+      "note": "「お迎えに上がります」是自謙的說法。",
+      "gloss": [],
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "到着口までお迎えに上がります。",
+      "reading": "とうちゃくぐちまでおむかえにあがります。",
+      "romaji": "touchakuguchimadeomukaeniagarimasu.",
+      "zh": "我會到入境出口接您。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "到着口",
+          "sound": "とうちゃくぐち",
+          "reading": "とうちゃくぐち",
+          "romaji": "touchakuguchi",
+          "zh": "入境出口"
+        }
+      ],
+      "group": "臺灣接待｜確認來臺同事的行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-03",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "食事制限などがございましたら、お知らせください。",
+      "reading": "しょくじせいげんなどがございましたら、おしらせください。",
+      "romaji": "shokujiseigennadogagozaimashitara, oshirasekudasai.",
+      "zh": "如有飲食限制，請告訴我。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "食事制限",
+          "sound": "しょくじせいげん",
+          "reading": "しょくじせいげん",
+          "romaji": "shokujiseigen",
+          "zh": "飲食限制"
+        }
+      ],
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "一人、乳製品が食べられない者がいます。",
+      "reading": "ひとり、にゅうせいひんがたべられないものがいます。",
+      "romaji": "hitori, nyuuseihingataberarenaimonogaimasu.",
+      "zh": "我們有一位不能吃乳製品。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "乳製品を使わないメニューがある飲食店を探します。",
+      "reading": "にゅうせいひんをつかわないめにゅーがあるいんしょくてんをさがします。",
+      "romaji": "nyuuseihinotsukawanaimenyuugaaruinshokutenosagashimasu.",
+      "zh": "我會找有不含乳製品餐點的餐廳。",
+      "note": "「召し上がる」用來說對方吃東西。",
+      "gloss": [
+        {
+          "jp": "飲食店",
+          "sound": "いんしょくてん",
+          "reading": "いんしょくてん",
+          "romaji": "inshokuten",
+          "zh": "餐飲店"
+        }
+      ],
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "お手数をおかけします。",
+      "reading": "おてすうをおかけします。",
+      "romaji": "otesuuookakeshimasu.",
+      "zh": "麻煩您了。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜事先詢問飲食需求",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-04",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "前の用件が長引く見込みです。",
+      "reading": "まえのようけんがながびくみこみです。",
+      "romaji": "maenoyoukenganagabikumikomidesu.",
+      "zh": "上一個行程預計會拖延。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "前の用件",
+          "sound": "まえのようけん",
+          "reading": "まえのようけん",
+          "romaji": "maenoyouken",
+          "zh": "上一個行程"
+        }
+      ],
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらの午後の予定はまだ空いています。",
+      "reading": "こちらのごごのよていわまだあいています。",
+      "romaji": "kochiranogogonoyoteiwamadaaiteimasu.",
+      "zh": "我們下午目前還有空。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "差し支えなければ、午後に変更していただけますか。",
+      "reading": "さしつかえなければ、ごごにへんこうしていただけますか。",
+      "romaji": "sashitsukaenakereba, gogonihenkoushiteitadakemasuka.",
+      "zh": "如果不造成不便，可以改到下午嗎？",
+      "note": "用「差し支えなければ」讓對方有拒絕的空間。",
+      "gloss": [
+        {
+          "jp": "差し支え",
+          "sound": "さしつかえ",
+          "reading": "さしつかえ",
+          "romaji": "sashitsukae",
+          "zh": "不便"
+        }
+      ],
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、午後二時半にお待ちしております。",
+      "reading": "では、ごごにじはんにおまちしております。",
+      "romaji": "deha, gogonijihanniomachishiteorimasu.",
+      "zh": "那就下午兩點半等您。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜把行程改到下午",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-05",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "まだ入国審査を待っています。",
+      "reading": "まだにゅうこくしんさをまっています。",
+      "romaji": "madanyuukokushinsaomatteimasu.",
+      "zh": "還在等候入境查驗。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "入国審査",
+          "sound": "にゅうこくしんさ",
+          "reading": "にゅうこくしんさ",
+          "romaji": "nyuukokushinsa",
+          "zh": "入境查驗"
+        }
+      ],
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "集合時間は、後ろにずらせます。",
+      "reading": "しゅうごうじかんわ、あとろにずらせます。",
+      "romaji": "shuugoujikanwa, atoronizurasemasu.",
+      "zh": "集合時間可以往後延。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "集合時間",
+          "sound": "しゅうごうじかん",
+          "reading": "しゅうごうじかん",
+          "romaji": "shuugoujikan",
+          "zh": "集合時間"
+        }
+      ],
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "到着口に出ましたら、ご連絡します。",
+      "reading": "とうちゃくぐちにでましたら、ごれんらくします。",
+      "romaji": "touchakuguchinidemashitara, gorenrakushimasu.",
+      "zh": "我到入境出口後會聯絡您。",
+      "note": "先報現況，再說要調整哪一段行程。",
+      "gloss": [],
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "次の訪問先にも遅れる旨を伝えておきます。",
+      "reading": "つぎのほうもんさきにもおくれるむねをつたえておきます。",
+      "romaji": "tsuginohoumonsakinimookurerumuneotsutaeteokimasu.",
+      "zh": "我也會先通知下一個拜訪地點，我們會晚到。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜入境延誤後重新約時間",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-06",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "運転見合わせと聞きました。別の行き方はありますか。",
+      "reading": "うんてんみあわせとききました。べつのいきかたわありますか。",
+      "romaji": "untenmiawasetokikimashita.betsunoikikatawaarimasuka.",
+      "zh": "聽說列車暫停行駛，有其他走法嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "運転見合わせ",
+          "sound": "うんてんみあわせ",
+          "reading": "うんてんみあわせ",
+          "romaji": "untenmiawase",
+          "zh": "暫停行駛"
+        }
+      ],
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "地下鉄で大手町を経由すると着けます。",
+      "reading": "ちかてつでおおてまちをけいゆするとつけます。",
+      "romaji": "chikatetsudeootemachiokeiyusurutotsukemasu.",
+      "zh": "搭地鐵經由大手町就能到。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "経由",
+          "sound": "けいゆ",
+          "reading": "けいゆ",
+          "romaji": "keiyu",
+          "zh": "經由"
+        }
+      ],
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "乗り換えを含めて、どのくらいかかりますか。",
+      "reading": "のりかえをふくめて、どのくらいかかりますか。",
+      "romaji": "norikaeofukumete, donokuraikakarimasuka.",
+      "zh": "連轉乘算進去，大概要多久？",
+      "note": "用「～を経由する」表示經由某站或某地。",
+      "gloss": [],
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "通常なら四十分ほどです。",
+      "reading": "つうじょうならよんじゅっぷんほどです。",
+      "romaji": "tsuujounarayonjuppunhododesu.",
+      "zh": "正常的話約四十分鐘。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜列車停駛時改走其他路線",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-07",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "会社名で領収書を発行していただけますか。",
+      "reading": "かいしゃめいでりょうしゅうしょをはっこうしていただけますか。",
+      "romaji": "kaishameideryoushuushoohakkoushiteitadakemasuka.",
+      "zh": "能開公司抬頭的收據嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "領収書",
+          "sound": "りょうしゅうしょ",
+          "reading": "りょうしゅうしょ",
+          "romaji": "ryoushuusho",
+          "zh": "收據"
+        }
+      ],
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "宛名はこちらの名刺の表記でよろしいですか。",
+      "reading": "あてなはこちらのめいしのひょうきでよろしいですか。",
+      "romaji": "atenahakochiranomeishinohyoukideyoroshiidesuka.",
+      "zh": "抬頭照這張名片寫可以嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "宛名",
+          "sound": "あてな",
+          "reading": "あてな",
+          "romaji": "atena",
+          "zh": "收據抬頭"
+        }
+      ],
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。宿泊費だけの領収書でお願いします。",
+      "reading": "はい。しゅくはくひだけのりょうしゅうしょでおねがいします。",
+      "romaji": "hai.shukuhakuhidakenoryoushuushodeonegaishimasu.",
+      "zh": "可以，麻煩只開住宿費的收據。",
+      "note": "「宛名」在這裡指收據抬頭。",
+      "gloss": [
+        {
+          "jp": "領収書",
+          "sound": "りょうしゅうしょ",
+          "reading": "りょうしゅうしょ",
+          "romaji": "ryoushuusho",
+          "zh": "收據"
+        }
+      ],
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "朝食代は別にしてお渡しします。",
+      "reading": "ちょうしょくだいわべつにしておわたしします。",
+      "romaji": "choushokudaiwabetsunishiteowatashishimasu.",
+      "zh": "早餐費我會另外開給您。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜出差報帳要用的收據",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-08",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "二部屋予約したはずですが、一部屋しか表示されていませんか。",
+      "reading": "ふたへやよやくしたはずですが、ひとへやしかひょうじされていませんか。",
+      "romaji": "futaheyayoyakushitahazudesuga, hitoheyashikahyoujisareteimasenka.",
+      "zh": "我應該訂了兩間，您那裡只顯示一間嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "予約名義が別になっているかもしれません。",
+      "reading": "よやくめいぎがべつになっているかもしれません。",
+      "romaji": "yoyakumeigigabetsuninatteirukamoshiremasen.",
+      "zh": "兩間可能是用不同姓名預訂的。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "予約名義",
+          "sound": "よやくめいぎ",
+          "reading": "よやくめいぎ",
+          "romaji": "yoyakumeigi",
+          "zh": "訂房登記人"
+        }
+      ],
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらが同行者の確認メールです。",
+      "reading": "こちらがどうこうしゃのかくにんめーるです。",
+      "romaji": "kochiragadoukoushanokakuninmeerudesu.",
+      "zh": "這是同行同事的確認信。",
+      "note": "先說預約名義再出示確認信，避免用名字猜測。",
+      "gloss": [
+        {
+          "jp": "確認メール",
+          "sound": "かくにんめーる",
+          "reading": "かくにんめーる",
+          "romaji": "kakuninmeeru",
+          "zh": "確認信"
+        }
+      ],
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "予約番号で照会しますので、少々お待ちください。",
+      "reading": "よやくばんごうでしょうかいしますので、しょうしょうおまちください。",
+      "romaji": "yoyakubangoudeshoukaishimasunode, shoushouomachikudasai.",
+      "zh": "我用訂房編號查，請稍等。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜飯店查不到同行者的訂房",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-09",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "途中でホテルにも立ち寄れますか。",
+      "reading": "とちゅうでほてるにもたちよれますか。",
+      "romaji": "tochuudehoterunimotachiyoremasuka.",
+      "zh": "路上也能順便停飯店嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。先にホテル、その後に駅へ向かいます。",
+      "reading": "はい。さきにほてる、そのあとにえきへむかいます。",
+      "romaji": "hai.sakinihoteru, sonoatoniekihemukaimasu.",
+      "zh": "可以，先到飯店，再去車站。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "ホテルの降車場所は、正面玄関ですか。",
+      "reading": "ほてるのこうしゃばしょわ、しょうめんげんかんですか。",
+      "romaji": "hoterunokoushabashowa, shoumengenkandesuka.",
+      "zh": "飯店是在正門下車嗎？",
+      "note": "用「先に～、その後～」明確說出停靠順序。",
+      "gloss": [
+        {
+          "jp": "降車場所",
+          "sound": "こうしゃばしょ",
+          "reading": "こうしゃばしょ",
+          "romaji": "koushabasho",
+          "zh": "下車地點"
+        }
+      ],
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "正面玄関です。荷物を降ろす間、車は待機します。",
+      "reading": "しょうめんげんかんです。にもつをおろすあいだ、くるまわたいきします。",
+      "romaji": "shoumengenkandesu.nimotsuoorosuaida, kurumawataikishimasu.",
+      "zh": "是正門。卸行李時，車會在那裡等。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜和司機確認兩處下車點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-10",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "乗車時にカードをタッチすればいいですか。",
+      "reading": "じょうしゃじにかーどをたっちすればいいですか。",
+      "romaji": "joushajinikaadootatchisurebaiidesuka.",
+      "zh": "上車時刷卡就好嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "乗車時",
+          "sound": "じょうしゃじ",
+          "reading": "じょうしゃじ",
+          "romaji": "joushaji",
+          "zh": "搭車時"
+        }
+      ],
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "このバスでは、降りる際にもタッチしてください。",
+      "reading": "このばすでは、おりるさいにもたっちしてください。",
+      "romaji": "konobasudeha, orirusainimotatchishitekudasai.",
+      "zh": "搭這輛公車時，下車也請刷一次卡。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "カードの残高が足りるか心配です。",
+      "reading": "かーどのざんだかがたりるかしんぱいです。",
+      "romaji": "kaadonozandakagatarirukashinpaidesu.",
+      "zh": "我擔心卡片餘額不夠。",
+      "note": "「～の際に」是較正式的「～のときに」。",
+      "gloss": [
+        {
+          "jp": "残高",
+          "sound": "ざんだか",
+          "reading": "ざんだか",
+          "romaji": "zandaka",
+          "zh": "餘額"
+        }
+      ],
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "乗る前にコンビニで残高を確認しましょう。",
+      "reading": "のるまえにこんびにでざんだかをかくにんしましょう。",
+      "romaji": "norumaenikonbinidezandakaokakuninshimashou.",
+      "zh": "上車前我們先到便利商店查餘額吧。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "残高",
+          "sound": "ざんだか",
+          "reading": "ざんだか",
+          "romaji": "zandaka",
+          "zh": "餘額"
+        }
+      ],
+      "group": "臺灣接待｜在臺灣說明搭車付款",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-11",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "チェックインの前に、荷物を預けてもよろしいですか。",
+      "reading": "ちぇっくいんのまえに、にもつをあずけてもよろしいですか。",
+      "romaji": "chekkuinnomaeni, nimotsuoazuketemoyoroshiidesuka.",
+      "zh": "可以在入住前先寄放行李嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。荷物預かり所で承ります。",
+      "reading": "はい。にもつあずかりじょでうけたまわります。",
+      "romaji": "hai.nimotsuazukarijodeuketamawarimasu.",
+      "zh": "可以，行李寄放櫃台會為您辦理。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "荷物預かり",
+          "sound": "にもつあずかり",
+          "reading": "にもつあずかり",
+          "romaji": "nimotsuazukari",
+          "zh": "行李寄放"
+        }
+      ],
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "チケットなど、受け取りに必要なものはありますか。",
+      "reading": "ちけっとなど、うけとりにひつようなものわありますか。",
+      "romaji": "chikettonado, uketorinihitsuyounamonowaarimasuka.",
+      "zh": "領取時需要憑證之類的東西嗎？",
+      "note": "「預ける」是把東西交給別人保管。",
+      "gloss": [],
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらの引換券をお持ちください。",
+      "reading": "こちらのひきかえけんをおもちください。",
+      "romaji": "kochiranohikikaekenoomochikudasai.",
+      "zh": "請帶著這張領取憑證。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "引換券",
+          "sound": "ひきかえけん",
+          "reading": "ひきかえけん",
+          "romaji": "hikikaeken",
+          "zh": "領取憑證"
+        }
+      ],
+      "group": "日本出差｜把行李先寄存在飯店",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-12",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "営業部の山田様との面会で伺いました。",
+      "reading": "えいぎょうぶのやまださまとのめんかいでうかがいました。",
+      "romaji": "eigyoubunoyamadasamatonomenkaideukagaimashita.",
+      "zh": "我是來與業務部山田先生會面的。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "面会",
+          "sound": "めんかい",
+          "reading": "めんかい",
+          "romaji": "menkai",
+          "zh": "會面"
+        }
+      ],
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "お約束の時刻とお名前をお願いします。",
+      "reading": "おやくそくのじこくとおなまえをおねがいします。",
+      "romaji": "oyakusokunojikokutoonamaeoonegaishimasu.",
+      "zh": "請告知約定時間和姓名。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "十一時の約束です。台湾から参りました陳です。お取り次ぎをお願いできますか。",
+      "reading": "じゅういちじのやくそくです。たいわんからまいりましたちんです。おとりつぎをおねがいできますか。",
+      "romaji": "juuichijinoyakusokudesu.taiwankaramairimashitachindesu.otoritsugioonegaidekimasuka.",
+      "zh": "約十一點。我姓陳，從臺灣來，能麻煩您轉達嗎？",
+      "note": "向外部人士提起自己公司的同事時，通常不加「さん」。",
+      "gloss": [],
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "山田に取り次ぎますので、こちらでお待ちください。",
+      "reading": "やまだにとりつぎますので、こちらでおまちください。",
+      "romaji": "yamadanitoritsugimasunode, kochiradeomachikudasai.",
+      "zh": "我會通知山田，請在這裡稍候。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜在櫃台報到並請人來接",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-13",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本日の議題を先に確認してもよろしいですか。",
+      "reading": "ほんじつのぎだいをさきにかくにんしてもよろしいですか。",
+      "romaji": "honjitsunogidaiosakinikakuninshitemoyoroshiidesuka.",
+      "zh": "可以先確認今天的議題嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "議題",
+          "sound": "ぎだい",
+          "reading": "ぎだい",
+          "romaji": "gidai",
+          "zh": "議題"
+        }
+      ],
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい、まず見学の流れを確認したいです。",
+      "reading": "はい、まずけんがくのながれをかくにんしたいです。",
+      "romaji": "hai, mazukengakunonagareokakuninshitaidesu.",
+      "zh": "好，我想先確認參觀流程。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "その後、今後の協力について意見交換しましょう。",
+      "reading": "そのあと、こんごのきょうりょくについていけんこうかんしましょう。",
+      "romaji": "sonoato, kongonokyouryokunitsuiteikenkoukanshimashou.",
+      "zh": "之後再就未來合作交換意見吧。",
+      "note": "先說最重要的事，再確認對方是否想補充。",
+      "gloss": [
+        {
+          "jp": "意見交換",
+          "sound": "いけんこうかん",
+          "reading": "いけんこうかん",
+          "romaji": "ikenkoukan",
+          "zh": "交換意見"
+        }
+      ],
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "それでは、その順番でお願いします。",
+      "reading": "それでは、そのじゅんばんでおねがいします。",
+      "romaji": "soredeha, sonojunbandeonegaishimasu.",
+      "zh": "那就照這個順序進行，麻煩您。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜先介紹會議重點",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-14",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "月末までに一度お願いできますか。",
+      "reading": "げつまつまでにいちどおねがいできますか。",
+      "romaji": "getsumatsumadeniichidoonegaidekimasuka.",
+      "zh": "可以請您在月底前先處理一次嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "月末が提出期限という理解でよろしいでしょうか。",
+      "reading": "げつまつがていしゅつきげんというりかいでよろしいでしょうか。",
+      "romaji": "getsumatsugateishutsukigentoiurikaideyoroshiideshouka.",
+      "zh": "我的理解是月底為繳交期限，對嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "提出期限",
+          "sound": "ていしゅつきげん",
+          "reading": "ていしゅつきげん",
+          "romaji": "teishutsukigen",
+          "zh": "繳交期限"
+        }
+      ],
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "いえ、月末に進み具合を確認したいという意味です。",
+      "reading": "いえ、げつまつにすすみぐあいをかくにんしたいといういみです。",
+      "romaji": "ie, getsumatsunisusumiguaiokakuninshitaitoiuimidesu.",
+      "zh": "不是，我是想在月底確認進度。",
+      "note": "「～という理解でよろしいでしょうか」能核對自己的理解。",
+      "gloss": [],
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、締め切りは別に決めましょう。",
+      "reading": "では、しめきりわべつにきめましょう。",
+      "romaji": "deha, shimekiriwabetsunikimemashou.",
+      "zh": "那就另外訂截止時間吧。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "締め切り",
+          "sound": "しめきり",
+          "reading": "しめきり",
+          "romaji": "shimekiri",
+          "zh": "截止時間"
+        }
+      ],
+      "group": "日本出差｜請對方說明日期的意思",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-15",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "該当箇所をもう少しゆっくりお願いできますか。",
+      "reading": "がいとうかしょをもうすこしゆっくりおねがいできますか。",
+      "romaji": "gaitoukashoomousukoshiyukkurionegaidekimasuka.",
+      "zh": "相關段落可以再說慢一點嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "該当箇所",
+          "sound": "がいとうかしょ",
+          "reading": "がいとうかしょ",
+          "romaji": "gaitoukasho",
+          "zh": "相關段落"
+        }
+      ],
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "条件のところですね。言い換えてご説明します。",
+      "reading": "じょうけんのところですね。いいかえてごせつめいします。",
+      "romaji": "joukennotokorodesune.iikaetegosetsumeishimasu.",
+      "zh": "是條件那一段吧。我換個說法來說明。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "資料にある表と照らし合わせてみます。",
+      "reading": "しりょうにあるひょうとてらしあわせてみます。",
+      "romaji": "shiryouniaruhyoutoterashiawasetemimasu.",
+      "zh": "我對照一下資料裡的表格。",
+      "note": "說出沒聽清楚的範圍，比要求整段重說更清楚。",
+      "gloss": [],
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、数字を一つずつ確認しましょう。",
+      "reading": "では、すうじをひとつずつかくにんしましょう。",
+      "romaji": "deha, suujiohitotsuzutsukakuninshimashou.",
+      "zh": "那就逐一確認數字吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜請訪客放慢說明以便確認",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-16",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この条件で進めることはできますか。",
+      "reading": "このじょうけんですすめることわできますか。",
+      "romaji": "konojoukendesusumerukotowadekimasuka.",
+      "zh": "能照這個條件進行嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "私一人では判断できないので、持ち帰ってもよろしいでしょうか。",
+      "reading": "わたしひとりでははんだんできないので、もちかえってもよろしいでしょうか。",
+      "romaji": "watashihitoridehahandandekinainode, mochikaettemoyoroshiideshouka.",
+      "zh": "我不能單獨決定，可以帶回去討論嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "回答期限の目安を教えていただけますか。",
+      "reading": "かいとうきげんのめやすをおしえていただけますか。",
+      "romaji": "kaitoukigennomeyasuooshieteitadakemasuka.",
+      "zh": "可以告訴我大概什麼時候能回覆嗎？",
+      "note": "「持ち帰る」是指不在現場作決定，最好也說明何時回覆。",
+      "gloss": [
+        {
+          "jp": "回答期限",
+          "sound": "かいとうきげん",
+          "reading": "かいとうきげん",
+          "romaji": "kaitoukigen",
+          "zh": "回覆期限"
+        }
+      ],
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "金曜の午後までにご連絡します。",
+      "reading": "きんようのごごまでにごれんらくします。",
+      "romaji": "kin'younogogomadenigorenrakushimasu.",
+      "zh": "我會在週五下午前與您聯絡。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜婉轉表示還不能決定",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-17",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "最後に作業の分担を確認させてください。",
+      "reading": "さいごにさぎょうのぶんたんをかくにんさせてください。",
+      "romaji": "saigonisagyounobuntanokakuninsasetekudasai.",
+      "zh": "最後請讓我確認一下工作分配。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "分担",
+          "sound": "ぶんたん",
+          "reading": "ぶんたん",
+          "romaji": "buntan",
+          "zh": "分工"
+        }
+      ],
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらで確認事項を取りまとめます。",
+      "reading": "こちらでかくにんじこうをとりまとめます。",
+      "romaji": "kochiradekakuninjikouotorimatomemasu.",
+      "zh": "我們這邊會彙整待確認事項。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、資料の修正は私どもで進めます。",
+      "reading": "では、しりょうのしゅうせいわわたしどもですすめます。",
+      "romaji": "deha, shiryounoshuuseiwawatashidomodesusumemasu.",
+      "zh": "那資料的修訂就由我們處理。",
+      "note": "用「こちらで～します／そちらで～をお願いします」講清楚雙方分工。",
+      "gloss": [],
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "次回までに双方で共有しましょう。",
+      "reading": "じかいまでにそうほうできょうゆうしましょう。",
+      "romaji": "jikaimadenisouhoudekyouyuushimashou.",
+      "zh": "下次之前雙方互相分享進度吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜在會議結束前確認分工",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-18",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "台湾らしい街並みを見られる場所はありますか。",
+      "reading": "たいわんらしいまちなみをみられるばしょわありますか。",
+      "romaji": "taiwanrashiimachinamiomirarerubashowaarimasuka.",
+      "zh": "有能看到臺灣特色街景的地方嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "街並み",
+          "sound": "まちなみ",
+          "reading": "まちなみ",
+          "romaji": "machinami",
+          "zh": "街景"
+        }
+      ],
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "古い建物がお好きでしたら、大稲埕はいかがですか。",
+      "reading": "ふるいたてものがおすきでしたら、だいとうていはいかがですか。",
+      "romaji": "furuitatemonogaosukideshitara, daitouteihaikagadesuka.",
+      "zh": "如果您喜歡老建築，大稻埕怎麼樣？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "半日なら、どの見どころを回るといいですか。",
+      "reading": "はんにちなら、どのみどころをまわるといいですか。",
+      "romaji": "hannichinara, donomidokoroomawarutoiidesuka.",
+      "zh": "只有半天，適合去哪幾個地方？",
+      "note": "用「～でしたら」承接已知偏好。",
+      "gloss": [
+        {
+          "jp": "見どころ",
+          "sound": "みどころ",
+          "reading": "みどころ",
+          "romaji": "midokoro",
+          "zh": "值得一看的地方"
+        }
+      ],
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "通りを散策してから、お茶を飲みに行きましょう。",
+      "reading": "とおりをさんさくしてから、おちゃをのみにいきましょう。",
+      "romaji": "tooriosansakushitekara, ochaonominiikimashou.",
+      "zh": "先到街上走走，再去喝茶吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜用對方的興趣安排參觀",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-19",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "エビのアレルギーがあるのですが、こちらは食べられますか。",
+      "reading": "えびのあれるぎーがあるのですが、こちらわたべられますか。",
+      "romaji": "ebinoarerugiigaarunodesuga, kochirawataberaremasuka.",
+      "zh": "我對蝦過敏，這道菜可以吃嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "原材料と調理器具について、お店に確認します。",
+      "reading": "げんざいりょうとちょうりきぐについて、おみせにかくにんします。",
+      "romaji": "genzairyoutochourikigunitsuite, omisenikakuninshimasu.",
+      "zh": "我會向店家確認原料和烹調器具。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "原材料",
+          "sound": "げんざいりょう",
+          "reading": "げんざいりょう",
+          "romaji": "genzairyou",
+          "zh": "原料"
+        },
+        {
+          "jp": "調理器具",
+          "sound": "ちょうりきぐ",
+          "reading": "ちょうりきぐ",
+          "romaji": "chourikigu",
+          "zh": "烹調器具"
+        }
+      ],
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "同じ油を使うかどうかも聞いていただけますか。",
+      "reading": "おなじあぶらをつかうかどうかもきいていただけますか。",
+      "romaji": "onajiaburaotsukaukadoukamokiiteitadakemasuka.",
+      "zh": "也可以幫我問問是否使用同一鍋油嗎？",
+      "note": "「入っていない」と「同じ調理器具を使わない」は別の確認。",
+      "gloss": [],
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "安全かどうか確認できるまでは、注文を控えましょう。",
+      "reading": "あんぜんかどうかかくにんできるまでは、ちゅうもんをひかえましょう。",
+      "romaji": "anzenkadoukakakunindekirumadeha, chuumonohikaemashou.",
+      "zh": "確認是否安全之前，先不要點這道菜吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-20",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この料理は一人前ですか。",
+      "reading": "このりょうりわいちにんまえですか。",
+      "romaji": "konoryouriwaichininmaedesuka.",
+      "zh": "這道菜是一人份嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "大皿で来ますので、みんなで取り分けます。",
+      "reading": "おおざらできますので、みんなでとりわけます。",
+      "romaji": "oozaradekimasunode, minnadetoriwakemasu.",
+      "zh": "會用大盤上菜，大家分著吃。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "四人だと何品くらいが目安ですか。",
+      "reading": "よにんだとなんぴんくらいがめやすですか。",
+      "romaji": "yonindatonanpinkuraigameyasudesuka.",
+      "zh": "四個人大概要點幾道？",
+      "note": "「取り分ける」是把同一道菜分到各人的盤子。",
+      "gloss": [
+        {
+          "jp": "目安",
+          "sound": "めやす",
+          "reading": "めやす",
+          "romaji": "meyasu",
+          "zh": "大致標準"
+        }
+      ],
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "まず少なめに頼んで、足りなければ追加しましょう。",
+      "reading": "まずすくなめにたのんで、たりなければついかしましょう。",
+      "romaji": "mazusukunamenitanonde, tarinakerebatsuikashimashou.",
+      "zh": "先少點一些，不夠再加點吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜接待用餐前先說明份量",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-21",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "蛋餅って、どんな食べ物ですか。",
+      "reading": "だんびんって、どんなたべものですか。",
+      "romaji": "danbintte, donnatabemonodesuka.",
+      "zh": "蛋餅是什麼樣的食物？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-22",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "薄い生地に卵を重ねて焼き、巻いて食べます。",
+      "reading": "うすいきじにたまごをかさねてやき、まいてたべます。",
+      "romaji": "usuikijinitamagookasaneteyaki, maitetabemasu.",
+      "zh": "在薄麵皮上疊一層蛋，煎好捲起來吃。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "生地",
+          "sound": "きじ",
+          "reading": "きじ",
+          "romaji": "kiji",
+          "zh": "麵皮或麵糊"
+        }
+      ],
+      "group": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-22",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "クレープに少し似ていますか。",
+      "reading": "くれーぷにすこしにていますか。",
+      "romaji": "kureepunisukoshiniteimasuka.",
+      "zh": "有點像可麗餅嗎？",
+      "note": "用「～に少し似ていますが」先講相似之處，再說差異。",
+      "gloss": [],
+      "group": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-22",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "形は似ていますが、朝食では塩気のある具材をよく入れます。",
+      "reading": "かたちわにていますが、ちょうしょくではしおけのあるぐざいをよくいれます。",
+      "romaji": "katachiwaniteimasuga, choushokudehashiokenoaruguzaioyokuiremasu.",
+      "zh": "外形相似，但早餐蛋餅常會加鹹的配料。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "具材",
+          "sound": "ぐざい",
+          "reading": "ぐざい",
+          "romaji": "guzai",
+          "zh": "內餡或配料"
+        }
+      ],
+      "group": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-22",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "雨天でも、予定どおり歩けそうですか。",
+      "reading": "うてんでも、よていどおりあるけそうですか。",
+      "romaji": "utendemo, yoteidooriarukesoudesuka.",
+      "zh": "下雨也能照原定計畫步行嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "雨天",
+          "sound": "うてん",
+          "reading": "うてん",
+          "romaji": "uten",
+          "zh": "雨天"
+        }
+      ],
+      "group": "臺灣接待｜下雨時為訪客換成室內行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-23",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "無理に歩かず、屋内に変更することもできます。",
+      "reading": "むりにあるかず、おくないにへんこうすることもできます。",
+      "romaji": "muriniarukazu, okunainihenkousurukotomodekimasu.",
+      "zh": "不用勉強走，也可以改成室內行程。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "屋内",
+          "sound": "おくない",
+          "reading": "おくない",
+          "romaji": "okunai",
+          "zh": "室內"
+        }
+      ],
+      "group": "臺灣接待｜下雨時為訪客換成室內行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-23",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "屋内なら、台湾のお茶を体験してみたいです。",
+      "reading": "おくないなら、たいわんのおちゃをたいけんしてみたいです。",
+      "romaji": "okunainara, taiwannoochaotaikenshitemitaidesu.",
+      "zh": "室內的話，我想體驗喝臺灣茶。",
+      "note": "用「無理に～せず」提出替代方案，不讓對方覺得非照原計畫不可。",
+      "gloss": [
+        {
+          "jp": "屋内",
+          "sound": "おくない",
+          "reading": "おくない",
+          "romaji": "okunai",
+          "zh": "室內"
+        }
+      ],
+      "group": "臺灣接待｜下雨時為訪客換成室內行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-23",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、予約なしで入れるお店に電話してみます。",
+      "reading": "では、よやくなしではいれるおみせにでんわしてみます。",
+      "romaji": "deha, yoyakunashidehaireruomisenidenwashitemimasu.",
+      "zh": "那我打電話問問可不可以不用預約就入店。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜下雨時為訪客換成室內行程",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-23",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この案内の「捷運」は、どういう意味ですか。",
+      "reading": "このあんないの「じえゆん」わ、どういういみですか。",
+      "romaji": "konoannainojieyunwa, douiuimidesuka.",
+      "zh": "這張指南寫的「捷運」是什麼意思？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "台湾では、都市を走るMRTの呼び方です。",
+      "reading": "たいわんでは、としをはしるえむあーるてぃーのよびかたです。",
+      "romaji": "taiwandeha, toshiohashiruemuaarutiinoyobikatadesu.",
+      "zh": "在臺灣，這是行駛於城市中的 MRT 的稱呼。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "呼び方",
+          "sound": "よびかた",
+          "reading": "よびかた",
+          "romaji": "yobikata",
+          "zh": "稱呼方式"
+        }
+      ],
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "日本の地下鉄を思い浮かべればいいですか。",
+      "reading": "にほんのちかてつをおもいうかべればいいですか。",
+      "romaji": "nihonnochikatetsuoomoiukaberebaiidesuka.",
+      "zh": "可以想成日本的地鐵嗎？",
+      "note": "「ここでは～という意味です」能限定在當地用法。",
+      "gloss": [],
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "利用の感覚は近いです。路線図で一緒に見てみましょう。",
+      "reading": "りようのかんかくわちかいです。ろせんずでいっしょにみてみましょう。",
+      "romaji": "riyounokankakuwachikaidesu.rosenzudeisshonimitemimashou.",
+      "zh": "使用起來的感覺很接近，我們一起看路線圖吧。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "路線図",
+          "sound": "ろせんず",
+          "reading": "ろせんず",
+          "romaji": "rosenzu",
+          "zh": "路線圖"
+        }
+      ],
+      "group": "日本出差｜向日本同事說明臺灣用語",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-24",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本日はお時間を割いていただき、ありがとうございました。",
+      "reading": "ほんじつわおじかんをさいていただき、ありがとうございました。",
+      "romaji": "honjitsuwaojikanosaiteitadaki, arigatougozaimashita.",
+      "zh": "謝謝您今天特地撥空。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらこそ、ご足労いただきありがとうございました。",
+      "reading": "こちらこそ、ごそくろういただきありがとうございました。",
+      "romaji": "kochirakoso, gosokurouitadakiarigatougozaimashita.",
+      "zh": "我們才要謝謝您特地跑這一趟。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "取り急ぎお礼まで、詳しい内容は改めてお送りします。",
+      "reading": "とりいそぎおれいまで、くわしいないようわあらためておおくりします。",
+      "romaji": "toriisogioreimade, kuwashiinaiyouwaaratameteookurishimasu.",
+      "zh": "先向您道謝，詳細內容會再寄給您。",
+      "note": "用「お時間を割いていただく」感謝對方特地撥空。",
+      "gloss": [
+        {
+          "jp": "お礼",
+          "sound": "おれい",
+          "reading": "おれい",
+          "romaji": "orei",
+          "zh": "道謝"
+        }
+      ],
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "資料をお待ちしております。",
+      "reading": "しりょうをおまちしております。",
+      "romaji": "shiryouoomachishiteorimasu.",
+      "zh": "我會等您的資料。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜拜訪後寄一封簡短謝信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-25",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本日の確認事項をまとめてお送りします。",
+      "reading": "ほんじつのかくにんじこうをまとめておおくりします。",
+      "romaji": "honjitsunokakuninjikouomatometeookurishimasu.",
+      "zh": "我把今天的確認事項彙整後寄給您。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "確認事項",
+          "sound": "かくにんじこう",
+          "reading": "かくにんじこう",
+          "romaji": "kakuninjikou",
+          "zh": "待確認事項"
+        }
+      ],
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "担当者の名前も入れていただけますか。",
+      "reading": "たんとうしゃのなまえもいれていただけますか。",
+      "romaji": "tantoushanonamaemoireteitadakemasuka.",
+      "zh": "也可以把負責人姓名加上去嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。認識違いがあれば、お知らせください。",
+      "reading": "はい。にんしきちがいがあれば、おしらせください。",
+      "romaji": "hai.ninshikichigaigaareba, oshirasekudasai.",
+      "zh": "可以，如有理解出入，請告訴我。",
+      "note": "把已決定和待確認的項目分開來寫。",
+      "gloss": [
+        {
+          "jp": "認識違い",
+          "sound": "にんしきちがい",
+          "reading": "にんしきちがい",
+          "romaji": "ninshikichigai",
+          "zh": "理解有出入"
+        }
+      ],
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらでも内容を確認して返信します。",
+      "reading": "こちらでもないようをかくにんしてへんしんします。",
+      "romaji": "kochirademonaiyouokakuninshitehenshinshimasu.",
+      "zh": "我們也會確認內容並回信。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜把會議確認事項整理成信",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-26",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "先ほどのメールには古い資料を添付してしまいました。",
+      "reading": "さきほどのめーるにはふるいしりょうをてんぷしてしまいました。",
+      "romaji": "sakihodonomeerunihafuruishiryouotenpushiteshimaimashita.",
+      "zh": "剛才的郵件不小心附上了舊資料。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "添付",
+          "sound": "てんぷ",
+          "reading": "てんぷ",
+          "romaji": "tenpu",
+          "zh": "附檔"
+        }
+      ],
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "まだ確認していませんので、差し替えをお願いします。",
+      "reading": "まだかくにんしていませんので、さしかえをおねがいします。",
+      "romaji": "madakakuninshiteimasennode, sashikaeoonegaishimasu.",
+      "zh": "我還沒有看，麻煩您寄替換檔。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "差し替え",
+          "sound": "さしかえ",
+          "reading": "さしかえ",
+          "romaji": "sashikae",
+          "zh": "替換檔案"
+        }
+      ],
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "改訂版を添付し直します。前のファイルは破棄してください。",
+      "reading": "かいていばんをてんぷしなおします。まえのふぁいるわはきしてください。",
+      "romaji": "kaiteibanotenpushinaoshimasu.maenofairuwahakishitekudasai.",
+      "zh": "我會重新附上修訂版，請刪除前一個檔案。",
+      "note": "「差し替え」表示用新版替代原先的資料。",
+      "gloss": [
+        {
+          "jp": "添付",
+          "sound": "てんぷ",
+          "reading": "てんぷ",
+          "romaji": "tenpu",
+          "zh": "附檔"
+        }
+      ],
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "届き次第、改訂版を確認します。",
+      "reading": "とどきしだい、かいていばんをかくにんします。",
+      "romaji": "todokishidai, kaiteibanokakuninshimasu.",
+      "zh": "一收到我就確認修訂版。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜寄出的附件有誤",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-27",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "念のため、先日の件について確認のご連絡です。",
+      "reading": "ねんのため、せんじつのけんについてかくにんのごれんらくです。",
+      "romaji": "nennotame, senjitsunokennitsuitekakuninnogorenrakudesu.",
+      "zh": "想再確認一下前幾天談到的事情，所以聯絡您。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "念のため",
+          "sound": "ねんのため",
+          "reading": "ねんのため",
+          "romaji": "nennotame",
+          "zh": "以防萬一、再次確認"
+        }
+      ],
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "社内で確認中でして、まだ回答できません。",
+      "reading": "しゃないでかくにんちゅうでして、まだかいとうできません。",
+      "romaji": "shanaidekakuninchuudeshite, madakaitoudekimasen.",
+      "zh": "公司內部還在確認，目前還不能回覆。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "回答の見通しだけでもお知らせいただけますか。",
+      "reading": "かいとうのみとおしだけでもおしらせいただけますか。",
+      "romaji": "kaitounomitooshidakedemooshiraseitadakemasuka.",
+      "zh": "能否先告知大概何時能回覆？",
+      "note": "「念のため」で自然地交代為何再次聯絡。",
+      "gloss": [
+        {
+          "jp": "見通し",
+          "sound": "みとおし",
+          "reading": "みとおし",
+          "romaji": "mitooshi",
+          "zh": "預期情況"
+        }
+      ],
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "来週の火曜までに一度ご連絡します。",
+      "reading": "らいしゅうのかようまでにいちどごれんらくします。",
+      "romaji": "raishuunokayoumadeniichidogorenrakushimasu.",
+      "zh": "下週二前我會先聯絡您一次。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜隔幾天後禮貌追問進度",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-28",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "結論から言うと、日程については合意できました。",
+      "reading": "けつろんからいうと、にっていについてわごういできました。",
+      "romaji": "ketsuronkaraiuto, nitteinitsuitewagouidekimashita.",
+      "zh": "先說結論，日期方面已達成共識。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "合意",
+          "sound": "ごうい",
+          "reading": "ごうい",
+          "romaji": "goui",
+          "zh": "達成共識"
+        }
+      ],
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "費用についてはどうなりましたか。",
+      "reading": "ひようについてわどうなりましたか。",
+      "romaji": "hiyounitsuitewadounarimashitaka.",
+      "zh": "費用的部分後來怎麼樣？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "費用は保留です。先方が来週回答します。",
+      "reading": "ひようわほりゅうです。せんぽうがらいしゅうかいとうします。",
+      "romaji": "hiyouwahoryuudesu.senpougaraishuukaitoushimasu.",
+      "zh": "費用暫不決定，對方下週會回覆。",
+      "note": "「結論から言うと」で先說結果，再補背景。",
+      "gloss": [
+        {
+          "jp": "保留",
+          "sound": "ほりゅう",
+          "reading": "ほりゅう",
+          "romaji": "horyuu",
+          "zh": "暫不決定"
+        }
+      ],
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、こちらでは日程だけ先に押さえておきます。",
+      "reading": "では、こちらではにっていだけさきにおさえておきます。",
+      "romaji": "deha, kochiradehanitteidakesakiniosaeteokimasu.",
+      "zh": "那我們先把日期留起來。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜回報出差後的待辦事項",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-29",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "今回は台湾までお越しいただき、ありがとうございました。",
+      "reading": "こんかいわたいわんまでおこしいただき、ありがとうございました。",
+      "romaji": "konkaiwataiwanmadeokoshiitadaki, arigatougozaimashita.",
+      "zh": "謝謝您這次特地來臺灣。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらこそ、丁寧にご案内いただき、助かりました。",
+      "reading": "こちらこそ、ていねいにごあんないいただき、たすかりました。",
+      "romaji": "kochirakoso, teineinigoannaiitadaki, tasukarimashita.",
+      "zh": "我們才要謝謝您的細心導覽，幫了大忙。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "どうぞお気をつけて。帰国後に改めてご連絡します。",
+      "reading": "どうぞおきをつけて。きこくごにあらためてごれんらくします。",
+      "romaji": "douzookiotsukete.kikokugoniaratametegorenrakushimasu.",
+      "zh": "請一路小心。我會等您回國後再與您聯絡。",
+      "note": "「お気をつけて」は送別時常用；再加一句後續安排更清楚。",
+      "gloss": [
+        {
+          "jp": "帰国後",
+          "sound": "きこくご",
+          "reading": "きこくご",
+          "romaji": "kikokugo",
+          "zh": "回國後"
+        },
+        {
+          "jp": "改めて",
+          "sound": "あらためて",
+          "reading": "あらためて",
+          "romaji": "aratamete",
+          "zh": "改日、再一次"
+        }
+      ],
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "お待ちしています。次回はぜひ日本にもお越しください。",
+      "reading": "おまちしています。じかいわぜひにほんにもおこしください。",
+      "romaji": "omachishiteimasu.jikaiwazehinihonnimookoshikudasai.",
+      "zh": "我會等您的消息。下次也請一定到日本來。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜送客時約定下次聯絡",
+      "level": "advanced",
+      "sceneId": "gupper-advanced-30",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "到着が遅れ、両方の訪問に間に合いそうにありません。",
+      "reading": "とうちゃくがおくれ、りょうほうのほうもんにまにあいそうにありません。",
+      "romaji": "touchakugaokure, ryouhounohoumonnimaniaisouniarimasen.",
+      "zh": "抵達延誤，兩場拜訪恐怕無法都趕上。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "午後の面談は、相手の都合で動かせません。",
+      "reading": "ごごのめんだんわ、あいてのつごうでうごかせません。",
+      "romaji": "gogonomendanwa, aitenotsugoudeugokasemasen.",
+      "zh": "下午的會面因對方的安排無法更動。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では午後を優先し、午前の打ち合わせは前半だけ遠隔で参加します。",
+      "reading": "ではごごをゆうせんし、ごぜんのうちあわせわぜんはんだけえんかくでさんかします。",
+      "romaji": "dehagogooyuusenshi, gozennouchiawasewazenhandakeenkakudesankashimasu.",
+      "zh": "那就優先保留下午；上午的會議只遠端參加前半段。",
+      "note": "先說不能兼顧的條件，再提出保留重點的方法。",
+      "gloss": [
+        {
+          "jp": "前半",
+          "sound": "ぜんはん",
+          "reading": "ぜんはん",
+          "romaji": "zenhan",
+          "zh": "前半段"
+        }
+      ],
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "その前提で、両方の担当者に確認します。",
+      "reading": "そのぜんていで、りょうほうのたんとうしゃにかくにんします。",
+      "romaji": "sonozenteide, ryouhounotantoushanikakuninshimasu.",
+      "zh": "我會依這個安排向兩邊負責人確認。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜班機延誤後保住重點會議",
+      "level": "pro",
+      "sceneId": "gupper-pro-01",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "送迎車が出せなくなりました。段差の少ない移動手段を探します。",
+      "reading": "そうげいしゃがだせなくなりました。だんさのすくないいどうしゅだんをさがします。",
+      "romaji": "sougeishagadasenakunarimashita.dansanosukunaiidoushudanosagashimasu.",
+      "zh": "接駁車無法出車了，我會找高低落差較少的交通方式。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "段差",
+          "sound": "だんさ",
+          "reading": "だんさ",
+          "romaji": "dansa",
+          "zh": "高低落差"
+        }
+      ],
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "階段なしで乗れるなら、少し待っても大丈夫です。",
+      "reading": "かいだんなしでのれるなら、すこしまってもだいじょうぶです。",
+      "romaji": "kaidannashidenorerunara, sukoshimattemodaijoubudesu.",
+      "zh": "只要不用走樓梯，多等一下也沒關係。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、乗り降りしやすい車を手配します。到着まではロビーでお待ちください。",
+      "reading": "では、のりおりしやすいくるまをてはいします。とうちゃくまではろびーでおまちください。",
+      "romaji": "deha, noriorishiyasuikurumaotehaishimasu.touchakumadeharobiideomachikudasai.",
+      "zh": "我會安排容易上下車的車輛，車到之前請在大廳等候。",
+      "note": "先確認不能妥協的交通條件，不只比較速度。",
+      "gloss": [
+        {
+          "jp": "手配",
+          "sound": "てはい",
+          "reading": "てはい",
+          "romaji": "tehai",
+          "zh": "安排"
+        }
+      ],
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "車が決まったら、待ち時間の目安も教えてください。",
+      "reading": "くるまがきまったら、まちじかんのめやすもおしえてください。",
+      "romaji": "kurumagakimattara, machijikannomeyasumooshietekudasai.",
+      "zh": "車子安排好後，也請告知大約要等多久。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "level": "pro",
+      "sceneId": "gupper-pro-02",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この切符は別の列車でも有効ですか。",
+      "reading": "このきっぷわべつのれっしゃでもゆうこうですか。",
+      "romaji": "konokippuwabetsunoresshademoyuukoudesuka.",
+      "zh": "這張票也能搭別班車嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "有効",
+          "sound": "ゆうこう",
+          "reading": "ゆうこう",
+          "romaji": "yuukou",
+          "zh": "仍可使用"
+        }
+      ],
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "切符の種類によって扱いが異なります。券面を拝見します。",
+      "reading": "きっぷのしゅるいによってあつかいがことなります。けんめんをはいけんします。",
+      "romaji": "kippunoshuruiniyotteatsukaigakotonarimasu.kenmenohaikenshimasu.",
+      "zh": "處理方式依票種而異，請讓我看看票面。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "差額を払えば済むのか、買い直しが必要なのかも教えてください。",
+      "reading": "さがくをはらえばすむのか、かいなおしがひつようなのかもおしえてください。",
+      "romaji": "sagakuoharaebasumunoka, kainaoshigahitsuyounanokamooshietekudasai.",
+      "zh": "也麻煩告知是補差價就好，還是得重新買票。",
+      "note": "「再購入が必要か」是問是否要重買，不是問可否補差額。",
+      "gloss": [
+        {
+          "jp": "差額",
+          "sound": "さがく",
+          "reading": "さがく",
+          "romaji": "sagaku",
+          "zh": "差價"
+        }
+      ],
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "確認できましたら、選べる便も一緒にご案内します。",
+      "reading": "かくにんできましたら、えらべるびんもいっしょにごあんないします。",
+      "romaji": "kakunindekimashitara, eraberubinmoisshonigoannaishimasu.",
+      "zh": "確認後，我也會一起告知可選的班次。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜票種不同時先確認變更條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-03",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "午後は天候が崩れそうなので、代替案を用意しました。",
+      "reading": "ごごわてんこうがくずれそうなので、だいたいあんをよういしました。",
+      "romaji": "gogowatenkougakuzuresounanode, daitaianoyouishimashita.",
+      "zh": "下午天氣可能轉差，所以準備了備案。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "代替案",
+          "sound": "だいたいあん",
+          "reading": "だいたいあん",
+          "romaji": "daitaian",
+          "zh": "備案"
+        }
+      ],
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "どの時点で判断しますか。",
+      "reading": "どのじてんではんだんしますか。",
+      "romaji": "donojitendehandanshimasuka.",
+      "zh": "何時決定是否改行程？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "判断",
+          "sound": "はんだん",
+          "reading": "はんだん",
+          "romaji": "handan",
+          "zh": "判斷"
+        }
+      ],
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "正午の時点で雨なら、屋内の見学に切り替えます。",
+      "reading": "しょうごのじてんであめなら、おくないのけんがくにきりかえます。",
+      "romaji": "shougonojitendeamenara, okunainokengakunikirikaemasu.",
+      "zh": "如果中午仍下雨，就改成室內參觀。",
+      "note": "「～を目安に切り替える」能讓雙方有一致的判斷時間。",
+      "gloss": [],
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "わかりました。判断が出るまで、車はここで待機させます。",
+      "reading": "わかりました。はんだんがでるまで、くるまわここでたいきさせます。",
+      "romaji": "wakarimashita.handangaderumade, kurumawakokodetaikisasemasu.",
+      "zh": "明白，作出決定之前我會讓車子在這裡等候。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "判断",
+          "sound": "はんだん",
+          "reading": "はんだん",
+          "romaji": "handan",
+          "zh": "判斷"
+        }
+      ],
+      "group": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "level": "pro",
+      "sceneId": "gupper-pro-04",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "荷物が見つからないのですが、これから訪問があるので空港を出なければなりません。",
+      "reading": "にもつがみつからないのですが、これからほうもんがあるのでくうこうをでなければなりません。",
+      "romaji": "nimotsugamitsukaranainodesuga, korekarahoumongaarunodekuukouodenakerebanarimasen.",
+      "zh": "行李找不到，但接下來有拜訪行程，我必須離開機場。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらで受付をし、照会番号をお渡しします。",
+      "reading": "こちらでうけつけをし、しょうかいばんごうをおわたしします。",
+      "romaji": "kochiradeuketsukeoshi, shoukaibangouoowatashishimasu.",
+      "zh": "我會在這裡受理並提供查詢編號。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "照会番号",
+          "sound": "しょうかいばんごう",
+          "reading": "しょうかいばんごう",
+          "romaji": "shoukaibangou",
+          "zh": "查詢編號"
+        }
+      ],
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "見つかった場合に備えて、配送先をホテルにしてもいいですか。",
+      "reading": "みつかったばあいにそなえて、はいそうさきをほてるにしてもいいですか。",
+      "romaji": "mitsukattabaainisonaete, haisousakiohoterunishitemoiidesuka.",
+      "zh": "為了行李找到時能寄送，配送地址可以填飯店嗎？",
+      "note": "「～場合に備えて」是為可能發生的情況先準備。",
+      "gloss": [
+        {
+          "jp": "配送先",
+          "sound": "はいそうさき",
+          "reading": "はいそうさき",
+          "romaji": "haisousaki",
+          "zh": "配送地址"
+        }
+      ],
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。宿泊名義と受け取れる日時もお書きください。",
+      "reading": "はい。しゅくはくめいぎとうけとれるにちじもおかきください。",
+      "romaji": "hai.shukuhakumeigitouketorerunichijimookakikudasai.",
+      "zh": "可以，請一併填寫住宿登記姓名和可以收件的時間。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜行李未到但仍須出席拜訪",
+      "level": "pro",
+      "sceneId": "gupper-pro-05",
+      "topic": "transit",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "後の便の方は、最初の見学には間に合いません。",
+      "reading": "あとのびんのかたわ、さいしょのけんがくにはまにあいません。",
+      "romaji": "atonobinnokatawa, saishonokengakunihamaniaimasen.",
+      "zh": "搭後一班的人趕不上第一段參觀。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "全員で参加する時間だけ確保できますか。",
+      "reading": "ぜんいんでさんかするじかんだけかくほできますか。",
+      "romaji": "zen'indesankasurujikandakekakuhodekimasuka.",
+      "zh": "能保留一段所有人一起參加的時間嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "共通の説明は午後にし、後から来る方はそこで合流していただきます。",
+      "reading": "きょうつうのせつめいわごごにし、あとからくるかたわそこでごうりゅうしていただきます。",
+      "romaji": "kyoutsuunosetsumeiwagogonishi, atokarakurukatawasokodegouryuushiteitadakimasu.",
+      "zh": "共通說明改到下午，請晚到的人在那時會合。",
+      "note": "用「合流」表示原本分開行動的人會合。",
+      "gloss": [
+        {
+          "jp": "合流",
+          "sound": "ごうりゅう",
+          "reading": "ごうりゅう",
+          "romaji": "gouryuu",
+          "zh": "會合"
+        },
+        {
+          "jp": "共通",
+          "sound": "きょうつう",
+          "reading": "きょうつう",
+          "romaji": "kyoutsuu",
+          "zh": "共同"
+        }
+      ],
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、午前の見学は希望者だけにしましょう。",
+      "reading": "では、ごぜんのけんがくわきぼうしゃだけにしましょう。",
+      "romaji": "deha, gozennokengakuwakiboushadakenishimashou.",
+      "zh": "那上午的參觀就改為自由參加吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "level": "pro",
+      "sceneId": "gupper-pro-06",
+      "topic": "transit",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "予算は据え置きで、時期を早められますか。",
+      "reading": "よさんわすえおきで、じきをはやめられますか。",
+      "romaji": "yosanwasueokide, jikiohayameraremasuka.",
+      "zh": "預算不變的情況下，時間能提早嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "現状の範囲のままでは、両立が難しいです。",
+      "reading": "げんじょうのはんいのままでは、りょうりつがむずかしいです。",
+      "romaji": "genjounohan'inomamadeha, ryouritsugamuzukashiidesu.",
+      "zh": "若維持目前的範圍，就很難兩者兼顧。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "両立",
+          "sound": "りょうりつ",
+          "reading": "りょうりつ",
+          "romaji": "ryouritsu",
+          "zh": "兼顧兩者"
+        },
+        {
+          "jp": "範囲",
+          "sound": "はんい",
+          "reading": "はんい",
+          "romaji": "han'i",
+          "zh": "範圍"
+        }
+      ],
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "どこまでなら先に進められますか。",
+      "reading": "どこまでならさきにすすめられますか。",
+      "romaji": "dokomadenarasakinisusumeraremasuka.",
+      "zh": "那哪些部分可以先做？",
+      "note": "「両立が難しい」之後，要具體說明能調整哪一項。",
+      "gloss": [],
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "必要な部分だけ先に進める案をお出しします。",
+      "reading": "ひつようなぶぶんだけさきにすすめるあんをおだしします。",
+      "romaji": "hitsuyounabubundakesakinisusumeruanoodashishimasu.",
+      "zh": "我會提出先處理必要部分的方案。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜不能同時滿足預算和時程",
+      "level": "pro",
+      "sceneId": "gupper-pro-07",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "初回から全体に広げることはできますか。",
+      "reading": "しょかいからぜんたいにひろげることわできますか。",
+      "romaji": "shokaikarazentainihirogerukotowadekimasuka.",
+      "zh": "第一次就能擴展到全部嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "いきなり拡大するのではなく、一部で試行するのはいかがでしょうか。",
+      "reading": "いきなりかくだいするのではなく、いちぶでしこうするのはいかがでしょうか。",
+      "romaji": "ikinarikakudaisurunodehanaku, ichibudeshikousurunohaikagadeshouka.",
+      "zh": "與其一開始就擴大，要不要先在一部分試辦？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "試行",
+          "sound": "しこう",
+          "reading": "しこう",
+          "romaji": "shikou",
+          "zh": "試辦"
+        },
+        {
+          "jp": "拡大",
+          "sound": "かくだい",
+          "reading": "かくだい",
+          "romaji": "kakudai",
+          "zh": "擴大"
+        }
+      ],
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "試行後に何を見て判断しますか。",
+      "reading": "しこうごになにをみてはんだんしますか。",
+      "romaji": "shikougoninaniomitehandanshimasuka.",
+      "zh": "試辦後要看哪些項目來決定？",
+      "note": "「いきなり～するのではなく」で示出可替代的先後順序。",
+      "gloss": [
+        {
+          "jp": "試行",
+          "sound": "しこう",
+          "reading": "しこう",
+          "romaji": "shikou",
+          "zh": "試辦"
+        }
+      ],
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "期間と評価する項目を、今日のうちに決めましょう。",
+      "reading": "きかんとひょうかするこうもくを、きょうのうちにきめましょう。",
+      "romaji": "kikantohyoukasurukoumokuo, kyounouchinikimemashou.",
+      "zh": "今天之內先訂好期間和評估項目吧。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜試辦而非直接答應全面合作",
+      "level": "pro",
+      "sceneId": "gupper-pro-08",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この方針であれば、来月から始められると考えています。",
+      "reading": "このほうしんであれば、らいげつからはじめられるとかんがえています。",
+      "romaji": "konohoushindeareba, raigetsukarahajimerarerutokangaeteimasu.",
+      "zh": "我們認為照這個方針，下個月就能開始。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "方針",
+          "sound": "ほうしん",
+          "reading": "ほうしん",
+          "romaji": "houshin",
+          "zh": "方針"
+        }
+      ],
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "方針に異論はありませんが、準備期間に懸念があります。",
+      "reading": "ほうしんにいろんわありませんが、じゅんびきかんにけねんがあります。",
+      "romaji": "houshinniironwaarimasenga, junbikikannikenengaarimasu.",
+      "zh": "我不反對方針，但對準備時間有疑慮。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "方針",
+          "sound": "ほうしん",
+          "reading": "ほうしん",
+          "romaji": "houshin",
+          "zh": "方針"
+        },
+        {
+          "jp": "懸念",
+          "sound": "けねん",
+          "reading": "けねん",
+          "romaji": "kenen",
+          "zh": "顧慮"
+        }
+      ],
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "どの作業に時間がかかりそうですか。",
+      "reading": "どのさぎょうにじかんがかかりそうですか。",
+      "romaji": "donosagyounijikangakakarisoudesuka.",
+      "zh": "哪項作業可能比較費時？",
+      "note": "先說同意的範圍，再點明實際顧慮。",
+      "gloss": [],
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "確認が必要な工程だけ、別の日程にできないかご相談したいです。",
+      "reading": "かくにんがひつようなこうていだけ、べつのにっていにできないかごそうだんしたいです。",
+      "romaji": "kakuningahitsuyounakouteidake, betsunonitteinidekinaikagosoudanshitaidesu.",
+      "zh": "想商量是否能把需要確認的流程另排日期。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜不直接否定對方但提出疑慮",
+      "level": "pro",
+      "sceneId": "gupper-pro-09",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "比較のため、元の資料を見せていただけますか。",
+      "reading": "ひかくのため、もとのしりょうをみせていただけますか。",
+      "romaji": "hikakunotame, motonoshiryouomiseteitadakemasuka.",
+      "zh": "為了比較，可以看一下原始資料嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "第三者の情報を含むため、そのままの開示は控えさせてください。",
+      "reading": "だいさんしゃのじょうほうをふくむため、そのままのかいじわひかえさせてください。",
+      "romaji": "daisanshanojouhouofukumutame, sonomamanokaijiwahikaesasetekudasai.",
+      "zh": "因為含有第三方資訊，恕我們無法原樣提供。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "開示",
+          "sound": "かいじ",
+          "reading": "かいじ",
+          "romaji": "kaiji",
+          "zh": "對外揭露"
+        }
+      ],
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "傾向だけわかる概要でも十分です。",
+      "reading": "けいこうだけわかるがいようでもじゅうぶんです。",
+      "romaji": "keikoudakewakarugaiyoudemojuubundesu.",
+      "zh": "只要有能看出趨勢的概要就夠了。",
+      "note": "拒絕的是資料範圍，不是拒絕合作。",
+      "gloss": [
+        {
+          "jp": "概要",
+          "sound": "がいよう",
+          "reading": "がいよう",
+          "romaji": "gaiyou",
+          "zh": "概要"
+        }
+      ],
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "それでしたら、お見せできる範囲を確認します。",
+      "reading": "それでしたら、おみせできるはんいをかくにんします。",
+      "romaji": "soredeshitara, omisedekiruhan'iokakuninshimasu.",
+      "zh": "那我確認一下能提供到什麼範圍。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "level": "pro",
+      "sceneId": "gupper-pro-10",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この一覧も来週までにお願いできますか。",
+      "reading": "このいちらんもらいしゅうまでにおねがいできますか。",
+      "romaji": "konoichiranmoraishuumadenionegaidekimasuka.",
+      "zh": "這份清單也可以請您在下週前做完嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "一覧は当初の範囲にないため、追加依頼として確認させてください。",
+      "reading": "いちらんわとうしょのはんいにないため、ついかいらいとしてかくにんさせてください。",
+      "romaji": "ichiranwatoushonohan'ininaitame, tsuikairaitoshitekakuninsasetekudasai.",
+      "zh": "清單不在原先範圍內，請讓我當成追加項目確認。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "当初",
+          "sound": "とうしょ",
+          "reading": "とうしょ",
+          "romaji": "tousho",
+          "zh": "原先"
+        },
+        {
+          "jp": "追加依頼",
+          "sound": "ついかいらい",
+          "reading": "ついかいらい",
+          "romaji": "tsuikairai",
+          "zh": "追加委託"
+        }
+      ],
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、間に合う項目だけ先に教えていただけますか。",
+      "reading": "では、まにあうこうもくだけさきにおしえていただけますか。",
+      "romaji": "deha, maniaukoumokudakesakinioshieteitadakemasuka.",
+      "zh": "那能先告訴我哪些項目趕得上嗎？",
+      "note": "先區分原約定與新增項目，再談期限。",
+      "gloss": [],
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "担当者と作業量を確認し、明日回答します。",
+      "reading": "たんとうしゃとさぎょうりょうをかくにんし、あしたかいとうします。",
+      "romaji": "tantoushatosagyouryouokakuninshi, ashitakaitoushimasu.",
+      "zh": "我確認人員和工作量後，明天回覆。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜接到追加要求時確認責任和期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-11",
+      "topic": "meeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "私どもは、品質の確認を先に済ませたいです。",
+      "reading": "わたしどもは、ひんしつのかくにんをさきにすませたいです。",
+      "romaji": "watashidomoha, hinshitsunokakuninosakinisumasetaidesu.",
+      "zh": "我們希望先完成品質確認。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらは開始時期を遅らせたくありません。",
+      "reading": "こちらはかいしじきをおくらせたくありません。",
+      "romaji": "kochirahakaishijikiookurasetakuarimasen.",
+      "zh": "我們不希望延後開始時間。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "問題なく始めたいというのが共通点です。どこで折り合いをつけられるか考えましょう。",
+      "reading": "もんだいなくはじめたいというのがきょうつうてんです。どこでおりあいをつけられるかかんがえましょう。",
+      "romaji": "mondainakuhajimetaitoiunogakyoutsuutendesu.dokodeoriaiotsukerarerukakangaemashou.",
+      "zh": "雙方都希望順利開始。我們想想看哪裡可以取得妥協。",
+      "note": "先把相同的目標說出來，再討論差異。",
+      "gloss": [
+        {
+          "jp": "共通点",
+          "sound": "きょうつうてん",
+          "reading": "きょうつうてん",
+          "romaji": "kyoutsuuten",
+          "zh": "共同點"
+        },
+        {
+          "jp": "折り合い",
+          "sound": "おりあい",
+          "reading": "おりあい",
+          "romaji": "oriai",
+          "zh": "妥協點"
+        }
+      ],
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、確認が済んだ分から始める方法を検討しましょう。",
+      "reading": "では、かくにんがすんだぶんからはじめるほうほうをけんとうしましょう。",
+      "romaji": "deha, kakuningasundabunkarahajimeruhouhouokentoushimashou.",
+      "zh": "那就討論是否能從確認完的部分先開始。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜同時有兩種意見時整理共同點",
+      "level": "pro",
+      "sceneId": "gupper-pro-12",
+      "topic": "meeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "撮影しても差し支えない範囲を教えていただけますか。",
+      "reading": "さつえいしてもさしつかえないはんいをおしえていただけますか。",
+      "romaji": "satsueishitemosashitsukaenaihan'iooshieteitadakemasuka.",
+      "zh": "可以告訴我哪些範圍可以拍攝嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "撮影",
+          "sound": "さつえい",
+          "reading": "さつえい",
+          "romaji": "satsuei",
+          "zh": "拍攝"
+        }
+      ],
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "この部屋は撮影できますが、壁の掲示物は写さないようお願いします。",
+      "reading": "このへやわさつえいできますが、かべのけいじぶつわうつさないようおねがいします。",
+      "romaji": "konoheyawasatsueidekimasuga, kabenokeijibutsuwautsusanaiyouonegaishimasu.",
+      "zh": "這個房間可以拍，但請不要拍到牆上的張貼物。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "撮影",
+          "sound": "さつえい",
+          "reading": "さつえい",
+          "romaji": "satsuei",
+          "zh": "拍攝"
+        },
+        {
+          "jp": "掲示物",
+          "sound": "けいじぶつ",
+          "reading": "けいじぶつ",
+          "romaji": "keijibutsu",
+          "zh": "張貼物"
+        }
+      ],
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "社外に公開してもよいかは、別に確認します。",
+      "reading": "しゃがいにこうかいしてもよいかは、べつにかくにんします。",
+      "romaji": "shagainikoukaishitemoyoikaha, betsunikakuninshimasu.",
+      "zh": "是否可以對外公開，我會另行確認。",
+      "note": "「差し支えない範囲」是確認允許範圍，不是概括同意。",
+      "gloss": [],
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "ありがとうございます。公開前に写真を共有いただけると助かります。",
+      "reading": "ありがとうございます。こうかいまえにしゃしんをきょうゆういただけるとたすかります。",
+      "romaji": "arigatougozaimasu.koukaimaenishashinokyouyuuitadakerutotasukarimasu.",
+      "zh": "謝謝，如果公開前能先分享照片就太好了。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜會前確認可拍攝範圍",
+      "level": "pro",
+      "sceneId": "gupper-pro-13",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "台湾では、どの地域でも同じように祝うのですか。",
+      "reading": "たいわんでは、どのちいきでもおなじようにいわうのですか。",
+      "romaji": "taiwandeha, donochiikidemoonajiyouniiwaunodesuka.",
+      "zh": "臺灣各地都用一樣的方式慶祝嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "地域差がありますし、家庭によっても習慣が異なります。",
+      "reading": "ちいきさがありますし、かていによってもしゅうかんがことなります。",
+      "romaji": "chiikisagaarimasushi, kateiniyottemoshuukangakotonarimasu.",
+      "zh": "有地區差異，各家庭的習慣也不一樣。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "地域差",
+          "sound": "ちいきさ",
+          "reading": "ちいきさ",
+          "romaji": "chiikisa",
+          "zh": "地區差異"
+        },
+        {
+          "jp": "習慣",
+          "sound": "しゅうかん",
+          "reading": "しゅうかん",
+          "romaji": "shuukan",
+          "zh": "習慣"
+        }
+      ],
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、こちらで見られるのは、この地域の例ですね。",
+      "reading": "では、こちらでみられるのは、このちいきのれいですね。",
+      "romaji": "deha, kochirademirarerunoha, konochiikinoreidesune.",
+      "zh": "那我們在這裡看到的是這個地區的例子，對吧？",
+      "note": "用「地域や家庭によって」避免以偏概全。",
+      "gloss": [],
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。全国で同じというわけではありません。",
+      "reading": "はい。ぜんこくでおなじというわけではありません。",
+      "romaji": "hai.zenkokudeonajitoiuwakedehaarimasen.",
+      "zh": "是的，並不是全臺都一樣。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "level": "pro",
+      "sceneId": "gupper-pro-14",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本日は、台湾側の進行役を務めます。",
+      "reading": "ほんじつわ、たいわんがわのしんこうやくをつとめます。",
+      "romaji": "honjitsuwa, taiwangawanoshinkouyakuotsutomemasu.",
+      "zh": "今天由我擔任臺灣方面的主持人。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "進行役",
+          "sound": "しんこうやく",
+          "reading": "しんこうやく",
+          "romaji": "shinkouyaku",
+          "zh": "主持人"
+        }
+      ],
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "まず、今回の交流の目的からお願いします。",
+      "reading": "まず、こんかいのこうりゅうのもくてきからおねがいします。",
+      "romaji": "mazu, konkainokouryuunomokutekikaraonegaishimasu.",
+      "zh": "請先說明這次交流的目的。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "目的は、お互いの取り組みを知ることです。実例は林から補足します。",
+      "reading": "もくてきわ、おたがいのとりくみをしることです。じつれいわりんからほそくします。",
+      "romaji": "mokutekiwa, otagainotorikumioshirukotodesu.jitsureiwarinkarahosokushimasu.",
+      "zh": "目的是認識彼此的做法。實例由林來補充。",
+      "note": "說出下一位的角色和要補充的內容。",
+      "gloss": [
+        {
+          "jp": "補足",
+          "sound": "ほそく",
+          "reading": "ほそく",
+          "romaji": "hosoku",
+          "zh": "補充"
+        }
+      ],
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、林さん、よろしくお願いします。",
+      "reading": "では、りんさん、よろしくおねがいします。",
+      "romaji": "deha, rinsan, yoroshikuonegaishimasu.",
+      "zh": "那麼，林先生，麻煩您。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜交流活動中用一句話交棒",
+      "level": "pro",
+      "sceneId": "gupper-pro-15",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "全員に同じ食事で問題ありませんか。",
+      "reading": "ぜんいんにおなじしょくじでもんだいありませんか。",
+      "romaji": "zen'innionajishokujidemondaiarimasenka.",
+      "zh": "所有人都用同一份餐點沒問題嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "食事の条件が異なるので、一律には決められません。",
+      "reading": "しょくじのじょうけんがことなるので、いちりつにはきめられません。",
+      "romaji": "shokujinojoukengakotonarunode, ichiritsunihakimeraremasen.",
+      "zh": "飲食條件不一樣，不能一律這樣決定。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "一律",
+          "sound": "いちりつ",
+          "reading": "いちりつ",
+          "romaji": "ichiritsu",
+          "zh": "一律"
+        }
+      ],
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "個別のメニューに変更できるか、店に聞きましょうか。",
+      "reading": "こべつのめにゅーにへんこうできるか、みせにききましょうか。",
+      "romaji": "kobetsunomenyuunihenkoudekiruka, misenikikimashouka.",
+      "zh": "要不要問店家能否各自換不同的餐點？",
+      "note": "「一律に」表示一概用同種方式；不要替所有人做同一個決定。",
+      "gloss": [
+        {
+          "jp": "個別",
+          "sound": "こべつ",
+          "reading": "こべつ",
+          "romaji": "kobetsu",
+          "zh": "個別"
+        }
+      ],
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。店の回答を受けてから、本人に選んでいただきます。",
+      "reading": "はい。みせのかいとうをうけてから、ほんにんにえらんでいただきます。",
+      "romaji": "hai.misenokaitououketekara, honninnierandeitadakimasu.",
+      "zh": "好，等店家答覆後再讓本人選擇。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "level": "pro",
+      "sceneId": "gupper-pro-16",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "もしよろしければ、夜の懇親会にもいらっしゃいませんか。",
+      "reading": "もしよろしければ、よるのこんしんかいにもいらっしゃいませんか。",
+      "romaji": "moshiyoroshikereba, yorunokonshinkainimoirasshaimasenka.",
+      "zh": "若方便，要不要也來參加晚上的交流餐會？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "お誘いありがとうございます。途中退席でもよろしければ、短時間だけ伺えます。",
+      "reading": "おさそいありがとうございます。とちゅうたいせきでもよろしければ、たんじかんだけうかがえます。",
+      "romaji": "osasoiarigatougozaimasu.tochuutaisekidemoyoroshikereba, tanjikandakeukagaemasu.",
+      "zh": "感謝邀請。若可以中途離席，我能短暫出席。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "途中退席",
+          "sound": "とちゅうたいせき",
+          "reading": "とちゅうたいせき",
+          "romaji": "tochuutaiseki",
+          "zh": "中途離席"
+        },
+        {
+          "jp": "短時間",
+          "sound": "たんじかん",
+          "reading": "たんじかん",
+          "romaji": "tanjikan",
+          "zh": "短時間"
+        }
+      ],
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "もちろんです。最初のご挨拶だけでも助かります。",
+      "reading": "もちろんです。さいしょのごあいさつだけでもたすかります。",
+      "romaji": "mochirondesu.saishonogoaisatsudakedemotasukarimasu.",
+      "zh": "當然，能出席一開始的致意就很有幫助。",
+      "note": "先道謝，再提出可以做到的安排。",
+      "gloss": [],
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "それでは、始まる時間に伺います。",
+      "reading": "それでは、はじまるじかんにうかがいます。",
+      "romaji": "soredeha, hajimarujikanniukagaimasu.",
+      "zh": "那我會在開始時到場。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "level": "pro",
+      "sceneId": "gupper-pro-17",
+      "topic": "taiwan",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本日の会場が使えなくなり、ご迷惑をおかけします。",
+      "reading": "ほんじつのかいじょうがつかえなくなり、ごめいわくをおかけします。",
+      "romaji": "honjitsunokaijougatsukaenakunari, gomeiwakuookakeshimasu.",
+      "zh": "今天的場地無法使用，造成不便很抱歉。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "別の会場に振替ができますか。",
+      "reading": "べつのかいじょうにふりかえができますか。",
+      "romaji": "betsunokaijounifurikaegadekimasuka.",
+      "zh": "可以改到別的場地嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "振替",
+          "sound": "ふりかえ",
+          "reading": "ふりかえ",
+          "romaji": "furikae",
+          "zh": "改到替代安排"
+        }
+      ],
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "候補はありますが、まだ確定していません。確定次第ご案内します。",
+      "reading": "こうほわありますが、まだかくていしていません。かくていしだいごあんないします。",
+      "romaji": "kouhowaarimasuga, madakakuteishiteimasen.kakuteishidaigoannaishimasu.",
+      "zh": "已有備選場地，但還沒確定。一確定就通知您。",
+      "note": "不確定的事不要說成已確定，並交代下次聯絡時間。",
+      "gloss": [
+        {
+          "jp": "確定次第",
+          "sound": "かくていしだい",
+          "reading": "かくていしだい",
+          "romaji": "kakuteishidai",
+          "zh": "一確定就"
+        }
+      ],
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "移動時間も含めて、三時までにお知らせいただけると助かります。",
+      "reading": "いどうじかんもふくめて、さんじまでにおしらせいただけるとたすかります。",
+      "romaji": "idoujikanmofukumete, sanjimadenioshiraseitadakerutotasukarimasu.",
+      "zh": "麻煩三點前通知我，並一起告知交通時間。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "level": "pro",
+      "sceneId": "gupper-pro-18",
+      "topic": "taiwan",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "先ほどの説明を訂正させてください。",
+      "reading": "さきほどのせつめいをていせいさせてください。",
+      "romaji": "sakihodonosetsumeioteiseisasetekudasai.",
+      "zh": "請讓我更正剛才的說明。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "訂正",
+          "sound": "ていせい",
+          "reading": "ていせい",
+          "romaji": "teisei",
+          "zh": "更正"
+        }
+      ],
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "どの部分でしょうか。",
+      "reading": "どのぶぶんでしょうか。",
+      "romaji": "donobubundeshouka.",
+      "zh": "請問是哪個部分？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "本実施ではなく、試行を提案しているという意味です。",
+      "reading": "ほんじっしではなく、しこうをていあんしているといういみです。",
+      "romaji": "honjisshidehanaku, shikouoteianshiteirutoiuimidesu.",
+      "zh": "原意不是正式實施，而是提議試辦。",
+      "note": "先承認轉述錯誤，再清楚修正原意。",
+      "gloss": [
+        {
+          "jp": "本実施",
+          "sound": "ほんじっし",
+          "reading": "ほんじっし",
+          "romaji": "honjisshi",
+          "zh": "正式實施"
+        }
+      ],
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "わかりました。議事メモも「試行」に直します。",
+      "reading": "わかりました。ぎじめもも「しこう」になおします。",
+      "romaji": "wakarimashita.gijimemomoshikouninaoshimasu.",
+      "zh": "明白，我也會把會議紀錄改成「試辦」。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜更正自己剛才的口頭轉述",
+      "level": "pro",
+      "sceneId": "gupper-pro-19",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "台湾側は、この案に賛成していますか。",
+      "reading": "たいわんがわわ、このあんにさんせいしていますか。",
+      "romaji": "taiwangawawa, konoannisanseishiteimasuka.",
+      "zh": "臺灣方面贊成這個方案嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "事前承認が得られることを条件に、賛成しています。",
+      "reading": "じぜんしょうにんがえられることをじょうけんに、さんせいしています。",
+      "romaji": "jizenshouningaerarerukotoojoukenni, sanseishiteimasu.",
+      "zh": "在取得事先核准的條件下，他們贊成。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "事前承認",
+          "sound": "じぜんしょうにん",
+          "reading": "じぜんしょうにん",
+          "romaji": "jizenshounin",
+          "zh": "事先核准"
+        }
+      ],
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "つまり、確定ではなく条件付きの合意ですね。",
+      "reading": "つまり、かくていではなくじょうけんつきのごういですね。",
+      "romaji": "tsumari, kakuteidehanakujoukentsukinogouidesune.",
+      "zh": "也就是說，還沒確定，而是有條件的共識。",
+      "note": "保留「～を条件に」，不要把有條件同意說成已同意。",
+      "gloss": [
+        {
+          "jp": "条件付き",
+          "sound": "じょうけんつき",
+          "reading": "じょうけんつき",
+          "romaji": "joukentsuki",
+          "zh": "附帶條件"
+        }
+      ],
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。その点を議事録にも残してください。",
+      "reading": "はい。そのてんをぎじろくにものこしてください。",
+      "romaji": "hai.sonotenogijirokunimonokoshitekudasai.",
+      "zh": "是的，請把這點也寫入會議紀錄。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜轉述時保留對方的條件",
+      "level": "pro",
+      "sceneId": "gupper-pro-20",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "来週中に共有できるとありがたいです。",
+      "reading": "らいしゅうちゅうにきょうゆうできるとありがたいです。",
+      "romaji": "raishuuchuunikyouyuudekirutoarigataidesu.",
+      "zh": "如果能在下週內分享就太好了。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "来週中は必須の期限ですか。それとも目標日でしょうか。",
+      "reading": "らいしゅうちゅうはひっすのきげんですか。それとももくひょうびでしょうか。",
+      "romaji": "raishuuchuuhahissunokigendesuka.soretomomokuhyoubideshouka.",
+      "zh": "下週內是硬性期限，還是期望的日期？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "必須",
+          "sound": "ひっす",
+          "reading": "ひっす",
+          "romaji": "hissu",
+          "zh": "必須"
+        },
+        {
+          "jp": "目標日",
+          "sound": "もくひょうび",
+          "reading": "もくひょうび",
+          "romaji": "mokuhyoubi",
+          "zh": "目標日期"
+        }
+      ],
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "目標です。遅れそうなら事前にお知らせください。",
+      "reading": "もくひょうです。おくれそうならじぜんにおしらせください。",
+      "romaji": "mokuhyoudesu.okuresounarajizennioshirasekudasai.",
+      "zh": "是目標。如果可能延遲，請事先通知。",
+      "note": "對比「目標」與「必須」，保留原本的強度。",
+      "gloss": [],
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、「目標」として記録します。",
+      "reading": "では、「もくひょう」としてきろくします。",
+      "romaji": "deha, mokuhyoutoshitekirokushimasu.",
+      "zh": "那我就記為「目標」。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜避免把大概日期記成硬性期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-21",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "会場の件は回答済みですが、参加人数は未回答です。",
+      "reading": "かいじょうのけんわかいとうずみですが、さんかにんずうわみかいとうです。",
+      "romaji": "kaijounokenwakaitouzumidesuga, sankaninzuuwamikaitoudesu.",
+      "zh": "場地已回覆，但參加人數還沒回覆。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "未回答",
+          "sound": "みかいとう",
+          "reading": "みかいとう",
+          "romaji": "mikaitou",
+          "zh": "尚未回覆"
+        }
+      ],
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "未回答の分は誰が引き継ぎますか。",
+      "reading": "みかいとうのぶんわだれがひきつぎますか。",
+      "romaji": "mikaitounobunwadaregahikitsugimasuka.",
+      "zh": "尚未回覆的部分由誰接手？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "未回答",
+          "sound": "みかいとう",
+          "reading": "みかいとう",
+          "romaji": "mikaitou",
+          "zh": "尚未回覆"
+        }
+      ],
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "私が引き継ぎ、木曜までに先方に確認します。",
+      "reading": "わたしがひきつぎ、もくようまでにせんぽうにかくにんします。",
+      "romaji": "watashigahikitsugi, mokuyoumadenisenpounikakuninshimasu.",
+      "zh": "我接手，週四前會向對方確認。",
+      "note": "用「未回答」說明狀態，並明確交代下次由誰追蹤。",
+      "gloss": [],
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、確認できた時点で、この表を更新してください。",
+      "reading": "では、かくにんできたじてんで、このひょうをこうしんしてください。",
+      "romaji": "deha, kakunindekitajitende, konohyouokoushinshitekudasai.",
+      "zh": "那請在確認後更新這張表。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜交接尚未回覆的項目",
+      "level": "pro",
+      "sceneId": "gupper-pro-22",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "文書には「実施する」と記載されています。",
+      "reading": "ぶんしょには「じっしする」ときさいされています。",
+      "romaji": "bunshonihajisshisurutokisaisareteimasu.",
+      "zh": "文件上寫著「會實施」。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "記載",
+          "sound": "きさい",
+          "reading": "きさい",
+          "romaji": "kisai",
+          "zh": "書面記載"
+        }
+      ],
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "口頭では「検討する」と伺った認識です。",
+      "reading": "こうとうでは「けんとうする」とうかがったにんしきです。",
+      "romaji": "koutoudehakentousurutoukagattaninshikidesu.",
+      "zh": "我的理解是口頭上說「會考慮」。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "そうでした。文言を「実施を検討する」に修正します。",
+      "reading": "そうでした。もんごんを「じっしをけんとうする」にしゅうせいします。",
+      "romaji": "soudeshita.mongonojisshiokentousurunishuuseishimasu.",
+      "zh": "沒錯。我會把用語改為「考慮實施」。",
+      "note": "先指出差異，不直接指責對方。",
+      "gloss": [
+        {
+          "jp": "文言",
+          "sound": "もんごん",
+          "reading": "もんごん",
+          "romaji": "mongon",
+          "zh": "用語、措辭"
+        }
+      ],
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "修正版をいただければ、こちらでも確認します。",
+      "reading": "しゅうせいばんをいただければ、こちらでもかくにんします。",
+      "romaji": "shuuseibanoitadakereba, kochirademokakuninshimasu.",
+      "zh": "如果收到修訂版，我們也會再確認。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜釐清書面與口頭說法不一致",
+      "level": "pro",
+      "sceneId": "gupper-pro-23",
+      "topic": "followup",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "確定したのは次回の日程です。予算は未決です。",
+      "reading": "かくていしたのはじかいのにっていです。よさんわみけつです。",
+      "romaji": "kakuteishitanohajikainonitteidesu.yosanwamiketsudesu.",
+      "zh": "已確定的是下次日期，預算還沒決定。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "未決",
+          "sound": "みけつ",
+          "reading": "みけつ",
+          "romaji": "miketsu",
+          "zh": "尚未決定"
+        }
+      ],
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "予算は次回に持ち越すということですか。",
+      "reading": "よさんわじかいにもちこすということですか。",
+      "romaji": "yosanwajikainimochikosutoiukotodesuka.",
+      "zh": "預算是留到下次再談嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "持ち越す",
+          "sound": "もちこす",
+          "reading": "もちこす",
+          "romaji": "mochikosu",
+          "zh": "延到下一次"
+        }
+      ],
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。先方の見積もりを受け取ってから判断します。",
+      "reading": "はい。せんぽうのみつもりをうけとってからはんだんします。",
+      "romaji": "hai.senpounomitsumoriouketottekarahandanshimasu.",
+      "zh": "是，收到對方的報價後再判斷。",
+      "note": "先按「確定」「未決」「下一步」分類。",
+      "gloss": [],
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、見積もりが届く予定日だけ先に確認してください。",
+      "reading": "では、みつもりがとどくよていびだけさきにかくにんしてください。",
+      "romaji": "deha, mitsumorigatodokuyoteibidakesakinikakuninshitekudasai.",
+      "zh": "那請先確認預計何時收到報價。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜向主管回報已確認和待決事項",
+      "level": "pro",
+      "sceneId": "gupper-pro-24",
+      "topic": "followup",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "全ての資料を今日中にそろえるのは難しいです。",
+      "reading": "すべてのしりょうをきょうじゅうにそろえるのはむずかしいです。",
+      "romaji": "subetenoshiryouokyoujuunisoroerunohamuzukashiidesu.",
+      "zh": "今天之內很難備齊所有資料。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、そろっている分だけ先にお送りいただけますか。",
+      "reading": "では、そろっているぶんだけさきにおおくりいただけますか。",
+      "romaji": "deha, sorotteirubundakesakiniookuriitadakemasuka.",
+      "zh": "那可以先把已經準備好的部分寄來嗎？",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。不足分は明日の午後にお送りします。",
+      "reading": "はい。ふそくぶんわあしたのごごにおおくりします。",
+      "romaji": "hai.fusokubunwaashitanogogoniookurishimasu.",
+      "zh": "可以，缺少的部分明天下午寄給您。",
+      "note": "不要籠統說「沒辦法」，說明哪些能先進行。",
+      "gloss": [
+        {
+          "jp": "不足分",
+          "sound": "ふそくぶん",
+          "reading": "ふそくぶん",
+          "romaji": "fusokubun",
+          "zh": "缺少的部分"
+        }
+      ],
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "今ある資料で暫定の案を作り、そろい次第見直します。",
+      "reading": "いまあるしりょうでざんていのあんをつくり、そろいしだいみなおします。",
+      "romaji": "imaarushiryoudezanteinoanotsukuri, soroishidaiminaoshimasu.",
+      "zh": "我先用現有資料做暫定方案，收齊後再檢視。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "暫定",
+          "sound": "ざんてい",
+          "reading": "ざんてい",
+          "romaji": "zantei",
+          "zh": "暫定"
+        }
+      ],
+      "group": "日本出差｜收到不完整的資料時先做可做的事",
+      "level": "pro",
+      "sceneId": "gupper-pro-25",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "会場に着きましたが、入口が閉まっています。",
+      "reading": "かいじょうにつきましたが、いりぐちがしまっています。",
+      "romaji": "kaijounitsukimashitaga, iriguchigashimatteimasu.",
+      "zh": "我到會場了，但入口關著。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "案内の行き違いで、申し訳ありません。変更のご連絡が漏れていました。",
+      "reading": "あんないのいきちがいで、もうしわけありません。へんこうのごれんらくがもれていました。",
+      "romaji": "annainoikichigaide, moushiwakearimasen.henkounogorenrakugamoreteimashita.",
+      "zh": "抱歉，指引沒對上，我們漏了通知入口變更。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "行き違い",
+          "sound": "いきちがい",
+          "reading": "いきちがい",
+          "romaji": "ikichigai",
+          "zh": "訊息沒對上"
+        }
+      ],
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "このままここで待てばよいですか。",
+      "reading": "このままここでまてばよいですか。",
+      "romaji": "konomamakokodematebayoidesuka.",
+      "zh": "那我就在這裡等嗎？",
+      "note": "說明自己這邊的疏漏，並同時告知立刻能做什麼。",
+      "gloss": [],
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい、案内係が五分ほどで迎えに伺います。",
+      "reading": "はい、あんないがかりがごふんほどでむかえにうかがいます。",
+      "romaji": "hai, annaigakarigagofunhododemukaeniukagaimasu.",
+      "zh": "是的，引導人員大約五分鐘後會來接您。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "案内係",
+          "sound": "あんないがかり",
+          "reading": "あんないがかり",
+          "romaji": "annaigakari",
+          "zh": "引導人員"
+        }
+      ],
+      "group": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "level": "pro",
+      "sceneId": "gupper-pro-26",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "会合の中止に伴い、会場の予約も取り消します。",
+      "reading": "かいごうのちゅうしにともない、かいじょうのよやくもとりけします。",
+      "romaji": "kaigounochuushinitomonai, kaijounoyoyakumotorikeshimasu.",
+      "zh": "因聚會取消，場地預約也會取消。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "取消料がかかる場合はどうしますか。",
+      "reading": "とりけしりょうがかかるばあいわどうしますか。",
+      "romaji": "torikeshiryougakakarubaaiwadoushimasuka.",
+      "zh": "如果有取消費，要怎麼處理？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "取消料",
+          "sound": "とりけしりょう",
+          "reading": "とりけしりょう",
+          "romaji": "torikeshiryou",
+          "zh": "取消費"
+        }
+      ],
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "まず金額と条件を確認し、負担について双方で相談しましょう。",
+      "reading": "まずきんがくとじょうけんをかくにんし、ふたんについてそうほうでそうだんしましょう。",
+      "romaji": "mazukingakutojoukenokakuninshi, futannitsuitesouhoudesoudanshimashou.",
+      "zh": "先確認金額和條件，再由雙方討論如何分擔。",
+      "note": "尚未確認費用前，用「かかる場合」表示假設。",
+      "gloss": [
+        {
+          "jp": "負担",
+          "sound": "ふたん",
+          "reading": "ふたん",
+          "romaji": "futan",
+          "zh": "承擔"
+        }
+      ],
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "わかりました。明細が出たら共有します。",
+      "reading": "わかりました。めいさいがでたらきょうゆうします。",
+      "romaji": "wakarimashita.meisaigadetarakyouyuushimasu.",
+      "zh": "明白，有明細後我會分享。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜行程取消後處理代訂費用",
+      "level": "pro",
+      "sceneId": "gupper-pro-27",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "明日、写真と報告を掲載してもよろしいでしょうか。",
+      "reading": "あした、しゃしんとほうこくをけいさいしてもよろしいでしょうか。",
+      "romaji": "ashita, shashintohoukokuokeisaishitemoyoroshiideshouka.",
+      "zh": "明天可以刊登照片和報導嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "掲載",
+          "sound": "けいさい",
+          "reading": "けいさい",
+          "romaji": "keisai",
+          "zh": "刊登"
+        }
+      ],
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "文章は確認済みですが、写真は全員の了承が取れていません。",
+      "reading": "ぶんしょうわかくにんずみですが、しゃしんわぜんいんのりょうしょうがとれていません。",
+      "romaji": "bunshouwakakuninzumidesuga, shashinwazen'innoryoushougatoreteimasen.",
+      "zh": "文章已確認，但照片還沒取得所有人同意。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "了承",
+          "sound": "りょうしょう",
+          "reading": "りょうしょう",
+          "romaji": "ryoushou",
+          "zh": "同意"
+        }
+      ],
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "では、文章だけ先に公開し、写真は確認後に追加します。",
+      "reading": "では、ぶんしょうだけさきにこうかいし、しゃしんわかくにんごについかします。",
+      "romaji": "deha, bunshoudakesakinikoukaishi, shashinwakakuningonitsuikashimasu.",
+      "zh": "那就先公開文章，照片等確認後再加上。",
+      "note": "確認哪些已核對、哪些還需要對方同意。",
+      "gloss": [],
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "その形でお願いします。",
+      "reading": "そのかたちでおねがいします。",
+      "romaji": "sonokatachideonegaishimasu.",
+      "zh": "那就麻煩照這個方式處理。",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "level": "pro",
+      "sceneId": "gupper-pro-28",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "金曜までと伺いましたが、発送が金曜ならよろしいですか。",
+      "reading": "きんようまでとうかがいましたが、はっそうがきんようならよろしいですか。",
+      "romaji": "kin'youmadetoukagaimashitaga, hassougakin'younarayoroshiidesuka.",
+      "zh": "聽說期限到週五，週五寄出就可以嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "発送",
+          "sound": "はっそう",
+          "reading": "はっそう",
+          "romaji": "hassou",
+          "zh": "寄出"
+        }
+      ],
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "こちらは金曜必着のつもりでした。",
+      "reading": "こちらはきんようひっちゃくのつもりでした。",
+      "romaji": "kochirahakin'youhitchakunotsumorideshita.",
+      "zh": "我們原本的意思是週五一定要收到。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "必着",
+          "sound": "ひっちゃく",
+          "reading": "ひっちゃく",
+          "romaji": "hitchaku",
+          "zh": "務必送達"
+        }
+      ],
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "現物が間に合わなければ、先にPDFを送ってもよろしいでしょうか。",
+      "reading": "げんぶつがまにあわなければ、さきにぴーでぃーえふをおくってもよろしいでしょうか。",
+      "romaji": "genbutsugamaniawanakereba, sakinipiidiiefuookuttemoyoroshiideshouka.",
+      "zh": "如果紙本趕不上，可以先寄 PDF 嗎？",
+      "note": "遇到「までに」時要確認是寄出或收到。",
+      "gloss": [],
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "PDFを先にいただければ、確認作業は始められます。",
+      "reading": "ぴーでぃーえふをさきにいただければ、かくにんさぎょうははじめられます。",
+      "romaji": "piidiiefuosakiniitadakereba, kakuninsagyouhahajimeraremasu.",
+      "zh": "只要先收到 PDF，我們就能開始確認。",
+      "note": "",
+      "gloss": [],
+      "group": "日本出差｜用簡短電話解除交付時間的誤解",
+      "level": "pro",
+      "sceneId": "gupper-pro-29",
+      "topic": "greeting",
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "行き違いを防ぐため、次の対応を確認してもよろしいでしょうか。",
+      "reading": "いきちがいをふせぐため、つぎのたいおうをかくにんしてもよろしいでしょうか。",
+      "romaji": "ikichigaiofusegutame, tsuginotaiouokakuninshitemoyoroshiideshouka.",
+      "zh": "為避免誤解，可以確認一下接下來的處理方式嗎？",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "行き違いを防ぐ",
+          "sound": "いきちがいをふせぐ",
+          "reading": "いきちがいをふせぐ",
+          "romaji": "ikichigaiofusegu",
+          "zh": "避免誤解"
+        }
+      ],
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "はい。先にどちらが動きますか。",
+      "reading": "はい。さきにどちらがうごきますか。",
+      "romaji": "hai.sakinidochiragaugokimasuka.",
+      "zh": "可以，哪一方先處理？",
+      "note": "",
+      "gloss": [],
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "私どもが金曜までに案を送り、そちらに翌週の火曜までにご回答いただく想定です。",
+      "reading": "わたしどもがきんようまでにあんをおくり、そちらによくしゅうのかようまでにごかいとういただくそうていです。",
+      "romaji": "watashidomogakin'youmadenianookuri, sochiraniyokushuunokayoumadenigokaitouitadakusouteidesu.",
+      "zh": "預計由我們週五前寄方案，請貴方在下週二前回覆。",
+      "note": "用「誰が／何を／いつまでに」檢查有沒有遺漏。",
+      "gloss": [],
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
+    },
+    {
+      "jp": "その期限で問題ありません。確認メールにも書いておいてください。",
+      "reading": "そのきげんでもんだいありません。かくにんめーるにもかいておいてください。",
+      "romaji": "sonokigendemondaiarimasen.kakuninmeerunimokaiteoitekudasai.",
+      "zh": "期限沒有問題，請也寫在確認信裡。",
+      "note": "",
+      "gloss": [
+        {
+          "jp": "期限",
+          "sound": "きげん",
+          "reading": "きげん",
+          "romaji": "kigen",
+          "zh": "期限"
+        }
+      ],
+      "group": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "level": "pro",
+      "sceneId": "gupper-pro-30",
+      "topic": "greeting",
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ]
     }
   ],
   "curriculum": {
     "levels": [
       "basic",
-      "middle"
+      "middle",
+      "advanced",
+      "pro"
     ],
     "settings": {
       "receive-in-taiwan": "在臺灣接待訪客",
@@ -8548,7 +15596,8 @@ window.JP_GENERAL_V87 = {
     "defaultAudience": "common",
     "audiences": {
       "common": "一般會話",
-      "student": "留學・學生生活"
+      "student": "留學・學生生活",
+      "business": "商務人士"
     },
     "topics": {
       "greeting": "打招呼・聯絡",
@@ -8557,7 +15606,9 @@ window.JP_GENERAL_V87 = {
       "directions": "問路・轉乘",
       "dining": "點餐・用餐",
       "stay": "住宿・行李",
-      "taiwan": "介紹臺灣"
+      "taiwan": "介紹臺灣",
+      "meeting": "拜訪・會議",
+      "followup": "致謝・回覆・交接"
     },
     "paths": {
       "basic": [
@@ -8767,8 +15818,214 @@ window.JP_GENERAL_V87 = {
             "g91-m6-36"
           ]
         }
+      ],
+      "advanced": [
+        {
+          "num": "01",
+          "title": "出差準備與行程協調",
+          "goal": "在拜訪前確認細節，也能禮貌地請對方調整行程。",
+          "topic": "greeting",
+          "ids": [
+            "gupper-advanced-01",
+            "gupper-advanced-02",
+            "gupper-advanced-03",
+            "gupper-advanced-04"
+          ],
+          "practiceIds": [
+            "gupper-advanced-05",
+            "gupper-advanced-06"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "02",
+          "title": "處理交通與住宿變動",
+          "goal": "遇到延誤或預約問題時，會確認條件並提出替代方案。",
+          "topic": "transit",
+          "ids": [
+            "gupper-advanced-07",
+            "gupper-advanced-08",
+            "gupper-advanced-09",
+            "gupper-advanced-10"
+          ],
+          "practiceIds": [
+            "gupper-advanced-11",
+            "gupper-advanced-12"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "03",
+          "title": "進行會面與確認細節",
+          "goal": "會面時能安排議程、釐清說法，並確認分工。",
+          "topic": "meeting",
+          "ids": [
+            "gupper-advanced-13",
+            "gupper-advanced-14",
+            "gupper-advanced-15",
+            "gupper-advanced-16"
+          ],
+          "practiceIds": [
+            "gupper-advanced-17",
+            "gupper-advanced-18"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "04",
+          "title": "接待來客與介紹臺灣",
+          "goal": "能按照訪客的需求介紹臺灣景點、文化與飲食。",
+          "topic": "taiwan",
+          "ids": [
+            "gupper-advanced-19",
+            "gupper-advanced-20",
+            "gupper-advanced-21",
+            "gupper-advanced-22"
+          ],
+          "practiceIds": [
+            "gupper-advanced-23",
+            "gupper-advanced-24"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "05",
+          "title": "致謝、會議紀錄與後續聯絡",
+          "goal": "會後能道謝、確認書面內容並把下一個行動講清楚。",
+          "topic": "followup",
+          "ids": [
+            "gupper-advanced-25",
+            "gupper-advanced-26",
+            "gupper-advanced-27",
+            "gupper-advanced-28"
+          ],
+          "practiceIds": [
+            "gupper-advanced-29",
+            "gupper-advanced-30"
+          ],
+          "tracks": [
+            "business"
+          ]
+        }
+      ],
+      "pro": [
+        {
+          "num": "01",
+          "title": "行程受阻時調整優先順序",
+          "goal": "同時顧及交通、時間與對方需求，提出可執行的備案。",
+          "topic": "transit",
+          "ids": [
+            "gupper-pro-01",
+            "gupper-pro-02",
+            "gupper-pro-03",
+            "gupper-pro-04"
+          ],
+          "practiceIds": [
+            "gupper-pro-05",
+            "gupper-pro-06"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "02",
+          "title": "提案與協調",
+          "goal": "在不做過度承諾的前提下，說明可行範圍並保留協商空間。",
+          "topic": "meeting",
+          "ids": [
+            "gupper-pro-07",
+            "gupper-pro-08",
+            "gupper-pro-09",
+            "gupper-pro-10"
+          ],
+          "practiceIds": [
+            "gupper-pro-11",
+            "gupper-pro-12"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "03",
+          "title": "來客應對與公開場合",
+          "goal": "能主持交流、照顧個別需求、清楚區分可公開與不可公開資訊。",
+          "topic": "taiwan",
+          "ids": [
+            "gupper-pro-13",
+            "gupper-pro-14",
+            "gupper-pro-15",
+            "gupper-pro-16"
+          ],
+          "practiceIds": [
+            "gupper-pro-17",
+            "gupper-pro-18"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "04",
+          "title": "跨語言確認與交接",
+          "goal": "在轉述與交接時保留原意、條件、負責人和期限。",
+          "topic": "followup",
+          "ids": [
+            "gupper-pro-19",
+            "gupper-pro-20",
+            "gupper-pro-21",
+            "gupper-pro-22"
+          ],
+          "practiceIds": [
+            "gupper-pro-23",
+            "gupper-pro-24"
+          ],
+          "tracks": [
+            "business"
+          ]
+        },
+        {
+          "num": "05",
+          "title": "綜合演練：善後與確認下一步",
+          "goal": "遇到變更或誤會時，能說明影響、提出補救並用一句話確認責任。",
+          "topic": "greeting",
+          "ids": [
+            "gupper-pro-25",
+            "gupper-pro-26",
+            "gupper-pro-27",
+            "gupper-pro-28"
+          ],
+          "practiceIds": [
+            "gupper-pro-29",
+            "gupper-pro-30"
+          ],
+          "tracks": [
+            "business"
+          ]
+        }
       ]
-    }
+    },
+    "defaultTrack": "business",
+    "levelCopy": {
+      "advanced": "從出差前的聯絡開始，練習調整行程、接待來客、釐清會議內容。",
+      "pro": "遇到多個條件互相牴觸時，練習提出備案、確認分工並留下書面紀錄。"
+    },
+    "levelLabels": {
+      "pro": "商務實戰"
+    },
+    "trackOrder": [
+      "business",
+      "student"
+    ]
   }
 };
 window.JP_GENERAL_SCENES_V87 = {
@@ -11968,6 +19225,1990 @@ window.JP_GENERAL_SCENES_V87 = {
           "ref": "では、箱に入れたままでお預かりします。"
         }
       ]
+    }
+  ],
+  "advanced": [
+    {
+      "id": "gupper-advanced-01",
+      "title": "日本出差｜拜訪時間的候選日",
+      "context": "寄信給日本客戶，提出兩個拜訪日期。",
+      "tip": "用「ご都合のよい方」請對方選方便的日期。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "訪問の候補日は、火曜と木曜です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "火曜は都合が悪いのですが、木曜なら大丈夫です。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "では、木曜の午前中でいかがでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "十時でしたらお会いできます。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-02",
+      "title": "日本出差｜詢問訪客入館方式",
+      "context": "到日本拜訪前，先確認大樓的訪客登記。",
+      "tip": "用「～は必要でしょうか」禮貌確認是否必要。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "入館には事前の登録が必要でしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい、受付でお名前を確認します。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "同行者の名前もお送りします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "ありがとうございます。受付に伝えておきます。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-03",
+      "title": "臺灣接待｜確認來臺同事的行程",
+      "context": "日本同事來臺，你確認抵達時間和碰面方式。",
+      "tip": "「お迎えに上がります」是自謙的說法。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "到着便が変わりましたので、ご連絡しました。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "到着便と到着予定時刻を教えていただけますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "午後四時頃の到着です。便名はメールでお送りします。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "到着口までお迎えに上がります。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-04",
+      "title": "臺灣接待｜事先詢問飲食需求",
+      "context": "日本訪客來臺前，你詢問過敏原和飲食習慣。",
+      "tip": "「召し上がる」用來說對方吃東西。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "食事制限などがございましたら、お知らせください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "一人、乳製品が食べられない者がいます。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "乳製品を使わないメニューがある飲食店を探します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "お手数をおかけします。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-05",
+      "title": "日本出差｜把行程改到下午",
+      "context": "原本約在上午，但前一站可能延誤。",
+      "tip": "用「差し支えなければ」讓對方有拒絕的空間。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "前の用件が長引く見込みです。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらの午後の予定はまだ空いています。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "差し支えなければ、午後に変更していただけますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、午後二時半にお待ちしております。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-06",
+      "title": "臺灣接待｜入境延誤後重新約時間",
+      "context": "日本訪客還在辦入境，你重新安排下一站。",
+      "tip": "先報現況，再說要調整哪一段行程。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "まだ入国審査を待っています。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "集合時間は、後ろにずらせます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "到着口に出ましたら、ご連絡します。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "次の訪問先にも遅れる旨を伝えておきます。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-advanced-07",
+      "title": "日本出差｜列車停駛時改走其他路線",
+      "context": "列車停駛，你必須趕到日本的拜訪地點。",
+      "tip": "用「～を経由する」表示經由某站或某地。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "運転見合わせと聞きました。別の行き方はありますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "地下鉄で大手町を経由すると着けます。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "乗り換えを含めて、どのくらいかかりますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "通常なら四十分ほどです。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-08",
+      "title": "日本出差｜出差報帳要用的收據",
+      "context": "退房時，請櫃台開一張公司抬頭的收據。",
+      "tip": "「宛名」在這裡指收據抬頭。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "会社名で領収書を発行していただけますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "宛名はこちらの名刺の表記でよろしいですか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "はい。宿泊費だけの領収書でお願いします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "朝食代は別にしてお渡しします。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-09",
+      "title": "日本出差｜飯店查不到同行者的訂房",
+      "context": "你和同事一起抵達，櫃台只找到一筆訂房。",
+      "tip": "先說預約名義再出示確認信，避免用名字猜測。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "二部屋予約したはずですが、一部屋しか表示されていませんか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "予約名義が別になっているかもしれません。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "こちらが同行者の確認メールです。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "予約番号で照会しますので、少々お待ちください。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-10",
+      "title": "臺灣接待｜和司機確認兩處下車點",
+      "context": "送日本訪客去飯店再去車站，你用日語向他們說明。",
+      "tip": "用「先に～、その後～」明確說出停靠順序。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "途中でホテルにも立ち寄れますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい。先にホテル、その後に駅へ向かいます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "ホテルの降車場所は、正面玄関ですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "正面玄関です。荷物を降ろす間、車は待機します。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-11",
+      "title": "臺灣接待｜在臺灣說明搭車付款",
+      "context": "陪日本訪客搭車，發現他們不確定怎麼付款。",
+      "tip": "「～の際に」是較正式的「～のときに」。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "乗車時にカードをタッチすればいいですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "このバスでは、降りる際にもタッチしてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "カードの残高が足りるか心配です。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "乗る前にコンビニで残高を確認しましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-12",
+      "title": "日本出差｜把行李先寄存在飯店",
+      "context": "上午抵達日本，下午才可入住，先去拜訪客戶。",
+      "tip": "「預ける」是把東西交給別人保管。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "チェックインの前に、荷物を預けてもよろしいですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい。荷物預かり所で承ります。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "チケットなど、受け取りに必要なものはありますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらの引換券をお持ちください。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-advanced-13",
+      "title": "日本出差｜在櫃台報到並請人來接",
+      "context": "初次到日本客戶的公司，在一樓辦理報到。",
+      "tip": "向外部人士提起自己公司的同事時，通常不加「さん」。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "営業部の山田様との面会で伺いました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "お約束の時刻とお名前をお願いします。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "十一時の約束です。台湾から参りました陳です。お取り次ぎをお願いできますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "山田に取り次ぎますので、こちらでお待ちください。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-14",
+      "title": "臺灣接待｜先介紹會議重點",
+      "context": "日本訪客抵達後，你簡短說明這次見面的流程。",
+      "tip": "先說最重要的事，再確認對方是否想補充。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "本日の議題を先に確認してもよろしいですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい、まず見学の流れを確認したいです。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "その後、今後の協力について意見交換しましょう。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "それでは、その順番でお願いします。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-15",
+      "title": "日本出差｜請對方說明日期的意思",
+      "context": "會議中聽到「月底」，你確認是提交還是確認的時間。",
+      "tip": "「～という理解でよろしいでしょうか」能核對自己的理解。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "月末までに一度お願いできますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "月末が提出期限という理解でよろしいでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "いえ、月末に進み具合を確認したいという意味です。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "では、締め切りは別に決めましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-16",
+      "title": "臺灣接待｜請訪客放慢說明以便確認",
+      "context": "細節不少，你想先聽清楚再往下談。",
+      "tip": "說出沒聽清楚的範圍，比要求整段重說更清楚。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "該当箇所をもう少しゆっくりお願いできますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "条件のところですね。言い換えてご説明します。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "資料にある表と照らし合わせてみます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、数字を一つずつ確認しましょう。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-17",
+      "title": "日本出差｜婉轉表示還不能決定",
+      "context": "對方希望你當場回答，你需要回去跟團隊確認。",
+      "tip": "「持ち帰る」是指不在現場作決定，最好也說明何時回覆。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "この条件で進めることはできますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "私一人では判断できないので、持ち帰ってもよろしいでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "回答期限の目安を教えていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "金曜の午後までにご連絡します。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-18",
+      "title": "臺灣接待｜在會議結束前確認分工",
+      "context": "訪客快要離開，你確認兩邊接下來各自要做什麼。",
+      "tip": "用「こちらで～します／そちらで～をお願いします」講清楚雙方分工。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "最後に作業の分担を確認させてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらで確認事項を取りまとめます。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "では、資料の修正は私どもで進めます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "次回までに双方で共有しましょう。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-advanced-19",
+      "title": "臺灣接待｜用對方的興趣安排參觀",
+      "context": "訪客留在臺北一個下午，你先問興趣再排路線。",
+      "tip": "用「～でしたら」承接已知偏好。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "台湾らしい街並みを見られる場所はありますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "古い建物がお好きでしたら、大稲埕はいかがですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "半日なら、どの見どころを回るといいですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "通りを散策してから、お茶を飲みに行きましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-20",
+      "title": "臺灣接待｜在餐廳幫忙確認是否有蝦",
+      "context": "日本訪客對蝦過敏，你不替店家保證，直接求證。",
+      "tip": "「入っていない」と「同じ調理器具を使わない」は別の確認。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "エビのアレルギーがあるのですが、こちらは食べられますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "原材料と調理器具について、お店に確認します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "同じ油を使うかどうかも聞いていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "安全かどうか確認できるまでは、注文を控えましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-21",
+      "title": "臺灣接待｜接待用餐前先說明份量",
+      "context": "日本同事不熟悉合菜，怕點得太多。",
+      "tip": "「取り分ける」是把同一道菜分到各人的盤子。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "この料理は一人前ですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "大皿で来ますので、みんなで取り分けます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "四人だと何品くらいが目安ですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "まず少なめに頼んで、足りなければ追加しましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-22",
+      "title": "日本出差｜用熟悉的食物介紹臺灣早餐",
+      "context": "在日本聊到臺灣早餐，你介紹蛋餅但不說它等於日本小吃。",
+      "tip": "用「～に少し似ていますが」先講相似之處，再說差異。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "蛋餅って、どんな食べ物ですか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "薄い生地に卵を重ねて焼き、巻いて食べます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "クレープに少し似ていますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "形は似ていますが、朝食では塩気のある具材をよく入れます。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-23",
+      "title": "臺灣接待｜下雨時為訪客換成室內行程",
+      "context": "原定戶外路線遇雨，你問對方要不要選室內活動。",
+      "tip": "用「無理に～せず」提出替代方案，不讓對方覺得非照原計畫不可。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "雨天でも、予定どおり歩けそうですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "無理に歩かず、屋内に変更することもできます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "屋内なら、台湾のお茶を体験してみたいです。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "では、予約なしで入れるお店に電話してみます。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-24",
+      "title": "日本出差｜向日本同事說明臺灣用語",
+      "context": "日本同事看到「捷運」，不熟悉臺灣用詞。",
+      "tip": "「ここでは～という意味です」能限定在當地用法。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "この案内の「捷運」は、どういう意味ですか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "台湾では、都市を走るMRTの呼び方です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "日本の地下鉄を思い浮かべればいいですか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "利用の感覚は近いです。路線図で一緒に見てみましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-advanced-25",
+      "title": "日本出差｜拜訪後寄一封簡短謝信",
+      "context": "從日本客戶公司回來後，當天先寄謝信。",
+      "tip": "用「お時間を割いていただく」感謝對方特地撥空。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "本日はお時間を割いていただき、ありがとうございました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらこそ、ご足労いただきありがとうございました。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "取り急ぎお礼まで、詳しい内容は改めてお送りします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "資料をお待ちしております。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-advanced-26",
+      "title": "臺灣接待｜把會議確認事項整理成信",
+      "context": "送走來臺訪客後，寄信確認雙方聽到的內容一致。",
+      "tip": "把已決定和待確認的項目分開來寫。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "本日の確認事項をまとめてお送りします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "担当者の名前も入れていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい。認識違いがあれば、お知らせください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらでも内容を確認して返信します。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-advanced-27",
+      "title": "日本出差｜寄出的附件有誤",
+      "context": "訪問後寄錯檔案，你更正並說清楚哪個版本要看。",
+      "tip": "「差し替え」表示用新版替代原先的資料。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "先ほどのメールには古い資料を添付してしまいました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "まだ確認していませんので、差し替えをお願いします。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "改訂版を添付し直します。前のファイルは破棄してください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "届き次第、改訂版を確認します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-advanced-28",
+      "title": "臺灣接待｜隔幾天後禮貌追問進度",
+      "context": "日本訪客回國後還沒回覆，你想確認目前進度。",
+      "tip": "「念のため」で自然地交代為何再次聯絡。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "念のため、先日の件について確認のご連絡です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "社内で確認中でして、まだ回答できません。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "回答の見通しだけでもお知らせいただけますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "来週の火曜までに一度ご連絡します。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-advanced-29",
+      "title": "日本出差｜回報出差後的待辦事項",
+      "context": "回到臺灣，你向同事簡短回報日本拜訪成果。",
+      "tip": "「結論から言うと」で先說結果，再補背景。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "結論から言うと、日程については合意できました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "費用についてはどうなりましたか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "費用は保留です。先方が来週回答します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、こちらでは日程だけ先に押さえておきます。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-advanced-30",
+      "title": "臺灣接待｜送客時約定下次聯絡",
+      "context": "訪客準備離開臺灣，你道謝並說明下次的聯絡安排。",
+      "tip": "「お気をつけて」は送別時常用；再加一句後續安排更清楚。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "今回は台湾までお越しいただき、ありがとうございました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらこそ、丁寧にご案内いただき、助かりました。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "どうぞお気をつけて。帰国後に改めてご連絡します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "お待ちしています。次回はぜひ日本にもお越しください。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    }
+  ],
+  "pro": [
+    {
+      "id": "gupper-pro-01",
+      "title": "日本出差｜班機延誤後保住重點會議",
+      "context": "抵達日本的班機延誤，原訂兩場會面來不及都參加。",
+      "tip": "先說不能兼顧的條件，再提出保留重點的方法。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "到着が遅れ、両方の訪問に間に合いそうにありません。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "午後の面談は、相手の都合で動かせません。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "では午後を優先し、午前の打ち合わせは前半だけ遠隔で参加します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "その前提で、両方の担当者に確認します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-02",
+      "title": "臺灣接待｜接駁臨時取消時先確認交通需求",
+      "context": "接駁車取消，日本訪客中有人步行不便。",
+      "tip": "先確認不能妥協的交通條件，不只比較速度。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "送迎車が出せなくなりました。段差の少ない移動手段を探します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "階段なしで乗れるなら、少し待っても大丈夫です。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "では、乗り降りしやすい車を手配します。到着まではロビーでお待ちください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "車が決まったら、待ち時間の目安も教えてください。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-03",
+      "title": "日本出差｜票種不同時先確認變更條件",
+      "context": "趕不上原班列車，先問能否改票，不假定每張票規則相同。",
+      "tip": "「再購入が必要か」是問是否要重買，不是問可否補差額。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "この切符は別の列車でも有効ですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "切符の種類によって扱いが異なります。券面を拝見します。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "差額を払えば済むのか、買い直しが必要なのかも教えてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "確認できましたら、選べる便も一緒にご案内します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-04",
+      "title": "臺灣接待｜天氣不穩時定下切換行程的時間",
+      "context": "日本來客安排戶外和室內參觀，你先說明何時改走備案。",
+      "tip": "「～を目安に切り替える」能讓雙方有一致的判斷時間。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "午後は天候が崩れそうなので、代替案を用意しました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "どの時点で判断しますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "正午の時点で雨なら、屋内の見学に切り替えます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "わかりました。判断が出るまで、車はここで待機させます。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-05",
+      "title": "日本出差｜行李未到但仍須出席拜訪",
+      "context": "日本機場找不到託運行李；你需離開，也希望能後續追蹤。",
+      "tip": "「～場合に備えて」是為可能發生的情況先準備。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "荷物が見つからないのですが、これから訪問があるので空港を出なければなりません。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらで受付をし、照会番号をお渡しします。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "見つかった場合に備えて、配送先をホテルにしてもいいですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい。宿泊名義と受け取れる日時もお書きください。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-06",
+      "title": "臺灣接待｜來客時間不同仍安排共同參觀",
+      "context": "日本來客分兩班抵達，只能把共同行程留到後段。",
+      "tip": "用「合流」表示原本分開行動的人會合。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "後の便の方は、最初の見学には間に合いません。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "全員で参加する時間だけ確保できますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "共通の説明は午後にし、後から来る方はそこで合流していただきます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、午前の見学は希望者だけにしましょう。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "transit"
+    },
+    {
+      "id": "gupper-pro-07",
+      "title": "日本出差｜不能同時滿足預算和時程",
+      "context": "日本合作方希望縮短時程，但預算不能增加。",
+      "tip": "「両立が難しい」之後，要具體說明能調整哪一項。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "予算は据え置きで、時期を早められますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "現状の範囲のままでは、両立が難しいです。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "どこまでなら先に進められますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "必要な部分だけ先に進める案をお出しします。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-08",
+      "title": "臺灣接待｜試辦而非直接答應全面合作",
+      "context": "臺灣面談進行順利，對方希望立刻擴大規模。",
+      "tip": "「いきなり～するのではなく」で示出可替代的先後順序。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "初回から全体に広げることはできますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "いきなり拡大するのではなく、一部で試行するのはいかがでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "試行後に何を見て判断しますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "期間と評価する項目を、今日のうちに決めましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-09",
+      "title": "日本出差｜不直接否定對方但提出疑慮",
+      "context": "日本來訪會議中，你支持總方向，但要指出交期風險。",
+      "tip": "先說同意的範圍，再點明實際顧慮。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "この方針であれば、来月から始められると考えています。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "方針に異論はありませんが、準備期間に懸念があります。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "どの作業に時間がかかりそうですか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "確認が必要な工程だけ、別の日程にできないかご相談したいです。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-10",
+      "title": "臺灣接待｜被問到無法透露的資料時替代回答",
+      "context": "日本訪客想看含其他客戶資訊的資料。",
+      "tip": "拒絕的是資料範圍，不是拒絕合作。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "比較のため、元の資料を見せていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "第三者の情報を含むため、そのままの開示は控えさせてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "傾向だけわかる概要でも十分です。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "それでしたら、お見せできる範囲を確認します。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-11",
+      "title": "日本出差｜接到追加要求時確認責任和期限",
+      "context": "日本會面結束前，對方提出一項原本沒有的要求。",
+      "tip": "先區分原約定與新增項目，再談期限。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "この一覧も来週までにお願いできますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "一覧は当初の範囲にないため、追加依頼として確認させてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、間に合う項目だけ先に教えていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "担当者と作業量を確認し、明日回答します。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-12",
+      "title": "臺灣接待｜同時有兩種意見時整理共同點",
+      "context": "在臺會面時，兩邊對進度安排看法不同。",
+      "tip": "先把相同的目標說出來，再討論差異。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "私どもは、品質の確認を先に済ませたいです。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "こちらは開始時期を遅らせたくありません。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "問題なく始めたいというのが共通点です。どこで折り合いをつけられるか考えましょう。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "では、確認が済んだ分から始める方法を検討しましょう。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "meeting"
+    },
+    {
+      "id": "gupper-pro-13",
+      "title": "臺灣接待｜會前確認可拍攝範圍",
+      "context": "日本來客參觀時想拍照，現場並非每個區域都可拍。",
+      "tip": "「差し支えない範囲」是確認允許範圍，不是概括同意。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "撮影しても差し支えない範囲を教えていただけますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "この部屋は撮影できますが、壁の掲示物は写さないようお願いします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "社外に公開してもよいかは、別に確認します。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "ありがとうございます。公開前に写真を共有いただけると助かります。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-14",
+      "title": "臺灣接待｜替訪客介紹臺灣活動但不一概而論",
+      "context": "日本來客問，臺灣各地是否都用同樣方式過節。",
+      "tip": "用「地域や家庭によって」避免以偏概全。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "台湾では、どの地域でも同じように祝うのですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "地域差がありますし、家庭によっても習慣が異なります。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、こちらで見られるのは、この地域の例ですね。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい。全国で同じというわけではありません。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-15",
+      "title": "日本出差｜交流活動中用一句話交棒",
+      "context": "在日本交流會上，你負責開場，再請同事補充實例。",
+      "tip": "說出下一位的角色和要補充的內容。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "本日は、台湾側の進行役を務めます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "まず、今回の交流の目的からお願いします。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "目的は、お互いの取り組みを知ることです。実例は林から補足します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、林さん、よろしくお願いします。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-16",
+      "title": "臺灣接待｜對兩位訪客提出不同用餐方案",
+      "context": "來客各有不同飲食需求，你請店家確認個別供餐。",
+      "tip": "「一律に」表示一概用同種方式；不要替所有人做同一個決定。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "全員に同じ食事で問題ありませんか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "食事の条件が異なるので、一律には決められません。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "個別のメニューに変更できるか、店に聞きましょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい。店の回答を受けてから、本人に選んでいただきます。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-17",
+      "title": "日本出差｜禮貌拒絕臨時加碼的邀約",
+      "context": "日本友人臨時邀你參加晚宴，但你當天須早退。",
+      "tip": "先道謝，再提出可以做到的安排。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "もしよろしければ、夜の懇親会にもいらっしゃいませんか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "お誘いありがとうございます。途中退席でもよろしければ、短時間だけ伺えます。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "もちろんです。最初のご挨拶だけでも助かります。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "それでは、始まる時間に伺います。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-18",
+      "title": "臺灣接待｜行程變動時向訪客交代而不推責",
+      "context": "預訂地點臨時不能使用，你告知變動與替代安排。",
+      "tip": "不確定的事不要說成已確定，並交代下次聯絡時間。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "本日の会場が使えなくなり、ご迷惑をおかけします。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "別の会場に振替ができますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "候補はありますが、まだ確定していません。確定次第ご案内します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "移動時間も含めて、三時までにお知らせいただけると助かります。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "taiwan"
+    },
+    {
+      "id": "gupper-pro-19",
+      "title": "日本出差｜更正自己剛才的口頭轉述",
+      "context": "在日本會議代為轉述，發現自己把試辦說成正式實施。",
+      "tip": "先承認轉述錯誤，再清楚修正原意。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "先ほどの説明を訂正させてください。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "どの部分でしょうか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "本実施ではなく、試行を提案しているという意味です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "わかりました。議事メモも「試行」に直します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-20",
+      "title": "臺灣接待｜轉述時保留對方的條件",
+      "context": "臺灣同事要你用日語轉述；同意是有條件的。",
+      "tip": "保留「～を条件に」，不要把有條件同意說成已同意。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "台湾側は、この案に賛成していますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "事前承認が得られることを条件に、賛成しています。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "つまり、確定ではなく条件付きの合意ですね。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい。その点を議事録にも残してください。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-21",
+      "title": "日本出差｜避免把大概日期記成硬性期限",
+      "context": "日方說希望下週完成，你確認那是不是最後期限。",
+      "tip": "對比「目標」與「必須」，保留原本的強度。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "来週中に共有できるとありがたいです。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "来週中は必須の期限ですか。それとも目標日でしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "目標です。遅れそうなら事前にお知らせください。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "では、「目標」として記録します。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-22",
+      "title": "臺灣接待｜交接尚未回覆的項目",
+      "context": "接待結束後換同事接手；你分開說哪些已回、哪些未回。",
+      "tip": "用「未回答」說明狀態，並明確交代下次由誰追蹤。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "会場の件は回答済みですが、参加人数は未回答です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "未回答の分は誰が引き継ぎますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "私が引き継ぎ、木曜までに先方に確認します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、確認できた時点で、この表を更新してください。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-23",
+      "title": "日本出差｜釐清書面與口頭說法不一致",
+      "context": "日本拜訪後收到書面摘要，文字比口頭約定更強。",
+      "tip": "先指出差異，不直接指責對方。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "文書には「実施する」と記載されています。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "口頭では「検討する」と伺った認識です。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "そうでした。文言を「実施を検討する」に修正します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "修正版をいただければ、こちらでも確認します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-24",
+      "title": "臺灣接待｜向主管回報已確認和待決事項",
+      "context": "日本來客離臺後，你向沒參與會議的主管回報。",
+      "tip": "先按「確定」「未決」「下一步」分類。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "確定したのは次回の日程です。予算は未決です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "予算は次回に持ち越すということですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい。先方の見積もりを受け取ってから判断します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "では、見積もりが届く予定日だけ先に確認してください。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "followup"
+    },
+    {
+      "id": "gupper-pro-25",
+      "title": "日本出差｜收到不完整的資料時先做可做的事",
+      "context": "日本窗口沒法一次把文件寄齊，討論怎麼避免延誤。",
+      "tip": "不要籠統說「沒辦法」，說明哪些能先進行。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "全ての資料を今日中にそろえるのは難しいです。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "では、そろっている分だけ先にお送りいただけますか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい。不足分は明日の午後にお送りします。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "今ある資料で暫定の案を作り、そろい次第見直します。",
+          "reply": true
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-pro-26",
+      "title": "臺灣接待｜說明你的疏漏並定下補救期限",
+      "context": "臺灣接待方漏寄通知，讓日本訪客到了錯誤入口。",
+      "tip": "說明自己這邊的疏漏，並同時告知立刻能做什麼。",
+      "turns": [
+        {
+          "role": "對方",
+          "ref": "会場に着きましたが、入口が閉まっています。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "案内の行き違いで、申し訳ありません。変更のご連絡が漏れていました。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "このままここで待てばよいですか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "はい、案内係が五分ほどで迎えに伺います。",
+          "reply": true
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-pro-27",
+      "title": "日本出差｜行程取消後處理代訂費用",
+      "context": "日本會面取消，已代訂的場地可能產生取消費。",
+      "tip": "尚未確認費用前，用「かかる場合」表示假設。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "会合の中止に伴い、会場の予約も取り消します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "取消料がかかる場合はどうしますか。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "まず金額と条件を確認し、負担について双方で相談しましょう。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "わかりました。明細が出たら共有します。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-pro-28",
+      "title": "臺灣接待｜共同公告發布前先確認雙方同意",
+      "context": "台日交流結束後，對方請你隔天發布活動內容。",
+      "tip": "確認哪些已核對、哪些還需要對方同意。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "明日、写真と報告を掲載してもよろしいでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "文章は確認済みですが、写真は全員の了承が取れていません。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "では、文章だけ先に公開し、写真は確認後に追加します。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "その形でお願いします。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-pro-29",
+      "title": "日本出差｜用簡短電話解除交付時間的誤解",
+      "context": "雙方對「週五寄出」和「週五收到」的理解不同。",
+      "tip": "遇到「までに」時要確認是寄出或收到。",
+      "turns": [
+        {
+          "role": "你（赴日）",
+          "ref": "金曜までと伺いましたが、発送が金曜ならよろしいですか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "こちらは金曜必着のつもりでした。",
+          "reply": false
+        },
+        {
+          "role": "你（赴日）",
+          "ref": "現物が間に合わなければ、先にPDFを送ってもよろしいでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "PDFを先にいただければ、確認作業は始められます。",
+          "reply": false
+        }
+      ],
+      "setting": "visit-japan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
+    },
+    {
+      "id": "gupper-pro-30",
+      "title": "臺灣接待｜會後把口頭共識變成可執行約定",
+      "context": "日本來客離開前，你簡明確認行動、分工與截止時間。",
+      "tip": "用「誰が／何を／いつまでに」檢查有沒有遺漏。",
+      "turns": [
+        {
+          "role": "你（臺灣方面）",
+          "ref": "行き違いを防ぐため、次の対応を確認してもよろしいでしょうか。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "はい。先にどちらが動きますか。",
+          "reply": false
+        },
+        {
+          "role": "你（臺灣方面）",
+          "ref": "私どもが金曜までに案を送り、そちらに翌週の火曜までにご回答いただく想定です。",
+          "reply": true
+        },
+        {
+          "role": "對方",
+          "ref": "その期限で問題ありません。確認メールにも書いておいてください。",
+          "reply": false
+        }
+      ],
+      "setting": "receive-in-taiwan",
+      "audiences": [
+        "business"
+      ],
+      "topic": "greeting"
     }
   ]
 };

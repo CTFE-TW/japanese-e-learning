@@ -693,10 +693,11 @@ body[data-route="home"] .learning-concept-grid .learning-concept-card>b{margin-t
 .workshop-reveal .workshop-portrait{max-width:245px;max-height:none}
 .workshop-reveal h3{margin:.3rem 0;color:#594921}
 .ctfe-secret-spot{display:flex;justify-content:flex-end;max-width:var(--max,1180px);margin:.1rem auto;padding-inline:1rem}
-.ctfe-secret-coin{display:inline-grid;place-items:center;width:44px;height:44px;padding:11px;margin:2px 0;border:0;border-radius:50%;background:transparent;color:#795716;cursor:pointer}
-.ctfe-secret-coin svg{width:22px;height:22px}
+.ctfe-secret-coin{display:inline-grid;place-items:center;width:44px;height:44px;padding:6px;margin:2px 0;border:0;border-radius:50%;background:transparent;color:#795716;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.ctfe-secret-coin .ctfe-coin-token{inline-size:1.8rem;block-size:1.8rem}
 .ctfe-secret-coin:focus-visible,.workshop-shelf>summary:focus-visible{outline:2px solid #245f4b;outline-offset:2px}
 .ctfe-secret-coin:hover{background:#f3e5c5}
+.ctfe-secret-coin:active .ctfe-coin-token{transform:translateY(1px)}
 .ctfe-secret-found{font-size:.9rem;color:#315345}
 @media(min-width:620px){.workshop-reveal .workshop-card{grid-template-columns:1.2fr 1fr;align-items:center}}
 
@@ -735,47 +736,57 @@ body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
   .app-header .header-actions #updateButton[data-update-available]{min-width:66px;padding-inline:4px}
 }
 
-/* Coin awards are visually distinct from general toasts and keep the controls usable. */
+/* The reward is a brief announcement, not a permanent overlay. */
 .ctfe-coin-reward-region{
   position:fixed;z-index:155;inset-inline-start:50%;transform:translateX(-50%);
   inset-block-start:var(--ctfe-coin-notice-y,calc(var(--header-h,82px) + env(safe-area-inset-top,0px) + 8px));
-  inline-size:min(27rem,calc(100vw - max(12px,env(safe-area-inset-left,0px)) - max(12px,env(safe-area-inset-right,0px))));
+  inline-size:min(25rem,calc(100vw - max(12px,env(safe-area-inset-left,0px)) - max(12px,env(safe-area-inset-right,0px))));
   pointer-events:none
 }
 .ctfe-coin-reward{
   box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;
-  gap:.75rem;padding:.65rem .85rem;border:2px solid #bc861b;border-radius:.8rem;
-  background:linear-gradient(115deg,#ffe7a0 0%,#fff4cd 42%,#fff8dd 100%);color:#3b290b;box-shadow:0 6px 22px #44310736;text-align:start
+  gap:.8rem;padding:.55rem .85rem;border:1px solid #6b755f;border-inline-start:3px solid #d6af5c;border-radius:.8rem;
+  color:#fff9e7;background:linear-gradient(125deg,#1d3530,#27403a);box-shadow:0 8px 22px #10241b30;text-align:start
 }
-.ctfe-coin-reward-emblem{display:grid;place-items:center;position:relative;padding:.1rem}
-.ctfe-coin-reward-mark{
-  box-sizing:border-box;position:relative;z-index:1;display:grid;place-items:center;
-  min-inline-size:3.45rem;min-block-size:3.45rem;padding-inline:.5rem;
-  border:2px solid #956306;border-radius:999px;background:radial-gradient(circle at 34% 25%,#fff1a3,#ffcf53 56%,#e6a72a);
-  box-shadow:inset 0 0 0 3px #ffe786,inset 0 0 0 4px #bb7916,0 3px 0 #a26b0c,0 5px 8px #8f561746;
-  color:#402703;font-size:1.36rem;font-weight:900;line-height:1;font-variant-numeric:tabular-nums
+.ctfe-coin-token{
+  position:relative;isolation:isolate;display:grid;place-items:center;flex:none;overflow:hidden;
+  box-sizing:border-box;inline-size:2.85rem;block-size:2.85rem;border:1px solid #75511b;border-radius:50%;
+  background:repeating-conic-gradient(from 3deg,#ffe09b74 0deg 3deg,#68441535 3deg 6deg),linear-gradient(145deg,#fae2a1 5%,#b58436 46%,#edc77d 69%,#a36c28 100%);
+  box-shadow:inset 0 0 0 1px #ffefbd91,inset 0 -2px 2px #6b3f1670,0 2px 3px #24170250
 }
-.ctfe-coin-reward-emblem i{
-  position:absolute;inset-inline-start:50%;inset-block-start:50%;inline-size:6px;block-size:6px;
-  opacity:0;background:#e99b17;border-radius:2px
+.ctfe-coin-token::before{
+  content:"";position:absolute;inset:11%;z-index:-1;border:1px solid #835b27;border-radius:50%;
+  background:repeating-linear-gradient(112deg,#fff3c514 0 1px,#6b431012 1px 2px),radial-gradient(ellipse at 32% 24%,#ffe4a7,#d9a853 70%,#bd8437);
+  box-shadow:inset 0 1px 1px #fff2bb,inset 0 -1px 2px #86592560
 }
-.ctfe-coin-reward-emblem i:nth-child(1){--sx:-37px;--sy:-20px;background:#d58913}
-.ctfe-coin-reward-emblem i:nth-child(2){--sx:-29px;--sy:29px;background:#e2a632}
-.ctfe-coin-reward-emblem i:nth-child(3){--sx:32px;--sy:-23px;background:#c1851b}
-.ctfe-coin-reward-emblem i:nth-child(4){--sx:38px;--sy:16px;background:#e2ac37}
-.ctfe-coin-reward-emblem i:nth-child(5){--sx:0px;--sy:-38px;background:#e2ac37}
-@media(prefers-reduced-motion:no-preference){
-  .ctfe-coin-reward{animation:ctfe-reward-enter .42s cubic-bezier(.2,.65,.36,1) both}
-  .ctfe-coin-reward-mark{animation:ctfe-coin-pop .78s cubic-bezier(.2,.56,.34,1) both}
-  .ctfe-coin-reward-emblem i{animation:ctfe-coin-spark .85s ease-out .12s both}
+.ctfe-coin-token svg{display:block;width:81%;height:81%}
+.ctfe-coin-token-rim{fill:none;stroke:#835718;stroke-width:.48}
+.ctfe-coin-token-seal{fill:#fff0b7;fill-rule:evenodd;stroke:#77531f;stroke-width:.8;stroke-linejoin:round}
+.ctfe-coin-token-glint{fill:none;stroke:#fff9db;stroke-width:1.1;stroke-linecap:round}
+.ctfe-coin-token::after{
+  content:"";position:absolute;inset:-30%;pointer-events:none;
+  background:linear-gradient(105deg,transparent 39%,#fff8d4a0 50%,transparent 62%);
+  transform:translateX(-115%);opacity:0
 }
-@keyframes ctfe-reward-enter{0%{opacity:0;transform:translateY(-12px) scale(.94)}100%{opacity:1;transform:none}}
-@keyframes ctfe-coin-pop{0%{transform:translateY(9px) scale(.58) rotate(-15deg)}55%{transform:translateY(-6px) scale(1.14) rotate(5deg)}80%{transform:translateY(1px) scale(.98) rotate(-2deg)}100%{transform:none}}
-@keyframes ctfe-coin-spark{0%{opacity:0;transform:scale(.25)}28%{opacity:.9}100%{opacity:0;transform:translate(var(--sx),var(--sy)) rotate(72deg) scale(.8)}}
-.ctfe-coin-reward-copy{display:grid;gap:.2rem;line-height:1.32;min-inline-size:0}
-.ctfe-coin-reward-copy strong{font-size:1.12rem;color:inherit}
-.ctfe-coin-reward-copy span{font-size:1rem;overflow-wrap:anywhere}
+.ctfe-coin-reward-copy{display:grid;gap:.16rem;line-height:1.25;min-inline-size:0}
+.ctfe-coin-reward-amount{color:#fff1bd;font-size:.98rem}
+.ctfe-coin-reward-amount b{font-size:1.45rem;line-height:1.06;font-weight:850;font-variant-numeric:tabular-nums}
+.ctfe-coin-reward-balance,.ctfe-coin-reward-copy small{color:#f2eee2;font-size:.82rem;overflow-wrap:anywhere}
+.ctfe-coin-reward-copy small{font-size:.78rem}
 .ctfe-mini-review .ctfe-coin-reward{margin:.5rem 0 1rem;box-shadow:none}
+.ctfe-coin-reward-region .ctfe-coin-reward{animation:ctfe-reward-fade .24s ease 2.8s forwards}
+@keyframes ctfe-reward-fade{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:no-preference){
+  .ctfe-coin-reward-region .ctfe-coin-reward{animation:ctfe-reward-enter .32s cubic-bezier(.2,.75,.3,1) backwards,ctfe-reward-fade .24s ease 2.8s forwards}
+  .ctfe-coin-reward .ctfe-coin-token::after{animation:ctfe-coin-sheen .57s ease-out .12s 1 both}
+  .ctfe-coin-reward-amount{animation:ctfe-coin-count-in .32s ease-out .08s backwards}
+}
+@media(prefers-reduced-motion:reduce){
+  .ctfe-coin-reward-region .ctfe-coin-reward{animation:ctfe-reward-fade .001s step-end 2.8s forwards}
+}
+@keyframes ctfe-reward-enter{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+@keyframes ctfe-coin-sheen{0%{opacity:0;transform:translateX(-105%)}35%{opacity:.9}100%{opacity:0;transform:translateX(105%)}}
+@keyframes ctfe-coin-count-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 
 /* V106: two-stage capsule curtain call. The motion is progressive enhancement. */
 .gacha-stage-v86.is-prize .gacha-prize{
