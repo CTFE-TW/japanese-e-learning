@@ -316,7 +316,7 @@
     const options=generalAudiences();
     return options.length>1?`<div class="career-topic-picker"><label for="generalAudience">依使用情境選擇</label><select id="generalAudience" data-general-audience>${options.map(k=>`<option value="${escapeHTML(k)}" ${k===generalAudience?'selected':''}>${escapeHTML(generalCurriculum.audiences[k])}</option>`).join('')}</select></div>`:'';
   }
-  const CAREER_LEVELS={basic:['初級','基本單字・簡短會話'],middle:['中級','日常工作・實務會話'],advanced:['上級','專業表達・進階敬語'],pro:['專業人才培訓','秘書口譯・機械技術實戰']};
+  const CAREER_LEVELS={basic:['初級','基本單字・簡短會話'],middle:['中級','日常工作・實務會話'],advanced:['上級','專業表達・進階敬語'],pro:['專業人才培訓','進階情境實戰']};
   const LEVEL_LABEL=(k,job=profile?.job)=>(job==='general'?generalCurriculum.levelLabels?.[k]:null)||CAREER_LEVELS[k]?.[0]||'全部';
   const PROFILE_KEY='japanese-tw-navi-profile-v1';
   let profile=null, profileDraft=null;
@@ -368,13 +368,19 @@
   function updateProfileLevels(){
     const form=$('#careerProfileForm');
     if(!form)return;
-    const general=form.querySelector('[name="job"]:checked')?.value==='general';
+    const job=form.querySelector('[name="job"]:checked')?.value;
+    const general=job==='general';
+    const descriptions={
+      industrial:{advanced:'設備異常回報・試運轉結果說明',pro:'設備異常回報・復機說明・與日本原廠溝通'},
+      office:{advanced:'商務敬語・會議與對外聯繫',pro:'日文秘書・商務口譯'},
+      general:{basic:'簡短日常會話',middle:'接待、旅行與臨場應對',advanced:'日本出差、接待與會議',pro:'協調方案、轉述與交接'}
+    };
     for(const label of form.querySelectorAll('[data-profile-level]')){
       const input=label.querySelector('input');
       label.hidden=input.disabled=general&&!generalTrackLevels().includes(input.value);
-      label.querySelector('strong').textContent=LEVEL_LABEL(input.value,general?'general':'office');
+      label.querySelector('strong').textContent=LEVEL_LABEL(input.value,job);
       if(input.disabled&&input.checked)form.querySelector('[name="level"][value="basic"]').checked=true;
-      label.querySelector('small').textContent=general?({basic:'簡短日常會話',middle:'接待、旅行與臨場應對',advanced:'日本出差、接待與會議',pro:'協調方案、轉述與交接'}[input.value]||''):CAREER_LEVELS[input.value][1]+(input.value==='advanced'?'（辦公室另有日文秘書・口譯）':'');
+      label.querySelector('small').textContent=descriptions[job]?.[input.value]||CAREER_LEVELS[input.value][1];
     }
   }
   function careerItem(e,i,isWord){
