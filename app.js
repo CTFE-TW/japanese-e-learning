@@ -29,6 +29,7 @@
   coinRewardRoot.setAttribute('aria-atomic','true');
   toastRoot.after(coinRewardRoot);
   const coinNoticeDuration=3250;
+  let welcomeDialog=null;
   let coinTimer=0;
   function dismissCoinReward(){
     clearTimeout(coinTimer);
@@ -88,6 +89,7 @@
   const TOOL_SERIES_TWO = Object.freeze({"ctfe-series2-01":[1,"圓管咬合","收集舊水管接頭","M5 9h25v8H16v11h-6v41H4V26h6V14H5z M20 21h8v13h-8z"],"ctfe-series2-02":[2,"星孔對準","看星星","M7 12h7v47h24v7H7z M6 6l4-3 4 3 5 1-2 5v5l-7-3-6 3v-5L2 7z"],"ctfe-series2-03":[3,"不留夾痕","編織掛帶","M12 8a18 18 0 1 1 9 34v24h-8V38a16 16 0 0 0 12-25 11 11 0 1 0-13 17l-3 5a17 17 0 0 1 3-27z"],"ctfe-series2-04":[4,"大螺帽定位","收集六角螺帽","M14 5h15l7 10-5 12-6 3v21l8 5v9H9v-9l8-5V30L8 25 5 14z M15 12l-4 7 5 6h10l5-6-4-7z"],"ctfe-series2-05":[5,"狹處轉向","整理迷你模型","M17 5h5v29h6l4 8v19l-8 6H14l-7-6V42l5-8h5z"],"ctfe-series2-06":[6,"雙手均勻施力","保養手推車","M17 4h9v24h14v11H26v25h-9V39H2V28h15z"],"ctfe-series2-07":[7,"固定桌邊","做木製書架","M35 8H10L4 15v37l8 8h23v-7H14l-4-4V19l5-4h20z M22 37h6v26h-6z M15 64h21v4H15z"],"ctfe-series2-08":[8,"沿曲線剪裁","做金屬書籤","M16 6h11v11l-5 7 8 35-7 5-8-32-5 32-8-4 9-39 5-7z"],"ctfe-series2-09":[9,"管口剪平","拼裝小水道","M8 10h24l5 10-9 9-8 2 12 31-8 4-12-31-4 27-7-2 6-38h14l5-6H8z"],"ctfe-series2-10":[10,"薄板裝螺紋","修理收納盒","M17 5h7v12h5v14l10 32-9 3-10-30-9 30-9-3 10-32V17h5z"],"ctfe-series2-11":[11,"依端子選鉗口","分類端子","M9 6h8v9h7V6h8v20l-8 7 10 29-7 4-8-25-8 25-7-4 8-29-3-7z"],"ctfe-series2-12":[12,"木板對齊","拼木紋圖案","M3 9h38v6H3z M6 15h7v18h10v6H6z M33 15h7v25H23v-7h10z M27 40h10v15h-8z"],"ctfe-series2-13":[13,"通止判定","收集精密小零件","M12 3h13v20h8v28h-9v14H13V51H5V23h7z"],"ctfe-series2-14":[14,"圓筒量徑","記錄樹幹粗細","M9 20q13-17 25 0t-2 22q-11 11-24 0T9 20z M12 25q-10 10 1 15t17-3q4-9-2-13t-16 1z M23 39l16 18-4 5-20-19z"],"ctfe-series2-15":[15,"找準斜角","畫多邊形","M4 49h28v16H4z M21 51L36 8l6 3-16 43z"],"ctfe-series2-16":[16,"螺紋齒形配對","排列量片","M16 34L3 8l6-3 16 25V5h6l1 30 4-23 6 2-8 25-2 23q-9 11-19 0z"],"ctfe-series2-17":[17,"遠距對準","測量房間","M11 5h18l5 8v48l-5 6H10l-5-6V13z M16 0h7v6h-7z"],"ctfe-series2-18":[18,"旋轉角度讀取","做紙風車","M4 21a17 17 0 1 1 25 15l10 28-6 2-10-27-4 1v14h-7V38A17 17 0 0 1 4 21z"],"ctfe-series2-19":[19,"清修槽角","雕木印章","M14 4h14v26h-4v15h10v18H8V45h10V30h-4z"],"ctfe-series2-20":[20,"刨出薄木片","聞木材香氣","M2 38h12l5-23 12 2-6 21h11l6 7v11H2z M23 27l8-11 5 3-7 12z"],"ctfe-series2-21":[21,"穩定扶正絲攻","修復老螺帽","M2 23h14v-6h12v6h13v7H28v8h-4v24h-5V38h-3v-8H2z"],"ctfe-series2-22":[22,"平行劃線","做手工盒","M11 6h7v29h20v7H18v25h-7V42H3v-7h8z M29 42h5l-3 10z"],"ctfe-series2-23":[23,"孔邊修整","磨平壓克力角","M9 34h14v32H9z M14 22h6v14h-6z M16 8h16l5 7-4 10-6-2 3-8H16z"],"ctfe-series2-24":[24,"輕壓劃直線","拼彩色玻璃","M13 28h11v34h-3l-3 5-3-5h-2z M15 5h6l6 9-5 13h-8l-4-13z"],"ctfe-series2-25":[25,"螺絲深度一致","組裝模型牆","M3 11h31l7 6-3 11H27l-7 17 7 9v10H10V51l6-23H3z M0 15h7v6H0z"],"ctfe-series2-26":[26,"表面整平","打理金屬模型","M2 13a13 13 0 1 1 17 12l17 23-9 9-19-29A13 13 0 0 1 2 13z"],"ctfe-series2-27":[27,"曲線沿線切割","做木製拼圖","M12 9h19l9 13v21H27v12h8v6H6v-6h15V43H7V22z M15 14l-3 9h21l-5-9z"],"ctfe-series2-28":[28,"木邊修圓","做相框","M13 5h17l5 10v39H25v9h12v6H5v-6h12v-9H7V15z"],"ctfe-series2-29":[29,"角落吹拂","整理工作檯","M0 12h19l6-4h12l5 8v18l-8 3-6 14 6 6v9H15v-9l5-21-7-6H0z"],"ctfe-series2-30":[30,"均勻壓接","收藏接頭樣品","M9 5h19v7H16v12h12v-8h7v18H24l-5 14 9 8v10H7V55l6-22-4-4z"]});
   const GACHA_COST = 5; // Legacy reward units; this also governs saved draws and entitlement.
   const COINS_PER_REWARD_UNIT = 100;
+  const WELCOME_REWARD = 5; // 500 displayed coins; one draw.
   const coinNumberFormat = new Intl.NumberFormat('zh-TW');
   const coinDisplay = units => coinNumberFormat.format(units * COINS_PER_REWARD_UNIT);
   const WORKSHOP = window.CTFE_WORKSHOP;
@@ -273,6 +275,7 @@
     workshop: [],
     hiddenCoins: [],
     manualUpdateClaims:[],
+    welcomeOwnsStarter:false,
     careerCoinRewards: {items:[],scenes:[],mini:[],miniSets:[],tests:[]},
     gachaMilestones: {study:0,radio:false,update:false,visitDate:"",streak:0,bestStreak:0,studyDate:"",studyDays:0,firstModes:[]},
     toolCollection: { schemaVersion: 3, unlocked: [], earned: [], highestScore: 0, reveal: null }
@@ -293,6 +296,7 @@
     dictionaryCategory: 'all'
   };
 
+  const PROFILE_KEY='japanese-tw-navi-profile-v1';
   let state = loadState();
   applyTextSize(state.settings.textSize);
   const CAREERS={general:window.JP_GENERAL_V87,...Object.fromEntries(["office","industrial"].map(k=>[k,window.JP_CAREER_V11[k]]))};
@@ -318,7 +322,6 @@
   }
   const CAREER_LEVELS={basic:['初級','基本單字・簡短會話'],middle:['中級','日常工作・實務會話'],advanced:['上級','專業表達・進階敬語'],pro:['專業人才培訓','進階情境實戰']};
   const LEVEL_LABEL=(k,job=profile?.job)=>(job==='general'?generalCurriculum.levelLabels?.[k]:null)||CAREER_LEVELS[k]?.[0]||'全部';
-  const PROFILE_KEY='japanese-tw-navi-profile-v1';
   let profile=null, profileDraft=null;
   try { const x=JSON.parse(localStorage.getItem(PROFILE_KEY)||'null'); if(x&&typeof x.name==='string'&&['female','male','unspecified'].includes(x.gender)){if(isSelectableCareer(x.job))profile=x;else if(x.job==='sales'||x.job==='general')profileDraft={...x,job:'',level:CAREER_LEVELS[x.level]?x.level:'basic'};} } catch(_){}
   if(profile&&(!CAREER_LEVELS[profile.level]||(profile.job==='general'&&!generalTrackLevels().includes(profile.level)))) profile.level='basic';
@@ -632,8 +635,10 @@
     const q=miniReview;
     if(!q)return;
     const item=q.questions[q.index], finished=!item;
+    const reward=q.coinReward&&{...q.coinReward,animate:!q.coinRewardPlayed};
+    if(finished&&reward)q.coinRewardPlayed=true;
     q.box.innerHTML=`<header><h2 id="ctfeMiniTitle" tabindex="-1"${finished&&q.coinReward?' aria-describedby="ctfeMiniReward"':''}>${q.heading}</h2><form method="dialog"><button class="button secondary small" type="submit" aria-label="關閉小練習">關閉 ×</button></form></header>
-    ${finished?`<p>答對 ${q.correct} / ${q.questions.length} 題。</p>${q.coinReward?`<div id="ctfeMiniReward">${coinRewardMarkup(q.coinReward)}</div>`:''}<form method="dialog"><button class="button primary">回到教材</button></form>`:
+    ${finished?`<p>答對 ${q.correct} / ${q.questions.length} 題。</p>${q.coinReward?`<div id="ctfeMiniReward">${coinRewardMarkup(reward)}</div>`:''}<form method="dialog"><button class="button primary">回到教材</button></form>`:
     `<p>第 ${q.index+1} / ${q.questions.length} 題 · 選出日語的意思</p>${q.coinKeys?'<p>每頁首次答對至少 2 道未計獎的題目，可獲得 300 枚扭蛋幣。</p>':''}<h3 lang="ja">${escapeHTML(item.e.jp)}</h3><div class="option-list">${item.options.map((x,i)=>`<button type="button" class="option-button ${q.selected!==null&&x===item.e.zh?'correct':q.selected===i?'wrong':''}" data-action="mini-answer" data-option="${i}" ${q.selected!==null?'disabled':''}>${escapeHTML(x)}</button>`).join('')}</div>
     ${q.selected===null?'':`<p role="status">正確答案：${escapeHTML(item.e.zh)}</p><button class="button primary" type="button" data-action="mini-next">${q.index+1===q.questions.length?'看結果':'下一題 →'}</button>`}`}`;
   }
@@ -674,7 +679,7 @@
   function loadState() {
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-      if (!saved) return clone(DEFAULT_STATE);
+      if (!saved) return {...clone(DEFAULT_STATE),welcomeOwnsStarter:!localStorage.getItem(PROFILE_KEY)};
       return {
         ...clone(DEFAULT_STATE),
         ...saved,
@@ -694,6 +699,7 @@
         festivalGifts: normalizeFestivalGifts(saved.festivalGifts),
         workshop: WORKSHOP.status(0,saved.workshop).unlocked,
         hiddenCoins: [...new Set((Array.isArray(saved.hiddenCoins)?saved.hiddenCoins:[]).filter(id=>HIDDEN_COINS.has(id)))],
+        welcomeOwnsStarter:saved.welcomeOwnsStarter===true,
         gachaMilestones: normalizeMilestones(saved.gachaMilestones),
         manualUpdateClaims: normalizeManualUpdates(saved.manualUpdateClaims),
         careerCoinRewards: normalizeCareerCoins(saved.careerCoinRewards),
@@ -1453,9 +1459,46 @@
     return `<span class="ctfe-coin-token" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32" focusable="false"><circle class="ctfe-coin-token-rim" cx="16" cy="16" r="12.4"/><path class="ctfe-coin-token-seal" d="M16 7.9l7 4.05v8.1l-7 4.05-7-4.05v-8.1z M16 12.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2z"/><path class="ctfe-coin-token-glint" d="M6.1 12.6a10.7 10.7 0 0 1 4.2-5.4"/></svg></span>`;
   }
 
-  function coinRewardMarkup({amount,balance,detail}){
-    return `<div class="ctfe-coin-reward">${coinTokenMarkup()}<div class="ctfe-coin-reward-copy"><strong class="ctfe-coin-reward-amount"><b>＋${coinDisplay(amount)}</b> <span>枚扭蛋幣</span></strong><span class="ctfe-coin-reward-balance">目前共有 ${coinDisplay(balance)} 枚</span>${detail?`<small>${escapeHTML(detail)}</small>`:''}</div></div>`;
+  function coinCounterMarkup(from,balance,animate=true){
+    const last=coinDisplay(balance);
+    if(!animate||from===balance)return `<b class="ctfe-roll-fixed">${last}</b>`;
+    const first=coinDisplay(from).replace(/[^0-9]/g,'').padStart(last.replace(/[^0-9]/g,'').length,'0');
+    let index=0;
+    const reels=[...last].map(ch=>{
+      if(!/[0-9]/.test(ch))return `<span class="ctfe-roll-separator">${ch}</span>`;
+      const offset=index++,initial=Number(first[offset]),target=Number(ch);
+      const steps=10+(target-initial+10)%10;
+      return `<span class="ctfe-roll-digit"><span class="ctfe-roll-strip" style="--reel-end:-${steps}em;--reel-delay:${offset*45}ms">${Array.from({length:steps+1},(_,i)=>`<i>${(initial+i)%10}</i>`).join('')}</span></span>`;
+    }).join('');
+    return `<b class="ctfe-roll-static">${last}</b><span class="ctfe-roll" aria-hidden="true">${reels}</span>`;
   }
+  function coinRewardMarkup({amount,balance,detail,animate=true}){
+    return `<div class="ctfe-coin-reward">${coinTokenMarkup()}<div class="ctfe-coin-reward-copy"><strong class="ctfe-coin-reward-amount"><b>＋${coinDisplay(amount)}</b> <span>枚扭蛋幣</span></strong><span class="ctfe-coin-reward-balance">目前共有 ${coinCounterMarkup(Math.max(0,balance-amount),balance,animate)} 枚</span>${detail?`<small>${escapeHTML(detail)}</small>`:''}</div></div>`;
+  }
+  function showWelcomeReward(amount,balance){
+    if(document.hidden)return;
+    const box=document.createElement('dialog');
+    if(typeof box.showModal!=='function'){showCoinReward(amount,balance,'註冊完成！');return;}
+    dismissCoinReward();
+    box.className='ctfe-welcome-dialog';
+    box.setAttribute('aria-labelledby','ctfeWelcomeTitle');
+    box.setAttribute('aria-describedby','ctfeWelcomeReward');
+    const ribbons=Array.from({length:14},(_,i)=>{
+      const angle=(12+i*156/13)*Math.PI/180, distance=35+(i%3)*11;
+      return `<i style="--dx:${Math.round(Math.cos(angle)*distance)}px;--dy:${Math.round(Math.sin(angle)*distance)}px;--twist:${i*39}deg;--ribbon:${['#edb852','#a9dbbd','#ec8f76','#fff1b4'][i%4]}"></i>`;
+    }).join('');
+    box.innerHTML=`<div class="ctfe-welcome-shell" aria-hidden="true"><svg viewBox="0 0 152 104" width="152" height="104" focusable="false"><path d="M76 1v22" stroke="#ffdd8e" stroke-width="2"/><path class="ctfe-kusudama-left" d="M76 23a28 28 0 0 0 0 56z"/><path class="ctfe-kusudama-right" d="M76 23a28 28 0 0 1 0 56z"/><path class="ctfe-kusudama-streamers" d="M76 41v56M76 45Q55 65 64 91M76 45q21 20 12 46" fill="none" stroke="#ffda83" stroke-width="3" stroke-linecap="round"/><circle cx="76" cy="23" r="3.3" fill="#fff1b8"/></svg><span class="ctfe-welcome-ribbons">${ribbons}</span></div><small>CTFE JAPANESE E-LEARNING</small><h2 id="ctfeWelcomeTitle">註冊完成！</h2><div id="ctfeWelcomeReward">${coinRewardMarkup({amount,balance,detail:'初次註冊禮，可以抽一次扭蛋。'})}</div><form method="dialog"><button class="button primary" autofocus>開始學習</button></form>`;
+    document.body.append(box);
+    welcomeDialog=box;
+    box.addEventListener('close',()=>{
+      if(welcomeDialog===box)welcomeDialog=null;
+      box.remove();
+      const target=main.querySelector('[data-action="career-from-home"]')||main.querySelector('h1');
+      if(target)target.focus({preventScroll:true});
+    },{once:true});
+    try{box.showModal();}catch(_){box.remove();welcomeDialog=null;showCoinReward(amount,balance,'註冊完成！');}
+  }
+  window.addEventListener('pagehide',()=>{if(welcomeDialog?.open)welcomeDialog.close();});
   function showCoinReward(amount,balance,detail=''){
     if(amount<=0)return;
     const reward={amount,balance,detail};
@@ -1465,6 +1508,7 @@
       const previous=miniReview.coinReward;
       if(previous)reward.amount+=previous.amount;
       miniReview.coinReward=reward;
+      miniReview.coinRewardPlayed=false;
       if(miniReview.index>=miniReview.questions.length)renderMiniReview();
       return;
     }
@@ -1816,8 +1860,10 @@
     const ids=earned instanceof Set?earned:new Set(earned);
     const draws=unlocked instanceof Set?unlocked.size:unlocked.length;
     const m=state.gachaMilestones;
-    const rewardCoins=TOOL_COLLECTION.reduce((sum,t)=>sum+(ids.has(t.id)?gachaCoinsFor(t):0),0);
-    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards)+state.manualUpdateClaims.filter(x=>x.extra).length)-draws*GACHA_COST);
+    // New installs receive the starter draw at registration; older installs retain their existing credit.
+    const starterViaWelcome=state.welcomeOwnsStarter||profile?.starterCreditIncluded===true;
+    const rewardCoins=TOOL_COLLECTION.reduce((sum,t)=>sum+(ids.has(t.id)&&!(starterViaWelcome&&t.id==='ktc-spanner')?gachaCoinsFor(t):0),0);
+    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,(profile?.welcomeCoins===true?WELCOME_REWARD:0)+m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards)+state.manualUpdateClaims.filter(x=>x.extra).length)-draws*GACHA_COST);
   }
   function achievementCounts(progress) {
     const saved=readKanaModuleProgress();
@@ -1900,6 +1946,7 @@
     // Persist opening before showing the prize, or leave the same capsule pending.
     try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}catch(error){state.toolCollection.reveal=tool.id;toast('無法保存開啟結果，請確認瀏覽器儲存設定。');return;}
     updateReviewBadge();
+    latestToolCursors.clear();
     const latestHomePanel=$('.home-page > .ctfe-latest-tool', main);
     if(latestHomePanel)latestHomePanel.innerHTML=latestToolCardHTML();
     openToolboxModal(tool);
@@ -1908,13 +1955,17 @@
 
   const TOOL_BRAND_HQ=Object.freeze({"KTC":["京都府・久御山町","https://ktc.co.jp/company/summary/"],"VESSEL":["大阪府・大阪市東成區","https://www.vessel.co.jp/about/"],"EIGHT":["大阪府・大阪市生野區","https://www.eight-tool.co.jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81"],"TONE":["東京都・荒川區","https://www.tonetool.co.jp/company/history.php"],"TOP":["新潟縣・三條市","https://www.toptools.co.jp/company/profile/"],"Ko-ken":["靜岡縣・掛川市","https://www.koken-tool.co.jp/info.html"],"FUJIYA":["大阪府・東大阪市","https://www.fujiya-kk.com/company/group-info/"],"ENGINEER":["大阪府・大阪市東成區","https://www.nejisaurus.engineer.jp/access"],"TSUNODA":["新潟縣・燕市","https://www.tsunoda-japan.com/profile"],"MERRY":["大阪府・枚方市","https://www.muromoto.co.jp/company/profile.html"],"OLFA":["大阪府・大阪市東成區","https://www.olfa.co.jp/company/overview.html"],"MCC":["三重縣・津市","https://mcccorp.co.jp/company/overview/"],"TAJIMA":["東京都・板橋區","https://www.tjmdesign.com/"],"SHINWA":["新潟縣・三條市","https://www.shinwasokutei.co.jp/corporate-top/corporate/"],"Mitutoyo":["神奈川縣・川崎市","https://www.mitutoyo.co.jp/corporate/network/japan/head-office/"],"Niigata Seiki":["新潟縣・三條市","https://www.niigataseiki.co.jp/company/"],"HIOKI":["長野縣・上田市","https://www.hioki.com/ja/corporate/outline.html"],"OH":["大阪府・東大阪市","https://ohnet.co.jp/profile.html"],"STAR-M":["兵庫縣・三木市","https://www.starminfo.com/jp/company/gaiyo.html"],"Z-SAW":["兵庫縣・三木市","https://www.z-saw.co.jp/saiyou/07_kaisya_mb_gaiyou.html"],"LOBSTER":["大阪府・東大阪市","https://www.lobtex.co.jp/company/outline/honsha/tabid/76/Default.aspx"],"HOZAN":["大阪府・大阪市浪速區","https://www.hozan.co.jp/corp/company/pg/1CompanyProfile/"],"HAKKO":["大阪府・大阪市浪速區","https://www.hakko.com/japan/company/profile.php"],"Makita":["愛知縣・安城市","https://www.makita.co.jp/company/about/data/"],"HiKOKI":["東京都・港區","https://www.koki-holdings.co.jp/corporate/info.html"],"KYOCERA":["廣島縣・福山市","https://www.kyocera-industrialtools.co.jp/company/summary.html"],"MAX":["東京都・中央區","https://www.max-ltd.co.jp/about/company/overview/base01.html"],"ASAHI":["新潟縣・燕市","https://www.asahi-tool.co.jp/company/profile.html"],"MORIMITSU":["東京都・台東區","https://morimitu.co.jp/showroom/"],"A&D":["東京都・豐島區","https://www.aandd.co.jp/company/domestic.html"],"TSUBOSAN":["廣島縣・吳市","https://tsubosan.co.jp/company/about/"],"OSG":["愛知縣・豐川市","https://www.osg.co.jp/about_us/company/profile.html"],"ERON":["岐阜縣・岐阜市","https://www.nabeya.co.jp/company/"],"YAMADA":["東京都・大田區","https://yamadacorp.co.jp/corporate/company/"]});
 
+  const latestToolCursors=new Map();
+  const openedToolIds=()=>state.toolCollection.unlocked.filter(id=>id!==state.toolCollection.reveal);
   function latestToolCardHTML({titleId="ctfeLatestToolTitle", hideEmpty=false}={}){
-    const opened=state.toolCollection.unlocked.filter(id=>id!==state.toolCollection.reveal);
-    const tool=TOOL_COLLECTION.find(item=>item.id===opened[opened.length-1]);
+    const opened=openedToolIds();
+    const preferred=opened.indexOf(latestToolCursors.get(titleId));
+    const current=preferred<0?opened.length-1:preferred;
+    const tool=TOOL_COLLECTION.find(item=>item.id===opened[current]);
     if(!tool && hideEmpty)return '';
     const count=opened.length, level=1+Math.floor(count/5), next=5-count%5;
     const progress=count>=TOOL_COLLECTION.length?'已收集全部角色':`再收集 ${next} 個角色升級`;
-    const header=`<div class="ctfe-latest-tool-head"><div><h2 id="${titleId}">最新收藏角色</h2></div><strong>Lv.${level}</strong></div>`;
+    const header=`<div class="ctfe-latest-tool-head"><div><h2 id="${titleId}">收藏角色</h2></div><strong>Lv.${level}</strong></div>`;
     if(!tool)return `${header}<div class="ctfe-latest-tool-empty"><p>還沒有收藏角色。</p><small>${progress}</small></div>`;
     const studio=TOOL_STUDIO[tool.type];
     const original=TOOL_SERIES_TWO[tool.type] || TOOL_SERIES_THREE[tool.type];
@@ -1924,7 +1975,8 @@
     const variation=[...tool.id].reduce((n,c)=>n+c.charCodeAt(0),0);
     const [baseAttack,baseDefense]=bases[tool.section];
     const attack=baseAttack+variation%7+2*(level-1), defense=baseDefense+Math.floor(variation/7)%7+2*(level-1);
-    return `${header}<div class="ctfe-latest-tool-card">
+    const pager=`<nav class="ctfe-tool-pager" aria-label="瀏覽已取得的工具角色"><button class="button secondary" type="button" data-action="owned-tool-step" data-step="-1" aria-label="上一個收藏角色" ${current<=0?'disabled':''}>‹</button><span role="status" aria-live="polite">${current+1} / ${count}<span class="ctfe-tool-pager-name">：${escapeHTML(tool.nameZh)}</span></span><button class="button secondary" type="button" data-action="owned-tool-step" data-step="1" aria-label="下一個收藏角色" ${current>=count-1?'disabled':''}>›</button></nav>`;
+    return `${header}${pager}<div class="ctfe-latest-tool-card">
       <div class="ctfe-latest-tool-art">${toolIcon(tool.type)}</div>
       <div class="ctfe-latest-tool-info"><small>${escapeHTML(studio?.nick||tool.brand)}</small>${studioMakerLine(tool)}<h3>${escapeHTML(tool.nameZh)}</h3><p lang="ja">${escapeHTML(tool.nameJa)}</p><p>${escapeHTML(tool.note)}</p>
         <dl class="ctfe-latest-tool-stats"><div><dt>攻擊力</dt><dd>${attack}</dd></div><div><dt>防禦力</dt><dd>${defense}</dd></div></dl>
@@ -1934,6 +1986,18 @@
     </div>`;
   }
 
+  function stepOwnedTool(control){
+    const panel=control.closest('.ctfe-latest-tool'), titleId=panel?.getAttribute('aria-labelledby');
+    const step=Number(control.dataset.step);
+    if(!panel||!titleId||(step!==-1&&step!==1))return;
+    const opened=openedToolIds(), current=opened.indexOf(latestToolCursors.get(titleId));
+    const next=(current<0?opened.length-1:current)+step;
+    if(next<0||next>=opened.length)return;
+    latestToolCursors.set(titleId,opened[next]);
+    panel.innerHTML=latestToolCardHTML({titleId,hideEmpty:panel.closest('#toolboxModal')!==null});
+    const focus=panel.querySelector(`[data-action="owned-tool-step"][data-step="${step}"]:not(:disabled)`)||panel.querySelector('[data-action="owned-tool-step"]:not(:disabled)');
+    focus?.focus({preventScroll:true});
+  }
   function gachaHTML(collection,revealed,freshDraw=false){
     const pending=!!state.toolCollection.reveal;
     const done=collection.unlocked.length===collection.total;
@@ -1947,7 +2011,7 @@
       ${pending?'<div class="gacha-capsule gacha-capsule-v86"><span></span></div>':''}
       </div><span class="gacha-machine-lights"><i></i><i></i></span></div>
       <div class="gacha-copy"><h3>日本工具扭蛋</h3><p id="toolboxModalDescription">集滿 ${coinDisplay(GACHA_COST)} 枚扭蛋幣就能抽 1 次，角色不會重複。</p><strong class="gacha-credit" data-gacha-credit>扭蛋幣 ${coinDisplay(collection.balance)} 枚</strong><p class="gacha-balance" data-gacha-balance>${gachaHomeGoal(collection)}</p>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次已保留。</p>`:''}<div class="gacha-collection-count">已收藏 ${Math.max(0,collection.unlocked.length-(pending?1:0))} / ${collection.total}</div>
-      ${pending?`<button type="button" class="button primary" data-action="gacha-reveal">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><div class="gacha-prize-figure">${toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="ctfe-gacha-confetti">${Array.from({length:24},(_,i)=>{const angle=(i*137.508)*Math.PI/180;const radius=90+(i*23)%58;return `<i style="--dx:${Math.round(Math.cos(angle)*radius)}px;--dy:${Math.round(Math.sin(angle)*radius)}px;--rot:${(i%2?-1:1)*(135+(i*27)%240)}deg;--wait:${(i%7)*19}ms;--col:${['#f1b93e','#ffe49d','#45a8a0','#dd7b47','#ffe082','#6999d0'][i%6]}"></i>`;}).join('')}</span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>恭喜！獲得新工具</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4>${TOOL_STUDIO[revealed.type]?`<strong class="tool-studio-name">${escapeHTML(TOOL_STUDIO[revealed.type].nick)}</strong>${studioMakerLine(revealed)}`:''}<span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
+      ${pending?`<button type="button" class="button primary" data-action="gacha-reveal">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><i class="ctfe-prize-beam"></i><i class="ctfe-prize-ring"></i><div class="gacha-prize-figure">${toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="ctfe-gacha-confetti">${Array.from({length:24},(_,i)=>{const angle=(i*137.508)*Math.PI/180;const radius=90+(i*23)%58;return `<i style="--dx:${Math.round(Math.cos(angle)*radius)}px;--dy:${Math.round(Math.sin(angle)*radius)}px;--rot:${(i%2?-1:1)*(135+(i*27)%240)}deg;--wait:${(i%7)*19}ms;--col:${['#f1b93e','#ffe49d','#45a8a0','#dd7b47','#ffe082','#6999d0'][i%6]}"></i>`;}).join('')}</span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>恭喜！獲得新工具</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4>${TOOL_STUDIO[revealed.type]?`<strong class="tool-studio-name">${escapeHTML(TOOL_STUDIO[revealed.type].nick)}</strong>${studioMakerLine(revealed)}`:''}<span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
       ${!pending?`<button class="button primary" data-action="gacha-draw" ${collection.available?'':'disabled'}>${done?'已集滿全部工具':collection.available?`用 ${coinDisplay(GACHA_COST)} 枚扭蛋幣抽 1 次`:collection.banked?'抽獎機會已保留':'扭蛋幣不足'}</button>`:''}
       ${done&&!pending?'<div class="gacha-complete" role="status">🏆 日本工具收藏・全制霸紀念章</div>':''}</div></section>`;
   }
@@ -4009,6 +4073,7 @@
       case 'festival-claim': claimFestivalGift(actionEl.dataset.gift); break;
       case 'gacha-draw': drawToolGacha(); break;
       case 'gacha-reveal': revealToolGacha(); break;
+      case 'owned-tool-step': stepOwnedTool(actionEl); break;
       case 'open-word-goal': openWordGoalModal(); break;
       case 'open-vocab-library': openVocabularyLibraryModal(actionEl.dataset.book || ''); break;
       case 'open-vocab-unit': openVocabularyUnit(actionEl.dataset.unit); break;
@@ -4167,7 +4232,31 @@
   });
 
   document.addEventListener('submit', event => {
-    if(event.target.id==='careerProfileForm'){event.preventDefault();const d=new FormData(event.target);const name=String(d.get('nickname')||'').trim();const job=String(d.get('job')||'');if(!name||!isSelectableCareer(job)){toast('請輸入暱稱並選擇課程。');return;}const level=String(d.get('level')||'basic');if(!CAREER_LEVELS[level]||(job==='general'&&!generalTrackLevels().includes(level)))return;const old=profile?.job,oldLevel=profile?.level;profile={name,gender:String(d.get('gender')||'unspecified'),job,level};careerLevel=level;profileDraft=null;try{localStorage.setItem(PROFILE_KEY,JSON.stringify(profile));}catch(_){}if(old!==job||oldLevel!==level){listPositions.delete('career');careerQuiz=null;interpSession=null;interpGroupsDone.clear();dialogueIndex=0;careerTab=job==='general'?'general-path':'phrases';careerGroup='all';}closeModal();render();return;}
+    if(event.target.id==='careerProfileForm'){
+      event.preventDefault();
+      const d=new FormData(event.target), name=String(d.get('nickname')||'').trim(), job=String(d.get('job')||'');
+      if(!name||!isSelectableCareer(job)){toast('請輸入暱稱並選擇課程。');return;}
+      const level=String(d.get('level')||'basic');
+      if(!CAREER_LEVELS[level]||(job==='general'&&!generalTrackLevels().includes(level)))return;
+      const old=profile?.job,oldLevel=profile?.level;
+      let first=false, before=0, next;
+      try{
+        const saved=JSON.parse(localStorage.getItem(PROFILE_KEY)||'null');
+        first=!profile&&!profileDraft&&!saved?.name;
+        before=gachaCoinBalance(state.toolCollection);
+        next={name,gender:String(d.get('gender')||'unspecified'),job,level,welcomeCoins:first||profile?.welcomeCoins===true||saved?.welcomeCoins===true,starterCreditIncluded:state.welcomeOwnsStarter||profile?.starterCreditIncluded===true||saved?.starterCreditIncluded===true};
+        localStorage.setItem(PROFILE_KEY,JSON.stringify(next));
+      }catch(_){toast('無法儲存設定，請確認瀏覽器儲存設定後再試。');return;}
+      profile=next;careerLevel=level;profileDraft=null;
+      if(old!==job||oldLevel!==level){listPositions.delete('career');careerQuiz=null;interpSession=null;interpGroupsDone.clear();dialogueIndex=0;careerTab=job==='general'?'general-path':'phrases';careerGroup='all';}
+      closeModal();render();
+      if(first){
+        const balance=toolCollectionSummary().balance;
+        if(balance>before)showWelcomeReward(balance-before,balance);
+        else toast('註冊完成！');
+      }
+      return;
+    }
     const form = event.target.closest('[data-global-search-modal-form]');
     if (!form) return;
     event.preventDefault();
@@ -4202,7 +4291,7 @@
     window.speechSynthesis.onvoiceschanged = refreshVoices;
   }
 
-  const countVisitOnReturn=()=>{if(!document.hidden&&recordGachaVisit())checkMilestoneReward();};
+  const countVisitOnReturn=()=>{if(document.hidden)return;const prior=gachaCoinBalance(state.toolCollection);if(recordGachaVisit())checkMilestoneReward(true,prior);};
   window.addEventListener('ctfe-radio-listened', () => {
     if(state.gachaMilestones.radio)return;
     const prior=gachaCoinBalance(state.toolCollection);
@@ -4213,8 +4302,9 @@
   document.addEventListener('visibilitychange',countVisitOnReturn);
   window.addEventListener('pageshow',countVisitOnReturn);
   // Credit a newly opened app once per Taiwan calendar day.
+  const openingBalance=gachaCoinBalance(state.toolCollection);
   recordGachaVisit();
-  checkMilestoneReward();
+  checkMilestoneReward(!!profile,openingBalance);
   window.RadioUI?.init?.();
   updateNetworkBadge();
   viewState.route = routeFromHash();
