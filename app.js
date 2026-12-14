@@ -360,7 +360,7 @@
   }
   function careerProfileHTML(){
     const c=profile&&CAREERS[profile.job];
-    return `<section class="career-home"><div><small>MY JAPANESE · 我的學習</small><h2>${profile?`${escapeHTML(profile.name)}，您好！`:'設定我的學習'}</h2><p>${c?`目前課程：${c.title}｜${CAREER_FLOOR_LABEL(profile.level)}｜${c.desc}`:'選擇想學的日語課程。'}</p></div><button class="button secondary small" type="button" data-action="edit-profile">${profile?'變更設定':'開始設定'}</button><button class="button primary" type="button" data-action="career-from-home" data-tab="phrases">${c?c.title:'職業日語'} →</button></section>`;
+    return `<section class="career-home"><div><small>MY JAPANESE · 我的學習</small><h2>${profile?`${escapeHTML(profile.name)}，您好！`:'設定我的學習'}</h2><p>${c?`目前課程：${c.title}｜${CAREER_FLOOR_LABEL(profile.level)}｜${c.desc}`:'選擇想學的日語課程。'}</p></div><button class="button secondary small" type="button" data-action="edit-profile">${profile?'變更設定':'開始設定'}</button><button class="button primary" type="button" data-action="career-from-home" data-tab="phrases">${c?c.title:'職業日語'} →</button><button class="button secondary small" type="button" data-action="jump-to-radio">收聽日語廣播</button></section>`;
   }
   function openProfile(first=false){
     const x=profile||profileDraft||{name:'',gender:'unspecified',job:'',level:'basic'};
@@ -621,7 +621,10 @@
     const pool=miniPools.get(scope)||[];
     const distinct=[...new Map(pool.map(e=>[e.zh,e])).values()];
     if(distinct.length<3)return;
-    const questions=shuffle(distinct).slice(0,3).map(e=>({e,options:shuffle([e.zh,...shuffle(distinct.filter(other=>other.zh!==e.zh)).slice(0,2).map(other=>other.zh)])}));
+    const questions=shuffle(distinct).slice(0,3).map(e=>{
+      const listen=visibleTranslationMatch(e.jp,e.zh);
+      return {e,listen,options:quizMeaningOptions(distinct,e,x=>x.zh,x=>x.jp,listen).slice(0,4)};
+    });
     const box=document.createElement('dialog');box.className='ctfe-mini-review';box.setAttribute('aria-labelledby','ctfeMiniTitle');
     const careerCoins=(scope==='career'||scope==='career-dialogue')&&Boolean(profile);
     const kind=scope==='career-dialogue'?'phrases':careerTab;
@@ -639,7 +642,7 @@
     if(finished&&reward)q.coinRewardPlayed=true;
     q.box.innerHTML=`<header><h2 id="ctfeMiniTitle" tabindex="-1"${finished&&q.coinReward?' aria-describedby="ctfeMiniReward"':''}>${q.heading}</h2><form method="dialog"><button class="button secondary small" type="submit" aria-label="關閉小練習">關閉 ×</button></form></header>
     ${finished?`<p>答對 ${q.correct} / ${q.questions.length} 題。</p>${q.coinReward?`<div id="ctfeMiniReward">${coinRewardMarkup(reward)}</div>`:''}<form method="dialog"><button class="button primary">回到教材</button></form>`:
-    `<p>第 ${q.index+1} / ${q.questions.length} 題 · 選出日語的意思</p>${q.coinKeys?'<p>每頁首次答對至少 2 道未計獎的題目，可獲得 300 枚扭蛋幣。</p>':''}<h3 lang="ja">${escapeHTML(item.e.jp)}</h3><div class="option-list">${item.options.map((x,i)=>`<button type="button" class="option-button ${q.selected!==null&&x===item.e.zh?'correct':q.selected===i?'wrong':''}" data-action="mini-answer" data-option="${i}" ${q.selected!==null?'disabled':''}>${escapeHTML(x)}</button>`).join('')}</div>
+    `<p>第 ${q.index+1} / ${q.questions.length} 題 · 選出日語的意思</p>${q.coinKeys?'<p>每頁首次答對至少 2 道未計獎的題目，可獲得 300 枚扭蛋幣。</p>':''}${item.listen?quizListeningPrompt(item.e):`<h3 lang="ja">${escapeHTML(item.e.jp)}</h3>`}<div class="option-list">${item.options.map((x,i)=>`<button type="button" class="option-button ${q.selected!==null&&x===item.e.zh?'correct':q.selected===i?'wrong':''}" data-action="mini-answer" data-option="${i}" ${q.selected!==null?'disabled':''}>${escapeHTML(x)}</button>`).join('')}</div>
     ${q.selected===null?'':`<p role="status">正確答案：${escapeHTML(item.e.zh)}</p><button class="button primary" type="button" data-action="mini-next">${q.index+1===q.questions.length?'看結果':'下一題 →'}</button>`}`}`;
   }
 
@@ -914,6 +917,10 @@
     const a=quizVisibleKey(jp),b=quizVisibleKey(zh);
     if(!a||!b)return false;
     if(a===b)return true;
+    // Shared multi-character wording can disclose the answer even in a long sentence.
+    const chunks=a.match(/\p{Script=Han}{2,}/gu)||[];
+    if(chunks.some(w=>[...w].slice(1).some((c,i)=>b.includes(w[i]+c))))return true;
+    if(/^\p{Script=Han}$/u.test(a)&&b.includes(a))return true;
     const hA=a.match(/\p{Script=Han}/gu)?.join('')||'',hB=b.match(/\p{Script=Han}/gu)?.join('')||'';
     if(!hA||!hB)return false;
     if(hA.length>=2&&hB.includes(hA)&&hA.length/a.length>=0.66&&hA.length/hB.length>=0.66)return true;
@@ -926,24 +933,33 @@
     const peers=listen&&quizContrastTerms.find(group=>group.includes(getter(item)));
     const allowed=pool.filter(x=>quizVisibleKey(getter(x))!==normalized
       && (!listen||!spoken||quizVisibleKey(x.reading||x.kana||'')!==spoken));
-    const ranked=listen?shuffle(allowed).sort((x,y)=>quizChoiceScore(item,y)-quizChoiceScore(item,x)):shuffle(allowed);
-    const seen=new Set([normalized]);
+    const ranked=shuffle(allowed).map(x=>[x,quizChoiceScore(item,x,getter,listen)]).sort((x,y)=>y[1]-x[1]).map(([x])=>x);
+    const answerParts=quizOptionParts(getter(item));
+    const seen=new Set([...answerParts,normalized]);
     const options=[getter(item)];
     for(const value of [...(peers||[]),...ranked.filter(x=>quizVisibleKey(promptGetter(x))!==quizVisibleKey(promptGetter(item))).map(getter)]){
       const key=quizVisibleKey(value);
-      if(!key||seen.has(key))continue;
-      seen.add(key);options.push(value);
+      const parts=quizOptionParts(value);
+      if(!key||seen.has(key)||parts.some(p=>seen.has(p)))continue;
+      parts.forEach(p=>seen.add(p));seen.add(key);options.push(value);
       if(options.length===4)break;
     }
     return shuffle(options);
   }
-  function quizChoiceScore(a,b){
-    const ar=quizVisibleKey(a.reading||a.kana||''),br=quizVisibleKey(b.reading||b.kana||'');
-    const az=[...quizVisibleKey(a.zh)],bz=quizVisibleKey(b.zh);
-    const same=[...new Set(az)].filter(c=>bz.includes(c)).length;
-    const prefix=ar.length&&br.length&&ar[0]===br[0]?2:0;
-    return same*4+prefix-Math.min(4,Math.abs((ar||a.jp||'').length-(br||b.jp||'').length))*0.5;
+  function quizOptionParts(value){
+    return String(value||'').split(/[／/；;]/u).map(quizVisibleKey).filter(Boolean);
   }
+  function quizChoiceScore(a,b,getter=x=>x.zh,listen=false){
+    const av=String(getter(a)||''),bv=String(getter(b)||'');
+    const ar=quizVisibleKey(a.reading||a.kana||''),br=quizVisibleKey(b.reading||b.kana||'');
+    const ac=quizVisibleKey(av),bc=quizVisibleKey(bv);
+    const pos=a.pos&&a.pos===b.pos?4:0;
+    const shape=(!/[？?]/.test(av)===!/[？?]/.test(bv)?3:0)+(!/[！!]/.test(av)===!/[！!]/.test(bv)?1:0);
+    const len=Math.min(12,Math.abs(ac.length-bc.length));
+    const same=[...new Set(ac)].filter(c=>bc.includes(c)).length;
+    return pos+shape+same*2-len+(listen&&ar&&br&&ar[0]===br[0]?3:0);
+  }
+
   function quizListeningPrompt(entry){
     const raw=entry.reading||entry.kana||'';
     const kana=/[ぁ-ゖァ-ヺ]/u.test(raw)&&!/[\p{Script=Han}A-Za-z]/u.test(raw)?katakanaToHiragana(raw):'';
@@ -1761,6 +1777,63 @@
     return {stats,passed,mastered,stars,sentenceStars,vocabStars,vocabSummary,coursePercent,quickTotal,quickDone,quickPercent,grammarTotal,grammarSeen,grammarPassed,grammarPercent,kanaTotal:kana.charTotal,kanaDone:kana.charDone,kanaRowsDone:kana.rowsDone,kanaRowsTotal:kana.rowsTotal,kanaScriptRowsDone:kana.scriptRowsDone,kanaPercent:kana.percent,kanaNextDone:kanaNext.done,kanaNextTotal:kanaNext.total,kanaLearningDone,kanaLearningTotal,kanaLearningPercent};
   }
 
+  // One durable receipt per Taipei date; never increments a shared counter.
+  const DAILY_LOGIN_PREFIX='ctfe-daily-open-v1:';
+  const DAILY_LOGIN_REWARD=1; // One existing reward unit is 100 displayed coins.
+  function dailyLoginCoinUnits(storage) {
+    try{
+      storage=storage||localStorage;
+      let n=0;
+      for(let i=0;i<storage.length;i++){
+        const key=storage.key(i);
+        if(key?.startsWith(DAILY_LOGIN_PREFIX)
+           && /^\d{4}-\d{2}-\d{2}$/.test(key.slice(DAILY_LOGIN_PREFIX.length))
+           && storage.getItem(key)==='1')n++;
+      }
+      return n*DAILY_LOGIN_REWARD;
+    }catch{return 0;}
+  }
+  function claimDailyLogin(day,storage) {
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(day))return false;
+    try{
+      storage=storage||localStorage;
+      const key=DAILY_LOGIN_PREFIX+day;
+      if(storage.getItem(key)==='1')return false;
+      storage.setItem(key,'1');
+      return storage.getItem(key)==='1';
+    }catch{return false;}
+  }
+  let dailyLoginShownDay='';
+  function awardDailyLogin() {
+    if(!profile||document.hidden)return;
+    const day=taipeiDay();
+    if(day===dailyLoginShownDay)return;
+    dailyLoginShownDay=day;
+    const claim=()=>{
+      if(!profile||document.hidden||day!==taipeiDay()){
+        if(dailyLoginShownDay===day)dailyLoginShownDay='';
+        return;
+      }
+      if(!claimDailyLogin(day))return;
+      refreshGachaHome(toolCollectionSummary());
+      const notify=()=>{
+        if(!document.hidden&&day===taipeiDay()){
+          showCoinReward(DAILY_LOGIN_REWARD,toolCollectionSummary().balance,'每日開啟獎勵');
+        }
+      };
+      if(welcomeDialog?.open)welcomeDialog.addEventListener('close',notify,{once:true});
+      else if(coinRewardRoot.firstElementChild)setTimeout(notify,coinNoticeDuration+100);
+      else notify();
+    };
+    // Locks suppress simultaneous notices where supported. Even without locks,
+    // both tabs can store only the same receipt, so the wallet counts it once.
+    if(navigator.locks?.request){
+      void navigator.locks.request('ctfe-daily-open-v1',claim).catch(()=>{
+        if(dailyLoginShownDay===day)dailyLoginShownDay='';
+      });
+    }else claim();
+  }
+
   function normalizeMilestones(raw) {
     const num = (value,max)=>Math.max(0,Math.min(max,Math.trunc(Number(value)||0)));
     const date=value=>typeof value==='string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) ? value : '';
@@ -1863,7 +1936,7 @@
     // New installs receive the starter draw at registration; older installs retain their existing credit.
     const starterViaWelcome=state.welcomeOwnsStarter||profile?.starterCreditIncluded===true;
     const rewardCoins=TOOL_COLLECTION.reduce((sum,t)=>sum+(ids.has(t.id)&&!(starterViaWelcome&&t.id==='ktc-spanner')?gachaCoinsFor(t):0),0);
-    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,(profile?.welcomeCoins===true?WELCOME_REWARD:0)+m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards)+state.manualUpdateClaims.filter(x=>x.extra).length)-draws*GACHA_COST);
+    return Math.max(0,Math.min(TOOL_COLLECTION.length*GACHA_COST,(profile?.welcomeCoins===true?WELCOME_REWARD:0)+m.studyDays+m.firstModes.length+(state.hiddenCoins?.length||0)+rewardCoins+careerCoinValue(state.careerCoinRewards)+state.manualUpdateClaims.filter(x=>x.extra).length)+dailyLoginCoinUnits()-draws*GACHA_COST);
   }
   function achievementCounts(progress) {
     const saved=readKanaModuleProgress();
@@ -1998,6 +2071,9 @@
     const focus=panel.querySelector(`[data-action="owned-tool-step"][data-step="${step}"]:not(:disabled)`)||panel.querySelector('[data-action="owned-tool-step"]:not(:disabled)');
     focus?.focus({preventScroll:true});
   }
+  function gachaLifetimeCoins(collection) {
+    return Math.round((collection.balance+collection.unlocked.length*GACHA_COST)*COINS_PER_REWARD_UNIT)/COINS_PER_REWARD_UNIT;
+  }
   function gachaHTML(collection,revealed,freshDraw=false){
     const pending=!!state.toolCollection.reveal;
     const done=collection.unlocked.length===collection.total;
@@ -2010,7 +2086,7 @@
       <circle cx="90" cy="154" r="18" fill="url(#g86Steel)" stroke="#36514a" stroke-width="2"/><g class="gacha-machine-handle"><g transform="rotate(-27 90 154)"><path d="M77 154h26" stroke="#304b43" stroke-width="8" stroke-linecap="round"/><path d="M77 151h26" stroke="#f5f5de" stroke-width="3" stroke-linecap="round"/><circle cx="104" cy="154" r="4.5" fill="#a74531" stroke="#f8c87e"/></g></g><rect x="74" y="184" width="32" height="12" rx="4" fill="#19312b" stroke="#f3c57d"/><path d="M80 190h20" stroke="#061c18" stroke-width="3" stroke-linecap="round"/></svg>
       ${pending?'<div class="gacha-capsule gacha-capsule-v86"><span></span></div>':''}
       </div><span class="gacha-machine-lights"><i></i><i></i></span></div>
-      <div class="gacha-copy"><h3>日本工具扭蛋</h3><p id="toolboxModalDescription">集滿 ${coinDisplay(GACHA_COST)} 枚扭蛋幣就能抽 1 次，角色不會重複。</p><strong class="gacha-credit" data-gacha-credit>扭蛋幣 ${coinDisplay(collection.balance)} 枚</strong><p class="gacha-balance" data-gacha-balance>${gachaHomeGoal(collection)}</p>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次已保留。</p>`:''}<div class="gacha-collection-count">已收藏 ${Math.max(0,collection.unlocked.length-(pending?1:0))} / ${collection.total}</div>
+      <div class="gacha-copy"><h3>日本工具扭蛋</h3><p id="toolboxModalDescription">集滿 ${coinDisplay(GACHA_COST)} 枚扭蛋幣就能抽 1 次，角色不會重複。</p><strong class="gacha-credit" data-gacha-credit>可用扭蛋幣 ${coinDisplay(collection.balance)} 枚</strong><p class="gacha-balance">累計獲得（含已使用）：<strong data-gacha-lifetime>${coinDisplay(gachaLifetimeCoins(collection))}</strong> 枚</p><p class="gacha-balance" data-gacha-balance>${gachaHomeGoal(collection)}</p>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次已保留。</p>`:''}<div class="gacha-collection-count">已收藏 ${Math.max(0,collection.unlocked.length-(pending?1:0))} / ${collection.total}</div>
       ${pending?`<button type="button" class="button primary" data-action="gacha-reveal">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><i class="ctfe-prize-beam"></i><i class="ctfe-prize-ring"></i><div class="gacha-prize-figure">${toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="ctfe-gacha-confetti">${Array.from({length:24},(_,i)=>{const angle=(i*137.508)*Math.PI/180;const radius=90+(i*23)%58;return `<i style="--dx:${Math.round(Math.cos(angle)*radius)}px;--dy:${Math.round(Math.sin(angle)*radius)}px;--rot:${(i%2?-1:1)*(135+(i*27)%240)}deg;--wait:${(i%7)*19}ms;--col:${['#f1b93e','#ffe49d','#45a8a0','#dd7b47','#ffe082','#6999d0'][i%6]}"></i>`;}).join('')}</span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>恭喜！獲得新工具</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4>${TOOL_STUDIO[revealed.type]?`<strong class="tool-studio-name">${escapeHTML(TOOL_STUDIO[revealed.type].nick)}</strong>${studioMakerLine(revealed)}`:''}<span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
       ${!pending?`<button class="button primary" data-action="gacha-draw" ${collection.available?'':'disabled'}>${done?'已集滿全部工具':collection.available?`用 ${coinDisplay(GACHA_COST)} 枚扭蛋幣抽 1 次`:collection.banked?'抽獎機會已保留':'扭蛋幣不足'}</button>`:''}
       ${done&&!pending?'<div class="gacha-complete" role="status">🏆 日本工具收藏・全制霸紀念章</div>':''}</div></section>`;
@@ -2113,7 +2189,9 @@
     const careerBalance=$('[data-career-coin-balance]');
     if(careerBalance)careerBalance.textContent=`扭蛋幣 ${coinDisplay(c.balance)} 枚`;
     const credit=$('[data-gacha-credit]');
-    if(credit)credit.textContent=`扭蛋幣 ${coinDisplay(c.balance)} 枚`;
+    if(credit)credit.textContent=`可用扭蛋幣 ${coinDisplay(c.balance)} 枚`;
+    const lifetime=$('[data-gacha-lifetime]');
+    if(lifetime)lifetime.textContent=coinDisplay(gachaLifetimeCoins(c));
     const balance=$('[data-gacha-balance]');
     if(balance)balance.textContent=gachaHomeGoal(c);
     const draw=$('#toolboxModal [data-action="gacha-draw"]');
@@ -2330,8 +2408,6 @@
           <button class="button primary kana-first-action" type="button" data-route="writing">${kana.rowsDone || kana.charDone ? '繼續練習' : '開始練習'} →</button>
         </section>
 
-        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>日本流行音樂、爵士樂與日語新聞。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
-
         <section class="stats-grid" aria-label="學習進度">
           <div class="stat-card"><div class="stat-label">已學項目</div><div class="stat-value">${studied}<small>/ ${allItems.length}</small></div></div>
           <div class="stat-card"><div class="stat-label">合格課程</div><div class="stat-value">${passed}<small>/ ${DATA.lessons.length}</small></div></div>
@@ -2384,6 +2460,8 @@
           <button class="button primary toolbox-open-button" type="button" data-action="open-toolbox" aria-haspopup="dialog" aria-controls="toolboxModal">${availableFestivalGifts().length?'拆節日禮物 →':'查看工具箱 →'}</button>
         </section>
         <section class="ctfe-latest-tool" aria-labelledby="ctfeLatestToolTitle">${latestToolCardHTML()}</section>
+
+        ${window.RadioUI?.homeCardMarkup?.() || `<section class="radio-home-card" data-radio-home aria-labelledby="radioHomeTitle"><div class="radio-home-heading"><div class="radio-home-symbol" aria-hidden="true"><span>ON</span><b>♫</b></div><div class="radio-home-title"><span>JAPANESE RADIO · 日語廣播</span><h2 id="radioHomeTitle">線上廣播 <small>Radio</small></h2><p>日本流行音樂、爵士樂與日語新聞。</p></div><button type="button" class="radio-home-play" data-radio-action="toggle"><span aria-hidden="true">▶</span><b>播放電台</b></button></div></section>`}
       </div>`;
     window.CTFEHomePhotos?.mount(main.querySelector('.japanese-editorial-hero'));
   }
@@ -3038,7 +3116,7 @@
             <section class="grammar-point-card"><strong>${escapeHTML(g.titleZh)}</strong><p>${escapeHTML(g.easyZh)}</p>${g.tipZh ? `<small>${escapeHTML(g.tipZh)}</small>` : ''}</section>
             <section class="grammar-point-example"><span>例句</span><b>${learnerText(grammarExampleEntry(g),true)}</b><p>${escapeHTML(g.exampleZh || '')}</p>${applicationAudio(g.exampleJp)}${renderApplicationBreakdown(g.exampleJp)}</section>
             ${renderApplicationExamples(g.id)}
-            <section class="grammar-practice-actions"><div><strong>${grammarStat.passed ? '✓ 已通過' : '理解後馬上確認'}</strong><small>3題練習最高 ${grammarStat.practiceBest}%・8題測驗最高 ${grammarStat.testBest}%</small></div><div class="result-actions"><button class="button secondary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="practice">3題練習</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="test">8題測驗</button></div></section>
+            <section class="grammar-practice-actions"><div><strong>${grammarStat.passed ? '✓ 已通過' : '理解後馬上確認'}</strong><small>練習最高 ${grammarStat.practiceBest}%・測驗最高 ${grammarStat.testBest}%</small></div><div class="result-actions"><button class="button secondary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="practice">3題練習</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="test">測驗</button></div></section>
             <button class="button secondary block" type="button" data-action="open-grammar-guide">查看全部 ${DATA.grammarRules.length} 個文法重點</button>
           </div>
         </section>
@@ -3080,21 +3158,20 @@
   }
 
   function buildQuickPhraseQuiz(card) {
-    const items = shuffle(card.items || []);
-    const modes = shuffle([...Array(5).fill('meaning'), ...Array(5).fill('japanese'), ...Array(5).fill('reply'), ...Array(5).fill('listening')]);
-    return items.map((item, index) => {
-      const type = ['meaning','japanese'].includes(modes[index])&&visibleTranslationMatch(item.jp,item.zh)?'listening':modes[index];
-      const getter = type === 'japanese' ? x => x.jp : type === 'reply' ? x => x.replyJp : x => x.zh;
-      const promptGetter = type === 'japanese' ? x => x.zh : x => x.jp;
-      const distractors = sampleDistractors(card.items, item, 3, getter, promptGetter);
-      return {
-        itemId:item.id,
-        type,
-        prompt:type === 'japanese' ? item.zh : item.jp,
-        answer:getter(item),
-        options:type==='listening'?quizMeaningOptions(card.items,item,getter,promptGetter,true):shuffle([item, ...distractors]).map(getter),
-        selected:null
-      };
+    const items=shuffle(card.items||[]);
+    const modes=shuffle([...Array(5).fill('meaning'),...Array(5).fill('japanese'),...Array(5).fill('reply'),...Array(5).fill('listening')]);
+    const replies=items.map(x=>({jp:x.replyJp,reading:x.replyReading,zh:x.replyZh}));
+    return items.map((item,index)=>{
+      const mode=modes[index]||'meaning';
+      if(mode==='reply'&&item.replyJp&&item.replyZh){
+        const e={jp:item.replyJp,reading:item.replyReading,zh:item.replyZh};
+        const options=quizMeaningOptions(replies,e,x=>x.zh,x=>x.jp,true);
+        if(options.length===4)return {itemId:item.id,type:'reply-listening',entry:e,prompt:item.jp,answer:e.zh,options,selected:null};
+      }
+      const type=mode==='listening'||visibleTranslationMatch(item.jp,item.zh)?'listening':mode==='japanese'?'japanese':'meaning';
+      const getter=type==='japanese'?x=>x.jp:x=>x.zh;
+      const promptGetter=type==='japanese'?x=>x.zh:x=>x.jp;
+      return {itemId:item.id,type,prompt:promptGetter(item),answer:getter(item),options:quizMeaningOptions(card.items,item,getter,promptGetter,type==='listening'),selected:null};
     });
   }
 
@@ -3113,14 +3190,16 @@
     if (session.finished) return renderQuickPhraseQuizResult();
     const question = session.questions[session.index];
     const item = card.items.find(candidate => candidate.id === question.itemId);
-    const prompt = question.type === 'listening'
-      ? quizListeningPrompt(item)
-      : `<div class="quiz-word">${question.type==='japanese'?escapeHTML(question.prompt):knownLearnerText(question.prompt)}</div><small>${question.type === 'japanese' ? '選擇日語' : question.type === 'reply' ? '選擇最自然的回覆' : '選擇繁體中文意思'}</small>`;
+    const entry=question.entry||item;
+    const prompt = question.type==='reply-listening'
+      ? `<div class="quiz-word">${knownLearnerText(question.prompt)}</div><small>聽對方怎麼回，再選回覆的意思</small>${quizListeningPrompt(entry)}`
+      : question.type === 'listening' ? quizListeningPrompt(entry) :
+ `<div class="quiz-word">${question.type==='japanese'?escapeHTML(question.prompt):knownLearnerText(question.prompt)}</div><small>${question.type === 'japanese' ? '選擇日語' : question.type === 'reply' ? '選擇最自然的回覆' : '選擇繁體中文意思'}</small>`;
     modalRoot.innerHTML = `<div class="modal-backdrop" data-action="close-modal"><section class="modal quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quickQuizTitle" data-modal-panel>
       <header class="modal-header"><button class="modal-close" type="button" data-action="quit-quick-quiz" aria-label="離開小測驗">×</button><div><h2 id="quickQuizTitle">${escapeHTML(card.titleZh)}・小測驗</h2><small>${session.index + 1} / ${session.questions.length}</small></div></header>
       <div class="modal-body"><div class="quiz-progress">${progressBar((session.index + 1) / Math.max(1,session.questions.length) * 100)}</div><div class="quiz-prompt">${prompt}</div>
       <div class="option-list">${question.options.map((option,index) => { let cls=''; if(question.selected!==null){if(option===question.answer)cls='correct';else if(index===question.selected)cls='wrong';} return `<button type="button" class="option-button ${cls}" data-action="quick-quiz-answer" data-index="${index}" ${question.selected!==null?'disabled':''}>${['japanese','reply'].includes(question.type)?knownLearnerText(option):escapeHTML(option)}</button>`; }).join('')}</div>
-      ${question.selected!==null ? `<div class="feedback-box ${question.options[question.selected]===question.answer?'correct':'wrong'}"><strong>${learnerText(item,true)}</strong><br><span>${escapeHTML(item.zh)}</span></div><div class="quiz-next"><button class="button primary" type="button" data-action="quick-quiz-next">${session.index===session.questions.length-1?'查看結果':'下一題 →'}</button></div>` : ''}</div></section></div>`;
+      ${question.selected!==null ? `<div class="feedback-box ${question.options[question.selected]===question.answer?'correct':'wrong'}"><strong>${learnerText(entry,true)}</strong><br><span>${escapeHTML(entry.zh)}</span></div><div class="quiz-next"><button class="button primary" type="button" data-action="quick-quiz-next">${session.index===session.questions.length-1?'查看結果':'下一題 →'}</button></div>` : ''}</div></section></div>`;
     document.body.style.overflow = 'hidden';
   }
 
@@ -3168,25 +3247,30 @@
   }
 
   function buildGrammarQuiz(grammarId, mode) {
-    const rules = DATA.grammarRules || [];
-    const rule = rules.find(item => item.id === grammarId);
-    if (!rule) return [];
-    const types = mode === 'practice'
-      ? shuffle(['meaning','japanese','pattern','usage']).slice(0, 3)
-      : shuffle(['meaning','japanese','pattern','usage','meaning','japanese','pattern','usage']);
-    return types.map(mode => {
-      const type=['meaning','japanese'].includes(mode)&&visibleTranslationMatch(rule.exampleJp,rule.exampleZh)?'listening':mode;
-      const values = grammarQuestionValues(rule, type);
-      const distractors = sampleDistractors(rules, rule, 3, values.getter);
-      return {
-        grammarId,
-        type,
-        prompt:values.prompt,
-        answer:values.answer,
-        options:shuffle([rule, ...distractors]).map(values.getter),
-        selected:null
-      };
-    });
+    const rules=DATA.grammarRules||[], rule=rules.find(x=>x.id===grammarId);
+    if(!rule)return [];
+    const original=grammarExampleEntry(rule);
+    const examples=[{...original,jp:rule.exampleJp,zh:rule.exampleZh},
+      ...(APPLICATION.basic?.[grammarId]||[]),...(APPLICATION.examples?.[grammarId]||[])];
+    const screened=[],identities=new Set();
+    for(const e of examples){
+      if(!e.jp||!e.zh)continue;
+      const key=quizVisibleKey(e.jp);
+      if(!key||identities.has(key))continue;
+      identities.add(key);screened.push(e);
+    }
+    const examplePool=[...screened,...rules.filter(r=>r.id!==grammarId).map(r=>({jp:r.exampleJp,zh:r.exampleZh}))];
+    const questions=[];
+    const values=grammarQuestionValues(rule,'usage');
+    const concept=quizMeaningOptions(rules,rule,values.getter,x=>x.pattern);
+    if(concept.length===4&&!rule.easyZh.includes(rule.pattern))questions.push({grammarId,type:'usage',prompt:values.prompt,answer:values.answer,options:concept,selected:null});
+    for(const e of shuffle(screened)){
+      if(questions.length>=(mode==='practice'?3:8))break;
+      const listen=visibleTranslationMatch(e.jp,e.zh);
+      const options=quizMeaningOptions(examplePool,e,x=>x.zh,x=>x.jp,listen);
+      if(options.length===4)questions.push({grammarId,type:listen?'listening':'meaning',entry:e,prompt:e.jp,answer:e.zh,options,selected:null});
+    }
+    return questions;
   }
 
   function startGrammarQuiz(grammarId, mode='practice') {
@@ -3215,13 +3299,13 @@
     const total = session.questions.length;
     const labels = { meaning:'例句意思', japanese:'中文選日語', pattern:'用法選形式', usage:'形式選用法', listening:'聽例句' };
     const prompt = question.type==='listening'
-      ? quizListeningPrompt(grammarExampleEntry(grammar))
-      : `<div class="quiz-word">${['meaning','usage'].includes(question.type)?grammarQuizText(question.prompt,question.type):escapeHTML(question.prompt)}</div>`;
+      ? quizListeningPrompt(question.entry)
+      : `<div class="quiz-word">${question.entry?learnerText(question.entry,true):grammarQuizText(question.prompt,question.type)}</div>`;
     modalRoot.innerHTML = `<div class="modal-backdrop" data-action="close-modal"><section class="modal quiz-modal" role="dialog" aria-modal="true" aria-labelledby="grammarQuizTitle" data-modal-panel>
       <header class="modal-header"><button class="modal-close" type="button" data-action="quit-grammar-quiz" aria-label="離開文法練習">×</button><div><h2 id="grammarQuizTitle">${escapeHTML(grammar.titleZh)}・${session.mode==='test'?'合格測驗':'練習'}</h2><small>${session.index + 1} / ${total}</small></div></header>
       <div class="modal-body"><div class="quiz-progress">${progressBar((session.index + 1) / total * 100)}</div><span class="question-type">${labels[question.type]}</span><div class="quiz-prompt">${prompt}</div>
       <div class="option-list">${question.options.map((option,index) => { let cls=''; if(question.selected!==null){if(option===question.answer)cls='correct';else if(index===question.selected)cls='wrong';else cls='dim';} return `<button type="button" class="option-button ${cls}" data-action="grammar-quiz-answer" data-index="${index}" ${question.selected!==null?'disabled':''}>${['japanese','pattern'].includes(question.type)?grammarQuizText(option,question.type):escapeHTML(option)}</button>`; }).join('')}</div>
-      ${question.selected!==null ? `<div class="feedback-box ${question.options[question.selected]===question.answer?'correct':'wrong'}"><strong>${escapeHTML(grammar.pattern)}</strong><br><span>${escapeHTML(grammar.easyZh)}</span><br><small>${learnerText(grammarExampleEntry(grammar),true)}｜${escapeHTML(grammar.exampleZh)}</small></div><div class="quiz-next"><button class="button primary" type="button" data-action="grammar-quiz-next">${session.index===total-1?'查看結果':'下一題 →'}</button></div>` : ''}</div></section></div>`;
+      ${question.selected!==null ? `<div class="feedback-box ${question.options[question.selected]===question.answer?'correct':'wrong'}">${question.entry?`<strong>${learnerText(question.entry,true)}</strong><br><span>${escapeHTML(question.entry.zh)}</span>`:`<strong>${escapeHTML(grammar.pattern)}</strong><br><span>${escapeHTML(grammar.easyZh)}</span>`}</div><div class="quiz-next"><button class="button primary" type="button" data-action="grammar-quiz-next">${session.index===total-1?'查看結果':'下一題 →'}</button></div>` : ''}</div></section></div>`;
     document.body.style.overflow = 'hidden';
   }
 
@@ -3268,9 +3352,9 @@
     const heading = isTest ? (passed ? '✓ 合格' : '再複習一次') : '練習完成';
     const resultClass = !isTest || passed ? 'pass' : 'fail';
     const note = isTest
-      ? (passed ? '已將這個文法重點記錄為通過。' : '8題中答對6題以上即可合格。答錯的文法已加入複習。')
-      : '已確認目前的理解。接著進行8題合格測驗吧。';
-    modalRoot.innerHTML = `<div class="modal-backdrop" data-action="close-modal"><section class="modal quiz-modal" role="dialog" aria-modal="true" data-modal-panel><header class="modal-header"><h2>文法・${isTest?'測驗':'練習'}結果</h2><button class="modal-close" type="button" data-action="close-modal" aria-label="關閉">×</button></header><div class="modal-body"><div class="result-score ${resultClass}"><strong>${percent}%</strong><span>${heading}</span></div><p class="result-note">${escapeHTML(note)}</p><div class="result-actions">${isTest ? `<button class="button secondary" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">再測一次</button>` : `<button class="button primary" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">進行8題測驗</button>`}<button class="button ${isTest?'primary':'secondary'}" type="button" data-action="open-grammar-point" data-grammar="${escapeHTML(grammar.id)}">回到文法</button></div></div></section></div>`;
+      ? (passed ? '已將這個文法重點記錄為通過。' : '答對至少四分之三即可合格。答錯的文法已加入複習。')
+      : '已確認目前的理解。接著進行合格測驗吧。';
+    modalRoot.innerHTML = `<div class="modal-backdrop" data-action="close-modal"><section class="modal quiz-modal" role="dialog" aria-modal="true" data-modal-panel><header class="modal-header"><h2>文法・${isTest?'測驗':'練習'}結果</h2><button class="modal-close" type="button" data-action="close-modal" aria-label="關閉">×</button></header><div class="modal-body"><div class="result-score ${resultClass}"><strong>${percent}%</strong><span>${heading}</span></div><p class="result-note">${escapeHTML(note)}</p><div class="result-actions">${isTest ? `<button class="button secondary" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">再測一次</button>` : `<button class="button primary" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">進行測驗</button>`}<button class="button ${isTest?'primary':'secondary'}" type="button" data-action="open-grammar-point" data-grammar="${escapeHTML(grammar.id)}">回到文法</button></div></div></section></div>`;
     modalRoot.querySelector('[data-modal-panel] .modal-body')?.insertAdjacentHTML('beforeend',cheerResult(session,session.score,session.questions.length));
   }
 
@@ -3279,8 +3363,8 @@
     modalRoot.innerHTML = `
       <div class="modal-backdrop" data-action="close-modal"><section class="modal wide-modal" role="dialog" aria-modal="true" data-modal-panel>
         <header class="modal-header"><h2>文法指南｜${rules.length} 個重點</h2><button class="modal-close" type="button" data-action="close-modal">×</button></header>
-        <div class="modal-body"><p class="guide-lead">先練 3 題。測驗 8 題答對 6 題即通過。</p>
-          ${studyList('grammar',rules,(g,i)=>{const stat=getGrammarStat(g.id);return `<article class="grammar-guide-item"><div class="quick-num">${i+1}</div><div><div class="module-head"><strong>${escapeHTML(g.titleZh)}</strong><span class="status-pill ${stat.passed?'passed':'studying'}">${stat.passed?'✓ 已通過':`最高 ${stat.testBest}%`}</span></div><p>${escapeHTML(g.easyZh)}</p>${g.tipZh?`<small>${escapeHTML(g.tipZh)}</small>`:''}<div class="grammar-example"><b>${learnerText(grammarExampleEntry(g),true)}</b><span>${escapeHTML(g.exampleZh)}</span>${applicationAudio(g.exampleJp)}</div><div class="result-actions"><button class="button secondary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="practice">3題練習</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="test">8題測驗</button></div></div></article>`;},'grammar-guide-list',true)}
+        <div class="modal-body"><p class="guide-lead">先做短練習。測驗依可用例句出題，答對至少四分之三即通過。</p>
+          ${studyList('grammar',rules,(g,i)=>{const stat=getGrammarStat(g.id);return `<article class="grammar-guide-item"><div class="quick-num">${i+1}</div><div><div class="module-head"><strong>${escapeHTML(g.titleZh)}</strong><span class="status-pill ${stat.passed?'passed':'studying'}">${stat.passed?'✓ 已通過':`最高 ${stat.testBest}%`}</span></div><p>${escapeHTML(g.easyZh)}</p>${g.tipZh?`<small>${escapeHTML(g.tipZh)}</small>`:''}<div class="grammar-example"><b>${learnerText(grammarExampleEntry(g),true)}</b><span>${escapeHTML(g.exampleZh)}</span>${applicationAudio(g.exampleJp)}</div><div class="result-actions"><button class="button secondary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="practice">3題練習</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(g.id)}" data-mode="test">測驗</button></div></div></article>`;},'grammar-guide-list',true)}
         </div></section></div>`;
     document.body.style.overflow = 'hidden';
   }
@@ -3291,29 +3375,99 @@
       <div class="form-row"><div class="form-label">${escapeHTML(form.label)}</div><div class="form-jp">${form.reading?learnerText(form,true):knownLearnerText(form.jp)}</div>${state.settings.showChinese?`<div class="form-zh">${escapeHTML(form.zh)}</div>`:''}</div>`).join('')}</div></section>`;
   }
 
+  // Kana shown in the prompt must fit every option, not just the answer.
+  const quizReadingContrasts = Object.freeze({
+    '眠いです': ['だるいです','おもいです','ぬるいです']
+  });
+  let quizReadingGroups;
+  function quizReadingKana(value) {
+    return katakanaToHiragana(String(value||'').normalize('NFKC')
+      .replace(/[\s。、，,.！？!?「」『』（）()]/gu,''));
+  }
+  function quizReadingParts(item) {
+    const jp=quizReadingKana(item.jp), reading=quizReadingKana(item.reading);
+    if(!/^[\p{Script=Han}々\p{Script=Hiragana}ー]+$/u.test(jp)
+       || !/^[\p{Script=Hiragana}ー]+$/u.test(reading))return null;
+    const signature=jp.replace(/[\p{Script=Han}々]+/gu,'#');
+    if(!signature.includes('#'))return null;
+    const shape=new RegExp('^'+signature.replace(/#/g,'([ぁ-ゖー]+?)')+'$','u');
+    const hit=shape.exec(reading);
+    if(!hit)return null;
+    return {signature,shape,reading,jp,hidden:hit.slice(1).join(''),level:item.level,pos:item.pos};
+  }
+  function quizReadingOptions(item,pool) {
+    const p=quizReadingParts(item);
+    if(!p)return null;
+    if(!quizReadingGroups){
+      quizReadingGroups=new Map();
+      for(const entry of allItems){
+        const part=quizReadingParts(entry);
+        if(!part)continue;
+        if(!quizReadingGroups.has(part.signature))quizReadingGroups.set(part.signature,[]);
+        quizReadingGroups.get(part.signature).push(part);
+      }
+    }
+    const group=quizReadingGroups.get(p.signature)||[];
+    const own=new Set(group.filter(q=>q.jp===p.jp).map(q=>q.reading));
+    own.add(p.reading);
+    const local=new Set(pool.map(q=>quizReadingKana(q.jp)));
+    function rank(q) {
+      const lengthGap=Math.abs(p.hidden.length-q.hidden.length);
+      let overlap=0;
+      for(let i=0;i<Math.min(p.hidden.length,q.hidden.length);i++)if(p.hidden[i]===q.hidden[i])overlap++;
+      return -4*lengthGap+2*overlap+Number(Boolean(p.pos&&p.pos===q.pos))+Number(Boolean(p.level&&p.level===q.level))+Number(local.has(q.jp));
+    }
+    const possible=shuffle(group.filter(q=>q.jp!==p.jp&&Math.abs(p.hidden.length-q.hidden.length)<=1))
+      .sort((a,b)=>rank(b)-rank(a));
+    const options=[p.reading], used=new Set(own);
+    for(const value of [...(quizReadingContrasts[p.jp]||[]), ...possible.map(q=>q.reading)]){
+      if(used.has(value)||!p.shape.test(value))continue;
+      options.push(value);used.add(value);
+      if(options.length===4)return {correct:p.reading,options:shuffle(options)};
+    }
+    return null;
+  }
+
+  // Reserve at most one reading question per five-item set, where valid options exist.
+  function buildLessonQuizQuestions(items,pool) {
+    let readingSlots=1;
+    const selected=new Map();
+    for(const item of shuffle(items)){
+      if(!readingSlots)break;
+      const reading=quizReadingOptions(item,pool);
+      if(!reading)continue;
+      selected.set(item.id,{itemId:item.id,type:'reading',...reading,selected:null});
+      readingSlots--;
+    }
+    const other=shuffle(['meaning','japanese','meaning','japanese','meaning']);
+    return items.map(item=>selected.get(item.id)||buildQuestion(item,other.shift(),pool));
+  }
+
   function startQuiz(lessonId, rawSessionIndex = 0) {
     const lesson = lessonMap.get(lessonId);
     if (!lesson) return;
     const sessionIndex = Math.max(0, Math.min(3, Number(rawSessionIndex || 0)));
     const pool = lesson.items.slice(sessionIndex * 5, sessionIndex * 5 + 5);
     const items = shuffle(pool);
-    const types = shuffle(['meaning','reading','japanese','reading','meaning']);
-    const questions = items.map((item, idx) => buildQuestion(item, types[idx], lesson.items));
+    const questions = buildLessonQuizQuestions(items,lesson.items);
     viewState.quiz = { lessonId, sessionIndex, questions, index: 0, score: 0, answered: false, wrong: [] };
     setRoute({ name: 'quiz', lessonId });
   }
 
   function buildQuestion(item, type, pool) {
-    if(type!=='reading'&&visibleTranslationMatch(item.jp,item.zh)) {
+    if(type==='reading'){
+      const reading=quizReadingOptions(item,pool);
+      if(reading)return {itemId:item.id,type,...reading,selected:null};
+      type='meaning';
+    }
+    if(visibleTranslationMatch(item.jp,item.zh)) {
       return {itemId:item.id,type:'listening',options:quizMeaningOptions(pool,item,x=>x.zh,x=>x.jp,true),correct:item.zh,selected:null};
     }
     let getter;
-    if (type === 'reading') getter = x => x.reading;
-    else if (type === 'japanese') getter = x => x.jp;
+    if (type === 'japanese') getter = x => x.jp;
     else getter = x => x.zh;
     const promptGetter = type === 'japanese' ? x => x.zh : x => x.jp;
-    const distractors = sampleDistractors(pool, item, 3, getter, promptGetter);
-    const options = shuffle([item, ...distractors]).map(getter);
+    const options=quizMeaningOptions(pool,item,getter,promptGetter);
     return { itemId: item.id, type, options, correct: getter(item), selected: null };
   }
 
@@ -3323,8 +3477,7 @@
       if (!lesson) { setRoute({ name: 'home' }, { replace: true }); return; }
       const sessionIndex = Math.floor(Math.max(0, Math.min(19, getLessonStat(lessonId).lastIndex || 0)) / 5);
       const items = shuffle(lesson.items.slice(sessionIndex * 5, sessionIndex * 5 + 5));
-      const types = shuffle(['meaning','reading','japanese','reading','meaning']);
-      viewState.quiz = { lessonId, sessionIndex, questions: items.map((item, idx) => buildQuestion(item, types[idx], lesson.items)), index: 0, score: 0, answered: false, wrong: [] };
+      viewState.quiz = { lessonId, sessionIndex, questions: buildLessonQuizQuestions(items,lesson.items), index: 0, score: 0, answered: false, wrong: [] };
     }
     const session = viewState.quiz;
     if (session.finished) { renderQuizResult(); return; }
@@ -3379,6 +3532,7 @@
     return `<div class="feedback-box ${correct ? 'correct' : 'wrong'}">
       ${correct ? '答對了！' : `正確答案：${escapeHTML(question.correct)}`}<br>
       <span>${learnerText(item,true)}｜${escapeHTML(item.zh)}</span>
+      ${question.type==='reading'?applicationAudio(question.correct,'聽正確讀音'):''}
     </div>`;
   }
 
@@ -3454,14 +3608,15 @@
   }
 
   function startReadingDrill() {
-    const candidates = allItems.filter(item => /[\u3400-\u9fff]/u.test(item.jp));
-    const chosen = shuffle(candidates).slice(0, 10);
+    const questions=[];
+    for(const item of shuffle(allItems)){
+      const reading=quizReadingOptions(item,[]);
+      if(reading)questions.push({itemId:item.id,...reading,selected:null});
+      if(questions.length===10)break;
+    }
+    if(!questions.length)return;
     viewState.reading = {
-      questions: chosen.map(item => {
-        const distractors = sampleDistractors(candidates, item, 3, x => x.reading, x => x.jp);
-        const options = shuffle([item, ...distractors]).map(x => x.reading);
-        return { itemId: item.id, options, correct: item.reading, selected: null };
-      }),
+      questions,
       index: 0, score: 0, wrong: [], finished: false
     };
     renderReading();
@@ -3503,7 +3658,7 @@
         <div class="page">
           <section class="result-card">
             <div class="result-badge">讀</div><h1>讀音特訓完成</h1><div class="result-score">${percent}%</div>${cheerResult(session,session.score,session.questions.length)}
-            <p>10 題中答對 ${session.score} 題。${session.wrong.length ? '錯題已加入複習。' : '全部答對！'}</p>
+            <p>${session.questions.length} 題中答對 ${session.score} 題。${session.wrong.length ? '錯題已加入複習。' : '全部答對！'}</p>
             <div class="result-actions"><button class="button primary" type="button" data-action="start-reading">再挑戰</button><button class="button secondary" type="button" data-route="review">查看複習</button></div>
           </section>
         </div>`;
@@ -3513,9 +3668,9 @@
     const item = itemMap.get(q.itemId);
     main.innerHTML = `
       <div class="page">
-        <section class="feature-hero"><h1>漢字讀音特訓</h1><p>第 ${session.index + 1} / 10 題｜目前答對 ${session.score} 題</p></section>
+        <section class="feature-hero"><h1>漢字讀音特訓</h1><p>第 ${session.index + 1} / ${session.questions.length} 題｜目前答對 ${session.score} 題</p></section>
         <article class="reading-card">
-          <div class="progress-track"><div class="progress-bar" style="width:${session.index / 10 * 100}%"></div></div>
+          <div class="progress-track"><div class="progress-bar" style="width:${session.index / session.questions.length * 100}%"></div></div>
           <div class="reading-question"><div><div class="small-note">讀音是什麼？</div><div class="kanji-only">${escapeHTML(item.jp)}</div></div></div>
           <div class="option-list">${q.options.map((option, idx) => {
             let cls = '';
@@ -3526,7 +3681,7 @@
             }
             return `<button class="option-button ${cls}" type="button" data-action="reading-answer" data-index="${idx}" ${q.selected !== null ? 'disabled' : ''}>${escapeHTML(option)}</button>`;
           }).join('')}</div>
-          ${q.selected !== null ? `<div class="reading-result"><strong>${escapeHTML(item.jp)}（${escapeHTML(item.reading)}）</strong><br>${state.settings.showRomajiHelp&&item.romaji?`${escapeHTML(item.romaji)}｜`:''}${escapeHTML(item.zh)}<br></div><div class="quiz-next"><button class="button primary" type="button" data-action="reading-next">${session.index === 9 ? '查看結果' : '下一題 →'}</button></div>` : ''}
+          ${q.selected !== null ? `<div class="reading-result"><strong>${escapeHTML(item.jp)}（${escapeHTML(item.reading)}）</strong><br>${state.settings.showRomajiHelp&&item.romaji?`${escapeHTML(item.romaji)}｜`:''}${escapeHTML(item.zh)}${applicationAudio(q.correct,'聽正確讀音')}</div><div class="quiz-next"><button class="button primary" type="button" data-action="reading-next">${session.index === session.questions.length - 1 ? '查看結果' : '下一題 →'}</button></div>` : ''}
         </article>
       </div>`;
   }
@@ -3642,7 +3797,7 @@
             <div class="word-meta"><div class="word-zh">${escapeHTML(item.zh)}</div><div class="word-tags"><span class="tag">${escapeHTML(item.sourceTitle)}</span></div></div>
             <div class="word-actions">${viewState.reviewTab === 'mistakes' ? `<button class="round-button" type="button" data-action="remove-review" data-id="${item.id}" aria-label="已記住">✓</button>` : `<button class="round-button favorite active" type="button" data-action="favorite-item" data-id="${item.id}">♥</button>`}</div>
           </article>`;
-        },'word-list',true)}` : ''}${grammarItems.length ? `<section class="progress-section"><div class="section-heading compact"><div><h2>待複習文法</h2><p>再看一次說明，接著完成3題練習或8題測驗。</p></div></div>${studyList('review-grammar',grammarItems,grammar=>{const stat=getGrammarStat(grammar.id);return `<article class="progress-module-card"><div class="module-head"><strong>${escapeHTML(grammar.titleZh)}</strong><span class="status-pill ${stat.passed?'passed':'studying'}">最高 ${stat.testBest}%</span></div><p>${escapeHTML(grammar.easyZh)}</p><div class="grammar-example"><b>${grammarQuizText(grammar.exampleJp,"meaning")}</b><small>${escapeHTML(grammarExampleReading(grammar))}</small><span>${escapeHTML(grammar.exampleZh)}</span></div><div class="result-actions"><button class="button secondary small" type="button" data-action="open-grammar-point" data-grammar="${escapeHTML(grammar.id)}">查看說明</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">8題測驗</button><button class="round-button" type="button" data-action="remove-grammar-review" data-grammar="${escapeHTML(grammar.id)}" aria-label="已記住">✓</button></div></article>`;},'progress-module-grid')}</section>` : ''}` : `<div class="empty-state review-empty"><span class="empty-state-label">REVIEW</span><h2>${viewState.reviewTab === 'mistakes' ? '目前沒有錯題' : '尚未收藏單字'}</h2><p>${viewState.reviewTab === 'mistakes' ? '完成測驗後，答錯的項目會出現在這裡。' : '在單字卡或單字帳按下愛心即可收藏。'}</p><button class="button primary" type="button" data-route="home">開始學習</button></div>`}
+        },'word-list',true)}` : ''}${grammarItems.length ? `<section class="progress-section"><div class="section-heading compact"><div><h2>待複習文法</h2><p>再看一次說明，接著完成練習或測驗。</p></div></div>${studyList('review-grammar',grammarItems,grammar=>{const stat=getGrammarStat(grammar.id);return `<article class="progress-module-card"><div class="module-head"><strong>${escapeHTML(grammar.titleZh)}</strong><span class="status-pill ${stat.passed?'passed':'studying'}">最高 ${stat.testBest}%</span></div><p>${escapeHTML(grammar.easyZh)}</p><div class="grammar-example"><b>${grammarQuizText(grammar.exampleJp,"meaning")}</b><small>${escapeHTML(grammarExampleReading(grammar))}</small><span>${escapeHTML(grammar.exampleZh)}</span></div><div class="result-actions"><button class="button secondary small" type="button" data-action="open-grammar-point" data-grammar="${escapeHTML(grammar.id)}">查看說明</button><button class="button primary small" type="button" data-action="start-grammar-quiz" data-grammar="${escapeHTML(grammar.id)}" data-mode="test">測驗</button><button class="round-button" type="button" data-action="remove-grammar-review" data-grammar="${escapeHTML(grammar.id)}" aria-label="已記住">✓</button></div></article>`;},'progress-module-grid')}</section>` : ''}` : `<div class="empty-state review-empty"><span class="empty-state-label">REVIEW</span><h2>${viewState.reviewTab === 'mistakes' ? '目前沒有錯題' : '尚未收藏單字'}</h2><p>${viewState.reviewTab === 'mistakes' ? '完成測驗後，答錯的項目會出現在這裡。' : '在單字卡或單字帳按下愛心即可收藏。'}</p><button class="button primary" type="button" data-route="home">開始學習</button></div>`}
       </div>`;
   }
 
@@ -3797,7 +3952,7 @@
         const opts=quizMeaningOptions(unit.items,item);
         return {itemId:item.id,type:'jp-to-zh',prompt:item.jp,options:opts,answer:item.zh,selected:null};
       }
-      const opts=shuffle([item,...sampleDistractors(unit.items,item,3,x=>x.jp,x=>x.zh)]).map(x=>x.jp);
+      const opts=quizMeaningOptions(unit.items,item,x=>x.jp,x=>x.zh);
       return {itemId:item.id,type:'zh-to-jp',prompt:item.zh,options:opts,answer:item.jp,selected:null};
     });
   }
@@ -4059,6 +4214,15 @@
       case 'open-daily-company':
         setRoute({ name:'food-machinery', makerId:actionEl.dataset.maker || null });
         break;
+      case 'jump-to-radio': {
+        const card=main.querySelector('.home-page > [data-radio-home]');
+        if(!card)break;
+        card.setAttribute('tabindex','-1');
+        card.focus({preventScroll:true});
+        const reduced=window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+        card.scrollIntoView({behavior:reduced?'instant':'smooth',block:'start'});
+        break;
+      }
       case 'jump-to-lessons': {
         const list=$('#lessonList');
         if(list)list.scrollIntoView({behavior:'smooth',block:'start'});
@@ -4255,6 +4419,7 @@
         if(balance>before)showWelcomeReward(balance-before,balance);
         else toast('註冊完成！');
       }
+      awardDailyLogin();
       return;
     }
     const form = event.target.closest('[data-global-search-modal-form]');
@@ -4312,4 +4477,7 @@
   render();
   if(!profile&&!$("#careerProfileForm")) openProfile(true);
   awardManualUpdate();
+  document.addEventListener('visibilitychange',awardDailyLogin);
+  window.addEventListener('pageshow',awardDailyLogin);
+  awardDailyLogin();
 })();
