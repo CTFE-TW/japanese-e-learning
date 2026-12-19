@@ -2093,6 +2093,7 @@
   let speechPauseTimer = null;
   let speechGeneration = 0;
   function stopCTFESpeech(){
+    window.CTFEKanaRecordings?.stop();
     ++speechGeneration;
     if(speechPauseTimer!==null){clearTimeout(speechPauseTimer);speechPauseTimer=null;}
     const synth=window.speechSynthesis;
@@ -3344,7 +3345,7 @@
           <div class="ctfe-home-photo-note"><a class="navi-photo-credit" href="https://commons.wikimedia.org/wiki/File:Lake_Kawaguchiko_and_Mount_Fuji_at_sunset_during_the_Momijigari_period.jpg" target="_blank" rel="noopener noreferrer">Photo: Moyan Brenn · CC BY 2.0</a></div>
           <div class="ctfe-home-start-inner">
             <div class="hero-actions hero-learning-actions">
-              ${firstKanaRecommended?'<button class="button primary hero-kana-start" type="button" data-route="writing">從「あ」開始學假名</button>':conversationStart('primary hero-kana-start')}
+              ${firstKanaRecommended?'<button class="button primary hero-kana-start hero-first-kana" type="button" data-route="writing">從「あいうえお」開始學假名</button>':conversationStart('primary hero-kana-start')}
               <div class="hero-learning-choices" aria-label="選擇學習方式">
                 <button class="button secondary" type="button" data-action="open-vocab-library" ${profile?'data-book="VOCAB_STARTER"':''}>從單字開始</button>
                 <button class="button secondary" type="button" data-action="jump-to-lessons">${lifeHome?'生活會話教材':tailoredHome?'原有情境教材':'從情境會話開始'}</button>
@@ -4808,6 +4809,25 @@
     if (changed) element.importProgress(migrated);
     syncKanaStateFromProgress(element.getProgress());
     element.addEventListener('kana-row-complete', ()=>recordStudySession('kana'));
+    const playRecordedKana=(rows,focus)=>{
+      stopCTFESpeech();
+      window.RadioUI?.pauseForSpeech?.();
+      const unavailable=()=>toast('無法播放假名語音，請再試一次。');
+      if(!window.CTFEKanaRecordings){unavailable();return;}
+      window.CTFEKanaRecordings.play(rows,focus,unavailable);
+    };
+    element.addEventListener('kana-read-row-audio',event=>{
+      const {text,focus}=event.detail||{};
+      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:、[ぁ-ゖァ-ヺ]){0,4}$/u.test(text)&&text.split('、').includes(focus)){
+        playRecordedKana([text.split('、')],focus);
+      }
+    });
+    element.addEventListener('kana-read-all-audio',event=>{
+      const text=event.detail?.text;
+      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:[、。][ぁ-ゖァ-ヺ]){45}$/u.test(text)){
+        playRecordedKana(text.split('。').map(row=>row.split('、')));
+      }
+    });
     element.addEventListener('kana-progress-change', event => {syncKanaStateFromProgress(event.detail);checkMilestoneReward();});
   }
 
