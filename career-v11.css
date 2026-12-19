@@ -20,3 +20,9 @@
 .career-topic-picker label{font-size:0.9625rem;font-weight:700;color:#275946}
 .career-topic-picker select{width:100%;min-width:0;min-height:44px;box-sizing:border-box;padding:8px 10px;border:1px solid #91a89d;border-radius:7px;background:#fff;color:#20352b;font:inherit}
 .career-topic-picker select:focus-visible{outline:2px solid #347861;outline-offset:2px}
+
+/* Keep nested profile choices in the existing scrollable dialog. */
+.career-profile .career-profile-identity{display:grid;gap:.35rem;min-width:0}
+.career-profile .career-option>span{min-width:0;overflow-wrap:anywhere}
+.career-profile .career-option:focus-within{outline:2px solid var(--primary);outline-offset:2px}
+.career-profile .course-profile-choice{line-height:1.5;overflow-wrap:anywhere}

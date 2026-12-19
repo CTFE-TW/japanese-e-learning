@@ -1003,3 +1003,147 @@ body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
 }
 .gacha-stage-v86.is-prize .gacha-prize-figure{mix-blend-mode:darken}
 .gacha-stage-v86.is-prize .gacha-prize-stage .tool-character{mix-blend-mode:normal}
+
+/* Pair the checked Japanese chunks and Bopomofo as horizontal, wrapping units. */
+.grammar-aligned .ctfe-zh-parts{align-items:flex-start;margin-block:.2rem .3rem}
+.grammar-aligned .ctfe-zh-part{flex:0 1 auto;align-items:flex-start;justify-content:flex-start;background:none}
+.grammar-aligned .ctfe-zh-word{font-size:1.0625rem;color:var(--ink)}
+.grammar-aligned .ctfe-zh-label{margin-block:0 .12rem}
+.ctfe-zh-cue,.ctfe-zh-sounds,.ctfe-zh-group{writing-mode:horizontal-tb}
+
+/* Keep the Japanese and its pronunciation together when a line wraps. */
+.ctfe-zh-part{flex:0 1 auto;align-items:flex-start;justify-content:flex-start;break-inside:avoid}
+.ctfe-zh-part .ctfe-zh-word,.ctfe-zh-part .ctfe-zh-sounds{writing-mode:horizontal-tb}
+.general-vocab-usage{margin:.45rem 0;padding:.35rem .55rem;border-inline-start:2px solid currentColor;line-height:1.55}
+
+/* Keep each mora intact, but wrap long pronunciation groups within their card. */
+:is(.grammar-aligned,.ctfe-zh-cue) .ctfe-zh-sounds,
+:is(.grammar-aligned,.ctfe-zh-cue) .ctfe-zh-group{display:inline-flex;flex-direction:row}
+:is(.grammar-aligned,.ctfe-zh-cue) .ctfe-zh-group{flex-wrap:wrap;inline-size:max-content;min-inline-size:0;max-inline-size:100%}
+:is(.grammar-aligned,.ctfe-zh-cue) .ctfe-zh-mora{display:inline;inline-size:auto;flex:0 0 auto;white-space:nowrap}
+.ctfe-zh-parts>.ctfe-zh-part{inline-size:max-content;max-inline-size:100%}
+
+/* Shared learning dialogs: keep the text scale, give the question and examples the width. */
+.ctfe-mini-review > header > h2{min-inline-size:0;margin:0;line-height:1.28}
+.ctfe-mini-review > header > h2:focus{outline:none}
+.ctfe-mini-review > header > form{margin:0;flex:none}
+.ctfe-mini-close{white-space:nowrap;min-block-size:44px}
+.ctfe-mini-reward-rules{margin:.25rem 0 .45rem}
+.ctfe-mini-reward-rules summary{min-height:32px;align-content:center;cursor:pointer}
+.ctfe-mini-reward-rules p{margin:.2rem 0 .55rem}
+.ctfe-mini-review > h3{line-height:1.45}
+@media(max-width:699px){
+  .ctfe-mini-review{
+    inset-block: max(4px,env(safe-area-inset-top,0px)) max(4px,env(safe-area-inset-bottom,0px));
+    inset-inline:max(4px,env(safe-area-inset-left,0px)) max(4px,env(safe-area-inset-right,0px));
+    width:auto;max-width:none;max-height:none;margin:0;padding:8px;border-radius:12px;
+  }
+  .ctfe-mini-review > header{align-items:center;gap:5px}
+  .ctfe-mini-review > p{margin:.45rem 0 .35rem}
+  .ctfe-mini-review > h3{margin:.4rem 0 .5rem}
+  .ctfe-mini-review .option-list{gap:6px}
+  .ctfe-mini-review .option-button{min-block-size:44px;padding:8px 9px;line-height:1.42}
+  .ctfe-mini-review .ctfe-mini-close{inline-size:44px;padding:0;line-height:1;display:grid;place-items:center}
+  .ctfe-mini-close-label{display:none}
+  #modalRoot .ctfe-grammar-backdrop{
+    grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:stretch;
+    padding:max(4px,env(safe-area-inset-top,0px)) max(4px,env(safe-area-inset-right,0px))
+      max(4px,env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));
+  }
+  #modalRoot .ctfe-grammar-backdrop > .modal{width:100%;max-height:none;min-height:0;border-radius:12px}
+  #modalRoot .ctfe-grammar-backdrop :is(.modal-header,.modal-body){padding-inline:8px}
+  #modalRoot .ctfe-grammar-backdrop .modal-header{gap:5px;padding-block:6px}
+  #modalRoot .ctfe-grammar-backdrop .modal-header h2{line-height:1.28}
+  #modalRoot .ctfe-grammar-guide .grammar-guide-item{position:relative;grid-template-columns:minmax(0,1fr);padding:8px;gap:0}
+  #modalRoot .ctfe-grammar-guide .grammar-guide-item > .quick-num{position:absolute;inset-block-start:8px;inset-inline-start:8px}
+  #modalRoot .ctfe-grammar-guide .grammar-guide-item .module-head{padding-inline-start:36px;flex-wrap:wrap;gap:4px}
+  #modalRoot .ctfe-grammar-guide .grammar-example{padding-inline:6px}
+  body[data-route="general-grammar"] .particle-page{padding-inline:0}
+  body[data-route="general-grammar"] .particle-page :is(.particle-panel,.particle-hero){padding-inline:8px}
+}
+
+/* Keep each word's pronunciation control next to its written form. */
+.career-item-head{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
+.career-item-head .career-word-audio{min-height:44px;padding:3px 7px;white-space:nowrap}
+.ctfe-mini-answer-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin:.55rem 0 0;padding:.55rem;border-top:1px solid var(--line)}
+.ctfe-mini-answer-row p{margin:0}
+.ctfe-mini-answer-row button{min-height:44px;padding-inline:8px;white-space:nowrap}
+.kana-inline-return{display:none}
+@media(max-width:760px){
+  .kana-inline-return{display:inline-flex;margin:4px 0 10px;min-height:44px}
+  body[data-route="writing"] .ctfe-study-navigation,
+  body[data-route="writing"] .radio-side-dock.is-closed .radio-dock-handle,
+  body:has(#mainContent :is([data-action="quiz-next"],[data-action="reading-next"],[data-action="career-quiz-next"],[data-action="particle-next"],[data-action="gg-next"],[data-action="gr-next"])) .ctfe-study-navigation,
+  body:has(#mainContent :is([data-action="quiz-next"],[data-action="reading-next"],[data-action="career-quiz-next"],[data-action="particle-next"],[data-action="gg-next"],[data-action="gr-next"])) .radio-side-dock.is-closed .radio-dock-handle{display:none}
+  #mainContent :is(.quiz-card,.reading-card,.career-quiz,.particle-panel) :is(.quiz-next,[data-action="career-quiz-next"]){margin-block-start:8px}
+}
+@media(max-width:760px){
+  .ctfe-mini-review {
+    max-block-size:calc(100dvh - max(4px,env(safe-area-inset-top,0px)) - max(4px,env(safe-area-inset-bottom,0px)));
+  }
+}
+
+/* Phone-width grids must shrink to the card, not to their longest prompt. */
+@media(max-width:760px){
+  :is(.question-prompt,.listen-prompt,.option-list){grid-template-columns:minmax(0,1fr)}
+  :is(.question-prompt,.listen-prompt,.option-list)>*{min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere}
+  .navi-ruby.is-long-reading{display:inline-flex;flex-direction:column-reverse;align-items:center;min-inline-size:0;max-inline-size:100%;vertical-align:baseline;overflow-wrap:anywhere}
+  .navi-ruby.is-long-reading rt{display:block;max-inline-size:100%;text-align:center;overflow-wrap:anywhere}
+}
+
+/* Short practice is a learning page, not a dismissible layer. */
+body[data-mini-study] :is(#mainContent, #modalRoot[hidden], .ctfe-study-navigation,
+  .radio-side-dock.is-closed .radio-dock-handle, .japanese-section-nav, .app-header .global-search,
+  .app-header button){display:none!important}
+body[data-mini-study] .ctfe-mini-review {
+  position:static;inset:auto;width:100%;max-width:720px;max-height:none;max-block-size:none;
+  padding:14px max(8px, env(safe-area-inset-right)) calc(36px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+  margin:0 auto;overflow:visible;background:none;color:inherit;border:0;border-radius:0;min-width:0
+}
+.ctfe-mini-review > header{display:block;margin-bottom:.65rem}
+.ctfe-mini-review > header > h1{margin:.4rem 0 0;line-height:1.28;font-size:clamp(1.26rem,4vw,1.7rem);overflow-wrap:anywhere}
+.ctfe-mini-review > header > h1:focus{outline:none}
+.ctfe-mini-back{min-block-size:44px}
+.ctfe-mini-review .option-button{min-inline-size:0;overflow-wrap:anywhere}
+
+/* Reading materials use the full page and one vertical scroll surface. */
+body[data-study-shelf] :is(#mainContent,.ctfe-study-navigation,.japanese-section-nav,
+.app-header .global-search,.app-header button,.radio-side-dock.is-closed .radio-dock-handle),
+body[data-mini-study] .ctfe-study-shelf{display:none!important}
+.main-content.ctfe-study-shelf{
+  box-sizing:border-box;width:100%;max-width:950px;min-width:0;margin-inline:auto;
+  padding:10px max(8px,env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))
+}
+.ctfe-shelf-back{min-height:44px}
+.ctfe-shelf-header h1{margin:.55rem 0;line-height:1.25;overflow-wrap:anywhere}
+.ctfe-shelf-header h1:focus{outline:none}
+.ctfe-shelf-header p{margin:.15rem 0 .7rem}
+.ctfe-shelf-body,.ctfe-study-shelf :is(.vocab-unit-list,.vocab-study-main,.grammar-guide-item)>*{min-inline-size:0}
+.ctfe-study-shelf footer{margin-block-start:1rem}
+@media(max-width:760px){
+  .ctfe-study-shelf .grammar-guide-item{position:relative;grid-template-columns:minmax(0,1fr);padding:8px;gap:0}
+  .ctfe-study-shelf .grammar-guide-item > .quick-num{position:absolute;inset-block-start:8px;inset-inline-start:8px}
+  .ctfe-study-shelf .grammar-guide-item .module-head{padding-inline-start:36px;flex-wrap:wrap;gap:4px}
+  .ctfe-study-shelf .grammar-example{padding-inline:6px}
+}
+
+.ctfe-back-to-unit{min-height:44px;margin-block-end:.5rem}
+@media (max-width:520px){
+ .ctfe-home-start .hero-learning-actions:has(>.hero-kana-start){grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .ctfe-home-start .hero-learning-actions:has(>.hero-kana-start)>.hero-learning-choices{display:contents}
+ .ctfe-home-start .hero-learning-actions:has(>.hero-kana-start) .hero-learning-choices .button:last-child{grid-column:auto}
+ .ctfe-home-start .hero-learning-actions>.hero-resume{grid-column:1/-1}
+ .career-heading{padding:12px;margin-bottom:8px}
+ .career-heading h1{margin-block:.18em}
+ .career-heading>p{margin:.3em 0}
+ .career-page .career-tabs{margin:6px 0}
+ .career-page .career-tabs button{padding-block:4px!important;min-height:44px}
+}
+
+.ctfe-inline-step{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:.35rem;align-items:center;margin:.45rem 0;min-width:0}
+.ctfe-inline-step span{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:center}
+.ctfe-inline-step button,.ctfe-quiz-inline button{min-height:44px;min-width:0;white-space:normal;overflow-wrap:anywhere}
+.ctfe-inline-step button{padding-inline:.4rem}
+.ctfe-quiz-inline{display:flex;justify-content:flex-end;min-width:0;margin:.25rem 0 .4rem}
+
+.general-vocab-use-example{margin:.3em 0;line-height:1.5;overflow-wrap:anywhere}

@@ -1,0 +1,36 @@
+:root{--paper:var(--bg);--pale:var(--primary-soft);--retro:var(--primary);--retro-pale:var(--surface-soft);--brand-ink:#103f51;--control-line:#91aca0;--heading-edge:#487d70}
+:root[data-ctfe-color=ocean]{--bg:#f3f7fa;--surface:#ffffff;--surface-soft:#e7eff7;--surface-warm:#f9fcff;--ink:#223743;--text:#223743;--muted:#526777;--line:#d5dfe8;--primary:#265e88;--primary-dark:#194766;--primary-soft:#e7eff7;--accent:#9a793c;--accent-soft:#f6edda;--brand-ink:#194766;--control-line:#8eaabe;--heading-edge:#497b9e;--blue:var(--primary);--green:var(--primary);--red:var(--primary)}
+:root[data-ctfe-color=clay]{--bg:#fbf6f1;--surface:#fffdfa;--surface-soft:#f4e9df;--surface-warm:#fffaf5;--ink:#45352d;--text:#45352d;--muted:#736055;--line:#e5d8cd;--primary:#925235;--primary-dark:#653923;--primary-soft:#f4e9df;--accent:#8b753a;--accent-soft:#f0eadb;--brand-ink:#653923;--control-line:#bb9c86;--heading-edge:#a87253;--blue:var(--primary);--green:var(--primary);--red:var(--primary)}
+:root[data-ctfe-color=lavender]{--bg:#f7f5fb;--surface:#ffffff;--surface-soft:#eee8f5;--surface-warm:#fcfaff;--ink:#393149;--text:#393149;--muted:#6b617a;--line:#dfd8e9;--primary:#725094;--primary-dark:#51366e;--primary-soft:#eee8f5;--accent:#977c42;--accent-soft:#f5efdf;--brand-ink:#51366e;--control-line:#b09dc2;--heading-edge:#8a6ba6;--blue:var(--primary);--green:var(--primary);--red:var(--primary)}
+:root[data-ctfe-color=graphite]{--bg:#f5f6f7;--surface:#ffffff;--surface-soft:#e9edf0;--surface-warm:#fafbfc;--ink:#2e3740;--text:#2e3740;--muted:#606c76;--line:#d8dde2;--primary:#4b6071;--primary-dark:#2c4050;--primary-soft:#e9edf0;--accent:#907741;--accent-soft:#f2ecdf;--brand-ink:#2c4050;--control-line:#9aa8b3;--heading-edge:#6c7f8f;--blue:var(--primary);--green:var(--primary);--red:var(--primary)}
+.ctfe-appearance{box-sizing:border-box;max-width:1200px;width:100%;margin:0 auto;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:9px 20px;font:500 14px/1.5 var(--sans);color:var(--muted);background:var(--bg)}
+.ctfe-appearance label{display:flex;align-items:center;gap:7px;white-space:nowrap}.ctfe-color-dot{width:14px;height:14px;border-radius:50%;background:var(--primary)}
+.ctfe-appearance select{appearance:none;min-height:40px;min-width:125px;border:1px solid var(--control-line);border-radius:3px;padding:7px 34px 7px 12px;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23535e65' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--ink);font:inherit;font-size:16px}
+.ctfe-color-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.ctfe-appearance select{width:auto;max-width:180px;flex:none}
+.ctfe-appearance{max-width:none;background:#fff;padding-left:max(20px,calc((100% - 1160px)/2));padding-right:max(20px,calc((100% - 1160px)/2))}
+@media(max-width:760px){.ctfe-appearance{padding-left:14px;padding-right:14px}}
+
+/* Original forest stays unchanged outside the new control. The masthead and photos
+   keep their original colors. Never replace meaning-bearing feedback colors. */
+.ctfe-appearance {font-family:inherit}
+.ctfe-appearance select {background-color:#fff;min-height:44px;font-size:1rem}
+@media(max-width:760px){
+  .ctfe-appearance{padding-inline-start:max(10px,env(safe-area-inset-left));padding-inline-end:max(10px,env(safe-area-inset-right))}
+}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.app-header,.app-header .global-search input,.app-header .global-search button){background-color:#fff}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) .app-header .brand-copy strong{color:var(--primary-dark)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.app-header .global-search input,.app-header .global-search button,.button.secondary,.icon-button,.header-command):not([data-update-available]){border-color:var(--control-line)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) .nav-button.active{background:var(--primary-soft);border-bottom-color:var(--heading-edge)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.learning-concept-card,.learning-method,.kana-first-card,.radio-home-card,.stat-card,.home-progress-card,.special-card,.lesson-card,.toolbox-home-card,.modal,.modal-header,.navi-quick-strip,.grammar-guide-item){
+  background-color:var(--surface);border-color:var(--line)
+}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.learning-concept-card,.learning-method){border-top-color:var(--heading-edge)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.career-home,.career-heading,.general-path-unit,.grammar-example,.application-details,.ctfe-text-size .text-size-preview){
+  background-color:var(--primary-soft);border-color:var(--line);color:var(--ink)
+}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.career-home p,.career-note,.navi-quick-strip small,.application-hint){color:var(--muted)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) :is(.application-details>summary,.navi-quick-strip button,.general-path-unit h3,.career-heading h1,.career-heading h2){color:var(--primary-dark)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) .navi-quick-strip button:hover{background:var(--primary-soft)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) .navi-quick-icon .tool-svg{stroke:var(--primary)}
+:root[data-ctfe-color]:not([data-ctfe-color=forest]) .ctfe-text-size input:checked+span{background:var(--primary);border-color:var(--primary)}
