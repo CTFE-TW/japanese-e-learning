@@ -492,7 +492,10 @@
     const key=entry.jp+'|'+reading;
     const pro=window.CTFE_PROFESSIONAL_USAGE_V193?.[job]?.[key];
     const general=(courseWord&&job==='general')||(!!reading&&(window.JP_GENERAL_V87?.words||[]).some(row=>row.jp===entry.jp&&row.reading===reading));
-    const note=pro||(general?generalUsageNote(entry):'')||(fromSituation?(entry.usageNote||entry.situation?.note):'')||'';
+    // A themed card keeps its own use note and example instead of an unrelated shared example.
+    const ownUsage=fromSituation?entry.usageNote:'';
+    if(ownUsage)return generalUsageHTML(ownUsage);
+    const note=pro||(general?generalUsageNote(entry):'')||(fromSituation?entry.situation?.note:'')||'';
     if(!note)return '';
     const sample=pro?window.CTFE_WORD_USAGE_AUDIO_V194?.[job]?.[key]:general?window.CTFE_WORD_USAGE_AUDIO_V194?.general?.[entry.jp]:'';
     return generalUsageHTML(note)+(sample?`<p class="general-vocab-use-example" lang="ja">${escapeHTML(sample)}</p>${applicationAudio(sample,'聽用法例句')}`:'');
@@ -1797,9 +1800,14 @@
     return rubyBase(jp,reading,show);
   }
   function learnerText(e, cues=false){
-    const jp=e.jp||'',reading=checkedSpokenForm(jp).replaceAll('、','')||e.reading||e.kana||e.sound||'';
+    const jp=e.jp||'',reading=e.reading||e.kana||e.sound||'';
+    const spoken=checkedSpokenForm(jp);
+    const completeSpoken=spoken&&/[ぁ-ゖァ-ヺ]/u.test(spoken)&&!/[\p{Script=Han}\p{Script=Latin}\p{Number}]/u.test(spoken);
     const tokens=reviewedCueParts[PHRASE_CUE_KEY(jp)]?.map(([jp,sound])=>({jp,sound}))||entryBreakdown(e);
-    let text=rubyBase(jp,reading);
+    // Speech overrides may replace only the ambiguous word. A mixed written
+    // sentence is not a whole-sentence reading and must not erase authored ruby.
+    let text=completeSpoken?rubyBase(jp,spoken):'';
+    if(!text.includes('<ruby '))text=rubyBase(jp,reading);
     if(state.settings.showReading&&tokens?.length){
       let pos=0, parts=[];
       for(const t of tokens){
@@ -2196,7 +2204,7 @@
     "二階の洗濯機が洗っている途中で止まりました":"にかいの洗濯機が、洗っている途中で止まりました",
     "同じ段落を二人が修正していたので差分を先に整理しました":"同じ段落をふたりが修正していたので、差分を先に整理しました",
     "当日の係が二人来られなくなりました配置をどうしましょうか":"当日の係がふたり来られなくなりました。配置をどうしましょうか",
-    "ボールペンは五本入りです何袋注文しますか":"ボールペンはごほん入りです。何袋注文しますか",
+    "ボールペンは五本入りです何袋注文しますか":"ボールペンはごほん入りです。なんふくろ注文しますか",
     "この切符なんですが一本早い列車に変更できますか":"この切符なんですが、いっぽん早い列車に変更できますか",
     "一人分お願いします":"ひとり分お願いします",
     "場所は一階ですか":"場所はいっかいですか",
@@ -2270,6 +2278,17 @@
     'ここは台北です':'ここわたいぺいです',
     '私は日本語を勉強しています':'わたしわにほんごおべんきょうしています',
     '十分蒸らします':'じゅっぷんむらします',
+    '駅から会場までの所要時間は十分です':'駅から会場までの所要時間はじゅっぷんです',
+    '色は二袋とも黒でいいですか':'色はふたふくろとも黒でいいですか',
+    '五本入りのペンを二袋注文します':'ごほん入りのペンをふたふくろ注文します',
+    '一袋だけください':'ひとふくろだけください',
+    '再確認をお願いした十個のうち今は何個まで終わりましたか':'再確認をお願いしたじゅっこのうち、今はなんこまで終わりましたか',
+    '七個は終わりましたが残りはまだ確認中です':'ななこは終わりましたが、残りはまだ確認中です',
+    '六つ必要です':'むっつ必要です',
+    '次の角を右に曲がってください':'次のかどを右に曲がってください',
+    '小籠包も人気があります':'しょうろんぽうもにんきがあります',
+    '空いているロッカーを使います':'あいているロッカーを使います',
+    '空き区画はありますか':'あき区画はありますか',
     '残り運転時間は十分です':'残り運転時間はじゅっぷんです',
     '最初の三十分は基本料金に含まれます':'最初のさんじゅっぷんは基本料金に含まれます',
     '請求対象期間は先月の一日から末日までです':'請求対象期間は先月のついたちから末日までです',
