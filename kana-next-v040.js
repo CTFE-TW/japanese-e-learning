@@ -347,12 +347,19 @@
       onUnavailable?.();
       return false;
     }
+    const voices = global.speechSynthesis.getVoices?.() || [];
+    const voice = voices.find((item) => /^ja(?:[-_]|$)/i.test(String(item.lang || '')));
+    if (!voice) {
+      onUnavailable?.();
+      return false;
+    }
     const utterance = new global.SpeechSynthesisUtterance(String(text));
     utterance.lang = 'ja-JP';
     utterance.rate = 0.82;
-    const voices = global.speechSynthesis.getVoices?.() || [];
-    const voice = voices.find((item) => String(item.lang || '').toLowerCase().startsWith('ja'));
-    if (voice) utterance.voice = voice;
+    utterance.voice = voice;
+    utterance.onerror = (event) => {
+      if (!['canceled', 'interrupted'].includes(event.error)) onUnavailable?.();
+    };
     global.speechSynthesis.cancel();
     global.speechSynthesis.speak(utterance);
     return true;

@@ -68,12 +68,12 @@
   const lessonMap = new Map(allLessons.map(lesson => [lesson.id, lesson]));
   const vocabUnits = Array.isArray(DATA.vocabularyUnits) ? DATA.vocabularyUnits : [];
   const generalVocabUnits=[...(window.CTFE_GENERAL_VOCAB_V142||[]),...(window.CTFE_GENERAL_VOCAB_V143||[]),...(window.CTFE_GENERAL_VOCAB_V150||[]),...(window.CTFE_GENERAL_VOCAB_V151||[]),...(window.CTFE_GENERAL_VOCAB_V152||[]),...(window.CTFE_GENERAL_VOCAB_V153||[])].map(unit=>({...unit,items:unit.items.map(item=>({...item,zh:window.CTFE_GENERAL_GLOSSES_V184?.[item.id]||item.zh}))}));
-  const generalVocabBook={book_id:'VOCAB_GENERAL',title_zh_tw:'一般會話・日常單字',subtitle_zh_tw:'從日常場景認識詞彙，再用情境題練習。'};
+  const generalVocabBook={book_id:'VOCAB_GENERAL',title_zh_tw:'中級以上・場面補充單字',subtitle_zh_tw:'依需要選學，例如購物標示、申請手續、租屋與帳單。'};
   const vocabUnitMap = new Map([...vocabUnits,...generalVocabUnits].map(unit => [unit.unitId, unit]));
   const generalVocabItemIds=new Set(generalVocabUnits.flatMap(unit=>unit.items.map(item=>item.id)));
   const showGeneralVocabulary=()=>profile?.job==='general'&&generalAudience==='business'&&generalVocabUnits.length>0;
   const canOpenVocabUnit=unit=>!!unit&&(unit.bookId!=='VOCAB_GENERAL'||showGeneralVocabulary());
-  const dailyVocabularyBook=()=>showGeneralVocabulary()?'VOCAB_GENERAL':'VOCAB_DAILY';
+  const dailyVocabularyBook=()=>profile?.job==='general'?'VOCAB_STARTER':'VOCAB_DAILY';
   const vocabularyExample=item=>item.exampleReading?learnerText({jp:item.exampleJp,reading:item.exampleReading},true):vocabExampleText(item.exampleJp);
   const reviewItemMap = new Map(allItems.map(item => [item.id, { ...item, sourceType:'lesson', sourceTitle:lessonMap.get(item.lessonId)?.titleZh || '' }]));
   [...vocabUnits,...generalVocabUnits].forEach(unit => (unit.items || []).forEach(item => reviewItemMap.set(item.id, {
@@ -369,9 +369,18 @@
 
   const meetsCareerFloor=(itemLevel,floor)=>careerRanks.includes(itemLevel)&&(floor==='all'||careerRanks.indexOf(itemLevel)>=careerRanks.indexOf(floor));
   const CAREER_FLOOR_LABEL=level=>level==='all'?'全部程度':level==='pro'?LEVEL_LABEL(level):LEVEL_LABEL(level)+'以上';
+  // The General vocabulary band is a teaching sequence, not a minimum filter.
+  // Keep source IDs, original lesson membership and reward keys unchanged.
+  const generalDeferredBasic=new Set(['残業','待ち合わせ','北口','片道','往復','券売機','枚数','窓口','合わせて','一人分','何番線','チャージ','受け取り番号','身分証','表記','領収書','折り返し','席を外す','相席','終電','通路側','始発','各駅停車']);
+  const beginnerWordTier=(job,e)=>e.level==='basic'?window.CTFE_BEGINNER_VOCAB_TIERS?.[job]?.[[e.jp,e.reading,(e.audiences||[]).join(',')].join('|')]:undefined;
+  const teachingWordBand=(job,e)=>e.level==='basic'&&((job==='general'&&generalDeferredBasic.has(e.jp))||beginnerWordTier(job,e)==='middle')?'middle':e.level;
+  const generalVocabularyBand=e=>teachingWordBand('general',e);
   const careerPool=(c,k,level=careerLevel)=>{
     const length=e=>Array.from(e.jp.replace(/[、。！？?!\s]/g,'')).length;
-    const pool=c[k].filter(e=>meetsCareerFloor(e.level,level)&&(c!==CAREERS.general||generalAudienceMatch(e))).sort((a,b)=>careerRanks.indexOf(a.level)-careerRanks.indexOf(b.level)||(a.level==='basic'&&c!==CAREERS.general?length(a)-length(b):0));
+    const words=k==='words';
+    const job=c===CAREERS.general?'general':c===CAREERS.office?'office':'industrial';
+    const band=e=>words?teachingWordBand(job,e):e.level;
+    const pool=c[k].filter(e=>(words?(level==='all'||band(e)===level):meetsCareerFloor(e.level,level))&&(c!==CAREERS.general||generalAudienceMatch(e))).sort((a,b)=>careerRanks.indexOf(band(a))-careerRanks.indexOf(band(b))||(a.level==='basic'&&c!==CAREERS.general?length(a)-length(b):0));
     return c===CAREERS.general&&generalAudience==='business'&&k==='phrases'?pool.map(e=>e.sceneId==='jp-not-this-souvenir'||upperGeneralScene(e.sceneId)?beginnerDialogueTurn({id:e.sceneId,level:e.level},e):e):pool;
   };
   const hasScenarioTraining=level=>profile?.job==='general'?isUpperLevel(level):['advanced','pro'].some(k=>meetsCareerFloor(k,level));
@@ -492,10 +501,40 @@
     const glossary=e.tokens?.length?e.tokens:e.gloss;
     return `<article class="career-item"><small class="career-number">${String(i+1).padStart(2,'0')}</small><div><div class="career-item-head"><strong lang="ja">${learnerText(e)}</strong>${isWord?careerWordAudio(e):''}</div>${careerLevel!=='pro'&&e.level?`<small class="career-note"> ${LEVEL_LABEL(e.level)}</small>`:''}${state.settings.showRomajiHelp?`<small class="example-romaji">${escapeHTML(e.romaji)}</small>`:''}${renderZhuyinCue(e,isWord)}${state.settings.showChinese?`<p>${escapeHTML(e.zh)}</p>${e.note?`<small class="career-note">${escapeHTML(e.note)}</small>`:''}${isWord?wordUsage(e,{courseWord:true}):''}`:''}${isWord?(e.exampleJp?`<details class="application-details general-word-example"><summary>看例句</summary><p lang="ja">${learnerText({jp:e.exampleJp,reading:e.exampleReading,romaji:e.exampleRomaji,level:e.level},true)}</p>${applicationAudio(e.exampleJp,'聽例句')}${state.settings.showChinese?`<p>${escapeHTML(e.exampleZh)}</p>`:''}</details>`:''):applicationAudio(e.jp)}${!isWord&&glossary?.length?`<details class="application-details"><summary>單字解析</summary>${applicationTokens(glossary)}</details>`:""}</div></article>`;
   }
+  // An isolated kana string is not a verified Japanese pronunciation model:
+  // device voices can read the right morae with the wrong pitch or segmentation.
+  // Until a word has vetted audio, only offer an explicitly labelled full example.
+  function headwordListeningExample(entry){
+    const head=String(entry?.jp||'').trim();
+    if(!head)return '';
+    if(/[。！？!?]$/u.test(head)&&head.length>=5)return head;
+    const containsOwnWord=(value)=>{
+      const text=typeof value==='string'?value.trim():'';
+      if(!text||text.length<=head.length||!/[。！？!?]$/u.test(text))return false;
+      let i=text.indexOf(head);
+      while(i>=0){
+        const before=text[i-1]||'',after=text[i+head.length]||'';
+        const left=i===0||/[「『（、。！？!?：:・ 　]/u.test(before)||(
+          head.length>=2&&/[はがをにでともやのへから]/u.test(before)
+        );
+        const right=/[」』）、。！？!? 　はがをにでともやのへか]/u.test(after);
+        if(left&&right)return true;
+        i=text.indexOf(head,i+head.length);
+      }
+      return false;
+    };
+    const reading=entry.reading||entry.kana||entry.sound||'';
+    const key=head+'|'+reading;
+    const usage=window.CTFE_WORD_USAGE_AUDIO_V194;
+    const exactGeneral=!!reading&&(window.JP_GENERAL_V87?.words||[]).some(row=>row.jp===head&&row.reading===reading);
+    return [entry.exampleJp,entry.example?.jp,entry.examples?.[0]?.ja,
+      usage?.[profile?.job]?.[key],exactGeneral?usage?.general?.[head]:'',
+      ...(entry.shortSentences||[]).map(row=>row?.jp)].find(containsOwnWord)||'';
+  }
   function careerWordAudio(entry){
-    const reading=entry.reading||entry.kana||entry.sound||entry.jp;
-    if(!reading)return '';
-    return `<button type="button" class="audio-button secondary small career-word-audio" data-action="speak-application" data-text="${escapeHTML(reading)}" aria-label="播放單字：${escapeHTML(entry.jp)}"><span aria-hidden="true">🔊</span> 發音</button>`;
+    const example=headwordListeningExample(entry);
+    if(!example)return entry?.jp?'<small class="career-note career-word-audio-status">單字音訊待確認</small>':'';
+    return `<button type="button" class="audio-button secondary small career-word-audio" lang="zh-Hant" data-action="speak-headword-example" data-text="${escapeHTML(example)}" aria-label="聽例句：${escapeHTML(entry.jp)}"><span aria-hidden="true">🔊</span> 聽例句</button>`;
   }
   function masteryList(job,kind){return Array.isArray(state.extraMastery?.career?.[job]?.[kind])?state.extraMastery.career[job][kind]:[];}
   function recordExtraMastery(job,kind,key){
@@ -544,7 +583,7 @@
       }
       return {e,kind,listen,options};});};
     const target=careerLevel;
-    const quizItems=kind=>careerPool(c,kind).filter(e=>target==='all'||e.level===target);
+    const quizItems=kind=>careerPool(c,kind).filter(e=>target==='all'||((kind==='words'?teachingWordBand(profile.job,e):e.level)===target&&!(kind==='words'&&target==='basic'&&beginnerWordTier(profile.job,e)==='hear')));
     const professionalScenarios=target!=='basic'?[]:profile.job==='office'?(window.CTFE_OFFICE_BASIC_QUIZ||[]):profile.job==='industrial'?(window.CTFE_INDUSTRIAL_BASIC_SCENARIOS||[]):[];
     const upper=hasUpperLifeQuiz(profile.job,generalAudience,target);
     const lifeOnly=upper&&requestedScope!=='mixed';
@@ -886,7 +925,7 @@
     const variant=generalBusiness()?generalDialogueRepairs()[careerLevel]:null;
     const examples=CAREERS.general.phrases.filter(e=>/午後三時に|片道一枚|四月八日|午後五時ごろ/.test(e.jp));
     return `<section class="career-training general-reference"><h2>數字・時間・日期</h2>${hasGeneralSpeaking(careerLevel)?careerTrainingLink('口說練習','用剛聽到的時間或地點回答','interp'):''}
-    ${showGeneralVocabulary()?'<p><button class="button secondary" type="button" data-action="open-vocab-library" data-book="VOCAB_GENERAL">一般會話・日常單字 →</button></p>':''}
+    ${showGeneralVocabulary()?'<p><button class="button secondary" type="button" data-action="open-vocab-library" data-book="VOCAB_GENERAL">中級以上・場面補充單字 →</button></p>':''}
     ${variant?`<p><button class="button secondary" type="button" data-action="general-path-scene" data-scene="${escapeHTML(variant.scene)}">換個情況練對話｜${escapeHTML(variant.title)} →</button></p>`:''}
     <div class="career-items">${window.JP_GENERAL_REFERENCE_V87.map(([title,tip,items])=>`<details class="career-quiz"><summary><strong>${escapeHTML(title)}</strong></summary><p>${escapeHTML(tip)}</p><div class="general-reference-grid">${items.map(([text,reading])=>`<div lang="ja"><b>${escapeHTML(text)}</b><span>${escapeHTML(reading)}</span></div>`).join('')}</div></details>`).join('')}</div>
     <h3>整句練習</h3><div class="career-items">${examples.map((e,i)=>careerItem(e,i,false)).join('')}</div></section>`;
@@ -1099,8 +1138,11 @@
     if(careerTab==='dialogue'&&!canDialogue)careerTab='phrases';
     const items=["words","phrases"].includes(careerTab)?careerPool(c,careerTab):[];
     const unitWords=general&&careerTab==='words';
-    const groupFor=e=>unitWords?(generalUnitWords.get(e)||'other'):e.group;
+    const wordView=careerTab==='words',beginnerWordView=wordView&&careerLevel==='basic';
+    const recognize=e=>beginnerWordView&&beginnerWordTier(profile.job,e)==='hear';
+    const groupFor=e=>recognize(e)?'beginner-hear':wordView&&teachingWordBand(profile.job,e)!==e.level?'middle-extra':unitWords?(generalUnitWords.get(e)||'other'):e.group;
     const labels=new Map(generalLevels().flatMap(l=>generalCurriculum.paths[l].map(u=>[generalUnitKey(l,u),generalUnitLabel(l,u)])));
+    if(wordView){labels.set('middle-extra','移至中級的單字');labels.set('beginner-hear','先聽懂、看懂，不必先背');}
     const authoredFor=(g)=>unitWords&&generalAudience==='business'?authoredGeneralUnitWords.get(g):undefined;
     const belongs=(e,g)=>{
       const authored=authoredFor(g);
@@ -1113,19 +1155,21 @@
     const wholeList=upperStudy&&careerGroup==='all-mixed';
     if(careerGroup!=='all'&&!wholeList&&!groups.includes(careerGroup))careerGroup='all';
     const authored=authoredFor(careerGroup);
-    const shown=wholeList?items:careerGroup==='all'?(upperStudy?lifeItems:items):items.filter(e=>belongs(e,careerGroup));
+    const firstList=beginnerWordView?items.filter(e=>!recognize(e)):items;
+    const shown=wholeList?items:careerGroup==='all'?(upperStudy?lifeItems:firstList):items.filter(e=>belongs(e,careerGroup)&&(!recognize(e)||careerGroup==='beginner-hear'));
     if(authored){
       const byWord=new Map(shown.map(e=>[e.jp,e]));
       shown.splice(0,shown.length,...[...authored.keys()].map(jp=>byWord.get(jp)).filter(Boolean));
     }
     const topicOptions=['all',...(upperStudy?['all-mixed']:[]),...groups].map(g=>{
-      const n=g==='all'?(upperStudy?lifeItems.length:items.length):g==='all-mixed'?items.length:items.filter(e=>belongs(e,g)).length;
-      const label=g==='all'?(upperStudy?'日常生活（先學這些）':unitWords?'全部單元':'全部情境'):g==='all-mixed'?'完整清單（含工作情境）':(unitWords?(labels.get(g)||'其他單字'):g);
+      const n=g==='all'?(upperStudy?lifeItems.length:firstList.length):g==='all-mixed'?items.length:items.filter(e=>belongs(e,g)&&(!recognize(e)||g==='beginner-hear')).length;
+      const label=g==='all'?(beginnerWordView?'先練開口':upperStudy?'日常生活（先學這些）':unitWords?'全部單元':'全部情境'):g==='all-mixed'?'完整清單（含工作情境）':(wordView?(labels.get(g)||(unitWords?'其他單字':g)):g);
       return '<option value="'+escapeHTML(g)+'" '+(careerGroup===g?'selected':'')+'>'+escapeHTML(label)+'（'+n+'）</option>';
     }).join('');
     const beginnerCount=profile.job==='industrial' && careerTab==='phrases' && (careerLevel==='basic'||careerLevel==='all') ? c.phrases.filter(e=>e.level==='basic').length : 0;
+    const starterWordBanner=beginnerWordView?'<div class="study-footer-cta"><p>第一次上課，先練幾句就好。只需先聽懂的詞放在單獨一欄，不列入這裡的初級單字測驗。</p><button type="button" class="button secondary small" data-action="open-vocab-library" data-book="VOCAB_STARTER">初級・第一次學日語 →</button></div>':'';
     const groupPicker=groups.length?`<div class="career-topic-picker"><label for="ctfeCareerTopic">${unitWords?'依單元選擇':'依情境選擇'}</label><select id="ctfeCareerTopic" data-career-topic>${topicOptions}</select></div><p class="career-note">顯示 ${shown.length} / ${items.length} 項</p>`:'';
-    main.innerHTML=`<div class="page career-page"><div class="career-heading"><small>${general?'EVERYDAY JAPANESE · 一般會話':'WORK JAPANESE · 職業日語'}</small><h1>${courseTitle(c)}</h1><p>${general&&generalAudience==='student'?'校園生活・日本留學・發表與實習':c.desc}</p><div class="ctfe-study-coins"><strong data-career-coin-balance>扭蛋幣 ${coinDisplay(gachaCoinBalance(state.toolCollection))} 枚</strong><button class="button secondary small" type="button" data-action="open-toolbox">開啟工具箱</button></div><button class="button secondary small" data-action="edit-profile">切換課程・預設程度</button></div><div class="career-levels" aria-label="選擇最低顯示程度"> ${(general?generalTrackLevels():['basic','middle','advanced','pro','all']).map(k=>`<button class="button ${careerLevel===k?'primary':'secondary'}" type="button" data-action="career-level" data-level="${k}" aria-pressed="${careerLevel===k}">${general&&careerTab==='general-path'?LEVEL_LABEL(k):CAREER_FLOOR_LABEL(k)}</button>`).join('')}</div>${general?generalAudiencePicker():''}<p class="career-note" aria-live="polite">${general&&careerTab==='general-path'?LEVEL_LABEL(careerLevel)+'：'+careerScenes('general',careerLevel).filter(e=>e.level===careerLevel).length+' 個情境':CAREER_FLOOR_LABEL(careerLevel)+'：'+careerCountText(c,careerLevel)+(canDialogue?'・'+careerScenes(profile.job,careerLevel).length+' 個對話情境':'')}</p><nav class="career-tabs" aria-label="${general?'一般會話':'職業日語'}">${(general?[['general-path','學習路線'],['phrases','情境會話'],['words','常用單字'],...(canDialogue?[['dialogue',careerLevel==='pro'?'實戰對話':'完整對話']]:[]),['quiz','10題測驗'],...(canInterp?[['interp','口說練習']]:[]),['related','相關課程'],...(careerLevel==='advanced'&&generalAudience==='business'?[['general-register','說法比較']]:[]),['general-kanji','實用字詞・讀音'],['general-particles','助詞練習']]:[['phrases','情境會話'],['words','常用單字'],['quiz','10題測驗'],['related','相關課程'],...(canInterp?[['interp','口譯練習']]:[]),...(canDialogue?[['dialogue',careerLevel==='pro'?'實戰對話':'完整對話']]:[])]).map(([k,v])=>`<button type="button" class="button ${careerTab===k?'primary':'secondary'}" data-action="career-tab" data-tab="${k}" aria-pressed="${careerTab===k}">${v}</button>`).join('')}</nav>${careerTab==='dialogue'&&careerLessonOrigin?'<button type="button" class="button secondary small ctfe-back-to-unit" data-action="career-back-to-unit">← 回到學習單元</button>':''}${careerTab==='general-path'?renderGeneralPath():careerTab==='dialogue'?renderProDialogue():careerTab==='interp'?renderInterp():careerTab==='quiz'?renderCareerQuiz():careerTab==='general-register'?renderGeneralRegister():careerTab==='general-kanji'?renderGeneralKanji():careerTab==='general-particles'?renderGeneralParticles():careerTab==='related'?(general?renderGeneralReference():renderCareerRelated(c)):` ${upperStudy?'<p>先練日常會用到的說法。想練出差、接待，或查單元的其他內容，可從下拉清單選擇。</p>':general&&careerTab==='words'?'<p>依單元複習單字。</p>':''}${beginnerCount?`<p class="career-note">初級 ${beginnerCount} 句 · 可依情境挑選</p>`:''}${authored?`<button class="button secondary general-path-word-button" type="button" data-action="general-unit-return" data-group="${escapeHTML(careerGroup)}">回到本單元</button>`:''}${groupPicker}${studyList('career',shown,(e,i)=>careerItem(authored?{...e,...authored.get(e.jp)}:e,i,careerTab==='words'),'career-items',true)}`}<section class="career-training" aria-label="生活教材"><h2>生活教材</h2><div class="career-training-links"><button class="button secondary" data-action="jump-to-lessons" data-library="everyday"><strong>生活會話教材</strong><small>五句一組，練習日常對話</small></button><button class="button secondary" data-action="open-vocab-library" data-book="${general?dailyVocabularyBook():'VOCAB_DAILY'}"><strong>${general&&showGeneralVocabulary()?'一般會話・日常單字':'簡單生活日語'}</strong><small>日常單字與複習</small></button></div></section><button class="button secondary block" data-route="home">回到首頁・所有教材</button></div>`;
+    main.innerHTML=`<div class="page career-page"><div class="career-heading"><small>${general?'EVERYDAY JAPANESE · 一般會話':'WORK JAPANESE · 職業日語'}</small><h1>${courseTitle(c)}</h1><p>${general&&generalAudience==='student'?'校園生活・日本留學・發表與實習':c.desc}</p><div class="ctfe-study-coins"><strong data-career-coin-balance>扭蛋幣 ${coinDisplay(gachaCoinBalance(state.toolCollection))} 枚</strong><button class="button secondary small" type="button" data-action="open-toolbox">開啟工具箱</button></div><button class="button secondary small" data-action="edit-profile">切換課程・預設程度</button></div><div class="career-levels" aria-label="選擇最低顯示程度"> ${(general?generalTrackLevels():['basic','middle','advanced','pro','all']).map(k=>`<button class="button ${careerLevel===k?'primary':'secondary'}" type="button" data-action="career-level" data-level="${k}" aria-pressed="${careerLevel===k}">${wordView||general&&careerTab==='general-path'?LEVEL_LABEL(k):CAREER_FLOOR_LABEL(k)}</button>`).join('')}</div>${general?generalAudiencePicker():''}<p class="career-note" aria-live="polite">${wordView?LEVEL_LABEL(careerLevel)+'單字：'+items.length+' 項':general&&careerTab==='general-path'?LEVEL_LABEL(careerLevel)+'：'+careerScenes('general',careerLevel).filter(e=>e.level===careerLevel).length+' 個情境':CAREER_FLOOR_LABEL(careerLevel)+'：'+careerCountText(c,careerLevel)+(canDialogue?'・'+careerScenes(profile.job,careerLevel).length+' 個對話情境':'')}</p><nav class="career-tabs" aria-label="${general?'一般會話':'職業日語'}">${(general?[['general-path','學習路線'],['phrases','情境會話'],['words','常用單字'],...(canDialogue?[['dialogue',careerLevel==='pro'?'實戰對話':'完整對話']]:[]),['quiz','10題測驗'],...(canInterp?[['interp','口說練習']]:[]),['related','相關課程'],...(careerLevel==='advanced'&&generalAudience==='business'?[['general-register','說法比較']]:[]),['general-kanji','實用字詞・讀音'],['general-particles','助詞練習']]:[['phrases','情境會話'],['words','常用單字'],['quiz','10題測驗'],['related','相關課程'],...(canInterp?[['interp','口譯練習']]:[]),...(canDialogue?[['dialogue',careerLevel==='pro'?'實戰對話':'完整對話']]:[])]).map(([k,v])=>`<button type="button" class="button ${careerTab===k?'primary':'secondary'}" data-action="career-tab" data-tab="${k}" aria-pressed="${careerTab===k}">${v}</button>`).join('')}</nav>${careerTab==='dialogue'&&careerLessonOrigin?'<button type="button" class="button secondary small ctfe-back-to-unit" data-action="career-back-to-unit">← 回到學習單元</button>':''}${careerTab==='general-path'?renderGeneralPath():careerTab==='dialogue'?renderProDialogue():careerTab==='interp'?renderInterp():careerTab==='quiz'?renderCareerQuiz():careerTab==='general-register'?renderGeneralRegister():careerTab==='general-kanji'?renderGeneralKanji():careerTab==='general-particles'?renderGeneralParticles():careerTab==='related'?(general?renderGeneralReference():renderCareerRelated(c)):` ${upperStudy?'<p>先練日常會用到的說法。想練出差、接待，或查單元的其他內容，可從下拉清單選擇。</p>':general&&careerTab==='words'?'<p>依單元複習單字。</p>':''}${beginnerCount?`<p class="career-note">初級 ${beginnerCount} 句 · 可依情境挑選</p>`:''}${authored?`<button class="button secondary general-path-word-button" type="button" data-action="general-unit-return" data-group="${escapeHTML(careerGroup)}">回到本單元</button>`:''}${starterWordBanner}${groupPicker}${studyList('career',shown,(e,i)=>careerItem(wordView&&teachingWordBand(profile.job,e)!==e.level?{...e,level:teachingWordBand(profile.job,e)}:authored?{...e,...authored.get(e.jp)}:e,i,careerTab==='words'),'career-items',true)}`}<section class="career-training" aria-label="生活教材"><h2>生活教材</h2><div class="career-training-links"><button class="button secondary" data-action="jump-to-lessons" data-library="everyday"><strong>生活會話教材</strong><small>五句一組，練習日常對話</small></button><button class="button secondary" data-action="open-vocab-library" data-book="${general?dailyVocabularyBook():'VOCAB_DAILY'}"><strong>${general?'初級日語':'簡單生活日語'}</strong><small>從短句開始，再按情境補充單字</small></button></div></section><button class="button secondary block" data-route="home">回到首頁・所有教材</button></div>`;
   }
 
   const CTFE_PAGE_SIZE=10;
@@ -2082,6 +2126,40 @@
   // Spoken forms are separate from ordinary Japanese spelling. Only use
   // reviewed whole examples, not blanket replacement of は・へ・を.
   const checkedSpeechReadings = new Map(Object.entries({
+    // Scoped readings for 方: sense varies between an option, a person, a method, and a direction.
+    "無理に十語覚えるより気持ちよく朝を過ごす方が大切だよ":"無理に十語覚えるより、気持ちよく朝を過ごすほうが大切だよ",
+    "今日は休みなら好きな過ごし方をしてね":"今日は休みなら、好きな過ごしかたをしてね",
+    "眠ってから学ぶ方が何度もやり直すより楽なこともあるよ":"眠ってから学ぶほうが、何度もやり直すより楽なこともあるよ",
+    "この工具の使い方が気になる紹介を見てみよう":"この工具の使いかたが気になる？紹介を見てみよう",
+    "運転見合わせと聞きました別の行き方はありますか":"運転見合わせと聞きました。別の行きかたはありますか",
+    "台湾では都市を走るMRTの呼び方です":"台湾では、都市を走るMRTの呼びかたです",
+    "共通の説明は午後にし後から来る方はそこで合流していただきます":"共通の説明は午後にし、後から来るかたはそこで合流していただきます",
+    "実習担当の方に問い合わせてあります返事が来たら私から連絡します":"実習担当のかたに問い合わせてあります。返事が来たら私から連絡します",
+    "最後にこの方法の限界にも触れていますノートには両方の読み方とそれぞれの根拠を残しましょう":"最後にこの方法の限界にも触れています。ノートには両方の読みかたと、それぞれの根拠を残しましょう",
+    "第三段落です違う見方をした理由も聞きたいです":"第三段落です。違う見かたをした理由も聞きたいです",
+    "では新しい進め方を今からグループに送ります":"では、新しい進めかたを今からグループに送ります",
+    "活動中に撮影しますが公開するのは一部の写真だけです写りたくない方はいらっしゃいますか":"活動中に撮影しますが、公開するのは一部の写真だけです。写りたくないかたはいらっしゃいますか",
+    "授業を担当する先生の許可が必要です学生が映り込む撮り方は避けてください":"授業を担当する先生の許可が必要です。学生が映り込む撮りかたは避けてください",
+    "大事な論点ですただ次の方の持ち時間も確保したいと思います":"大事な論点です。ただ、次のかたの持ち時間も確保したいと思います",
+    "再発を防ぐために確認のやり方は変えましたか":"再発を防ぐために、確認のやりかたは変えましたか",
+    "読み方は「はせがわ」でよろしいですか":"読みかたは「はせがわ」でよろしいですか",
+    "後の便の方は最初の見学には間に合いません":"後の便のかたは、最初の見学には間に合いません",
+    "わかりました担当の方が来たら会社名と名前を伝えます":"わかりました。担当のかたが来たら、会社名と名前を伝えます",
+    "試運転は午後の予定ですが品質担当の方も来られますか":"試運転は午後の予定ですが、品質担当のかたも来られますか",
+    "担当の方は席にいますか":"担当のかたは席にいますか",
+    "交換した方がいいです":"交換したほうがいいです",
+    "使い方を教えてください":"使いかたを教えてください",
+    "こちらの方が安いです":"こちらのほうが安いです",
+    "袋入りの方にします":"袋入りのほうにします",
+    "上の方に少し段を入れてください":"上のほうに少し段を入れてください",
+    "この方をお願いすると指名料はかかりますか":"このかたをお願いすると、指名料はかかりますか",
+    "駅員さんに乗り換え方を聞きました":"駅員さんに乗り換えかたを聞きました",
+    "このお名前の読み方を教えてください":"このお名前の読みかたを教えてください",
+    "次の組の方は中にお入りください":"次の組のかたは中にお入りください",
+    "恐れ入りますが担当の方におつなぎください":"恐れ入りますが、担当のかたにおつなぎください",
+    "担当の方をお願いします":"担当のかたをお願いします",
+    "配達の方に「本人でなくても受け取れますか」と確認しよう":"配達のかたに「本人でなくても受け取れますか？」と確認しよう",
+    "材料は教室で用意します持ち帰りを希望する方はふた付きの容器をご持参ください":"材料は教室で用意します。持ち帰りを希望するかたは、ふた付きの容器をご持参ください",
     "このお菓子を一箱ください":"このお菓子をひとはこください",
     "ご飯は一人分だけお願いします":"ご飯はひとりぶんだけお願いします",
     "ここから駅まで歩いて何分ですか":"ここから駅まで歩いてなんぷんですか",
@@ -2181,6 +2259,7 @@
     '道を歩きます':'みちおあるきます',
     '家を出ます':'いえおでます',
     '箸を持ちます':'はしおもちます',
+    'この一文を読んでください':'このいちぶんを読んでください',
     '猫を見ます':'ねこおみます',
     '九時に会社へ行きます':'くじにかいしゃえいきます',
     '台湾へようこそ':'たいわんえようこそ',
@@ -3248,7 +3327,7 @@
             <div class="hero-actions hero-learning-actions">
               ${firstKanaRecommended?'<button class="button primary hero-kana-start" type="button" data-route="writing">從「あ」開始學假名</button>':conversationStart('primary hero-kana-start')}
               <div class="hero-learning-choices" aria-label="選擇學習方式">
-                <button class="button secondary" type="button" data-action="open-vocab-library" ${lifeHome?`data-book="${dailyVocabularyBook()}"`:''}>從單字開始</button>
+                <button class="button secondary" type="button" data-action="open-vocab-library" ${profile?'data-book="VOCAB_STARTER"':''}>從單字開始</button>
                 <button class="button secondary" type="button" data-action="jump-to-lessons">${lifeHome?'生活會話教材':tailoredHome?'原有情境教材':'從情境會話開始'}</button>
                 ${firstKanaRecommended?conversationStart('secondary'):'<button class="button secondary" type="button" data-route="writing">練習假名</button>'}
               </div>
@@ -3314,8 +3393,8 @@
 
         <section class="special-card-grid" aria-label="學習指南與一句日語">
 
-          <button type="button" class="special-card" data-action="open-vocab-library" ${showGeneralVocabulary()?'data-book="VOCAB_GENERAL"':''}>
-            <div class="special-card-icon">字</div><div>${showGeneralVocabulary()?`<strong>日常單字與補充單字集</strong><span>先學一般課程 ${generalVocabUnits.reduce((n,u)=>n+u.items.length,0)} 字，也可查共用補充</span>`:`<strong>3 種單字集</strong><span>聽起來很像・簡單生活・實用工作，共${vocabUnits.reduce((n,unit)=>n+(unit.items||[]).length,0).toLocaleString()}個單字</span>`}</div><b>›</b>
+          <button type="button" class="special-card" data-action="open-vocab-library" ${lifeHome?'data-book="VOCAB_STARTER"':''}>
+            <div class="special-card-icon">字</div><div>${lifeHome?`<strong>初級日語・場面補充</strong><span>先練五個日常情境。補充單字按需要查。</span>`:`<strong>3 種單字集</strong><span>聽起來很像・簡單生活・實用工作，共${vocabUnits.reduce((n,unit)=>n+(unit.items||[]).length,0).toLocaleString()}個單字</span>`}</div><b>›</b>
           </button>
           <button type="button" class="special-card" data-route="dictionary">
             <div class="special-card-icon">辞</div><div><strong>${showGeneralVocabulary()?'共用辭典・查單字':'日語辭典・搜尋'}</strong><span>${DICTIONARY.length.toLocaleString()} 個詞條</span></div><b>›</b>
@@ -3819,7 +3898,7 @@
       `data-lesson="${escapeHTML(lesson.id)}" data-index="${index}"`,forward,'教材上方',true);
 
     const termPanel = `<div class="term-panel">
-            <div class="term-index">${escapeHTML(item.pos)} · ${escapeHTML(item.level)} ${roleBadge(item)}</div>
+            <div class="term-index">${escapeHTML(item.pos)} · ${escapeHTML(item.level==='入門'?'初級':item.level)} ${roleBadge(item)}</div>
             <div class="career-item-head"><div class="term-jp">${renderRuby(item.jp, item.reading)}</div>${careerWordAudio(item)}</div>
             ${state.settings.showReading ? `<div class="term-reading">${escapeHTML(item.reading)}</div>` : ''}
             ${renderZhuyinCue(item)}
@@ -4710,16 +4789,6 @@
     if (changed) element.importProgress(migrated);
     syncKanaStateFromProgress(element.getProgress());
     element.addEventListener('kana-row-complete', ()=>recordStudySession('kana'));
-    element.addEventListener('kana-read-row-audio',event=>{
-      const {text,focus}=event.detail||{};
-      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:、[ぁ-ゖァ-ヺ]){0,4}$/u.test(text)&&text.split('、').includes(focus)){
-        speakText([text,...Array(5).fill(focus)].join('。'),false,true,index=>index===0?750:280);
-      }
-    });
-    element.addEventListener('kana-read-all-audio',event=>{
-      const text=event.detail?.text;
-      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:[、。][ぁ-ゖァ-ヺ]){45}$/u.test(text))speakText(text,false,true,750);
-    });
     element.addEventListener('kana-progress-change', event => {syncKanaStateFromProgress(event.detail);checkMilestoneReward();});
   }
 
@@ -4890,19 +4959,58 @@
     return `<div class="switch-row"><div class="switch-copy"><strong>${title}</strong><small>${help}</small></div><label class="switch"><input type="checkbox" aria-label="${escapeHTML(title)}" data-setting="${key}" ${checked ? 'checked' : ''}><span class="switch-track"></span></label></div>`;
   }
 
+  const beginnerStartScenes=Object.freeze([
+    ['沒聽清楚，請對方再說一次','LEnew05',[0,1,2],'把「もう一度」換成「ゆっくり」，就能請對方說慢一點。'],
+    ['買東西，問價格和怎麼付','LEnew01',[1,15,18],'指著商品說「これ、いくらですか」。不需要袋子時，可以直接說「袋はいりません」。'],
+    ['點餐，先說想要什麼','LEnew02',[2,5,14],'「〜をください」前面可以換成飲料或商品，也能加上數量。'],
+    ['問路，先說目的地','LEnew03',[0,1,2],'把「駅」換成「ホテル」或「トイレ」，就能問別的地點。'],
+    ['約時間，先問幾點方便','LEnew04',[0,1,2],'把「三時」換成想提議的時間，就能約別的時段。']
+  ]);
+  const advancedVocabUnits=new Set(['gv-counter','gv-goods','gv-bike','gv-appliance','gv-bills','gv-reuse','gv-move','gv-mobile','gv-atm','gv-repair']);
+  function vocabularyUnitTitle(unit){
+    if(unit.bookId!=='VOCAB_GENERAL')return unit.titleZh;
+    const band=advancedVocabUnits.has(unit.unitId)?'上級補充':'中級補充';
+    return band+'｜'+unit.titleZh.replace(/^(?:初級|中級|上級)(?:補充)?[｜：:]/u,'');
+  }
+  function beginnerVocabularyShelf(){
+    const cards=beginnerStartScenes.map(([title,id,slot,note],i)=>{
+      const lesson=lessonMap.get(id);if(!lesson||slot.some(n=>!lesson.items?.[n]))return '';
+      return `<details class="application-details beginner-vocabulary-scene">
+        <summary>${escapeHTML(title)}</summary>
+        <ul>${slot.map(index=>{const row=lesson.items[index];return `<li><span lang="ja">${learnerText(row)}</span>${state.settings.showChinese?`<small>${escapeHTML(row.zh)}</small>`:''}</li>`;}).join('')}</ul>
+        <p>${escapeHTML(note)}</p><button type="button" class="button secondary small" data-action="continue-study" data-lesson="${id}" data-index="${slot[0]}">練習這個情境 →</button>
+        <button type="button" class="button secondary small" data-action="close-learning-details">關閉 ↑</button>
+      </details>`;
+    }).join('');
+    const job=profile?.job;
+    const warmup=[['すみません。','不好意思。'],['はい。','是。／好。'],['ありがとうございます。','謝謝。']];
+    const next=job==='office'?[['受付はどこですか。','櫃檯在哪裡？'],['あそこです。','在那裡。'],['ありがとうございます。','謝謝。']]:
+      job==='industrial'?[['更衣室はどこですか。','更衣室在哪裡？'],['右です。','在右邊。'],['ありがとうございます。','謝謝。']]:[];
+    const lines=xs=>'<ul>'+xs.map(([jp,zh])=>'<li><span lang="ja">'+escapeHTML(jp)+'</span>'+(state.settings.showChinese?'<small>'+escapeHTML(zh)+'</small>':'')+'</li>').join('')+'</ul>';
+    return `<section class="vocab-library-modal"><header class="ctfe-shelf-header"><h1 tabindex="-1">初級｜第一次學日語</h1><p>第一次不必背一整課。會用這三句，就可以開始。</p></header>
+      <div class="ctfe-shelf-body"><section class="detail-card beginner-vocabulary-scene"><h2>先學三句</h2>${lines(warmup)}
+        <button type="button" class="button secondary small" data-route="writing">從「あ」開始練假名 →</button></section>
+        ${next.length?`<section class="detail-card beginner-vocabulary-scene"><h2>再練一個工作情境</h2>${lines(next)}<p>「〜はどこですか」可以換場所。先問清楚位置，不必先背專業用語。</p></section>`:''}${cards}<div class="study-footer-cta"><h2>想多學一點，再看補充</h2>
+        ${showGeneralVocabulary()?'<button type="button" class="button secondary" data-action="open-vocab-library" data-book="VOCAB_GENERAL">中級以上・場面補充單字 →</button>':''}
+        <button type="button" class="button secondary" data-action="open-vocab-library" data-book="VOCAB_DAILY">共用生活單字集 →</button></div></div></section>`;
+  }
   function openVocabularyLibraryModal(filterBook='') {
+    if(filterBook==='VOCAB_STARTER'&&profile){
+      showStudyShelf('book:VOCAB_STARTER',beginnerVocabularyShelf());
+      return;
+    }
     const books=DATA.vocabularyLibrarySpec?.books||[];
     const adultGeneral=showGeneralVocabulary();
     const isGeneral=filterBook===generalVocabBook.book_id&&adultGeneral;
     const picked=isGeneral?generalVocabBook:books.find(b=>b.book_id===filterBook);
-    const getBookUnits=book=>isGeneral?generalVocabUnits:vocabUnits.filter(u=>u.bookId===book.book_id);
+    const getBookUnits=book=>isGeneral?[...generalVocabUnits].sort((a,b)=>Number(advancedVocabUnits.has(a.unitId))-Number(advancedVocabUnits.has(b.unitId))):vocabUnits.filter(u=>u.bookId===book.book_id);
     const bookStars=units=>units.reduce((n,u)=>n+getVocabStat(u.unitId).stars,0);
     const body=picked?(()=>{const units=getBookUnits(picked);return `<div class="vocab-unit-list">
       <div class="vocab-book-meta"><span>${units.length} 個可學單元</span><span>★ ${bookStars(units)}</span></div>
-      ${studyList('book:'+filterBook,units,u=>{const st=getVocabStat(u.unitId); const status=st.passed?(st.best>=100?'★ 完全掌握':'✓ 已通過'):(st.studied.length?'◐ 學習中':'○ 尚未開始'); return `<button type="button" class="vocab-unit-row" data-action="open-vocab-unit" data-unit="${escapeHTML(u.unitId)}"><span class="vocab-unit-label"><strong>${escapeHTML(u.titleZh)}</strong><small>${st.studied.length}/20 已學・最高 ${st.best}%</small></span><span class="vocab-unit-status">${status}</span>${renderStars(st.stars)}<b aria-hidden="true">›</b></button>`},'vocab-unit-list')}
+      ${studyList('book:'+filterBook,units,u=>{const st=getVocabStat(u.unitId); const status=st.passed?(st.best>=100?'★ 完全掌握':'✓ 已通過'):(st.studied.length?'◐ 學習中':'○ 尚未開始'); return `<button type="button" class="vocab-unit-row" data-action="open-vocab-unit" data-unit="${escapeHTML(u.unitId)}"><span class="vocab-unit-label"><strong>${escapeHTML(vocabularyUnitTitle(u))}</strong><small>${st.studied.length}/20 已學・最高 ${st.best}%</small></span><span class="vocab-unit-status">${status}</span>${renderStars(st.stars)}<b aria-hidden="true">›</b></button>`},'vocab-unit-list')}
       </div>`})():`<div class="vocab-library-books">${books.map((book,i)=>{const units=getBookUnits(book);return `<button type="button" class="vocab-library-book" data-action="open-vocab-library" data-book="${escapeHTML(book.book_id)}"><span class="vocab-book-number" aria-hidden="true">${['①','②','③'][i]||i+1}</span><span class="vocab-library-book-main"><strong>${escapeHTML(book.title_zh_tw.replace(/^[①②③]\s*/,''))}</strong><span>${escapeHTML(book.subtitle_zh_tw||'')}</span><small>${units.length} 個可學單元 · ★ ${bookStars(units)}</small></span><b aria-hidden="true">›</b></button>`}).join('')}</div>`;
-    showStudyShelf('book:'+filterBook,`<section class="vocab-library-modal"><header class="ctfe-shelf-header"><h1 id="vocabLibraryTitle" tabindex="-1">${picked?escapeHTML(picked.title_zh_tw):adultGeneral?'共用補充單字集':'單字集'}</h1></header><div class="ctfe-shelf-body"><p class="modal-lead">每單元 20 個字。測驗答對 16 題可得 ★。</p>
-        ${adultGeneral&&!picked?`<p class="modal-lead">以下是各課程共用的選修單字集，保留原有學習進度。</p><div class="study-footer-cta"><button class="button secondary" type="button" data-action="open-vocab-library" data-book="VOCAB_GENERAL">回一般會話・日常單字</button></div>`:''}
+    showStudyShelf('book:'+filterBook,`<section class="vocab-library-modal"><header class="ctfe-shelf-header"><h1 id="vocabLibraryTitle" tabindex="-1">${picked?escapeHTML(picked.title_zh_tw):adultGeneral?'共用補充單字集':'單字集'}</h1></header><div class="ctfe-shelf-body"><p class="modal-lead">${isGeneral?'這裡是中級以上的選修補充，不必先背。進度與原測驗保留。':'每單元 20 個字。測驗答對 16 題可得 ★。'}</p>
+        ${adultGeneral&&!picked?`<p class="modal-lead">以下是各課程共用的選修單字集，保留原有學習進度。</p><div class="study-footer-cta"><button class="button secondary" type="button" data-action="open-vocab-library" data-book="VOCAB_GENERAL">看中級以上場面補充</button></div>`:''}
         ${picked?'':`<div class="vocab-dictionary-search"><input id="vocabDictionarySearch" type="search" aria-label="辭典搜尋" placeholder="${adultGeneral?'辭典搜尋：預約、電車、忘れ物…':'辭典搜尋：ポンプ、馬達、工具…'}" autocomplete="off"><button class="button secondary small" type="button" data-action="search-dictionary-from-vocab">搜尋辭典</button></div>`}
         ${body}
         ${isGeneral?`<div class="study-footer-cta"><button class="button secondary" type="button" data-action="open-vocab-library">查看共用補充單字集</button><button class="button secondary" type="button" data-action="open-vocab-library" data-book="VOCAB_DAILY">原有共用單字與進度</button></div>`:''}
@@ -4912,7 +5020,7 @@
   function openVocabularyUnit(unitId) {
     const unit=vocabUnitMap.get(unitId); if(!canOpenVocabUnit(unit)) return;
     const stat=getVocabStat(unitId);
-    showStudyShelf('unit:'+unitId,`<section class="vocab-unit-modal"><header class="ctfe-shelf-header"><h1 tabindex="-1">${escapeHTML(unit.titleZh)}</h1><p>${escapeHTML(unit.goalZh)}</p></header><div class="ctfe-shelf-body">
+    showStudyShelf('unit:'+unitId,`<section class="vocab-unit-modal"><header class="ctfe-shelf-header"><h1 tabindex="-1">${escapeHTML(vocabularyUnitTitle(unit))}</h1><p>${escapeHTML(unit.goalZh)}</p></header><div class="ctfe-shelf-body">
         <div class="vocab-unit-progress"><strong>${stat.studied.length}/20 已學</strong>${renderStars(stat.stars)}<span>最高 ${stat.best}%</span></div>${progressBar(Math.round(stat.studied.length/20*100))}
         ${studyList('unit:'+unitId,unit.items,(x,i)=>`<article class="vocab-study-item ${stat.studied.includes(x.id)?'done':''}"><div class="vocab-study-index">${i+1}</div><div class="vocab-study-main"><div class="career-item-head"><div class="vocab-study-jp">${learnerText(x)}</div>${careerWordAudio(x)}</div><div class="vocab-study-reading">${escapeHTML(x.reading)}${state.settings.showRomajiHelp&&x.romaji?` · ${escapeHTML(x.romaji)}`:''}</div>${renderZhuyinCue(x,true)}<div class="vocab-study-zh">${escapeHTML(x.zh)}</div>${wordUsage(x,{courseWord:unit.bookId==='VOCAB_GENERAL',fromSituation:unit.bookId==='VOCAB_GENERAL'})}${x.zhPronunciation?`<small class="vocab-memory-hook">${x.similarityTier?`近似 ${x.similarityTier}｜`:''}${escapeHTML(x.zhPronunciation)} ${x.bopomofo&&x.bopomofo!=='—'?`｜${escapeHTML(x.bopomofo)}`:''}</small>`:''}<div class="vocab-example"><strong>${vocabularyExample(x)}</strong><span>${escapeHTML(x.exampleZh)}</span>${applicationAudio(x.exampleJp)}${renderApplicationBreakdown(x.exampleJp)}</div></div><div class="vocab-study-actions"><button class="button ${stat.studied.includes(x.id)?'success':'soft'} small" type="button" data-action="toggle-vocab-studied" data-unit="${unitId}" data-id="${x.id}">${stat.studied.includes(x.id)?'✓':'學會'}</button></div></article>`,'vocab-study-list',true)}
         <div class="study-footer-cta"><h3>學完20字後進行測驗</h3><p>20 題答對 16 題合格。</p><button class="button success block" type="button" data-action="start-vocab-quiz" data-unit="${unitId}">開始20題測驗</button></div>
@@ -5099,6 +5207,11 @@
         }
         break;
       case 'study-shelf-back': backFromStudyShelf(); break;
+      case 'close-learning-details': {
+        const details=actionEl.closest('details');if(!details)break;
+        details.open=false;details.querySelector('summary')?.focus();
+        break;
+      }
       case 'mini-return': returnFromMiniReview(); break;
       case 'mini-page-quiz': startMiniReview(actionEl.dataset.list,actionEl); break;
       case 'mini-answer':
@@ -5265,6 +5378,7 @@
 
       case 'speak-example': speakText(itemMap.get(actionEl.dataset.id)?.example.jp || ''); break;
       case 'speak-short': { const it=itemMap.get(actionEl.dataset.id); const s=it ? sentenceList(it)[Number(actionEl.dataset.index||0)] : null; if(s) speakText(s.jp); break; }
+      case 'speak-headword-example': speakText(actionEl.dataset.text || '', false, true); break;
       case 'speak-application': speakText(actionEl.dataset.text || '', actionEl.dataset.slow === '1', true); break;
       case 'speak-static': speakText(actionEl.dataset.text || ''); break;
       case 'show-tool-character': {

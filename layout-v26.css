@@ -1147,3 +1147,42 @@ body[data-mini-study] .ctfe-study-shelf{display:none!important}
 .ctfe-quiz-inline{display:flex;justify-content:flex-end;min-width:0;margin:.25rem 0 .4rem}
 
 .general-vocab-use-example{margin:.3em 0;line-height:1.5;overflow-wrap:anywhere}
+
+/* Bound the shared lesson columns before wrapping. The outer study card clips
+   paint, so checking document scrollWidth alone cannot detect truncated text. */
+.study-card > .term-panel{grid-template-columns:minmax(0,1fr);min-inline-size:0}
+.term-panel > :is(.term-index,.career-item-head,.term-reading,.term-zh,.term-romaji,.term-casual,.ctfe-zh-cue,.term-zhuyin){
+  max-inline-size:100%;min-inline-size:0;overflow-wrap:anywhere
+}
+.term-panel > .career-item-head{justify-content:center}
+.career-item-head > :is(.term-jp,.dictionary-jp,.vocab-study-jp,strong){
+  min-inline-size:0;max-inline-size:100%;word-break:normal;line-break:strict;overflow-wrap:anywhere
+}
+.short-sentence-block > .example-jp,.detail-modal-term .term-jp{
+  min-inline-size:0;max-inline-size:100%;word-break:normal;line-break:strict;overflow-wrap:anywhere
+}
+.study-card :is(.ctfe-zh-cue,.ctfe-zh-parts,.ctfe-zh-part,.ctfe-zh-sounds,.ctfe-zh-group){
+  min-inline-size:0;max-inline-size:100%
+}
+.career-item-head > :is(.career-word-audio,.career-word-audio-status){
+  min-inline-size:0;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere
+}
+
+/* Compact starter examples; use the same cards and controls as the rest of CTFE. */
+.beginner-vocabulary-scene{max-inline-size:100%;min-inline-size:0;overflow-wrap:anywhere}
+.beginner-vocabulary-scene ul{margin:.5rem 0;padding-inline-start:1.15rem}
+.beginner-vocabulary-scene li{margin-block:.35rem}
+.beginner-vocabulary-scene li small{display:block;color:var(--muted)}
+.beginner-vocabulary-scene .button,.vocab-library-modal .study-footer-cta .button{max-inline-size:100%;white-space:normal}
+
+/* The animal route shares the same machine, reveal, controls and theme as tools. */
+.animal-gacha-page{min-inline-size:0}
+.animal-gacha-page .career-heading{margin-block:.6rem 1rem}
+.animal-gacha-page .gacha-prize-figure img{display:block;inline-size:min(100%,12rem);max-block-size:11rem;object-fit:contain}
+.animal-gacha-tabs,.animal-gacha-pages{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin-block:.65rem}
+.animal-gacha-tabs .button,.animal-gacha-pages .button{min-height:44px;min-inline-size:0;max-inline-size:100%;white-space:normal}
+.animal-gacha-pages{justify-content:space-between}
+.animal-gacha-grid{list-style:none;margin:.75rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:.6rem}
+.animal-gacha-grid li{display:grid;justify-items:center;align-content:start;text-align:center;min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:.55rem;overflow-wrap:anywhere}
+.animal-gacha-grid img{display:block;max-inline-size:100%;block-size:auto;aspect-ratio:1;object-fit:contain}
+.animal-gacha-grid small{display:block;color:var(--muted)}
