@@ -2082,6 +2082,24 @@
   // Spoken forms are separate from ordinary Japanese spelling. Only use
   // reviewed whole examples, not blanket replacement of は・へ・を.
   const checkedSpeechReadings = new Map(Object.entries({
+    "少し間が空いても以前の努力が無駄になったわけじゃないよ":"少し間があいても、以前の努力が無駄になったわけじゃないよ",
+    "今日の空き時間を全部勉強に使わなくていいよ":"今日のあき時間を全部勉強に使わなくていいよ",
+    "アンケートの回答者は正確に何人でしたか":"アンケートの回答者は正確になんにんでしたか",
+    "明日の午後何人で会議室を使いますか":"明日の午後、なんにんで会議室を使いますか",
+    "その市場は一般の人も買い物に来るんですか":"そのいちばは一般の人も買い物に来るんですか",
+    "卵焼きを薄い生地で巻いた蛋餅がおすすめです":"卵焼きを薄いきじで巻いた、蛋餅がおすすめです",
+    "薄い生地に卵を重ねて焼き巻いて食べます":"薄いきじに卵を重ねて焼き、巻いて食べます",
+    "傘生地には穴がありません":"かさきじには穴がありません",
+    "はいオンラインでは表情や周囲の様子を十分に記録できなかったと書きます":"はい。オンラインでは表情や周囲の様子をじゅうぶんに記録できなかった、と書きます",
+    "電車に十分の遅れが出ています":"電車にじゅっぷんの遅れが出ています",
+    "引き落とし日は二十日です":"引き落とし日ははつかです",
+    "応急処置だけで何日くらい持ちますか":"応急処置だけでなんにちくらい持ちますか",
+    "船便だと何日くらいかかりますか":"船便だとなんにちくらいかかりますか",
+    "前より上手です":"前よりじょうずです",
+    "今夜二人で空いてますか":"今夜、ふたりであいてますか",
+    "テーブル席が空くまで待ちます":"テーブル席があくまで待ちます",
+    "五〇三号室です空いていれば部屋を替えていただけますか":"ごーまるさんごうしつです。あいていれば、部屋を替えていただけますか",
+    "十時までに京都に着きたいんですが指定席は空いていますか":"十時までに京都に着きたいんですが、指定席はあいていますか",
     // Contextual readings verified against the learning cards. Keep these
     // distinct even when the same kanji can be read several other ways.
     'いいえ空の箱です':'いいえ、からのはこです',
@@ -2123,6 +2141,15 @@
     'ここは台北です':'ここわたいぺいです',
     '私は日本語を勉強しています':'わたしわにほんごおべんきょうしています',
     '十分蒸らします':'じゅっぷんむらします',
+    '残り運転時間は十分です':'残り運転時間はじゅっぷんです',
+    '最初の三十分は基本料金に含まれます':'最初のさんじゅっぷんは基本料金に含まれます',
+    '請求対象期間は先月の一日から末日までです':'請求対象期間は先月のついたちから末日までです',
+    '今期は実習枠が空かなかったので一日の職場見学を代替案として考えています':'今期は実習枠があかなかったので、いちにちの職場見学を代替案として考えています',
+    '締め切りを一日前倒しできますか':'締め切りをいちにち前倒しできますか',
+    '可能でしたら納品を一日早めていただけますか':'可能でしたら、納品をいちにち早めていただけますか',
+    '納期を一日延ばせますか':'納期をいちにち延ばせますか',
+    '二十分ほど待ちます':'にじゅっぷんほど待ちます',
+    '確認にかかる時間は十分が目安です':'確認にかかる時間はじゅっぷんが目安です',
     '十分予熱します':'じゅっぷんよねつします',
     '三十分浸漬します':'さんじゅっぷんしんせきします',
     'こんにちは今日は暑いですね':'こんにちわ。きょうわあついですね',
@@ -3114,9 +3141,10 @@
     const isHome=kind==='home';
     if(cheers.hidden)return isHome?`<aside class="cheers-card is-hidden" data-cheer-id="hidden"><div class="cheers-label"><span>學習陪伴</span><button type="button" data-action="cheer-toggle" class="cheers-toggle">顯示</button></div></aside>`:'';
     if(!e)return '';
+    const speechText=typeof e.jaSpeech==='string'&&e.jaSpeech.trim()?e.jaSpeech:e.ja;
     const isWisdom=e.id.startsWith('wisdom-');
     const title=isWisdom?'給今天的一句話':e.id.startsWith('tools-')?'新的收藏':'給你的一句話';
-    return `<aside class="cheers-card ${isHome?'':'compact'}" aria-label="學習陪伴" data-cheer-id="${escapeHTML(e.id)}"><div class="cheers-label"><span>${title}</span>${isHome?'<button type="button" class="cheers-toggle" data-action="cheer-toggle">隱藏</button>':''}</div><p class="cheers-message">${escapeHTML(e.zh)}</p><details><summary>日語・發音</summary><p class="cheers-ja" lang="ja">${escapeHTML(e.ja)}</p><div class="cheers-controls"><button type="button" data-action="speak-application" data-text="${escapeHTML(e.ja)}">🔊 日語</button><button type="button" data-action="speak-application" data-slow="1" data-text="${escapeHTML(e.ja)}">慢速</button></div></details>${isHome?'<div class="cheers-controls"><button type="button" data-action="cheer-next">換一句</button></div>':''}</aside>`;
+    return `<aside class="cheers-card ${isHome?'':'compact'}" aria-label="學習陪伴" data-cheer-id="${escapeHTML(e.id)}"><div class="cheers-label"><span>${title}</span>${isHome?'<button type="button" class="cheers-toggle" data-action="cheer-toggle">隱藏</button>':''}</div><p class="cheers-message">${escapeHTML(e.zh)}</p><details><summary>日語・發音</summary><p class="cheers-ja" lang="ja">${escapeHTML(e.ja)}</p><div class="cheers-controls"><button type="button" data-action="speak-application" data-text="${escapeHTML(speechText)}">🔊 日語</button><button type="button" data-action="speak-application" data-slow="1" data-text="${escapeHTML(speechText)}">慢速</button></div></details>${isHome?'<div class="cheers-controls"><button type="button" data-action="cheer-next">換一句</button></div>':''}</aside>`;
   }
   function cheerResult(session,score,total){return cheers&&!cheers.hidden?cheerHTML(cheers.result(session,score,total)):'';}
 
