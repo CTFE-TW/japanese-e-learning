@@ -4,350 +4,400 @@
     "series": "regional",
     "label": "滋賀縣・甲賀市・信樂",
     "ja": "滋賀県・甲賀市・信楽",
-    "mask": "silhouettes/jp-25-koka.svg"
+    "mask": "silhouettes/jp-25-koka.svg",
+    "portrait": "animal-collection/portraits/jp-25-koka.webp"
   },
   {
     "id": "jp-23-nagoya",
     "series": "regional",
     "label": "愛知縣・名古屋市",
     "ja": "愛知県・名古屋市",
-    "mask": "silhouettes/jp-23-nagoya.svg"
+    "mask": "silhouettes/jp-23-nagoya.svg",
+    "portrait": "animal-collection/portraits/jp-23-nagoya.webp"
   },
   {
     "id": "jp-23-nagoya-nishio",
     "series": "regional",
     "label": "愛知縣・名古屋市 × 西尾市",
     "ja": "愛知県・名古屋市 × 西尾市",
-    "mask": "silhouettes/jp-23-nagoya-nishio.svg"
+    "mask": "silhouettes/jp-23-nagoya-nishio.svg",
+    "portrait": "animal-collection/portraits/jp-23-nagoya-nishio.webp"
   },
   {
     "id": "jp-01-obihiro",
     "series": "regional",
     "label": "北海道・帯廣市・十勝",
     "ja": "北海道・帯広市・十勝",
-    "mask": "silhouettes/jp-01-obihiro.svg"
+    "mask": "silhouettes/jp-01-obihiro.svg",
+    "portrait": "animal-collection/portraits/jp-01-obihiro.webp"
   },
   {
     "id": "jp-29-nara",
     "series": "regional",
     "label": "奈良縣・奈良市・奈良公園",
     "ja": "奈良県・奈良市・奈良公園",
-    "mask": "silhouettes/jp-29-nara.svg"
+    "mask": "silhouettes/jp-29-nara.svg",
+    "portrait": "animal-collection/portraits/jp-29-nara.webp"
   },
   {
     "id": "jp-07-aizu-fukushima",
     "series": "regional",
     "label": "福島縣・柳津町 × 福島市",
     "ja": "福島県・柳津町 × 福島市",
-    "mask": "silhouettes/jp-07-aizu-fukushima.svg"
+    "mask": "silhouettes/jp-07-aizu-fukushima.svg",
+    "portrait": "animal-collection/portraits/jp-07-aizu-fukushima.webp"
   },
   {
     "id": "jp-22-hamamatsu",
     "series": "regional",
     "label": "靜岡縣・濱松市・三ヶ日",
     "ja": "静岡県・浜松市・三ヶ日",
-    "mask": "silhouettes/jp-22-hamamatsu.svg"
+    "mask": "silhouettes/jp-22-hamamatsu.svg",
+    "portrait": "animal-collection/portraits/jp-22-hamamatsu.webp"
   },
   {
     "id": "jp-47-kunigami",
     "series": "regional",
     "label": "沖繩縣・國頭村・やんばる",
     "ja": "沖縄県・国頭村・やんばる",
-    "mask": "silhouettes/jp-47-kunigami.svg"
+    "mask": "silhouettes/jp-47-kunigami.svg",
+    "portrait": "animal-collection/portraits/jp-47-kunigami.webp"
   },
   {
     "id": "jp-02-hirosaki",
     "series": "regional",
     "label": "青森縣・弘前市",
     "ja": "青森県・弘前市",
-    "mask": "silhouettes/jp-02-hirosaki.svg"
+    "mask": "silhouettes/jp-02-hirosaki.svg",
+    "portrait": "animal-collection/portraits/jp-02-hirosaki.webp"
   },
   {
     "id": "jp-03-morioka",
     "series": "regional",
     "label": "岩手縣・盛岡市",
     "ja": "岩手県・盛岡市",
-    "mask": "silhouettes/jp-03-morioka.svg"
+    "mask": "silhouettes/jp-03-morioka.svg",
+    "portrait": "animal-collection/portraits/jp-03-morioka.webp"
   },
   {
     "id": "jp-04-sendai",
     "series": "regional",
     "label": "宮城縣・仙台市",
     "ja": "宮城県・仙台市",
-    "mask": "silhouettes/jp-04-sendai.svg"
+    "mask": "silhouettes/jp-04-sendai.svg",
+    "portrait": "animal-collection/portraits/jp-04-sendai.webp"
   },
   {
     "id": "jp-05-akita",
     "series": "regional",
     "label": "秋田縣・秋田市",
     "ja": "秋田県・秋田市",
-    "mask": "silhouettes/jp-05-akita.svg"
+    "mask": "silhouettes/jp-05-akita.svg",
+    "portrait": "animal-collection/portraits/jp-05-akita.webp"
   },
   {
     "id": "jp-06-yamagata",
     "series": "regional",
     "label": "山形縣・山形市",
     "ja": "山形県・山形市",
-    "mask": "silhouettes/jp-06-yamagata.svg"
+    "mask": "silhouettes/jp-06-yamagata.svg",
+    "portrait": "animal-collection/portraits/jp-06-yamagata.webp"
   },
   {
     "id": "jp-08-mito",
     "series": "regional",
     "label": "茨城縣・水戸市",
     "ja": "茨城県・水戸市",
-    "mask": "silhouettes/jp-08-mito.svg"
+    "mask": "silhouettes/jp-08-mito.svg",
+    "portrait": "animal-collection/portraits/jp-08-mito.webp"
   },
   {
     "id": "jp-15-ojiya",
     "series": "regional",
     "label": "新潟縣・小千谷市",
     "ja": "新潟県・小千谷市",
-    "mask": "silhouettes/jp-15-ojiya.svg"
+    "mask": "silhouettes/jp-15-ojiya.svg",
+    "portrait": "animal-collection/portraits/jp-15-ojiya.webp"
   },
   {
     "id": "jp-16-namerikawa",
     "series": "regional",
     "label": "富山縣・滑川市",
     "ja": "富山県・滑川市",
-    "mask": "silhouettes/jp-16-namerikawa.svg"
+    "mask": "silhouettes/jp-16-namerikawa.svg",
+    "portrait": "animal-collection/portraits/jp-16-namerikawa.webp"
   },
   {
     "id": "jp-17-kanazawa",
     "series": "regional",
     "label": "石川縣・金澤市",
     "ja": "石川県・金沢市",
-    "mask": "silhouettes/jp-17-kanazawa.svg"
+    "mask": "silhouettes/jp-17-kanazawa.svg",
+    "portrait": "animal-collection/portraits/jp-17-kanazawa.webp"
   },
   {
     "id": "jp-18-katsuyama",
     "series": "regional",
     "label": "福井縣・勝山市",
     "ja": "福井県・勝山市",
-    "mask": "silhouettes/jp-18-katsuyama.svg"
+    "mask": "silhouettes/jp-18-katsuyama.svg",
+    "portrait": "animal-collection/portraits/jp-18-katsuyama.webp"
   },
   {
     "id": "jp-24-toba",
     "series": "regional",
     "label": "三重縣・鳥羽市",
     "ja": "三重県・鳥羽市",
-    "mask": "silhouettes/jp-24-toba.svg"
+    "mask": "silhouettes/jp-24-toba.svg",
+    "portrait": "animal-collection/portraits/jp-24-toba.webp"
   },
   {
     "id": "jp-26-kyoto-kamigyo",
     "series": "regional",
     "label": "京都府・京都市上京区・西陣",
     "ja": "京都府・京都市上京区・西陣",
-    "mask": "silhouettes/jp-26-kyoto-kamigyo.svg"
+    "mask": "silhouettes/jp-26-kyoto-kamigyo.svg",
+    "portrait": "animal-collection/portraits/jp-26-kyoto-kamigyo.webp"
   },
   {
     "id": "tottori-dune-camel",
     "series": "regional",
     "label": "鳥取縣・鳥取市・鳥取砂丘",
     "ja": "鳥取県・鳥取市・鳥取砂丘",
-    "mask": "silhouettes/tottori-dune-camel.svg"
+    "mask": "silhouettes/tottori-dune-camel.svg",
+    "portrait": "animal-collection/portraits/tottori-dune-camel.webp"
   },
   {
     "id": "kurashiki-denim-weasel",
     "series": "regional",
     "label": "岡山縣・倉敷市・児島",
     "ja": "岡山県・倉敷市・児島",
-    "mask": "silhouettes/kurashiki-denim-weasel.svg"
+    "mask": "silhouettes/kurashiki-denim-weasel.svg",
+    "portrait": "animal-collection/portraits/kurashiki-denim-weasel.webp"
   },
   {
     "id": "izumo-hare",
     "series": "regional",
     "label": "島根縣・出雲市・出雲大社",
     "ja": "島根県・出雲市・出雲大社",
-    "mask": "silhouettes/izumo-hare.svg"
+    "mask": "silhouettes/izumo-hare.svg",
+    "portrait": "animal-collection/portraits/izumo-hare.webp"
   },
   {
     "id": "beppu-steam-capybara",
     "series": "regional",
     "label": "大分縣・別府市・鐵輪",
     "ja": "大分県・別府市・鉄輪",
-    "mask": "silhouettes/beppu-steam-capybara.svg"
+    "mask": "silhouettes/beppu-steam-capybara.svg",
+    "portrait": "animal-collection/portraits/beppu-steam-capybara.webp"
   },
   {
     "id": "naruto-whirl-kingfisher",
     "series": "regional",
     "label": "德島縣・鳴門市・鳴門海峡",
     "ja": "徳島県・鳴門市・鳴門海峡",
-    "mask": "silhouettes/naruto-whirl-kingfisher.svg"
+    "mask": "silhouettes/naruto-whirl-kingfisher.svg",
+    "portrait": "animal-collection/portraits/naruto-whirl-kingfisher.webp"
   },
   {
     "id": "iwakuni-lotus-snake",
     "series": "regional",
     "label": "山口縣・岩國市",
     "ja": "山口県・岩国市",
-    "mask": "silhouettes/iwakuni-lotus-snake.svg"
+    "mask": "silhouettes/iwakuni-lotus-snake.svg",
+    "portrait": "animal-collection/portraits/iwakuni-lotus-snake.webp"
   },
   {
     "id": "jp-11-gyoda-tabi",
     "series": "regional",
     "label": "埼玉縣・行田市",
     "ja": "埼玉県・行田市",
-    "mask": "silhouettes/jp-11-gyoda-tabi.svg"
+    "mask": "silhouettes/jp-11-gyoda-tabi.svg",
+    "portrait": "animal-collection/portraits/jp-11-gyoda-tabi.webp"
   },
   {
     "id": "jp-03-hanamaki-stars",
     "series": "regional",
     "label": "岩手縣・花巻市",
     "ja": "岩手県・花巻市",
-    "mask": "silhouettes/jp-03-hanamaki-stars.svg"
+    "mask": "silhouettes/jp-03-hanamaki-stars.svg",
+    "portrait": "animal-collection/portraits/jp-03-hanamaki-stars.webp"
   },
   {
     "id": "jp-04-kesennuma-bonito",
     "series": "regional",
     "label": "宮城縣・氣仙沼市",
     "ja": "宮城県・気仙沼市",
-    "mask": "silhouettes/jp-04-kesennuma-bonito.svg"
+    "mask": "silhouettes/jp-04-kesennuma-bonito.svg",
+    "portrait": "animal-collection/portraits/jp-04-kesennuma-bonito.webp"
   },
   {
     "id": "jp-10-kiryu-ori",
     "series": "regional",
     "label": "群馬縣・桐生市",
     "ja": "群馬県・桐生市",
-    "mask": "silhouettes/jp-10-kiryu-ori.svg"
+    "mask": "silhouettes/jp-10-kiryu-ori.svg",
+    "portrait": "animal-collection/portraits/jp-10-kiryu-ori.webp"
   },
   {
     "id": "jp-03-kuji-amber",
     "series": "regional",
     "label": "岩手縣・久慈市",
     "ja": "岩手県・久慈市",
-    "mask": "silhouettes/jp-03-kuji-amber.svg"
+    "mask": "silhouettes/jp-03-kuji-amber.svg",
+    "portrait": "animal-collection/portraits/jp-03-kuji-amber.webp"
   },
   {
     "id": "jp-09-nikko-bori",
     "series": "regional",
     "label": "栃木縣・日光市",
     "ja": "栃木県・日光市",
-    "mask": "silhouettes/jp-09-nikko-bori.svg"
+    "mask": "silhouettes/jp-09-nikko-bori.svg",
+    "portrait": "animal-collection/portraits/jp-09-nikko-bori.webp"
   },
   {
     "id": "jp-01-otaru-float",
     "series": "regional",
     "label": "北海道・小樽市",
     "ja": "北海道・小樽市",
-    "mask": "silhouettes/jp-01-otaru-float.svg"
+    "mask": "silhouettes/jp-01-otaru-float.svg",
+    "portrait": "animal-collection/portraits/jp-01-otaru-float.webp"
   },
   {
     "id": "jp-12-katori-sawara-bune",
     "series": "regional",
     "label": "千葉縣・香取市・佐原",
     "ja": "千葉県・香取市・佐原",
-    "mask": "silhouettes/jp-12-katori-sawara-bune.svg"
+    "mask": "silhouettes/jp-12-katori-sawara-bune.svg",
+    "portrait": "animal-collection/portraits/jp-12-katori-sawara-bune.webp"
   },
   {
     "id": "jp-05-semboku-kabazaiku",
     "series": "regional",
     "label": "秋田縣・仙北市・角館",
     "ja": "秋田県・仙北市・角館",
-    "mask": "silhouettes/jp-05-semboku-kabazaiku.svg"
+    "mask": "silhouettes/jp-05-semboku-kabazaiku.svg",
+    "portrait": "animal-collection/portraits/jp-05-semboku-kabazaiku.webp"
   },
   {
     "id": "jp-04-shiogama-kamaboko",
     "series": "regional",
     "label": "宮城縣・塩竈市",
     "ja": "宮城県・塩竈市",
-    "mask": "silhouettes/jp-04-shiogama-kamaboko.svg"
+    "mask": "silhouettes/jp-04-shiogama-kamaboko.svg",
+    "portrait": "animal-collection/portraits/jp-04-shiogama-kamaboko.webp"
   },
   {
     "id": "jp-06-tendo-shogi",
     "series": "regional",
     "label": "山形縣・天童市",
     "ja": "山形県・天童市",
-    "mask": "silhouettes/jp-06-tendo-shogi.svg"
+    "mask": "silhouettes/jp-06-tendo-shogi.svg",
+    "portrait": "animal-collection/portraits/jp-06-tendo-shogi.webp"
   },
   {
     "id": "jp-16-toyama-glass",
     "series": "regional",
     "label": "富山縣・富山市",
     "ja": "富山県・富山市",
-    "mask": "silhouettes/jp-16-toyama-glass.svg"
+    "mask": "silhouettes/jp-16-toyama-glass.svg",
+    "portrait": "animal-collection/portraits/jp-16-toyama-glass.webp"
   },
   {
     "id": "jp-17-kaga-yamanaka",
     "series": "regional",
     "label": "石川縣・加賀市・山中",
     "ja": "石川県・加賀市・山中",
-    "mask": "silhouettes/jp-17-kaga-yamanaka.svg"
+    "mask": "silhouettes/jp-17-kaga-yamanaka.svg",
+    "portrait": "general-regional-preview/portraits/jp-17-kaga-yamanaka.webp"
   },
   {
     "id": "jp-21-mino",
     "series": "regional",
     "label": "岐阜縣・美濃市",
     "ja": "岐阜県・美濃市",
-    "mask": "silhouettes/jp-21-mino.svg"
+    "mask": "silhouettes/jp-21-mino.svg",
+    "portrait": "general-regional-preview/portraits/jp-21-mino.webp"
   },
   {
     "id": "jp-21-tajimi-tile",
     "series": "regional",
     "label": "岐阜縣・多治見市・笠原町",
     "ja": "岐阜県・多治見市・笠原町",
-    "mask": "silhouettes/jp-21-tajimi-tile.svg"
+    "mask": "silhouettes/jp-21-tajimi-tile.svg",
+    "portrait": "general-regional-preview/portraits/jp-21-tajimi-tile.webp"
   },
   {
     "id": "jp-22-ito-jogasaki",
     "series": "regional",
     "label": "靜岡縣・伊東市・城ヶ崎海岸",
     "ja": "静岡県・伊東市・城ヶ崎海岸",
-    "mask": "silhouettes/jp-22-ito-jogasaki.svg"
+    "mask": "silhouettes/jp-22-ito-jogasaki.svg",
+    "portrait": "general-regional-preview/portraits/jp-22-ito-jogasaki.webp"
   },
   {
     "id": "jp-23-okazaki-miso",
     "series": "regional",
     "label": "愛知縣・岡崎市・八帖町",
     "ja": "愛知県・岡崎市・八帖町",
-    "mask": "silhouettes/jp-23-okazaki-miso.svg"
+    "mask": "silhouettes/jp-23-okazaki-miso.svg",
+    "portrait": "general-regional-preview/portraits/jp-23-okazaki-miso.webp"
   },
   {
     "id": "jp-25-hikone-genkyuen",
     "series": "regional",
     "label": "滋賀縣・彦根市・玄宮園",
     "ja": "滋賀県・彦根市・玄宮園",
-    "mask": "silhouettes/jp-25-hikone-genkyuen.svg"
+    "mask": "silhouettes/jp-25-hikone-genkyuen.svg",
+    "portrait": "general-regional-preview/portraits/jp-25-hikone-genkyuen.webp"
   },
   {
     "id": "jp-18-sabae",
     "series": "regional",
     "label": "福井縣・鯖江市",
     "ja": "福井県・鯖江市",
-    "mask": "silhouettes/jp-18-sabae.svg"
+    "mask": "silhouettes/jp-18-sabae.svg",
+    "portrait": "general-regional-preview/portraits/jp-18-sabae.webp"
   },
   {
     "id": "jp-16-takaoka",
     "series": "regional",
     "label": "富山縣・高岡市",
     "ja": "富山県・高岡市",
-    "mask": "silhouettes/jp-16-takaoka.svg"
+    "mask": "silhouettes/jp-16-takaoka.svg",
+    "portrait": "general-regional-preview/portraits/jp-16-takaoka.webp"
   },
   {
     "id": "jp-15-tsubame",
     "series": "regional",
     "label": "新潟縣・燕市",
     "ja": "新潟県・燕市",
-    "mask": "silhouettes/jp-15-tsubame.svg"
+    "mask": "silhouettes/jp-15-tsubame.svg",
+    "portrait": "general-regional-preview/portraits/jp-15-tsubame.webp"
   },
   {
     "id": "jp-24-iga",
     "series": "regional",
     "label": "三重縣・伊賀市",
     "ja": "三重県・伊賀市",
-    "mask": "silhouettes/jp-24-iga.svg"
+    "mask": "silhouettes/jp-24-iga.svg",
+    "portrait": "general-regional-preview/portraits/jp-24-iga.webp"
   },
   {
     "id": "tambasasayama-kuromame-boar",
     "series": "regional",
     "label": "兵庫縣・丹波篠山市",
     "ja": "兵庫県・丹波篠山市",
-    "mask": "silhouettes/tambasasayama-kuromame-boar.svg"
+    "mask": "silhouettes/tambasasayama-kuromame-boar.svg",
+    "portrait": "animal-collection/portraits/tambasasayama-kuromame-boar.webp"
   },
   {
     "id": "tokamachi-snow-ermine",
     "series": "regional",
     "label": "新潟縣・十日町市",
     "ja": "新潟県・十日町市",
-    "mask": "silhouettes/tokamachi-snow-ermine.svg"
+    "mask": "silhouettes/tokamachi-snow-ermine.svg",
+    "portrait": "animal-collection/portraits/tokamachi-snow-ermine.webp"
   },
   {
     "id": "jp-39-shimanto",
@@ -359,7 +409,8 @@
       "ja": "増水時に水に沈むよう造られた、欄干のない四万十川の橋。その低い橋にカメを乗せました。",
       "zh": "四萬十川的沉下橋沒有欄杆，漲水時會沒入水中。這隻烏龜就趴在低低的橋面上。",
       "source": "https://www.city.shimanto.lg.jp/soshiki/13/1454.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-39-shimanto.webp"
   },
   {
     "id": "kagoshima-amami-tsumugi-rabbit",
@@ -371,7 +422,8 @@
       "ja": "奄美大島で育まれた絹織物、大島紬。泥染めの深い色と細かな絣を、ウサギの羽織に写しました。",
       "zh": "奄美大島紬是當地的絲織品。泥染的深色與細緻的絣紋，成了兔子身上的外衣。",
       "source": "https://www.city.amami.lg.jp/kanko/tokusan/tsumugi.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/kagoshima-amami-tsumugi-rabbit.webp"
   },
   {
     "id": "jp-26-uji",
@@ -383,7 +435,8 @@
       "ja": "宇治の平等院で鳳凰堂の屋根を飾る伝説の鳥。金色の羽を、小さなひなの姿に描きました。",
       "zh": "宇治平等院的鳳凰堂屋頂立著傳說中的鳳凰。畫裡的小鳥以金色羽翅呼應屋頂的身影。",
       "source": "https://www.byodoin.or.jp/column/post-6/"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-26-uji.webp"
   },
   {
     "id": "jp-41-karatsu",
@@ -395,7 +448,8 @@
       "ja": "唐津くんちで魚屋町が曳く赤い鯛。ひよこが小さな曳山を引いて、祭りの一場面を再現します。",
       "zh": "唐津宮日祭裡，魚屋町拉的是一尾紅鯛魚。這隻小雞拉著縮小版的曳山，重現祭典場景。",
       "source": "https://www.city.karatsu.lg.jp/page/5053.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-41-karatsu.webp"
   },
   {
     "id": "miyazu-sandbar-crab",
@@ -407,7 +461,8 @@
       "ja": "宮津湾と阿蘇海の間に、松の茂る細長い砂州が伸びます。カニの後ろに見えるのは天橋立です。",
       "zh": "松樹沿著細長沙洲生長，沙洲兩側分別是宮津灣與阿蘇海。螃蟹身後就是天橋立。",
       "source": "https://www.pref.kyoto.jp/select200/geo09.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/miyazu-sandbar-crab.webp"
   },
   {
     "id": "fukui-obama-lacquer-seal",
@@ -419,7 +474,8 @@
       "ja": "小浜の若狭塗箸には、貝殻などを漆で覆い、表面を研いで模様を出すものがあります。アザラシの前に一膳。",
       "zh": "小濱的若狹漆筷有一種做法，是把貝殼用漆覆蓋，再磨出花紋。小海豹面前就放著一雙。",
       "source": "https://www1.city.obama.fukui.jp/kanko-bunka/rekishi-bunka/dentosangyo/133.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/fukui-obama-lacquer-seal.webp"
   },
   {
     "id": "saitama-chichibu-meisen-marmot",
@@ -431,7 +487,8 @@
       "ja": "秩父銘仙には、織る前の経糸に模様を付ける「ほぐし捺染」があります。その織物を、マーモットの頭巾に。",
       "zh": "秩父銘仙有一種「ほぐし捺染」技法，在織布前先把圖案印在經紗上。畫裡變成了土撥鼠的頭巾。",
       "source": "https://city.chichibu.lg.jp/1457.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/saitama-chichibu-meisen-marmot.webp"
   },
   {
     "id": "ibaraki-kasama-ceramic-dormouse",
@@ -443,7 +500,8 @@
       "ja": "暮らしの器から工芸陶器へと広がった笠間焼。ヤマネが抱える小さな器にも、釉薬の色合いを取り入れています。",
       "zh": "笠間燒從日用器皿發展出工藝陶器。睡鼠抱的那只小陶壺，也借用了釉色的變化。",
       "source": "https://www.city.kasama.lg.jp/page/page002072.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/ibaraki-kasama-ceramic-dormouse.webp"
   },
   {
     "id": "oita-taketa-oka-serow",
@@ -455,7 +513,8 @@
       "ja": "竹田の岡城跡では高い石垣が残り、春には桜が咲きます。カモシカの足元に、その石積みを描きました。",
       "zh": "竹田的岡城遺址還留著高聳的石牆，春天可賞櫻。日本鬣羚腳下就是縮小的石垣。",
       "source": "https://okajou.jp/"
-    }
+    },
+    "portrait": "animal-collection/portraits/oita-taketa-oka-serow.webp"
   },
   {
     "id": "iwakuni-kintaikyo-cormorant",
@@ -467,7 +526,8 @@
       "ja": "岩国の錦帯橋は五つの木造橋が連なり、真ん中の三つがアーチ橋。鵜の足元にその曲線が見えます。",
       "zh": "岩國錦帶橋由五段木橋連成，中間三段是拱橋。鸕鶿腳下就是這幾道弧線。",
       "source": "https://kintaikyo.iwakuni-city.net/tech/tech1.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/iwakuni-kintaikyo-cormorant.webp"
   },
   {
     "id": "obihiro-draft-pony",
@@ -479,7 +539,8 @@
       "ja": "帯広のばんえい競馬には、北海道で農作業を支えた馬の文化が受け継がれています。この絵は働く馬の面影を描きました。",
       "zh": "帶廣的輓馬競賽承襲了北海道以馬耕作的歷史。畫裡這匹小馬取材自當年的農耕馬。",
       "source": "https://www.city.obihiro.hokkaido.jp/tourism/kankouchi/1005830.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/obihiro-draft-pony.webp"
   },
   {
     "id": "umaji-yuzu-fawn",
@@ -491,7 +552,8 @@
       "ja": "高知の馬路村では、村で採れたゆずを搾り、飲み物や調味料にしてきました。枝先の実を子ジカがのぞきます。",
       "zh": "高知縣馬路村把當地的日本柚子榨汁，做成飲料與調味料。小鹿被枝頭那顆柚子吸引了。",
       "source": "https://www.yuzu.or.jp/ext/company.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/umaji-yuzu-fawn.webp"
   },
   {
     "id": "beppu-bamboo-mouse",
@@ -503,7 +565,8 @@
       "ja": "別府では、湯治に訪れた人向けに竹の籠や台所用品が作られました。ネズミが丸くなっている籠は、別府竹細工が着想源です。",
       "zh": "以前來別府泡湯的人會用到竹籃和竹製廚具。小老鼠蜷睡的竹籃，靈感就來自別府竹工藝。",
       "source": "https://www.city.beppu.oita.jp/doc/sisei/sinogaiyou/gaiyou.pdf#page=12"
-    }
+    },
+    "portrait": "animal-collection/portraits/beppu-bamboo-mouse.webp"
   },
   {
     "id": "jp-42-nagasaki-shinchi",
@@ -515,7 +578,8 @@
       "ja": "春節には、長崎新地中華街のそばにある湊公園を中心にランタンが街を彩ります。コウモリが抱えた赤い灯りは、その祭りから。",
       "zh": "春節時，長崎新地中華街旁的湊公園和附近街道會掛起燈籠。蝙蝠抱著的紅燈籠，就取材自這場燈會。",
       "source": "https://www.city.nagasaki.lg.jp/page/2744.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-42-nagasaki-shinchi.webp"
   },
   {
     "id": "jp-01-hakodate-tram",
@@ -527,7 +591,8 @@
       "ja": "函館市電は十字街で谷地頭方面と函館どつく前方面に分かれます。その路面電車の窓からトドが顔を出しています。",
       "zh": "函館的路面電車在十字街分岔，分別開往谷地頭和函館船塢前。這隻北海獅就從函館市電的車窗探出頭。",
       "source": "https://www.city.hakodate.hokkaido.jp/docs/2014012101042/file_contents/line_2025.pdf#page=1"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-01-hakodate-tram.webp"
   },
   {
     "id": "jp-12-narita-omotesando",
@@ -539,7 +604,8 @@
       "ja": "成田山新勝寺へ続く表参道には、名物のうなぎを出す店が並びます。スズメが抱えているのは、そのうなぎ料理です。",
       "zh": "通往成田山新勝寺的表參道上，有不少店家供應當地名物鰻魚。麻雀手裡捧的就是這道料理。",
       "source": "https://www.city.narita.chiba.jp/content/000177370.pdf#page=1"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-12-narita-omotesando.webp"
   },
   {
     "id": "aridagawa-budo-sansho-frog",
@@ -551,7 +617,8 @@
       "ja": "有田川町生まれのぶどう山椒は、香りの強い大粒の実がぶどうの房のようにつきます。カエルのそばにその枝を添えました。",
       "zh": "有田川町發源的葡萄山椒果粒大、香氣濃，結實時像一串葡萄。青蛙身旁就有一枝葡萄山椒。",
       "source": "https://www.town.aridagawa.lg.jp/material/files/group/17/gurume_torippu_genkou2.pdf#page=16"
-    }
+    },
+    "portrait": "animal-collection/portraits/aridagawa-budo-sansho-frog.webp"
   },
   {
     "id": "yokosuka-rose-beetle",
@@ -563,7 +630,8 @@
       "ja": "港に面した横須賀のヴェルニー公園では、フランス式の花壇にバラが咲きます。ハナムグリが潜り込んでいるのは、そのバラです。",
       "zh": "橫須賀的韋爾尼公園面向港口，法式花壇種著玫瑰。這隻花金龜就鑽進了園中玫瑰的花瓣裡。",
       "source": "https://www.city.yokosuka.kanagawa.jp/5560/sisetu/fc00000056.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/yokosuka-rose-beetle.webp"
   },
   {
     "id": "choshi-inubo-gull",
@@ -575,7 +643,8 @@
       "ja": "白い犬吠埼灯台は、太平洋に面した崖の上から今も船を導きます。その灯台の足元に、カモメを座らせました。",
       "zh": "白色的犬吠埼燈塔立在面向太平洋的崖上，至今仍為船隻指引方向。這隻海鷗就蹲在燈塔下方。",
       "source": "https://www.kaiho.mlit.go.jp/03kanku/choshi/page_aton/aton_inubosaki.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/choshi-inubo-gull.webp"
   },
   {
     "id": "sakai-chusen-weasel",
@@ -587,7 +656,8 @@
       "ja": "「注染」は染料を注いで布に模様をつける、堺に伝わる技法です。その手ぬぐいを、イタチの寝床に見立てました。",
       "zh": "把染料注入布料、染出花紋的「注染」，是在堺市傳承下來的技法。這張注染手巾成了小鼬鼠的床。",
       "source": "https://www.city.sakai.lg.jp/kanko/sakai/keisho/dentosangyo/yukata_tenugui.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/sakai-chusen-weasel.webp"
   },
   {
     "id": "shiroishi-umen-ferret",
@@ -599,7 +669,8 @@
       "ja": "白石温麺（うーめん）は、油を使わずに作る約9センチの短い麺です。フェレットの目の前にあるのは、その白石の名物です。",
       "zh": "白石溫麵（うーめん）製作時不加油，麵條只有約九公分。雪貂面前這碗，就是白石的名物。",
       "source": "https://www.city.shiroishi.miyagi.jp/soshiki/40/28398.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/shiroishi-umen-ferret.webp"
   },
   {
     "id": "jp-46-kagoshima",
@@ -611,7 +682,8 @@
       "ja": "桜島で育てられてきた桜島大根は、大きく丸いのが特徴です。イノシシの体の隣に置くと、その大きさが目を引きます。",
       "zh": "櫻島栽培已久的櫻島蘿蔔又大又圓。放在小野豬旁邊，更能看出它有多大。",
       "source": "https://www.pref.kagoshima.jp/ag06/sangyo-rodo/nogyo/nosanbutu/dentou/sakura.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-46-kagoshima.webp"
   },
   {
     "id": "jp-43-kumamoto",
@@ -623,7 +695,8 @@
       "ja": "熊本の郷土料理、からし蓮根は、れんこんの穴にからしみそを詰めて揚げます。ハムスターが抱えている輪切りにも、穴が並んでいます。",
       "zh": "熊本鄉土料理「芥末蓮藕」是把芥末味噌填進蓮藕孔洞，再裹衣油炸。倉鼠抱著的蓮藕切片，也看得見一圈小孔。",
       "source": "https://www.city.kumamoto.jp/higashi/kiji00339169/index.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-43-kumamoto.webp"
   },
   {
     "id": "jp-13-taito",
@@ -635,7 +708,8 @@
       "ja": "台東区のかっぱ橋には、河童が水はけ工事を手伝ったという伝説があります。器を頭にのせた河童には、その伝説と道具街の二つのモチーフを重ねました。",
       "zh": "台東區合羽橋流傳著河童幫忙疏通水道的故事。這隻河童頭頂一只碗，把地方傳說與道具街的餐具特色放在一起。",
       "source": "https://t-navi.city.taito.lg.jp/spot/1244"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-13-taito.webp"
   },
   {
     "id": "jp-09-utsunomiya",
@@ -647,7 +721,8 @@
       "ja": "宇都宮では焼き餃子のほか、水餃子や揚げ餃子も食べられます。ハムスターの前にあるのは、焼き色がついた餃子です。",
       "zh": "在宇都宮，除了煎餃，也吃得到水餃和炸餃。倉鼠面前這一盤是煎得金黃的煎餃。",
       "source": "https://www.city.utsunomiya.lg.jp/citypromotion/1007188.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-09-utsunomiya.webp"
   },
   {
     "id": "jp-10-takasaki",
@@ -659,7 +734,8 @@
       "ja": "高崎だるまは、鶴を表す眉と亀を表すひげが特徴です。ネコが抱える赤いだるまは、高崎の縁起物をもとに描きました。",
       "zh": "高崎達磨的眉毛象徵鶴，鬍鬚象徵龜。貓咪抱著的紅色達磨，取材自高崎的祈福擺飾。",
       "source": "https://www.city.takasaki.gunma.jp/site/sightseeing/3052.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-10-takasaki.webp"
   },
   {
     "id": "jp-11-kawagoe",
@@ -671,7 +747,8 @@
       "ja": "川越いもは、川越地方で親しまれてきたさつまいもです。ウサギが抱える焼きいもには、皮の中から黄色い実がのぞいています。",
       "zh": "「川越芋」是川越一帶的地瓜。兔子捧著的烤地瓜，紫紅色的皮裡露出金黃色的果肉。",
       "source": "https://www.city.kawagoe.saitama.jp/kurashi/nogyo/1003193/1003197.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-11-kawagoe.webp"
   },
   {
     "id": "jp-12-funabashi",
@@ -683,7 +760,8 @@
       "ja": "船橋の梨は、歯切れのよさとみずみずしさが持ち味です。カモは、その梨を大事そうに抱えています。",
       "zh": "船橋的梨子吃起來爽脆多汁。這隻鴨子正小心抱著一顆梨子。",
       "source": "https://www.city.funabashi.lg.jp/funabashistyle/jp/001/p042360.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-12-funabashi.webp"
   },
   {
     "id": "jp-19-koshu-katsunuma",
@@ -695,7 +773,8 @@
       "ja": "勝沼には、ぶどうを育てる道具やワインを仕込む道具が残っています。ヤマネが眠る籠には、収穫したような房を描きました。",
       "zh": "勝沼留下了種葡萄和釀酒的工具。睡鼠在籃子裡睡著了，身旁是一串串葡萄。",
       "source": "https://www.city.koshu.yamanashi.jp/docs/2024090500040/"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-19-koshu-katsunuma.webp"
   },
   {
     "id": "jp-21-gifu-nagara",
@@ -707,7 +786,8 @@
       "ja": "長良川の鵜飼では、かがり火で水面を照らし、鵜匠が手縄を操ります。鵜のそばの小さな灯りは、夜の漁を思わせる演出です。",
       "zh": "長良川的鵜飼漁法會用篝火照亮河面，由鵜匠操控繫在鸕鶿身上的繩子。圖中鳥兒身旁的燈，讓人想起夜裡的捕魚場景。",
       "source": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1013873/1013874.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-21-gifu-nagara.webp"
   },
   {
     "id": "jp-27-osaka-dotonbori",
@@ -719,7 +799,8 @@
       "ja": "道頓堀では、たこ焼きを食べたり、焼く体験をしたりできます。タコは、丸いたこ焼きが並ぶ皿を抱えています。",
       "zh": "在道頓堀，除了吃章魚燒，也能體驗自己動手做。這隻章魚抱著一盤圓滾滾的章魚燒。",
       "source": "https://osaka-info.jp/spot/dotonbori-konamon-museum/"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-27-osaka-dotonbori.webp"
   },
   {
     "id": "jp-28-himeji",
@@ -731,608 +812,695 @@
       "ja": "姫路城は、白い姿から「白鷺城」とも呼ばれます。その呼び名にちなみ、白いサギを城のそばに描きました。",
       "zh": "姬路城因為外觀潔白，也被稱為「白鷺城」。圖中的白鷺鷥站在城堡旁，呼應這個別名。",
       "source": "https://www.city.himeji.lg.jp/kanko/0000001645.html"
-    }
+    },
+    "portrait": "animal-collection/portraits/jp-28-himeji.webp"
   },
   {
     "id": "nagasaki-castella-hedgehog",
     "series": "regional",
     "label": "長崎縣・長崎市",
     "ja": "長崎県・長崎市",
-    "mask": "silhouettes/nagasaki-castella-hedgehog.svg"
+    "mask": "silhouettes/nagasaki-castella-hedgehog.svg",
+    "portrait": "animal-collection/portraits/nagasaki-castella-hedgehog.webp"
   },
   {
     "id": "imabari-towel-seal",
     "series": "regional",
     "label": "愛媛縣・今治市",
     "ja": "愛媛県・今治市",
-    "mask": "silhouettes/imabari-towel-seal.svg"
+    "mask": "silhouettes/imabari-towel-seal.svg",
+    "portrait": "animal-collection/portraits/imabari-towel-seal.webp"
   },
   {
     "id": "kochi-tataki-gull",
     "series": "regional",
     "label": "高知縣・高知市",
     "ja": "高知県・高知市",
-    "mask": "silhouettes/kochi-tataki-gull.svg"
+    "mask": "silhouettes/kochi-tataki-gull.svg",
+    "portrait": "animal-collection/portraits/kochi-tataki-gull.webp"
   },
   {
     "id": "arita-porcelain-fox",
     "series": "regional",
     "label": "佐賀縣・西松浦郡有田町",
     "ja": "佐賀県・西松浦郡有田町",
-    "mask": "silhouettes/arita-porcelain-fox.svg"
+    "mask": "silhouettes/arita-porcelain-fox.svg",
+    "portrait": "animal-collection/portraits/arita-porcelain-fox.webp"
   },
   {
     "id": "jp-14-yokohama",
     "series": "regional",
     "label": "神奈川縣・横濱市中区・赤レンガ倉庫",
     "ja": "神奈川県・横浜市中区・赤レンガ倉庫",
-    "mask": "silhouettes/jp-14-yokohama.svg"
+    "mask": "silhouettes/jp-14-yokohama.svg",
+    "portrait": "animal-collection/portraits/jp-14-yokohama.webp"
   },
   {
     "id": "jp-20-matsumoto",
     "series": "regional",
     "label": "長野縣・松本市",
     "ja": "長野県・松本市",
-    "mask": "silhouettes/jp-20-matsumoto.svg"
+    "mask": "silhouettes/jp-20-matsumoto.svg",
+    "portrait": "animal-collection/portraits/jp-20-matsumoto.webp"
   },
   {
     "id": "jp-30-tanabe",
     "series": "regional",
     "label": "和歌山縣・田邊市",
     "ja": "和歌山県・田辺市",
-    "mask": "silhouettes/jp-30-tanabe.svg"
+    "mask": "silhouettes/jp-30-tanabe.svg",
+    "portrait": "animal-collection/portraits/jp-30-tanabe.webp"
   },
   {
     "id": "jp-45-nichinan-cedar",
     "series": "regional",
     "label": "宮崎縣・日南市・飫肥",
     "ja": "宮崎県・日南市・飫肥",
-    "mask": "silhouettes/jp-45-nichinan-cedar.svg"
+    "mask": "silhouettes/jp-45-nichinan-cedar.svg",
+    "portrait": "animal-collection/portraits/jp-45-nichinan-cedar.webp"
   },
   {
     "id": "jp-40-hakata-ningyo",
     "series": "regional",
     "label": "福岡縣・福岡市・博多",
     "ja": "福岡県・福岡市・博多",
-    "mask": "silhouettes/jp-40-hakata-ningyo.svg"
+    "mask": "silhouettes/jp-40-hakata-ningyo.svg",
+    "portrait": "animal-collection/portraits/jp-40-hakata-ningyo.webp"
   },
   {
     "id": "takehara-lemon-lop",
     "series": "regional",
     "label": "廣島縣・竹原市・大久野島",
     "ja": "広島県・竹原市・大久野島",
-    "mask": "silhouettes/takehara-lemon-lop.svg"
+    "mask": "silhouettes/takehara-lemon-lop.svg",
+    "portrait": "animal-collection/portraits/takehara-lemon-lop.webp"
   },
   {
     "id": "takamatsu-udon-shiba",
     "series": "regional",
     "label": "香川縣・高松市",
     "ja": "香川県・高松市",
-    "mask": "silhouettes/takamatsu-udon-shiba.svg"
+    "mask": "silhouettes/takamatsu-udon-shiba.svg",
+    "portrait": "animal-collection/portraits/takamatsu-udon-shiba.webp"
   },
   {
     "id": "jp-13-sumida",
     "series": "regional",
     "label": "東京都・墨田区",
     "ja": "東京都・墨田区",
-    "mask": "silhouettes/jp-13-sumida.svg"
+    "mask": "silhouettes/jp-13-sumida.svg",
+    "portrait": "animal-collection/portraits/jp-13-sumida.webp"
   },
   {
     "id": "jp-28-toyooka",
     "series": "regional",
     "label": "兵庫縣・豐岡市",
     "ja": "兵庫県・豊岡市",
-    "mask": "silhouettes/jp-28-toyooka.svg"
+    "mask": "silhouettes/jp-28-toyooka.svg",
+    "portrait": "animal-collection/portraits/jp-28-toyooka.webp"
   },
   {
     "id": "jp-02-hachinohe",
     "series": "regional",
     "label": "青森縣・八戸市",
     "ja": "青森県・八戸市",
-    "mask": "silhouettes/jp-02-hachinohe.svg"
+    "mask": "silhouettes/jp-02-hachinohe.svg",
+    "portrait": "animal-collection/portraits/jp-02-hachinohe.webp"
   },
   {
     "id": "jp-18-echizen",
     "series": "regional",
     "label": "福井縣・越前市",
     "ja": "福井県・越前市",
-    "mask": "silhouettes/jp-18-echizen.svg"
+    "mask": "silhouettes/jp-18-echizen.svg",
+    "portrait": "animal-collection/portraits/jp-18-echizen.webp"
   },
   {
     "id": "jp-01-kushiro",
     "series": "regional",
     "label": "北海道・釧路市",
     "ja": "北海道・釧路市",
-    "mask": "silhouettes/jp-01-kushiro.svg"
+    "mask": "silhouettes/jp-01-kushiro.svg",
+    "portrait": "animal-collection/portraits/jp-01-kushiro.webp"
   },
   {
     "id": "amakusa-wild-dolphin",
     "series": "regional",
     "label": "熊本縣・天草市・五和町二江",
     "ja": "熊本県・天草市・五和町二江",
-    "mask": "silhouettes/amakusa-wild-dolphin.svg"
+    "mask": "silhouettes/amakusa-wild-dolphin.svg",
+    "portrait": "animal-collection/portraits/amakusa-wild-dolphin.webp"
   },
   {
     "id": "bizen-lamp-dormouse",
     "series": "regional",
     "label": "岡山縣・備前市・伊部",
     "ja": "岡山県・備前市・伊部",
-    "mask": "silhouettes/bizen-lamp-dormouse.svg"
+    "mask": "silhouettes/bizen-lamp-dormouse.svg",
+    "portrait": "animal-collection/portraits/bizen-lamp-dormouse.webp"
   },
   {
     "id": "iriomote-mangrove-cat",
     "series": "regional",
     "label": "沖繩縣・八重山郡竹富町・西表島",
     "ja": "沖縄県・八重山郡竹富町・西表島",
-    "mask": "silhouettes/iriomote-mangrove-cat.svg"
+    "mask": "silhouettes/iriomote-mangrove-cat.svg",
+    "portrait": "animal-collection/portraits/iriomote-mangrove-cat.webp"
   },
   {
     "id": "kurayoshi-kasuri-otter",
     "series": "regional",
     "label": "鳥取縣・倉吉市",
     "ja": "鳥取県・倉吉市",
-    "mask": "silhouettes/kurayoshi-kasuri-otter.svg"
+    "mask": "silhouettes/kurayoshi-kasuri-otter.svg",
+    "portrait": "animal-collection/portraits/kurayoshi-kasuri-otter.webp"
   },
   {
     "id": "matsue-wagashi-mouse",
     "series": "regional",
     "label": "島根縣・松江市",
     "ja": "島根県・松江市",
-    "mask": "silhouettes/matsue-wagashi-mouse.svg"
+    "mask": "silhouettes/matsue-wagashi-mouse.svg",
+    "portrait": "animal-collection/portraits/matsue-wagashi-mouse.webp"
   },
   {
     "id": "hagi-yaki-badger",
     "series": "regional",
     "label": "山口縣・萩市",
     "ja": "山口県・萩市",
-    "mask": "silhouettes/hagi-yaki-badger.svg"
+    "mask": "silhouettes/hagi-yaki-badger.svg",
+    "portrait": "animal-collection/portraits/hagi-yaki-badger.webp"
   },
   {
     "id": "kure-harbor-gull",
     "series": "regional",
     "label": "廣島縣・呉市",
     "ja": "広島県・呉市",
-    "mask": "silhouettes/kure-harbor-gull.svg"
+    "mask": "silhouettes/kure-harbor-gull.svg",
+    "portrait": "animal-collection/portraits/kure-harbor-gull.webp"
   },
   {
     "id": "kurume-kasuri-flying-squirrel",
     "series": "regional",
     "label": "福岡縣・久留米市",
     "ja": "福岡県・久留米市",
-    "mask": "silhouettes/kurume-kasuri-flying-squirrel.svg"
+    "mask": "silhouettes/kurume-kasuri-flying-squirrel.svg",
+    "portrait": "animal-collection/portraits/kurume-kasuri-flying-squirrel.webp"
   },
   {
     "id": "takachiho-gorge-salamander",
     "series": "regional",
     "label": "宮崎縣・西臼杵郡高千穂町・三田井",
     "ja": "宮崎県・西臼杵郡高千穂町・三田井",
-    "mask": "silhouettes/takachiho-gorge-salamander.svg"
+    "mask": "silhouettes/takachiho-gorge-salamander.svg",
+    "portrait": "animal-collection/portraits/takachiho-gorge-salamander.webp"
   },
   {
     "id": "uwajima-pearl-otter",
     "series": "regional",
     "label": "愛媛縣・宇和島市",
     "ja": "愛媛県・宇和島市",
-    "mask": "silhouettes/uwajima-pearl-otter.svg"
+    "mask": "silhouettes/uwajima-pearl-otter.svg",
+    "portrait": "animal-collection/portraits/uwajima-pearl-otter.webp"
   },
   {
     "id": "yakushima-cedar-macaque",
     "series": "regional",
     "label": "鹿児島縣・熊毛郡屋久島町",
     "ja": "鹿児島県・熊毛郡屋久島町",
-    "mask": "silhouettes/yakushima-cedar-macaque.svg"
+    "mask": "silhouettes/yakushima-cedar-macaque.svg",
+    "portrait": "animal-collection/portraits/yakushima-cedar-macaque.webp"
   },
   {
     "id": "iiyama-uchiyama-owl",
     "series": "regional",
     "label": "長野縣・飯山市",
     "ja": "長野県・飯山市",
-    "mask": "silhouettes/iiyama-uchiyama-owl.svg"
+    "mask": "silhouettes/iiyama-uchiyama-owl.svg",
+    "portrait": "animal-collection/portraits/iiyama-uchiyama-owl.webp"
   },
   {
     "id": "izumo-shussai-marten",
     "series": "regional",
     "label": "島根縣・出雲市・斐川町",
     "ja": "島根県・出雲市・斐川町",
-    "mask": "silhouettes/izumo-shussai-marten.svg"
+    "mask": "silhouettes/izumo-shussai-marten.svg",
+    "portrait": "animal-collection/portraits/izumo-shussai-marten.webp"
   },
   {
     "id": "kuroishi-komise-chipmunk",
     "series": "regional",
     "label": "青森縣・黒石市",
     "ja": "青森県・黒石市",
-    "mask": "silhouettes/kuroishi-komise-chipmunk.svg"
+    "mask": "silhouettes/kuroishi-komise-chipmunk.svg",
+    "portrait": "animal-collection/portraits/kuroishi-komise-chipmunk.webp"
   },
   {
     "id": "hokuto-sunflower-bumblebee",
     "series": "regional",
     "label": "山梨縣・北杜市・明野",
     "ja": "山梨県・北杜市・明野",
-    "mask": "silhouettes/hokuto-sunflower-bumblebee.svg"
+    "mask": "silhouettes/hokuto-sunflower-bumblebee.svg",
+    "portrait": "animal-collection/portraits/hokuto-sunflower-bumblebee.webp"
   },
   {
     "id": "kakegawa-shoebill",
     "series": "regional",
     "label": "靜岡縣・掛川市",
     "ja": "静岡県・掛川市",
-    "mask": "silhouettes/kakegawa-shoebill.svg"
+    "mask": "silhouettes/kakegawa-shoebill.svg",
+    "portrait": "animal-collection/portraits/kakegawa-shoebill.webp"
   },
   {
     "id": "arao-manda-mole",
     "series": "regional",
     "label": "熊本縣・荒尾市",
     "ja": "熊本県・荒尾市",
-    "mask": "silhouettes/arao-manda-mole.svg"
+    "mask": "silhouettes/arao-manda-mole.svg",
+    "portrait": "animal-collection/portraits/arao-manda-mole.webp"
   },
   {
     "id": "shodoshima-olive-lamb",
     "series": "regional",
     "label": "香川縣・小豆郡小豆島町",
     "ja": "香川県・小豆郡小豆島町",
-    "mask": "silhouettes/shodoshima-olive-lamb.svg"
+    "mask": "silhouettes/shodoshima-olive-lamb.svg",
+    "portrait": "animal-collection/portraits/shodoshima-olive-lamb.webp"
   },
   {
     "id": "kumano-shichiri-turtle",
     "series": "regional",
     "label": "三重縣・熊野市",
     "ja": "三重県・熊野市",
-    "mask": "silhouettes/kumano-shichiri-turtle.svg"
+    "mask": "silhouettes/kumano-shichiri-turtle.svg",
+    "portrait": "animal-collection/portraits/kumano-shichiri-turtle.webp"
   },
   {
     "id": "okinawa-eisa-gecko",
     "series": "regional",
     "label": "沖繩縣・沖繩市",
     "ja": "沖縄県・沖縄市",
-    "mask": "silhouettes/okinawa-eisa-gecko.svg"
+    "mask": "silhouettes/okinawa-eisa-gecko.svg",
+    "portrait": "animal-collection/portraits/okinawa-eisa-gecko.webp"
   },
   {
     "id": "tanabe-charcoal-bat",
     "series": "regional",
     "label": "和歌山縣・田邊市",
     "ja": "和歌山県・田辺市",
-    "mask": "silhouettes/tanabe-charcoal-bat.svg"
+    "mask": "silhouettes/tanabe-charcoal-bat.svg",
+    "portrait": "animal-collection/portraits/tanabe-charcoal-bat.webp"
   },
   {
     "id": "odate-magewappa-puppy",
     "series": "regional",
     "label": "秋田縣・大館市",
     "ja": "秋田県・大館市",
-    "mask": "silhouettes/odate-magewappa-puppy.svg"
+    "mask": "silhouettes/odate-magewappa-puppy.svg",
+    "portrait": "animal-collection/portraits/odate-magewappa-puppy.webp"
   },
   {
     "id": "F01",
     "series": "festival",
     "label": "元旦",
     "ja": "元日",
-    "mask": "silhouettes/F01.svg"
+    "mask": "silhouettes/F01.svg",
+    "portrait": "general-festival-preview/portraits/F01.webp"
   },
   {
     "id": "F02",
     "series": "festival",
     "label": "元旦",
     "ja": "元日",
-    "mask": "silhouettes/F02.svg"
+    "mask": "silhouettes/F02.svg",
+    "portrait": "general-festival-preview/portraits/F02.webp"
   },
   {
     "id": "F03",
     "series": "festival",
     "label": "春節",
     "ja": "春節",
-    "mask": "silhouettes/F03.svg"
+    "mask": "silhouettes/F03.svg",
+    "portrait": "general-festival-preview/portraits/F03.webp"
   },
   {
     "id": "F04",
     "series": "festival",
     "label": "春節",
     "ja": "春節",
-    "mask": "silhouettes/F04.svg"
+    "mask": "silhouettes/F04.svg",
+    "portrait": "general-festival-preview/portraits/F04.webp"
   },
   {
     "id": "F05",
     "series": "festival",
     "label": "元宵節",
     "ja": "元宵節",
-    "mask": "silhouettes/F05.svg"
+    "mask": "silhouettes/F05.svg",
+    "portrait": "general-festival-preview/portraits/F05.webp"
   },
   {
     "id": "F06",
     "series": "festival",
     "label": "兒童節",
     "ja": "こどもの日",
-    "mask": "silhouettes/F06.svg"
+    "mask": "silhouettes/F06.svg",
+    "portrait": "general-festival-preview/portraits/F06.webp"
   },
   {
     "id": "F07",
     "series": "festival",
     "label": "勞動節",
     "ja": "メーデー",
-    "mask": "silhouettes/F07.svg"
+    "mask": "silhouettes/F07.svg",
+    "portrait": "general-festival-preview/portraits/F07.webp"
   },
   {
     "id": "F08",
     "series": "festival",
     "label": "母親節",
     "ja": "母の日",
-    "mask": "silhouettes/F08.svg"
+    "mask": "silhouettes/F08.svg",
+    "portrait": "general-festival-preview/portraits/F08.webp"
   },
   {
     "id": "F09",
     "series": "festival",
     "label": "端午節",
     "ja": "端午節",
-    "mask": "silhouettes/F09.svg"
+    "mask": "silhouettes/F09.svg",
+    "portrait": "general-festival-preview/portraits/F09.webp"
   },
   {
     "id": "F10",
     "series": "festival",
     "label": "端午節",
     "ja": "端午節",
-    "mask": "silhouettes/F10.svg"
+    "mask": "silhouettes/F10.svg",
+    "portrait": "general-festival-preview/portraits/F10.webp"
   },
   {
     "id": "F11",
     "series": "festival",
     "label": "中秋節",
     "ja": "中秋節",
-    "mask": "silhouettes/F11.svg"
+    "mask": "silhouettes/F11.svg",
+    "portrait": "general-festival-preview/portraits/F11.webp"
   },
   {
     "id": "F12",
     "series": "festival",
     "label": "中秋節",
     "ja": "中秋節",
-    "mask": "silhouettes/F12.svg"
+    "mask": "silhouettes/F12.svg",
+    "portrait": "general-festival-preview/portraits/F12.webp"
   },
   {
     "id": "F13",
     "series": "festival",
     "label": "七夕",
     "ja": "七夕",
-    "mask": "silhouettes/F13.svg"
+    "mask": "silhouettes/F13.svg",
+    "portrait": "general-festival-preview/portraits/F13.webp"
   },
   {
     "id": "F14",
     "series": "festival",
     "label": "教師節",
     "ja": "教師の日",
-    "mask": "silhouettes/F14.svg"
+    "mask": "silhouettes/F14.svg",
+    "portrait": "general-festival-preview/portraits/F14.webp"
   },
   {
     "id": "F15",
     "series": "festival",
     "label": "國慶日",
     "ja": "台湾の国慶日",
-    "mask": "silhouettes/F15.svg"
+    "mask": "silhouettes/F15.svg",
+    "portrait": "general-festival-preview/portraits/F15.webp"
   },
   {
     "id": "F16",
     "series": "festival",
     "label": "聖誕節",
     "ja": "クリスマス",
-    "mask": "silhouettes/F16.svg"
+    "mask": "silhouettes/F16.svg",
+    "portrait": "general-festival-preview/portraits/F16.webp"
   },
   {
     "id": "A01",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A01.svg"
+    "mask": "silhouettes/A01.svg",
+    "portrait": "general-achievement-preview/portraits/A01.webp"
   },
   {
     "id": "A02",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A02.svg"
+    "mask": "silhouettes/A02.svg",
+    "portrait": "general-achievement-preview/portraits/A02.webp"
   },
   {
     "id": "A03",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A03.svg"
+    "mask": "silhouettes/A03.svg",
+    "portrait": "general-achievement-preview/portraits/A03.webp"
   },
   {
     "id": "A04",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A04.svg"
+    "mask": "silhouettes/A04.svg",
+    "portrait": "general-achievement-preview/portraits/A04.webp"
   },
   {
     "id": "A05",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A05.svg"
+    "mask": "silhouettes/A05.svg",
+    "portrait": "general-achievement-preview/portraits/A05.webp"
   },
   {
     "id": "A06",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A06.svg"
+    "mask": "silhouettes/A06.svg",
+    "portrait": "general-achievement-preview/portraits/A06.webp"
   },
   {
     "id": "A07",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A07.svg"
+    "mask": "silhouettes/A07.svg",
+    "portrait": "general-achievement-preview/portraits/A07.webp"
   },
   {
     "id": "A08",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A08.svg"
+    "mask": "silhouettes/A08.svg",
+    "portrait": "general-achievement-preview/portraits/A08.webp"
   },
   {
     "id": "A09",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A09.svg"
+    "mask": "silhouettes/A09.svg",
+    "portrait": "general-achievement-preview/portraits/A09.webp"
   },
   {
     "id": "A10",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A10.svg"
+    "mask": "silhouettes/A10.svg",
+    "portrait": "general-achievement-preview/portraits/A10.webp"
   },
   {
     "id": "A11",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A11.svg"
+    "mask": "silhouettes/A11.svg",
+    "portrait": "general-achievement-preview/portraits/A11.webp"
   },
   {
     "id": "A12",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A12.svg"
+    "mask": "silhouettes/A12.svg",
+    "portrait": "general-achievement-preview/portraits/A12.webp"
   },
   {
     "id": "A13",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A13.svg"
+    "mask": "silhouettes/A13.svg",
+    "portrait": "general-achievement-preview/portraits/A13.webp"
   },
   {
     "id": "A14",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A14.svg"
+    "mask": "silhouettes/A14.svg",
+    "portrait": "general-achievement-preview/portraits/A14.webp"
   },
   {
     "id": "A15",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A15.svg"
+    "mask": "silhouettes/A15.svg",
+    "portrait": "general-achievement-preview/portraits/A15.webp"
   },
   {
     "id": "A16",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A16.svg"
+    "mask": "silhouettes/A16.svg",
+    "portrait": "general-achievement-preview/portraits/A16.webp"
   },
   {
     "id": "A17",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A17.svg"
+    "mask": "silhouettes/A17.svg",
+    "portrait": "general-achievement-preview/portraits/A17.webp"
   },
   {
     "id": "A18",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A18.svg"
+    "mask": "silhouettes/A18.svg",
+    "portrait": "general-achievement-preview/portraits/A18.webp"
   },
   {
     "id": "A19",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A19.svg"
+    "mask": "silhouettes/A19.svg",
+    "portrait": "general-achievement-preview/portraits/A19.webp"
   },
   {
     "id": "A20",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A20.svg"
+    "mask": "silhouettes/A20.svg",
+    "portrait": "general-achievement-preview/portraits/A20.webp"
   },
   {
     "id": "A21",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A21.svg"
+    "mask": "silhouettes/A21.svg",
+    "portrait": "general-achievement-preview/portraits/A21.webp"
   },
   {
     "id": "A22",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A22.svg"
+    "mask": "silhouettes/A22.svg",
+    "portrait": "general-achievement-preview/portraits/A22.webp"
   },
   {
     "id": "A23",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A23.svg"
+    "mask": "silhouettes/A23.svg",
+    "portrait": "general-achievement-preview/portraits/A23.webp"
   },
   {
     "id": "A24",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A24.svg"
+    "mask": "silhouettes/A24.svg",
+    "portrait": "general-achievement-preview/portraits/A24.webp"
   },
   {
     "id": "A25",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A25.svg"
+    "mask": "silhouettes/A25.svg",
+    "portrait": "general-achievement-preview/portraits/A25.webp"
   },
   {
     "id": "A26",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A26.svg"
+    "mask": "silhouettes/A26.svg",
+    "portrait": "general-achievement-preview/portraits/A26.webp"
   },
   {
     "id": "A27",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A27.svg"
+    "mask": "silhouettes/A27.svg",
+    "portrait": "general-achievement-preview/portraits/A27.webp"
   },
   {
     "id": "A28",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A28.svg"
+    "mask": "silhouettes/A28.svg",
+    "portrait": "general-achievement-preview/portraits/A28.webp"
   },
   {
     "id": "A29",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A29.svg"
+    "mask": "silhouettes/A29.svg",
+    "portrait": "general-achievement-preview/portraits/A29.webp"
   },
   {
     "id": "A30",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A30.svg"
+    "mask": "silhouettes/A30.svg",
+    "portrait": "general-achievement-preview/portraits/A30.webp"
   },
   {
     "id": "A31",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A31.svg"
+    "mask": "silhouettes/A31.svg",
+    "portrait": "general-achievement-preview/portraits/A31.webp"
   },
   {
     "id": "A32",
     "series": "achievement",
     "label": "學習成就",
     "ja": "学習達成",
-    "mask": "silhouettes/A32.svg"
+    "mask": "silhouettes/A32.svg",
+    "portrait": "general-achievement-preview/portraits/A32.webp"
   }
 ]

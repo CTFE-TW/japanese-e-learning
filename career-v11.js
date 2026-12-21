@@ -1255,7 +1255,7 @@ window.JP_CAREER_V11 = {
         "jp": "優先便",
         "reading": "ゆうせんびん",
         "romaji": "yuusenbin",
-        "zh": "優先配送的班次",
+        "zh": "優先配送服務",
         "note": "實際服務名稱及送達時間須向物流業者確認。",
         "group": "加急申請與費用說明",
         "level": "advanced"
@@ -5900,7 +5900,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "出ました",
             "sound": "でました",
-            "zh": "出現了"
+            "zh": "已有結果；此處指得出結論"
           },
           {
             "jp": "承認",
@@ -6063,7 +6063,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "切り分け",
             "sound": "きりわけ",
-            "zh": "故障範圍釐清",
+            "zh": "分開處理；這裡指分開討論兩種時程",
             "romaji": "kiriwake"
           },
           {
@@ -6203,7 +6203,7 @@ window.JP_CAREER_V11 = {
         "jp": "では、購買部が代替案をまとめ、来週火曜日までに提出する、と記載します。",
         "reading": "でわ、こうばいぶが だいたいあんお まとめ、らいしゅう かようびまでに ていしゅつすると きさいします。",
         "romaji": "dewa, koubaibuga daitaian'o matome, raishuu kayoubimadeni teishutsusuruto kisaishimasu.",
-        "zh": "那我會記載由採購部彙整替代方案，下週二前提交。",
+        "zh": "那我會記載由採購部彙整替代方案，最晚在下週二提交。",
         "note": "把任務、負責單位、期限放在同一句。",
         "group": "高層會議紀錄",
         "level": "pro",
@@ -6223,7 +6223,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "までに",
             "sound": "までに",
-            "zh": "在～之前（表示期限）",
+            "zh": "最晚在～（包含指定日期或時間）",
             "romaji": "made ni"
           },
           {
@@ -6433,7 +6433,7 @@ window.JP_CAREER_V11 = {
         "jp": "午後四時までなら、受け入れできます。",
         "reading": "ごご よじまでなら、うけいれできます。",
         "romaji": "gogo yojimadenara, ukeiredekimasu.",
-        "zh": "下午四點以前都可以收貨。",
+        "zh": "最晚到下午四點都可以收貨。",
         "note": "「までなら」限定仍可接受的條件。",
         "group": "客訴與初步回報",
         "level": "pro",
@@ -6538,10 +6538,10 @@ window.JP_CAREER_V11 = {
             "romaji": "tekiyoukaishibi"
           },
           {
-            "jp": "注文",
-            "sound": "ちゅうもん",
-            "zh": "點餐",
-            "romaji": "chūmon"
+            "jp": "ご注文",
+            "sound": "ごちゅうもん",
+            "zh": "訂單",
+            "romaji": "gochūmon"
           },
           {
             "jp": "条件",
@@ -6681,10 +6681,10 @@ window.JP_CAREER_V11 = {
             "zh": "清單、一覽表"
           },
           {
-            "jp": "付けて",
-            "sound": "つけて",
-            "zh": "裝上（付ける的て形）",
-            "romaji": "tsukete"
+            "jp": "印を付けて",
+            "sound": "しるしをつけて",
+            "zh": "加上標記",
+            "romaji": "shirushi o tsukete"
           },
           {
             "jp": "します",
@@ -6711,8 +6711,9 @@ window.JP_CAREER_V11 = {
           },
           {
             "jp": "ファイル",
-            "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "sound": "ふぁいる",
+            "zh": "檔案",
+            "romaji": "fairu"
           },
           {
             "jp": "内容",
@@ -6721,9 +6722,10 @@ window.JP_CAREER_V11 = {
             "romaji": "naiyō"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "確認できていますか",
+            "sound": "かくにんできていますか",
+            "zh": "已經確認過了嗎",
+            "romaji": "kakunin dekite imasu ka"
           }
         ]
       },
@@ -6778,8 +6780,9 @@ window.JP_CAREER_V11 = {
           },
           {
             "jp": "ファイル",
-            "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "sound": "ふぁいる",
+            "zh": "檔案",
+            "romaji": "fairu"
           }
         ]
       },
@@ -7083,9 +7086,9 @@ window.JP_CAREER_V11 = {
             "romaji": "kesseki"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "いらっしゃいますか",
+            "sound": "いらっしゃいますか",
+            "zh": "會來嗎？這裡是客氣地問誰會出席。"
           }
         ]
       },
@@ -7105,9 +7108,9 @@ window.JP_CAREER_V11 = {
             "romaji": "tantō"
           },
           {
-            "jp": "席",
-            "sound": "せき",
-            "zh": "座位"
+            "jp": "代理で出席",
+            "sound": "だいりでしゅっせき",
+            "zh": "代替原本要出席的人參加。"
           },
           {
             "jp": "いたします",
@@ -7173,10 +7176,9 @@ window.JP_CAREER_V11 = {
             "romaji": "handan"
           },
           {
-            "jp": "持ち帰り",
-            "sound": "もちかえり",
-            "zh": "外帶",
-            "romaji": "mochikaeri"
+            "jp": "持ち帰ります",
+            "sound": "もちかえります",
+            "zh": "先帶回去討論，今天不作最後決定。"
           }
         ]
       },
@@ -7223,10 +7225,9 @@ window.JP_CAREER_V11 = {
         "level": "pro",
         "gloss": [
           {
-            "jp": "しました",
-            "sound": "しました",
-            "zh": "做了（する的禮貌過去形）",
-            "romaji": "shimashita"
+            "jp": "拝受しましたら",
+            "sound": "はいじゅしましたら",
+            "zh": "收到後。「拝受」是客氣地說自己收到對方的資料。"
           },
           {
             "jp": "先に",
@@ -7342,10 +7343,9 @@ window.JP_CAREER_V11 = {
         "level": "pro",
         "gloss": [
           {
-            "jp": "送る",
-            "sound": "おくる",
-            "zh": "送／寄送",
-            "romaji": "okuru"
+            "jp": "見送る",
+            "sound": "みおくる",
+            "zh": "這次先不做；此處指本期暫不執行。"
           },
           {
             "jp": "として",
@@ -7641,10 +7641,9 @@ window.JP_CAREER_V11 = {
             "romaji": "yūsen jun'i"
           },
           {
-            "jp": "なります",
-            "sound": "なります",
-            "zh": "成為、變成（なる的禮貌形）",
-            "romaji": "narimasu"
+            "jp": "異なります",
+            "sound": "ことなります",
+            "zh": "不同；這裡是指兩個部門把不同的事排在前面。"
           }
         ]
       },
@@ -7899,7 +7898,7 @@ window.JP_CAREER_V11 = {
         "jp": "資料の構成と前月分との比較表までは先にまとめられます。",
         "reading": "しりょうの こうせいと ぜんげつぶんとの ひかくひょうまでわ さきに まとめられます。",
         "romaji": "shiryouno kouseito zengetsubuntono hikakuhyoumadewa sakini matomeraremasu.",
-        "zh": "資料架構和與上月的比較表，可以先整理到這裡。",
+        "zh": "我可以先整理資料架構和與上個月的比較表。",
         "note": "「までは」說明可先完成的範圍。",
         "group": "進度回報與支援請求",
         "level": "advanced",
@@ -7927,7 +7926,7 @@ window.JP_CAREER_V11 = {
         "jp": "未提出の部署には、こちらからも連絡しましょうか。",
         "reading": "みていしゅつの ぶしょにわ、こちらからも れんらくしましょうか。",
         "romaji": "miteishutsuno bushoniwa, kochirakaramo renrakushimashouka.",
-        "zh": "還沒提交的部門，要不要我方也跟他們聯絡？",
+        "zh": "還沒繳交資料的部門，要不要我這邊也聯絡一下？",
         "note": "「こちらからも」是主動提出再多一道聯繫。",
         "group": "進度回報與支援請求",
         "level": "advanced",
@@ -8018,7 +8017,7 @@ window.JP_CAREER_V11 = {
         "jp": "はい。回答例は共有フォルダーにまとめてあります。",
         "reading": "はい。かいとうれいわ きょうゆうふぉるだーに まとめてあります。",
         "romaji": "hai. kaitoureiwa kyouyuuforudaani matometearimasu.",
-        "zh": "可以。我已把回覆範例整理在共享資料夾裡。",
+        "zh": "好，回覆範例已整理在共用資料夾裡。",
         "note": "「〜てあります」描述事前準備已完成。",
         "group": "休假與工作交接",
         "level": "advanced",
@@ -8037,7 +8036,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "まとめて",
             "sound": "まとめて",
-            "zh": "合在一起結帳",
+            "zh": "把相關資料整理在一起",
             "romaji": "matomete"
           },
           {
@@ -8140,7 +8139,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "いただき",
             "sound": "いただき",
-            "zh": "承蒙給予（いただく的連用形）",
+            "zh": "請對方做某事（「確認していただきたい」＝想請您確認）",
             "romaji": "itadaki"
           },
           {
@@ -8175,7 +8174,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "付けて",
             "sound": "つけて",
-            "zh": "裝上（付ける的て形）",
+            "zh": "加上（「印を付ける」＝做上記號）",
             "romaji": "tsukete"
           },
           {
@@ -8279,7 +8278,7 @@ window.JP_CAREER_V11 = {
         "jp": "先に作成者に確認し、確認が取れたら両言語の記載を揃えます。",
         "reading": "さきに さくせいしゃに かくにんし、かくにんが とれたら りょうげんごの きさいお そろえます。",
         "romaji": "sakini sakuseishani kakuninshi, kakuninga toretara ryougengono kisaio soroemasu.",
-        "zh": "我先跟原作者確認，確認後再統一兩種語言的寫法。",
+        "zh": "我先向文件擬稿人確認，確認後再統一兩種語言的寫法。",
         "note": "「確認が取れる」指已取得相關人員的確認。",
         "group": "雙語文件校對",
         "level": "advanced",
@@ -8292,7 +8291,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "確認し",
             "sound": "かくにんし",
-            "zh": "確認後"
+            "zh": "確認後接著做下一步；此處指先向擬稿人確認"
           }
         ]
       },
@@ -8341,7 +8340,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "まとめて",
             "sound": "まとめて",
-            "zh": "合在一起結帳",
+            "zh": "彙整後一起（回傳）",
             "romaji": "matomete"
           },
           {
@@ -8356,7 +8355,7 @@ window.JP_CAREER_V11 = {
         "jp": "通常便では展示会の準備に間に合わないのですか。",
         "reading": "つうじょうびんでわ てんじかいの じゅんびに まにあわないのですか。",
         "romaji": "tsuujoubindewa tenjikaino junbini maniawanainodesuka.",
-        "zh": "用一般配送就趕不上展覽準備嗎？",
+        "zh": "如果用一般配送，展覽準備會來不及嗎？",
         "note": "「では」拿目前方案作為判斷條件。",
         "group": "加急申請與費用說明",
         "level": "advanced",
@@ -8367,10 +8366,10 @@ window.JP_CAREER_V11 = {
             "zh": "準備"
           },
           {
-            "jp": "合わない",
-            "sound": "あわない",
-            "zh": "不合適（合う的否定形）",
-            "romaji": "awanai"
+            "jp": "間に合わない",
+            "sound": "まにあわない",
+            "zh": "來不及、趕不上",
+            "romaji": "maniawanai"
           },
           {
             "jp": "ですか",
@@ -8445,7 +8444,7 @@ window.JP_CAREER_V11 = {
         "jp": "可能です。先に送る二点だけを優先便にすれば、追加費用を抑えられます。",
         "reading": "かのうです。さきに おくる にてんだけお ゆうせんびんに すれば、ついかひようお おさえられます。",
         "romaji": "kanoudesu. sakini okuru nitendakeo yuusenbinni sureba, tsuikahiyouo osaeraremasu.",
-        "zh": "可以。只把先寄的兩件改成快遞，就能壓低額外費用。",
+        "zh": "可以。只讓先寄的兩件走優先配送，就能減少額外支出。",
         "note": "「費用を抑える」是減少增加的支出，不代表沒有費用。",
         "group": "加急申請與費用說明",
         "level": "advanced",
@@ -8464,7 +8463,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "優先便",
             "sound": "ゆうせんびん",
-            "zh": "優先配送的班次",
+            "zh": "優先配送服務",
             "romaji": "yuusenbin"
           },
           {
@@ -8604,7 +8603,7 @@ window.JP_CAREER_V11 = {
         "jp": "内線は二、一、ゼロです。",
         "reading": "ないせんわ に、いち、ぜろです。",
         "romaji": "naisenwa ni, ichi, zerodesu.",
-        "zh": "是210。",
+        "zh": "分機是二、一、零。",
         "note": "分機可逐個數字念。",
         "group": "問公司分機",
         "level": "basic"
@@ -8613,7 +8612,7 @@ window.JP_CAREER_V11 = {
         "jp": "二、一、ゼロですね。",
         "reading": "に、いち、ぜろですね。",
         "romaji": "ni, ichi, zerodesune.",
-        "zh": "是2、1、0，對吧？",
+        "zh": "二、一、零，對吧？",
         "note": "「ですね」可用來複述確認。",
         "group": "問公司分機",
         "level": "basic"
@@ -8997,9 +8996,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kaigishitsu"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "使いますか",
+            "sound": "つかいますか",
+            "zh": "要使用嗎？",
+            "romaji": "tsukaimasuka"
           }
         ]
       },
@@ -9031,10 +9031,10 @@ window.JP_CAREER_V11 = {
             "romaji": "futari"
           },
           {
-            "jp": "します",
-            "sound": "します",
-            "zh": "做（する的禮貌形）",
-            "romaji": "shimasu"
+            "jp": "参加します",
+            "sound": "さんかします",
+            "zh": "參加",
+            "romaji": "sankashimasu"
           }
         ]
       },
@@ -9042,7 +9042,7 @@ window.JP_CAREER_V11 = {
         "jp": "画面を共有できる会議室は、三時から空いています。",
         "reading": "がめんお きょうゆうできる かいぎしつわ、さんじから あいています。",
         "romaji": "gamen'o kyouyuudekiru kaigishitsuwa, sanjikara aiteimasu.",
-        "zh": "可以分享畫面的會議室，三點以後有空。",
+        "zh": "可以分享畫面的會議室從三點起有空。",
         "note": "「空いている」表示目前未被預約。",
         "group": "預約會議室與設備",
         "level": "middle",
@@ -9094,10 +9094,10 @@ window.JP_CAREER_V11 = {
             "romaji": "ichijikan"
           },
           {
-            "jp": "取って",
-            "sound": "とって",
-            "zh": "拿取（取る的て形）",
-            "romaji": "totte"
+            "jp": "一時間取ってください",
+            "sound": "いちじかんとってください",
+            "zh": "請預約一小時",
+            "romaji": "ichijikan totte kudasai"
           },
           {
             "jp": "ください",
@@ -9135,9 +9135,10 @@ window.JP_CAREER_V11 = {
             "romaji": "hajimaru"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "行いますか",
+            "sound": "おこないますか",
+            "zh": "會進行嗎？",
+            "romaji": "okonaimasu ka"
           }
         ]
       },
@@ -9157,10 +9158,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kaigi"
           },
           {
-            "jp": "リン",
-            "sound": "りん",
-            "zh": "リン（人名；此例指林）",
-            "romaji": "rin"
+            "jp": "参加用リンク",
+            "sound": "さんかようりんく",
+            "zh": "加入會議的連結",
+            "romaji": "sanka-yō rinku"
           },
           {
             "jp": "書いて",
@@ -9311,10 +9312,10 @@ window.JP_CAREER_V11 = {
             "romaji": "mēru"
           },
           {
-            "jp": "いません",
-            "sound": "いません",
-            "zh": "尚未、沒有（ていません）",
-            "romaji": "imasen"
+            "jp": "かまいません",
+            "sound": "かまいません",
+            "zh": "也可以；不介意",
+            "romaji": "kamaimasen"
           },
           {
             "jp": "入れて",
@@ -9378,9 +9379,10 @@ window.JP_CAREER_V11 = {
             "zh": "在……之前"
           },
           {
-            "jp": "ファイル",
-            "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "jp": "ファイル名",
+            "sound": "ふぁいるめい",
+            "zh": "檔名",
+            "romaji": "fairu-mei"
           },
           {
             "jp": "確認して",
@@ -9418,9 +9420,10 @@ window.JP_CAREER_V11 = {
             "romaji": "wakaru"
           },
           {
-            "jp": "ファイル",
-            "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "jp": "ファイル名",
+            "sound": "ふぁいるめい",
+            "zh": "檔名",
+            "romaji": "fairu-mei"
           }
         ]
       },
@@ -9464,7 +9467,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "ファイル",
             "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "zh": "檔案"
           },
           {
             "jp": "送って",
@@ -9496,15 +9499,15 @@ window.JP_CAREER_V11 = {
             "romaji": "etsuran"
           },
           {
-            "jp": "リン",
-            "sound": "りん",
-            "zh": "リン（人名；此例指林）",
-            "romaji": "rin"
+            "jp": "閲覧用のリンク",
+            "sound": "えつらんようのりんく",
+            "zh": "僅供檢視的連結",
+            "romaji": "etsuran-yō no rinku"
           },
           {
             "jp": "送ります",
             "sound": "おくります",
-            "zh": "送您到飯店（送る的禮貌形）",
+            "zh": "寄送、傳送（送る的禮貌形）",
             "romaji": "okurimasu"
           }
         ]
@@ -9581,10 +9584,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kochira"
           },
           {
-            "jp": "います",
-            "sound": "います",
-            "zh": "處於某狀態（接て形）",
-            "romaji": "imasu"
+            "jp": "聞こえています",
+            "sound": "きこえています",
+            "zh": "現在聽得到（聞こえる的て形＋います）",
+            "romaji": "kikoete imasu"
           }
         ]
       },
@@ -9639,7 +9642,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "戻ったら",
             "sound": "もどったら",
-            "zh": "回去之後（戻る的たら形）",
+            "zh": "回到會議後（戻る的たら形）",
             "romaji": "modottara"
           },
           {
@@ -9786,7 +9789,7 @@ window.JP_CAREER_V11 = {
         "jp": "会社名は申込書と違って、今は別の名前を使っています。",
         "reading": "かいしゃめいわ もうしこみしょと ちがって、いまわ べつの なまえお つかっています。",
         "romaji": "kaishameiwa moushikomishoto chigatte, imawa betsuno namaeo tsukatteimasu.",
-        "zh": "公司名稱跟報名表上的不同，現在用另一個名稱。",
+        "zh": "我們公司現在用的名稱和報名表上的不一樣。",
         "note": "「〜と違って」用於比較目前與原先資料。",
         "group": "展示會來賓登記",
         "level": "middle",
@@ -9800,7 +9803,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "名前",
             "sound": "なまえ",
-            "zh": "姓名"
+            "zh": "名稱（此處指公司名稱）"
           },
           {
             "jp": "使って",
@@ -9834,7 +9837,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "分かる",
             "sound": "わかる",
-            "zh": "懂／明白",
+            "zh": "知道；此處指可查到報到編號",
             "romaji": "wakaru"
           },
           {
@@ -9873,10 +9876,10 @@ window.JP_CAREER_V11 = {
             "romaji": "nyuujoushou"
           },
           {
-            "jp": "取ります",
-            "sound": "とります",
-            "zh": "建立接地（取る的禮貌形）",
-            "romaji": "torimasu"
+            "jp": "受け取ります",
+            "sound": "うけとります",
+            "zh": "領取、收下",
+            "romaji": "uketorimasu"
           }
         ]
       },
@@ -9896,10 +9899,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kochira"
           },
           {
-            "jp": "します",
-            "sound": "します",
-            "zh": "做（する的禮貌形）",
-            "romaji": "shimasu"
+            "jp": "お渡しします",
+            "sound": "おわたしします",
+            "zh": "交給您（有禮貌的自謙說法）",
+            "romaji": "owatashi shimasu"
           },
           {
             "jp": "出口",
@@ -9924,10 +9927,10 @@ window.JP_CAREER_V11 = {
         "level": "middle",
         "gloss": [
           {
-            "jp": "リン",
-            "sound": "りん",
-            "zh": "リン（人名；此例指林）",
-            "romaji": "rin"
+            "jp": "プリンターの用紙",
+            "sound": "ぷりんたーのようし",
+            "zh": "印表機用紙",
+            "romaji": "purintā no yōshi"
           },
           {
             "jp": "残り",
@@ -10006,7 +10009,7 @@ window.JP_CAREER_V11 = {
         "jp": "はい。同じです。来週分も必要なら、今日注文できます。",
         "reading": "はい。おなじです。らいしゅうぶんも ひつようなら、きょう ちゅうもんできます。",
         "romaji": "hai. onajidesu. raishuubunmo hitsuyounara, kyou chuumondekimasu.",
-        "zh": "是，一樣。若下週也需要，今天還可以下單。",
+        "zh": "對，一樣。如果下週用的份量也得準備，今天就能下單。",
         "note": "「〜分」指某一時段所需的用量。",
         "group": "耗材補貨",
         "level": "middle",
@@ -10087,16 +10090,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kenshuu"
           },
           {
-            "jp": "取って",
-            "sound": "とって",
-            "zh": "拿取（取る的て形）",
-            "romaji": "totte"
-          },
-          {
-            "jp": "おきます",
-            "sound": "おきます",
-            "zh": "事先做某事（接在て形後）",
-            "romaji": "okimasu"
+            "jp": "取っておきます",
+            "sound": "とっておきます",
+            "zh": "先留起來備用",
+            "romaji": "totte okimasu"
           }
         ]
       },
@@ -10112,7 +10109,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "案内",
             "sound": "あんない",
-            "zh": "引導、帶路",
+            "zh": "通知、集合說明",
             "romaji": "annai"
           },
           {
@@ -10127,10 +10124,10 @@ window.JP_CAREER_V11 = {
             "romaji": "onaji"
           },
           {
-            "jp": "います",
-            "sound": "います",
-            "zh": "處於某狀態（接て形）",
-            "romaji": "imasu"
+            "jp": "同じままになっています",
+            "sound": "おなじままになっています",
+            "zh": "還維持原樣",
+            "romaji": "onaji mama ni natte imasu"
           }
         ]
       },
@@ -10202,14 +10199,14 @@ window.JP_CAREER_V11 = {
           {
             "jp": "案内",
             "sound": "あんない",
-            "zh": "引導、帶路",
+            "zh": "通知",
             "romaji": "annai"
           },
           {
-            "jp": "します",
-            "sound": "します",
-            "zh": "做（する的禮貌形）",
-            "romaji": "shimasu"
+            "jp": "送り直します",
+            "sound": "おくりなおします",
+            "zh": "重新寄送",
+            "romaji": "okurinaoshimasu"
           }
         ]
       },
@@ -10237,7 +10234,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "入れて",
             "sound": "いれて",
-            "zh": "放入（入れる的て形）",
+            "zh": "在主旨加上文字（入れる的て形）",
             "romaji": "irete"
           },
           {
@@ -10334,7 +10331,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "まとめてください",
             "sound": "まとめてください",
-            "zh": "請集中整理"
+            "zh": "請整理、彙整"
           }
         ]
       },
@@ -20290,7 +20287,7 @@ window.JP_CAREER_V11 = {
         "jp": "今朝の出荷分も、保留の対象に入りますか。",
         "reading": "けさの しゅっかぶんも、ほりゅうの たいしょうに はいりますか。",
         "romaji": "kesano shukkabunmo, horyuuno taishouni hairimasuka.",
-        "zh": "今天早上要出貨的貨也要列入暫緩範圍嗎？",
+        "zh": "今天早上這批出貨也在暫緩處理的範圍內嗎？",
         "note": "「〜分」指該批數量或品項；「対象に入る」是列入範圍。",
         "group": "批次追溯與出貨保留",
         "level": "pro",
@@ -20745,15 +20742,15 @@ window.JP_CAREER_V11 = {
             "romaji": "hōhō"
           },
           {
-            "jp": "取り",
-            "sound": "とり",
-            "zh": "拿取（取る的連用形）",
-            "romaji": "tori"
+            "jp": "取り決める",
+            "sound": "とりきめる",
+            "zh": "事先約定、訂定",
+            "romaji": "torikimeru"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "取り決めていますか",
+            "sound": "とりきめていますか",
+            "zh": "是否已有約定；句中詢問約定載於哪一份文件"
           }
         ]
       },
@@ -20941,7 +20938,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "出る",
             "sound": "でる",
-            "zh": "出去／離開／出發",
+            "zh": "顯示、出現在畫面上",
             "romaji": "deru"
           },
           {
@@ -21116,7 +21113,7 @@ window.JP_CAREER_V11 = {
         "jp": "画面は納入時の版のままで、手順書だけ差し替えられていました。",
         "reading": "がめんわ のうにゅうじの はんの ままで、てじゅんしょだけ さしかえられていました。",
         "romaji": "gamenwa nounyuujino hanno mamade, tejunshodake sashikaerareteimashita.",
-        "zh": "畫面仍是交機時的版本，只有手冊被換成新版。",
+        "zh": "畫面還是交機時的版本，只有手冊被換過。",
         "note": "「〜のまま」指出原狀未變；「だけ」限定異動範圍。",
         "group": "畫面與操作手冊版本不一致",
         "level": "pro",
@@ -21471,9 +21468,10 @@ window.JP_CAREER_V11 = {
             "romaji": "to shite"
           },
           {
-            "jp": "いますか",
-            "sound": "いますか",
-            "zh": "人在嗎"
+            "jp": "扱っていますか",
+            "sound": "あつかっていますか",
+            "zh": "是怎麼處理的／有按所述方式處理嗎",
+            "romaji": "atsukatte imasu ka"
           }
         ]
       },
@@ -21643,10 +21641,10 @@ window.JP_CAREER_V11 = {
             "romaji": "arimasu"
           },
           {
-            "jp": "付けます",
-            "sound": "つけます",
-            "zh": "裝上、安裝（付ける的禮貌形）",
-            "romaji": "tsukemasu"
+            "jp": "ひも付けます",
+            "sound": "ひもづけます",
+            "zh": "把資料關聯到該筆紀錄",
+            "romaji": "himodukemasu"
           }
         ]
       },
@@ -21688,7 +21686,7 @@ window.JP_CAREER_V11 = {
         "jp": "今の在庫なら次回分は確保できますが、その先の手当てが必要です。",
         "reading": "いまの ざいこなら じかいぶんわ かくほできますが、そのさきの てあてが ひつようです。",
         "romaji": "imano zaikonara jikaibunwa kakuhodekimasuga, sonosakino teatega hitsuyoudesu.",
-        "zh": "以現有庫存可保住下一次的用量，但再後面的需求還要安排。",
+        "zh": "現有庫存夠下一次用，但再往後的用量得另作安排。",
         "note": "「手当て」此處指事先安排或備妥，不是醫療處理。",
         "group": "備品停產與替代品核准",
         "level": "pro",
@@ -21712,9 +21710,9 @@ window.JP_CAREER_V11 = {
             "romaji": "dekimasu"
           },
           {
-            "jp": "必要です",
-            "sound": "ひつようです",
-            "zh": "需要"
+            "jp": "手当て",
+            "sound": "てあて",
+            "zh": "預先安排所需物料；這裡指後續要準備的用量。"
           }
         ]
       },
@@ -21773,10 +21771,9 @@ window.JP_CAREER_V11 = {
             "romaji": "gokansei"
           },
           {
-            "jp": "いません",
-            "sound": "いません",
-            "zh": "尚未、沒有（ていません）",
-            "romaji": "imasen"
+            "jp": "書面で確認できていません",
+            "sound": "しょめんでかくにんできていません",
+            "zh": "還沒有書面資料可以確認。"
           }
         ]
       },
@@ -23230,10 +23227,10 @@ window.JP_CAREER_V11 = {
             "romaji": "ushiro"
           },
           {
-            "jp": "います",
-            "sound": "います",
-            "zh": "處於某狀態（接て形）",
-            "romaji": "imasu"
+            "jp": "付いています",
+            "sound": "ついています",
+            "zh": "後面加有、附有",
+            "romaji": "tsuite imasu"
           }
         ]
       },
@@ -23247,10 +23244,10 @@ window.JP_CAREER_V11 = {
         "level": "middle",
         "gloss": [
           {
-            "jp": "注文",
-            "sound": "ちゅうもん",
-            "zh": "點餐",
-            "romaji": "chūmon"
+            "jp": "注文書",
+            "sound": "ちゅうもんしょ",
+            "zh": "訂單、訂購單",
+            "romaji": "chuumonsho"
           },
           {
             "jp": "見て",
@@ -23276,10 +23273,10 @@ window.JP_CAREER_V11 = {
         "level": "middle",
         "gloss": [
           {
-            "jp": "注文",
-            "sound": "ちゅうもん",
-            "zh": "點餐",
-            "romaji": "chūmon"
+            "jp": "注文書",
+            "sound": "ちゅうもんしょ",
+            "zh": "訂單、訂購單",
+            "romaji": "chuumonsho"
           },
           {
             "jp": "番号",
@@ -23327,7 +23324,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "送ります",
             "sound": "おくります",
-            "zh": "送您到飯店（送る的禮貌形）",
+            "zh": "傳送、寄送（照片或文件）",
             "romaji": "okurimasu"
           }
         ]
@@ -23406,7 +23403,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "出て",
             "sound": "でて",
-            "zh": "出現（出る的て形）",
+            "zh": "流出（水等；出る的て形）",
             "romaji": "dete"
           },
           {
@@ -23441,7 +23438,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "出て",
             "sound": "でて",
-            "zh": "出現（出る的て形）",
+            "zh": "流出（水等；出る的て形）",
             "romaji": "dete"
           },
           {
@@ -23564,7 +23561,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "出ています",
             "sound": "でています",
-            "zh": "正在流出、出現",
+            "zh": "（振動）出現、持續發生",
             "romaji": "dete imasu"
           }
         ]
@@ -23597,10 +23594,10 @@ window.JP_CAREER_V11 = {
             "romaji": "shindō"
           },
           {
-            "jp": "きました",
-            "sound": "きました",
-            "zh": "做完某事回來了（接在て形後）",
-            "romaji": "kimashita"
+            "jp": "気づきました",
+            "sound": "きづきました",
+            "zh": "注意到、察覺到",
+            "romaji": "kizukimashita"
           }
         ]
       },
@@ -24095,10 +24092,10 @@ window.JP_CAREER_V11 = {
             "zh": "上午"
           },
           {
-            "jp": "取る",
-            "sound": "とる",
-            "zh": "拿取",
-            "romaji": "toru"
+            "jp": "引き取る",
+            "sound": "ひきとる",
+            "zh": "取貨、領走",
+            "romaji": "hikitoru"
           },
           {
             "jp": "ありますか",
@@ -24128,10 +24125,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kariokiba"
           },
           {
-            "jp": "しました",
-            "sound": "しました",
-            "zh": "做了（する的禮貌過去形）",
-            "romaji": "shimashita"
+            "jp": "移しました",
+            "sound": "うつしました",
+            "zh": "已經移到別處",
+            "romaji": "utsushimashita"
           }
         ]
       },
@@ -24157,10 +24154,10 @@ window.JP_CAREER_V11 = {
             "romaji": "onaji"
           },
           {
-            "jp": "置いて",
-            "sound": "おいて",
-            "zh": "放置（置く的て形）",
-            "romaji": "oite"
+            "jp": "置いてありますか",
+            "sound": "おいてありますか",
+            "zh": "已經放在那裡了嗎？",
+            "romaji": "oite arimasuka"
           },
           {
             "jp": "ありますか",
@@ -24368,14 +24365,16 @@ window.JP_CAREER_V11 = {
             "zh": "日期"
           },
           {
-            "jp": "ファイル",
-            "sound": "ファイル",
-            "zh": "資料夾、文件夾（本句）"
+            "jp": "ファイル名",
+            "sound": "ふぁいるめい",
+            "zh": "檔名",
+            "romaji": "fairu-mei"
           },
           {
             "jp": "入れます",
-            "sound": "はいれます",
-            "zh": "可以進入"
+            "sound": "いれます",
+            "zh": "加進去、填入（入れる的禮貌形）",
+            "romaji": "iremasu"
           }
         ]
       },
@@ -24540,10 +24539,10 @@ window.JP_CAREER_V11 = {
         "level": "middle",
         "gloss": [
           {
-            "jp": "持って",
-            "sound": "もって",
-            "zh": "拿著（持つ的て形）",
-            "romaji": "motte"
+            "jp": "持ってきた",
+            "sound": "もってきた",
+            "zh": "帶來的（持ってくる的過去形）",
+            "romaji": "motte kita"
           },
           {
             "jp": "いいですか",
@@ -24624,7 +24623,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "注文",
             "sound": "ちゅうもん",
-            "zh": "點餐",
+            "zh": "訂購、下單",
             "romaji": "chūmon"
           },
           {
@@ -24673,10 +24672,10 @@ window.JP_CAREER_V11 = {
             "romaji": "ashita"
           },
           {
-            "jp": "きます",
-            "sound": "きます",
-            "zh": "做完某事再回來（接在て形後）",
-            "romaji": "kimasu"
+            "jp": "届きます",
+            "sound": "とどきます",
+            "zh": "送達、到貨（届く的禮貌形）",
+            "romaji": "todokimasu"
           }
         ]
       },
@@ -24861,7 +24860,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "入っていません",
             "sound": "はいっていません",
-            "zh": "沒有進入；此處指未收到訊號（入る的否定持續形）",
+            "zh": "未填入（此處指欄位裡沒有姓名）",
             "romaji": "haitte imasen"
           }
         ]
@@ -24881,9 +24880,10 @@ window.JP_CAREER_V11 = {
             "zh": "欄位"
           },
           {
-            "jp": "確認し",
-            "sound": "かくにんし",
-            "zh": "確認後"
+            "jp": "確認した人",
+            "sound": "かくにんしたひと",
+            "zh": "做過確認的人",
+            "romaji": "kakunin shita hito"
           },
           {
             "jp": "記入",
@@ -24892,10 +24892,10 @@ window.JP_CAREER_V11 = {
             "romaji": "kinyuu"
           },
           {
-            "jp": "います",
-            "sound": "います",
-            "zh": "處於某狀態（接て形）",
-            "romaji": "imasu"
+            "jp": "ことになっています",
+            "sound": "ことになっています",
+            "zh": "按規定要這麼做",
+            "romaji": "koto ni natte imasu"
           }
         ]
       },
@@ -24991,7 +24991,7 @@ window.JP_CAREER_V11 = {
         "jp": "午後二時以降なら、現場に行けます。",
         "reading": "ごごにじいこうなら、げんばにいけます。",
         "romaji": "gogonijiikounara, genbaniikemasu.",
-        "zh": "下午兩點以後，我可以去現場。",
+        "zh": "我下午兩點起就能到現場。",
         "note": "「二時以降」包含兩點整。",
         "group": "試運轉的時間協調",
         "level": "middle",
@@ -25066,10 +25066,10 @@ window.JP_CAREER_V11 = {
             "romaji": "motte"
           },
           {
-            "jp": "きます",
-            "sound": "きます",
-            "zh": "做完某事再回來（接在て形後）",
-            "romaji": "kimasu"
+            "jp": "持ってきます",
+            "sound": "もってきます",
+            "zh": "帶過來",
+            "romaji": "motte kimasu"
           }
         ]
       },
@@ -25077,7 +25077,7 @@ window.JP_CAREER_V11 = {
         "jp": "私が持っていきます。開始の連絡は班長から入ります。",
         "reading": "わたしが もっていきます。かいしのれんらくわ はんちょうからはいります。",
         "romaji": "watashiga motteikimasu. kaishinorenrakuwa hanchoukarahairimasu.",
-        "zh": "我會帶過去。開始通知由班長發出。",
+        "zh": "我會帶過去。班長會通知大家開始。",
         "note": "「〜から連絡が入る」可表達通知會從誰那邊傳來。",
         "group": "試運轉的時間協調",
         "level": "middle",
@@ -25089,10 +25089,10 @@ window.JP_CAREER_V11 = {
             "romaji": "motte"
           },
           {
-            "jp": "きます",
-            "sound": "きます",
-            "zh": "做完某事再回來（接在て形後）",
-            "romaji": "kimasu"
+            "jp": "持っていきます",
+            "sound": "もっていきます",
+            "zh": "帶過去",
+            "romaji": "motte ikimasu"
           },
           {
             "jp": "班長",
@@ -25102,7 +25102,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "入ります",
             "sound": "はいります",
-            "zh": "加入、投保（入る的禮貌形；此處指投保）",
+            "zh": "傳來、收到（此處指接到通知）",
             "romaji": "hairimasu"
           }
         ]
@@ -25161,9 +25161,10 @@ window.JP_CAREER_V11 = {
             "romaji": "tan'i"
           },
           {
-            "jp": "いいですか",
-            "sound": "いいですか",
-            "zh": "可以嗎"
+            "jp": "書いたほうがいいですか",
+            "sound": "かいたほうがいいですか",
+            "zh": "要不要寫上比較好？",
+            "romaji": "kaita hō ga ii desu ka"
           }
         ]
       },
@@ -25227,7 +25228,7 @@ window.JP_CAREER_V11 = {
         "jp": "前の記録と比べるなら、同じ欄に並べると見やすいです。",
         "reading": "まえのきろくとくらべるなら、おなじらんに ならべると みやすいです。",
         "romaji": "maenokirokutokuraberunara, onajiranni naraberuto miyasuidesu.",
-        "zh": "如果要和前次比較，並排列在同一欄會比較好看懂。",
+        "zh": "要和上次的紀錄比較，並排放在同一欄會比較容易看。",
         "note": "「〜なら」把建議建立在特定用途上。",
         "group": "儀表讀值與紀錄表",
         "level": "middle",
@@ -25273,7 +25274,7 @@ window.JP_CAREER_V11 = {
           {
             "jp": "書きます",
             "sound": "かきます",
-            "zh": "填寫"
+            "zh": "寫下、記在備註裡"
           }
         ]
       },
@@ -25313,7 +25314,7 @@ window.JP_CAREER_V11 = {
         "jp": "箱のラベルと梱包明細の品名が違います。",
         "reading": "はこのらべると こんぽうめいさいのひんめいが ちがいます。",
         "romaji": "hakonoraberuto konpoumeisainohinmeiga chigaimasu.",
-        "zh": "箱標和裝箱清單上的品名不同。",
+        "zh": "箱子上的標籤和裝箱清單列的品名不同。",
         "note": "「〜と〜が違う」指出哪兩份資料對不上。",
         "group": "裝箱清單有出入",
         "level": "middle",
