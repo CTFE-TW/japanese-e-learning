@@ -1068,9 +1068,7 @@ body:has([data-modal-panel]) .ctfe-study-navigation{visibility:hidden}
 .ctfe-mini-answer-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;margin:.55rem 0 0;padding:.55rem;border-top:1px solid var(--line)}
 .ctfe-mini-answer-row p{margin:0}
 .ctfe-mini-answer-row button{min-height:44px;padding-inline:8px;white-space:nowrap}
-.kana-inline-return{display:none}
 @media(max-width:760px){
-  .kana-inline-return{display:inline-flex;margin:4px 0 10px;min-height:44px}
   body[data-route="writing"] .ctfe-study-navigation,
   body[data-route="writing"] .radio-side-dock.is-closed .radio-dock-handle,
   body:has(#mainContent :is([data-action="quiz-next"],[data-action="reading-next"],[data-action="career-quiz-next"],[data-action="particle-next"],[data-action="gg-next"],[data-action="gr-next"])) .ctfe-study-navigation,
@@ -1192,3 +1190,9 @@ body[data-mini-study] .ctfe-study-shelf{display:none!important}
  grid-column:1/-1;min-height:56px;padding:10px 12px;
  font-size:clamp(1.0625rem,4.4vw,1.1875rem);font-weight:800;line-height:1.35;
 }
+
+/* Content has an in-page return even when the floating dock is hidden. */
+.ctfe-route-return{width:min(100%,var(--app-max-width,1100px));margin-inline:auto;padding:5px max(12px,env(safe-area-inset-right)) 4px max(12px,env(safe-area-inset-left))}
+.ctfe-route-return .button{min-height:44px;padding-inline:12px;color:#18483e;background:#fffef9;border:1px solid #8fac9d}
+.ctfe-route-return-end{padding-block:6px 20px}
+.ctfe-route-return[hidden],body:is([data-study-shelf],[data-mini-study]) .ctfe-route-return{display:none!important}
