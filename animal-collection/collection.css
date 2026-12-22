@@ -15,3 +15,10 @@ button:focus-visible,h2:focus-visible{outline:3px solid #075a49;outline-offset:3
 .pager{justify-content:space-between;margin-top:1rem}
 
 .regional-caption{margin:.4rem 0;font-size:.875rem;text-align:left;overflow-wrap:anywhere}.regional-caption summary{cursor:pointer;text-align:center;color:var(--accent,#3b5650)}.regional-caption p{margin:.4rem 0;line-height:1.5}.regional-caption a{display:inline-block;margin:.3rem 0}
+
+.animal-profile-details{margin:.55rem 0;text-align:left;line-height:1.5;overflow-wrap:anywhere;color:inherit}
+.animal-profile-details summary{min-height:44px;display:list-item;padding:.4rem .38rem;font-weight:700;cursor:pointer}
+.animal-profile-details dl{margin:.1rem .38rem .55rem}
+.animal-profile-details dt{margin:.35rem 0 0;font-size:.85em;font-weight:700}
+.animal-profile-details dd{margin:0;color:inherit}
+.animal-profile-details dd span[lang=ja]{display:block;font-size:.9em;color:inherit;opacity:.9}

@@ -20,3 +20,10 @@ h1{font-size:clamp(1.65rem,5vw,2.45rem);line-height:1.18;margin:.25em 0}
 .ja{margin-top:auto;padding-top:.55rem;border-top:1px solid #d7e1da}
 footer{padding:1rem .2rem}
 a:focus-visible{outline:3px solid #075a49;outline-offset:3px}
+
+.animal-profile-details{margin:.55rem 0;text-align:left;line-height:1.5;overflow-wrap:anywhere;color:inherit}
+.animal-profile-details summary{min-height:44px;display:list-item;padding:.4rem .38rem;font-weight:700;cursor:pointer}
+.animal-profile-details dl{margin:.1rem .38rem .55rem}
+.animal-profile-details dt{margin:.35rem 0 0;font-size:.85em;font-weight:700}
+.animal-profile-details dd{margin:0;color:inherit}
+.animal-profile-details dd span[lang=ja]{display:block;font-size:.9em;color:inherit;opacity:.9}

@@ -5,7 +5,21 @@
     "label": "滋賀縣・甲賀市・信樂",
     "ja": "滋賀県・甲賀市・信楽",
     "mask": "silhouettes/jp-25-koka.svg",
-    "portrait": "animal-collection/portraits/jp-25-koka.webp"
+    "portrait": "animal-collection/portraits/jp-25-koka.webp",
+    "profile": {
+      "name": {
+        "ja": "ぽんきち",
+        "zh": "陶陶"
+      },
+      "hobby": {
+        "ja": "お気に入りの器でおやつを食べる",
+        "zh": "用最喜歡的陶碗吃點心"
+      },
+      "saying": {
+        "ja": "お茶にしよう。",
+        "zh": "來喝茶吧。"
+      }
+    }
   },
   {
     "id": "jp-23-nagoya",
@@ -13,7 +27,21 @@
     "label": "愛知縣・名古屋市",
     "ja": "愛知県・名古屋市",
     "mask": "silhouettes/jp-23-nagoya.svg",
-    "portrait": "animal-collection/portraits/jp-23-nagoya.webp"
+    "portrait": "animal-collection/portraits/jp-23-nagoya.webp",
+    "profile": {
+      "name": {
+        "ja": "きんしっぽ",
+        "zh": "金尾"
+      },
+      "hobby": {
+        "ja": "水しぶきで虹をつくる",
+        "zh": "用水花玩出彩虹"
+      },
+      "saying": {
+        "ja": "せーの！",
+        "zh": "預備，一起來！"
+      }
+    }
   },
   {
     "id": "jp-23-nagoya-nishio",
@@ -21,7 +49,21 @@
     "label": "愛知縣・名古屋市 × 西尾市",
     "ja": "愛知県・名古屋市 × 西尾市",
     "mask": "silhouettes/jp-23-nagoya-nishio.svg",
-    "portrait": "animal-collection/portraits/jp-23-nagoya-nishio.webp"
+    "portrait": "animal-collection/portraits/jp-23-nagoya-nishio.webp",
+    "profile": {
+      "name": {
+        "ja": "まちゃまる",
+        "zh": "抹茶丸"
+      },
+      "hobby": {
+        "ja": "泡の形を眺める",
+        "zh": "觀察抹茶泡沫的形狀"
+      },
+      "saying": {
+        "ja": "ひと息つこう。",
+        "zh": "歇口氣吧。"
+      }
+    }
   },
   {
     "id": "jp-01-obihiro",
@@ -29,7 +71,21 @@
     "label": "北海道・帯廣市・十勝",
     "ja": "北海道・帯広市・十勝",
     "mask": "silhouettes/jp-01-obihiro.svg",
-    "portrait": "animal-collection/portraits/jp-01-obihiro.webp"
+    "portrait": "animal-collection/portraits/jp-01-obihiro.webp",
+    "profile": {
+      "name": {
+        "ja": "みるり",
+        "zh": "奶栗"
+      },
+      "hobby": {
+        "ja": "温かいマグで手をあたためる",
+        "zh": "捧著熱杯子暖暖手"
+      },
+      "saying": {
+        "ja": "あったかいね。",
+        "zh": "好暖喔。"
+      }
+    }
   },
   {
     "id": "jp-29-nara",
@@ -37,7 +93,21 @@
     "label": "奈良縣・奈良市・奈良公園",
     "ja": "奈良県・奈良市・奈良公園",
     "mask": "silhouettes/jp-29-nara.svg",
-    "portrait": "animal-collection/portraits/jp-29-nara.webp"
+    "portrait": "animal-collection/portraits/jp-29-nara.webp",
+    "profile": {
+      "name": {
+        "ja": "せんのすけ",
+        "zh": "仙小鹿"
+      },
+      "hobby": {
+        "ja": "せんべいをきれいに重ねる",
+        "zh": "把仙貝疊得整整齊齊"
+      },
+      "saying": {
+        "ja": "半分こしよう。",
+        "zh": "我們一人一半吧。"
+      }
+    }
   },
   {
     "id": "jp-07-aizu-fukushima",
@@ -45,7 +115,21 @@
     "label": "福島縣・柳津町 × 福島市",
     "ja": "福島県・柳津町 × 福島市",
     "mask": "silhouettes/jp-07-aizu-fukushima.svg",
-    "portrait": "animal-collection/portraits/jp-07-aizu-fukushima.webp"
+    "portrait": "animal-collection/portraits/jp-07-aizu-fukushima.webp",
+    "profile": {
+      "name": {
+        "ja": "ももべえ",
+        "zh": "桃小牛"
+      },
+      "hobby": {
+        "ja": "桃の香りをかぎくらべる",
+        "zh": "比較每顆桃子的香氣"
+      },
+      "saying": {
+        "ja": "どっちが好き？",
+        "zh": "你喜歡哪一個？"
+      }
+    }
   },
   {
     "id": "jp-22-hamamatsu",
@@ -53,7 +137,21 @@
     "label": "靜岡縣・濱松市・三ヶ日",
     "ja": "静岡県・浜松市・三ヶ日",
     "mask": "silhouettes/jp-22-hamamatsu.svg",
-    "portrait": "animal-collection/portraits/jp-22-hamamatsu.webp"
+    "portrait": "animal-collection/portraits/jp-22-hamamatsu.webp",
+    "profile": {
+      "name": {
+        "ja": "みかころ",
+        "zh": "橘滾滾"
+      },
+      "hobby": {
+        "ja": "かごの中で丸くなる",
+        "zh": "在籃子裡縮成一團"
+      },
+      "saying": {
+        "ja": "ここ、落ち着く。",
+        "zh": "這裡讓人好放鬆。"
+      }
+    }
   },
   {
     "id": "jp-47-kunigami",
@@ -61,7 +159,21 @@
     "label": "沖繩縣・國頭村・やんばる",
     "ja": "沖縄県・国頭村・やんばる",
     "mask": "silhouettes/jp-47-kunigami.svg",
-    "portrait": "animal-collection/portraits/jp-47-kunigami.webp"
+    "portrait": "animal-collection/portraits/jp-47-kunigami.webp",
+    "profile": {
+      "name": {
+        "ja": "きびすけ",
+        "zh": "蔗小羽"
+      },
+      "hobby": {
+        "ja": "葉っぱの音に耳を澄ます",
+        "zh": "仔細聽葉子沙沙響"
+      },
+      "saying": {
+        "ja": "何の音かな？",
+        "zh": "是什麼聲音呢？"
+      }
+    }
   },
   {
     "id": "jp-02-hirosaki",
@@ -69,7 +181,21 @@
     "label": "青森縣・弘前市",
     "ja": "青森県・弘前市",
     "mask": "silhouettes/jp-02-hirosaki.svg",
-    "portrait": "animal-collection/portraits/jp-02-hirosaki.webp"
+    "portrait": "animal-collection/portraits/jp-02-hirosaki.webp",
+    "profile": {
+      "name": {
+        "ja": "りんのすけ",
+        "zh": "蘋小狐"
+      },
+      "hobby": {
+        "ja": "りんごを色の濃い順に並べる",
+        "zh": "把蘋果按顏色深淺排好"
+      },
+      "saying": {
+        "ja": "いい香りだね。",
+        "zh": "好香喔。"
+      }
+    }
   },
   {
     "id": "jp-03-morioka",
@@ -77,7 +203,21 @@
     "label": "岩手縣・盛岡市",
     "ja": "岩手県・盛岡市",
     "mask": "silhouettes/jp-03-morioka.svg",
-    "portrait": "animal-collection/portraits/jp-03-morioka.webp"
+    "portrait": "animal-collection/portraits/jp-03-morioka.webp",
+    "profile": {
+      "name": {
+        "ja": "わんたろう",
+        "zh": "碗小熊"
+      },
+      "hobby": {
+        "ja": "小さなお椀を高く積む",
+        "zh": "把小碗一個個疊高"
+      },
+      "saying": {
+        "ja": "もう一杯！",
+        "zh": "再來一碗！"
+      }
+    }
   },
   {
     "id": "jp-04-sendai",
@@ -85,7 +225,21 @@
     "label": "宮城縣・仙台市",
     "ja": "宮城県・仙台市",
     "mask": "silhouettes/jp-04-sendai.svg",
-    "portrait": "animal-collection/portraits/jp-04-sendai.webp"
+    "portrait": "animal-collection/portraits/jp-04-sendai.webp",
+    "profile": {
+      "name": {
+        "ja": "ずんまめ",
+        "zh": "毛豆栗"
+      },
+      "hobby": {
+        "ja": "おやつにちょうどいいお皿を選ぶ",
+        "zh": "替點心挑一個大小剛好的盤子"
+      },
+      "saying": {
+        "ja": "ひと口どうぞ。",
+        "zh": "來，吃一口。"
+      }
+    }
   },
   {
     "id": "jp-05-akita",
@@ -93,7 +247,21 @@
     "label": "秋田縣・秋田市",
     "ja": "秋田県・秋田市",
     "mask": "silhouettes/jp-05-akita.svg",
-    "portrait": "animal-collection/portraits/jp-05-akita.webp"
+    "portrait": "animal-collection/portraits/jp-05-akita.webp",
+    "profile": {
+      "name": {
+        "ja": "たんぽち",
+        "zh": "米棒吉"
+      },
+      "hobby": {
+        "ja": "焼き色を見くらべる",
+        "zh": "比較哪一面烤得最金黃"
+      },
+      "saying": {
+        "ja": "こんがり焼けた！",
+        "zh": "烤得金黃金黃的！"
+      }
+    }
   },
   {
     "id": "jp-06-yamagata",
@@ -101,7 +269,21 @@
     "label": "山形縣・山形市",
     "ja": "山形県・山形市",
     "mask": "silhouettes/jp-06-yamagata.svg",
-    "portrait": "animal-collection/portraits/jp-06-yamagata.webp"
+    "portrait": "animal-collection/portraits/jp-06-yamagata.webp",
+    "profile": {
+      "name": {
+        "ja": "さくらちゅう",
+        "zh": "櫻桃啾"
+      },
+      "hobby": {
+        "ja": "軸がつながったサクランボを探す",
+        "zh": "找果梗連在一起的櫻桃"
+      },
+      "saying": {
+        "ja": "ふたつ見つけた。",
+        "zh": "找到兩顆了。"
+      }
+    }
   },
   {
     "id": "jp-08-mito",
@@ -109,7 +291,21 @@
     "label": "茨城縣・水戸市",
     "ja": "茨城県・水戸市",
     "mask": "silhouettes/jp-08-mito.svg",
-    "portrait": "animal-collection/portraits/jp-08-mito.webp"
+    "portrait": "animal-collection/portraits/jp-08-mito.webp",
+    "profile": {
+      "name": {
+        "ja": "わらぴょん",
+        "zh": "稻草蹦"
+      },
+      "hobby": {
+        "ja": "わらひもに小さな結び目をつくる",
+        "zh": "用稻草繩打小小的結"
+      },
+      "saying": {
+        "ja": "ほどけないかな？",
+        "zh": "會不會鬆開呢？"
+      }
+    }
   },
   {
     "id": "jp-15-ojiya",
@@ -117,7 +313,21 @@
     "label": "新潟縣・小千谷市",
     "ja": "新潟県・小千谷市",
     "mask": "silhouettes/jp-15-ojiya.svg",
-    "portrait": "animal-collection/portraits/jp-15-ojiya.webp"
+    "portrait": "animal-collection/portraits/jp-15-ojiya.webp",
+    "profile": {
+      "name": {
+        "ja": "にじこい",
+        "zh": "錦波"
+      },
+      "hobby": {
+        "ja": "水面に輪をつくる",
+        "zh": "在水面玩出一圈圈漣漪"
+      },
+      "saying": {
+        "ja": "波が広がった。",
+        "zh": "漣漪散開了。"
+      }
+    }
   },
   {
     "id": "jp-16-namerikawa",
@@ -125,7 +335,21 @@
     "label": "富山縣・滑川市",
     "ja": "富山県・滑川市",
     "mask": "silhouettes/jp-16-namerikawa.svg",
-    "portrait": "animal-collection/portraits/jp-16-namerikawa.webp"
+    "portrait": "animal-collection/portraits/jp-16-namerikawa.webp",
+    "profile": {
+      "name": {
+        "ja": "ほたるる",
+        "zh": "螢小魷"
+      },
+      "hobby": {
+        "ja": "暗いところで光の合図を送る",
+        "zh": "在暗處用亮光打信號"
+      },
+      "saying": {
+        "ja": "こっちだよ。",
+        "zh": "我在這裡喔。"
+      }
+    }
   },
   {
     "id": "jp-17-kanazawa",
@@ -133,7 +357,21 @@
     "label": "石川縣・金澤市",
     "ja": "石川県・金沢市",
     "mask": "silhouettes/jp-17-kanazawa.svg",
-    "portrait": "animal-collection/portraits/jp-17-kanazawa.webp"
+    "portrait": "animal-collection/portraits/jp-17-kanazawa.webp",
+    "profile": {
+      "name": {
+        "ja": "きらこ",
+        "zh": "金星點"
+      },
+      "hobby": {
+        "ja": "金色に光るものを見つける",
+        "zh": "尋找閃著金光的小東西"
+      },
+      "saying": {
+        "ja": "きらっと光った。",
+        "zh": "剛剛閃了一下。"
+      }
+    }
   },
   {
     "id": "jp-18-katsuyama",
@@ -141,7 +379,21 @@
     "label": "福井縣・勝山市",
     "ja": "福井県・勝山市",
     "mask": "silhouettes/jp-18-katsuyama.svg",
-    "portrait": "animal-collection/portraits/jp-18-katsuyama.webp"
+    "portrait": "animal-collection/portraits/jp-18-katsuyama.webp",
+    "profile": {
+      "name": {
+        "ja": "らぷたん",
+        "zh": "福小爪"
+      },
+      "hobby": {
+        "ja": "拾った石の形をノートに描く",
+        "zh": "把撿到的石頭畫在筆記本裡"
+      },
+      "saying": {
+        "ja": "何に見える？",
+        "zh": "看起來像什麼？"
+      }
+    }
   },
   {
     "id": "jp-24-toba",
@@ -149,7 +401,21 @@
     "label": "三重縣・鳥羽市",
     "ja": "三重県・鳥羽市",
     "mask": "silhouettes/jp-24-toba.svg",
-    "portrait": "animal-collection/portraits/jp-24-toba.webp"
+    "portrait": "animal-collection/portraits/jp-24-toba.webp",
+    "profile": {
+      "name": {
+        "ja": "しんじゅん",
+        "zh": "珠珠"
+      },
+      "hobby": {
+        "ja": "波が引いたあとに貝殻を探す",
+        "zh": "等浪退了再找貝殼"
+      },
+      "saying": {
+        "ja": "大事にしよう。",
+        "zh": "要好好珍惜。"
+      }
+    }
   },
   {
     "id": "jp-26-kyoto-kamigyo",
@@ -157,7 +423,21 @@
     "label": "京都府・京都市上京区・西陣",
     "ja": "京都府・京都市上京区・西陣",
     "mask": "silhouettes/jp-26-kyoto-kamigyo.svg",
-    "portrait": "animal-collection/portraits/jp-26-kyoto-kamigyo.webp"
+    "portrait": "animal-collection/portraits/jp-26-kyoto-kamigyo.webp",
+    "profile": {
+      "name": {
+        "ja": "いとまき",
+        "zh": "絲捲捲"
+      },
+      "hobby": {
+        "ja": "好きな色の糸を組み合わせる",
+        "zh": "搭配自己喜歡的線色"
+      },
+      "saying": {
+        "ja": "この色、合うね。",
+        "zh": "這個顏色很搭耶。"
+      }
+    }
   },
   {
     "id": "tottori-dune-camel",
@@ -165,7 +445,21 @@
     "label": "鳥取縣・鳥取市・鳥取砂丘",
     "ja": "鳥取県・鳥取市・鳥取砂丘",
     "mask": "silhouettes/tottori-dune-camel.svg",
-    "portrait": "animal-collection/portraits/tottori-dune-camel.webp"
+    "portrait": "animal-collection/portraits/tottori-dune-camel.webp",
+    "profile": {
+      "name": {
+        "ja": "すなもふ",
+        "zh": "沙絨"
+      },
+      "hobby": {
+        "ja": "砂の上にまっすぐな線を引く",
+        "zh": "在沙地上畫一條直線"
+      },
+      "saying": {
+        "ja": "風が気持ちいい。",
+        "zh": "風吹起來好舒服。"
+      }
+    }
   },
   {
     "id": "kurashiki-denim-weasel",
@@ -173,7 +467,21 @@
     "label": "岡山縣・倉敷市・児島",
     "ja": "岡山県・倉敷市・児島",
     "mask": "silhouettes/kurashiki-denim-weasel.svg",
-    "portrait": "animal-collection/portraits/kurashiki-denim-weasel.webp"
+    "portrait": "animal-collection/portraits/kurashiki-denim-weasel.webp",
+    "profile": {
+      "name": {
+        "ja": "でにすけ",
+        "zh": "丹寧仔"
+      },
+      "hobby": {
+        "ja": "小さなポケットを縫う",
+        "zh": "縫一個小口袋"
+      },
+      "saying": {
+        "ja": "何を入れよう？",
+        "zh": "要放什麼進去呢？"
+      }
+    }
   },
   {
     "id": "izumo-hare",
@@ -181,7 +489,21 @@
     "label": "島根縣・出雲市・出雲大社",
     "ja": "島根県・出雲市・出雲大社",
     "mask": "silhouettes/izumo-hare.svg",
-    "portrait": "animal-collection/portraits/izumo-hare.webp"
+    "portrait": "animal-collection/portraits/izumo-hare.webp",
+    "profile": {
+      "name": {
+        "ja": "しろまろ",
+        "zh": "白耳丸"
+      },
+      "hobby": {
+        "ja": "静かな道で寄り道する",
+        "zh": "沿著安靜的小路繞一繞"
+      },
+      "saying": {
+        "ja": "少し歩こうか。",
+        "zh": "要不要走一下？"
+      }
+    }
   },
   {
     "id": "beppu-steam-capybara",
@@ -189,7 +511,21 @@
     "label": "大分縣・別府市・鐵輪",
     "ja": "大分県・別府市・鉄輪",
     "mask": "silhouettes/beppu-steam-capybara.svg",
-    "portrait": "animal-collection/portraits/beppu-steam-capybara.webp"
+    "portrait": "animal-collection/portraits/beppu-steam-capybara.webp",
+    "profile": {
+      "name": {
+        "ja": "むしぽか",
+        "zh": "蒸暖暖"
+      },
+      "hobby": {
+        "ja": "せいろのふたを開けて湯気を見る",
+        "zh": "掀開蒸籠蓋看蒸氣冒出來"
+      },
+      "saying": {
+        "ja": "湯気が出てきた。",
+        "zh": "蒸氣冒出來了。"
+      }
+    }
   },
   {
     "id": "naruto-whirl-kingfisher",
@@ -197,7 +533,21 @@
     "label": "德島縣・鳴門市・鳴門海峡",
     "ja": "徳島県・鳴門市・鳴門海峡",
     "mask": "silhouettes/naruto-whirl-kingfisher.svg",
-    "portrait": "animal-collection/portraits/naruto-whirl-kingfisher.webp"
+    "portrait": "animal-collection/portraits/naruto-whirl-kingfisher.webp",
+    "profile": {
+      "name": {
+        "ja": "うずはね",
+        "zh": "渦小羽"
+      },
+      "hobby": {
+        "ja": "水の渦をじっと見つめる",
+        "zh": "盯著水面的漩渦看"
+      },
+      "saying": {
+        "ja": "目が回りそう。",
+        "zh": "看得快頭暈了。"
+      }
+    }
   },
   {
     "id": "iwakuni-lotus-snake",
@@ -205,7 +555,21 @@
     "label": "山口縣・岩國市",
     "ja": "山口県・岩国市",
     "mask": "silhouettes/iwakuni-lotus-snake.svg",
-    "portrait": "animal-collection/portraits/iwakuni-lotus-snake.webp"
+    "portrait": "animal-collection/portraits/iwakuni-lotus-snake.webp",
+    "profile": {
+      "name": {
+        "ja": "れんまる",
+        "zh": "藕圈圈"
+      },
+      "hobby": {
+        "ja": "輪切りの穴を数える",
+        "zh": "數蓮藕切片上有幾個洞"
+      },
+      "saying": {
+        "ja": "いくつあるかな？",
+        "zh": "有幾個呢？"
+      }
+    }
   },
   {
     "id": "jp-11-gyoda-tabi",
@@ -213,7 +577,21 @@
     "label": "埼玉縣・行田市",
     "ja": "埼玉県・行田市",
     "mask": "silhouettes/jp-11-gyoda-tabi.svg",
-    "portrait": "animal-collection/portraits/jp-11-gyoda-tabi.webp"
+    "portrait": "animal-collection/portraits/jp-11-gyoda-tabi.webp",
+    "profile": {
+      "name": {
+        "ja": "たびちゅう",
+        "zh": "襪小吱"
+      },
+      "hobby": {
+        "ja": "足袋の縫い目を数える",
+        "zh": "數數足袋上的針腳"
+      },
+      "saying": {
+        "ja": "左右そろった！",
+        "zh": "左右兩隻都齊了！"
+      }
+    }
   },
   {
     "id": "jp-03-hanamaki-stars",
@@ -221,7 +599,21 @@
     "label": "岩手縣・花巻市",
     "ja": "岩手県・花巻市",
     "mask": "silhouettes/jp-03-hanamaki-stars.svg",
-    "portrait": "animal-collection/portraits/jp-03-hanamaki-stars.webp"
+    "portrait": "animal-collection/portraits/jp-03-hanamaki-stars.webp",
+    "profile": {
+      "name": {
+        "ja": "ほしみみ",
+        "zh": "星耳"
+      },
+      "hobby": {
+        "ja": "星を点と線で結ぶ",
+        "zh": "把星星用點和線連起來"
+      },
+      "saying": {
+        "ja": "あの星、見える？",
+        "zh": "你看得到那顆星嗎？"
+      }
+    }
   },
   {
     "id": "jp-04-kesennuma-bonito",
@@ -229,7 +621,21 @@
     "label": "宮城縣・氣仙沼市",
     "ja": "宮城県・気仙沼市",
     "mask": "silhouettes/jp-04-kesennuma-bonito.svg",
-    "portrait": "animal-collection/portraits/jp-04-kesennuma-bonito.webp"
+    "portrait": "animal-collection/portraits/jp-04-kesennuma-bonito.webp",
+    "profile": {
+      "name": {
+        "ja": "かつおかも",
+        "zh": "鰹小鷗"
+      },
+      "hobby": {
+        "ja": "港で木箱の模様を探す",
+        "zh": "在港邊找各種木箱上的圖案"
+      },
+      "saying": {
+        "ja": "おはよう、港！",
+        "zh": "港口，早安！"
+      }
+    }
   },
   {
     "id": "jp-10-kiryu-ori",
@@ -237,7 +643,21 @@
     "label": "群馬縣・桐生市",
     "ja": "群馬県・桐生市",
     "mask": "silhouettes/jp-10-kiryu-ori.svg",
-    "portrait": "animal-collection/portraits/jp-10-kiryu-ori.webp"
+    "portrait": "animal-collection/portraits/jp-10-kiryu-ori.webp",
+    "profile": {
+      "name": {
+        "ja": "おりしか",
+        "zh": "織小鹿"
+      },
+      "hobby": {
+        "ja": "織り機で好きな縞をつくる",
+        "zh": "用織布機織出喜歡的條紋"
+      },
+      "saying": {
+        "ja": "次は青にしよう。",
+        "zh": "下一條用藍色吧。"
+      }
+    }
   },
   {
     "id": "jp-03-kuji-amber",
@@ -245,7 +665,21 @@
     "label": "岩手縣・久慈市",
     "ja": "岩手県・久慈市",
     "mask": "silhouettes/jp-03-kuji-amber.svg",
-    "portrait": "animal-collection/portraits/jp-03-kuji-amber.webp"
+    "portrait": "animal-collection/portraits/jp-03-kuji-amber.webp",
+    "profile": {
+      "name": {
+        "ja": "こはもぐ",
+        "zh": "琥珀鼴"
+      },
+      "hobby": {
+        "ja": "琥珀を光に透かす",
+        "zh": "把琥珀舉到光下看"
+      },
+      "saying": {
+        "ja": "中まで見えるよ。",
+        "zh": "連裡面都看得見喔。"
+      }
+    }
   },
   {
     "id": "jp-09-nikko-bori",
@@ -253,7 +687,21 @@
     "label": "栃木縣・日光市",
     "ja": "栃木県・日光市",
     "mask": "silhouettes/jp-09-nikko-bori.svg",
-    "portrait": "animal-collection/portraits/jp-09-nikko-bori.webp"
+    "portrait": "animal-collection/portraits/jp-09-nikko-bori.webp",
+    "profile": {
+      "name": {
+        "ja": "ほりね",
+        "zh": "雕花眠"
+      },
+      "hobby": {
+        "ja": "彫った花の模様を指でなぞる",
+        "zh": "用手指沿著雕花的紋路摸一圈"
+      },
+      "saying": {
+        "ja": "細かいところも見て。",
+        "zh": "細節也看看喔。"
+      }
+    }
   },
   {
     "id": "jp-01-otaru-float",
@@ -261,7 +709,21 @@
     "label": "北海道・小樽市",
     "ja": "北海道・小樽市",
     "mask": "silhouettes/jp-01-otaru-float.svg",
-    "portrait": "animal-collection/portraits/jp-01-otaru-float.webp"
+    "portrait": "animal-collection/portraits/jp-01-otaru-float.webp",
+    "profile": {
+      "name": {
+        "ja": "うきたま",
+        "zh": "浮球仔"
+      },
+      "hobby": {
+        "ja": "ガラス玉越しに景色を見る",
+        "zh": "透過玻璃球看風景"
+      },
+      "saying": {
+        "ja": "逆さに見えるね。",
+        "zh": "看起來是倒過來的耶。"
+      }
+    }
   },
   {
     "id": "jp-12-katori-sawara-bune",
@@ -269,7 +731,21 @@
     "label": "千葉縣・香取市・佐原",
     "ja": "千葉県・香取市・佐原",
     "mask": "silhouettes/jp-12-katori-sawara-bune.svg",
-    "portrait": "animal-collection/portraits/jp-12-katori-sawara-bune.webp"
+    "portrait": "animal-collection/portraits/jp-12-katori-sawara-bune.webp",
+    "profile": {
+      "name": {
+        "ja": "こぎっこ",
+        "zh": "划小尾"
+      },
+      "hobby": {
+        "ja": "小舟をゆっくりこぐ",
+        "zh": "慢慢划著小船"
+      },
+      "saying": {
+        "ja": "ゆっくり行こう。",
+        "zh": "我們慢慢來。"
+      }
+    }
   },
   {
     "id": "jp-05-semboku-kabazaiku",
@@ -277,7 +753,21 @@
     "label": "秋田縣・仙北市・角館",
     "ja": "秋田県・仙北市・角館",
     "mask": "silhouettes/jp-05-semboku-kabazaiku.svg",
-    "portrait": "animal-collection/portraits/jp-05-semboku-kabazaiku.webp"
+    "portrait": "animal-collection/portraits/jp-05-semboku-kabazaiku.webp",
+    "profile": {
+      "name": {
+        "ja": "ちゃかば",
+        "zh": "茶皮丸"
+      },
+      "hobby": {
+        "ja": "茶筒に入れる茶葉を選ぶ",
+        "zh": "挑要放進茶罐裡的茶葉"
+      },
+      "saying": {
+        "ja": "今日はどのお茶？",
+        "zh": "今天喝哪一種茶？"
+      }
+    }
   },
   {
     "id": "jp-04-shiogama-kamaboko",
@@ -285,7 +775,21 @@
     "label": "宮城縣・塩竈市",
     "ja": "宮城県・塩竈市",
     "mask": "silhouettes/jp-04-shiogama-kamaboko.svg",
-    "portrait": "animal-collection/portraits/jp-04-shiogama-kamaboko.webp"
+    "portrait": "animal-collection/portraits/jp-04-shiogama-kamaboko.webp",
+    "profile": {
+      "name": {
+        "ja": "ささにゃ",
+        "zh": "笹喵"
+      },
+      "hobby": {
+        "ja": "おやつをお皿の真ん中に置く",
+        "zh": "把點心擺在盤子正中央"
+      },
+      "saying": {
+        "ja": "いただきます！",
+        "zh": "我要開動囉！"
+      }
+    }
   },
   {
     "id": "jp-06-tendo-shogi",
@@ -293,7 +797,21 @@
     "label": "山形縣・天童市",
     "ja": "山形県・天童市",
     "mask": "silhouettes/jp-06-tendo-shogi.svg",
-    "portrait": "animal-collection/portraits/jp-06-tendo-shogi.webp"
+    "portrait": "animal-collection/portraits/jp-06-tendo-shogi.webp",
+    "profile": {
+      "name": {
+        "ja": "こまきち",
+        "zh": "棋小吉"
+      },
+      "hobby": {
+        "ja": "将棋の駒を並べて次の手を考える",
+        "zh": "排好將棋棋子，想想下一步"
+      },
+      "saying": {
+        "ja": "次はぼくの番。",
+        "zh": "接下來輪到我。"
+      }
+    }
   },
   {
     "id": "jp-16-toyama-glass",
@@ -301,7 +819,21 @@
     "label": "富山縣・富山市",
     "ja": "富山県・富山市",
     "mask": "silhouettes/jp-16-toyama-glass.svg",
-    "portrait": "animal-collection/portraits/jp-16-toyama-glass.webp"
+    "portrait": "animal-collection/portraits/jp-16-toyama-glass.webp",
+    "profile": {
+      "name": {
+        "ja": "まるがらす",
+        "zh": "玻璃丸"
+      },
+      "hobby": {
+        "ja": "青いガラスに光を通して遊ぶ",
+        "zh": "玩光線穿過藍玻璃的樣子"
+      },
+      "saying": {
+        "ja": "何色に見える？",
+        "zh": "看起來是什麼顏色？"
+      }
+    }
   },
   {
     "id": "jp-17-kaga-yamanaka",
@@ -309,7 +841,21 @@
     "label": "石川縣・加賀市・山中",
     "ja": "石川県・加賀市・山中",
     "mask": "silhouettes/jp-17-kaga-yamanaka.svg",
-    "portrait": "general-regional-preview/portraits/jp-17-kaga-yamanaka.webp"
+    "portrait": "general-regional-preview/portraits/jp-17-kaga-yamanaka.webp",
+    "profile": {
+      "name": {
+        "ja": "ろくさる",
+        "zh": "木輪猴"
+      },
+      "hobby": {
+        "ja": "木の器の丸い輪郭を指でたどる",
+        "zh": "用手指沿著木碗的圓邊摸一圈"
+      },
+      "saying": {
+        "ja": "つるつるだね。",
+        "zh": "摸起來好滑喔。"
+      }
+    }
   },
   {
     "id": "jp-21-mino",
@@ -317,7 +863,21 @@
     "label": "岐阜縣・美濃市",
     "ja": "岐阜県・美濃市",
     "mask": "silhouettes/jp-21-mino.svg",
-    "portrait": "general-regional-preview/portraits/jp-21-mino.webp"
+    "portrait": "general-regional-preview/portraits/jp-21-mino.webp",
+    "profile": {
+      "name": {
+        "ja": "のきすず",
+        "zh": "簷下啾"
+      },
+      "hobby": {
+        "ja": "屋根の上から町を眺める",
+        "zh": "從屋頂上看整條街"
+      },
+      "saying": {
+        "ja": "いい眺めだね。",
+        "zh": "風景真好。"
+      }
+    }
   },
   {
     "id": "jp-21-tajimi-tile",
@@ -325,7 +885,21 @@
     "label": "岐阜縣・多治見市・笠原町",
     "ja": "岐阜県・多治見市・笠原町",
     "mask": "silhouettes/jp-21-tajimi-tile.svg",
-    "portrait": "general-regional-preview/portraits/jp-21-tajimi-tile.webp"
+    "portrait": "general-regional-preview/portraits/jp-21-tajimi-tile.webp",
+    "profile": {
+      "name": {
+        "ja": "たいるん",
+        "zh": "磁磚蹦"
+      },
+      "hobby": {
+        "ja": "小さなタイルで花の模様をつくる",
+        "zh": "用小磁磚拼出花的圖案"
+      },
+      "saying": {
+        "ja": "あと一枚でできる。",
+        "zh": "再一片就拼好了。"
+      }
+    }
   },
   {
     "id": "jp-22-ito-jogasaki",
@@ -333,7 +907,21 @@
     "label": "靜岡縣・伊東市・城ヶ崎海岸",
     "ja": "静岡県・伊東市・城ヶ崎海岸",
     "mask": "silhouettes/jp-22-ito-jogasaki.svg",
-    "portrait": "general-regional-preview/portraits/jp-22-ito-jogasaki.webp"
+    "portrait": "general-regional-preview/portraits/jp-22-ito-jogasaki.webp",
+    "profile": {
+      "name": {
+        "ja": "いそひな",
+        "zh": "磯小鶇"
+      },
+      "hobby": {
+        "ja": "波を見ながら橋を渡る",
+        "zh": "一邊看浪，一邊過橋"
+      },
+      "saying": {
+        "ja": "足元に気をつけて。",
+        "zh": "小心腳下。"
+      }
+    }
   },
   {
     "id": "jp-23-okazaki-miso",
@@ -341,7 +929,21 @@
     "label": "愛知縣・岡崎市・八帖町",
     "ja": "愛知県・岡崎市・八帖町",
     "mask": "silhouettes/jp-23-okazaki-miso.svg",
-    "portrait": "general-regional-preview/portraits/jp-23-okazaki-miso.webp"
+    "portrait": "general-regional-preview/portraits/jp-23-okazaki-miso.webp",
+    "profile": {
+      "name": {
+        "ja": "みそりす",
+        "zh": "味噌栗"
+      },
+      "hobby": {
+        "ja": "丸い小石を崩さずに積む",
+        "zh": "把圓石頭疊起來，不讓它倒"
+      },
+      "saying": {
+        "ja": "そっと置こう。",
+        "zh": "輕輕放上去。"
+      }
+    }
   },
   {
     "id": "jp-25-hikone-genkyuen",
@@ -349,7 +951,21 @@
     "label": "滋賀縣・彦根市・玄宮園",
     "ja": "滋賀県・彦根市・玄宮園",
     "mask": "silhouettes/jp-25-hikone-genkyuen.svg",
-    "portrait": "general-regional-preview/portraits/jp-25-hikone-genkyuen.webp"
+    "portrait": "general-regional-preview/portraits/jp-25-hikone-genkyuen.webp",
+    "profile": {
+      "name": {
+        "ja": "にわかわせ",
+        "zh": "庭小翠"
+      },
+      "hobby": {
+        "ja": "池の向こうの木を数える",
+        "zh": "數池塘對岸有幾棵樹"
+      },
+      "saying": {
+        "ja": "あっちも見よう。",
+        "zh": "那邊也看看吧。"
+      }
+    }
   },
   {
     "id": "jp-18-sabae",
@@ -357,7 +973,21 @@
     "label": "福井縣・鯖江市",
     "ja": "福井県・鯖江市",
     "mask": "silhouettes/jp-18-sabae.svg",
-    "portrait": "general-regional-preview/portraits/jp-18-sabae.webp"
+    "portrait": "general-regional-preview/portraits/jp-18-sabae.webp",
+    "profile": {
+      "name": {
+        "ja": "めがほう",
+        "zh": "鏡小梟"
+      },
+      "hobby": {
+        "ja": "色の違う眼鏡をかけくらべる",
+        "zh": "試戴不同顏色的眼鏡"
+      },
+      "saying": {
+        "ja": "似合ってる？",
+        "zh": "我戴起來好看嗎？"
+      }
+    }
   },
   {
     "id": "jp-16-takaoka",
@@ -365,7 +995,21 @@
     "label": "富山縣・高岡市",
     "ja": "富山県・高岡市",
     "mask": "silhouettes/jp-16-takaoka.svg",
-    "portrait": "general-regional-preview/portraits/jp-16-takaoka.webp"
+    "portrait": "general-regional-preview/portraits/jp-16-takaoka.webp",
+    "profile": {
+      "name": {
+        "ja": "りんりんそ",
+        "zh": "風鈴獺"
+      },
+      "hobby": {
+        "ja": "風鈴の音を聞きくらべる",
+        "zh": "聽聽每個風鈴的聲音有什麼不同"
+      },
+      "saying": {
+        "ja": "風が来たよ。",
+        "zh": "起風囉。"
+      }
+    }
   },
   {
     "id": "jp-15-tsubame",
@@ -373,7 +1017,21 @@
     "label": "新潟縣・燕市",
     "ja": "新潟県・燕市",
     "mask": "silhouettes/jp-15-tsubame.svg",
-    "portrait": "general-regional-preview/portraits/jp-15-tsubame.webp"
+    "portrait": "general-regional-preview/portraits/jp-15-tsubame.webp",
+    "profile": {
+      "name": {
+        "ja": "すぷつば",
+        "zh": "匙小燕"
+      },
+      "hobby": {
+        "ja": "スプーンに映る顔でにらめっこする",
+        "zh": "對著湯匙裡的倒影扮鬼臉"
+      },
+      "saying": {
+        "ja": "笑っちゃった！",
+        "zh": "忍不住笑了！"
+      }
+    }
   },
   {
     "id": "jp-24-iga",
@@ -381,7 +1039,21 @@
     "label": "三重縣・伊賀市",
     "ja": "三重県・伊賀市",
     "mask": "silhouettes/jp-24-iga.svg",
-    "portrait": "general-regional-preview/portraits/jp-24-iga.webp"
+    "portrait": "general-regional-preview/portraits/jp-24-iga.webp",
+    "profile": {
+      "name": {
+        "ja": "かくやも",
+        "zh": "躲躲守宮"
+      },
+      "hobby": {
+        "ja": "誰にも見つからない隠れ場所を探す",
+        "zh": "找一個誰都找不到的藏身處"
+      },
+      "saying": {
+        "ja": "見つかっちゃった。",
+        "zh": "被發現了。"
+      }
+    }
   },
   {
     "id": "tambasasayama-kuromame-boar",
@@ -389,7 +1061,21 @@
     "label": "兵庫縣・丹波篠山市",
     "ja": "兵庫県・丹波篠山市",
     "mask": "silhouettes/tambasasayama-kuromame-boar.svg",
-    "portrait": "animal-collection/portraits/tambasasayama-kuromame-boar.webp"
+    "portrait": "animal-collection/portraits/tambasasayama-kuromame-boar.webp",
+    "profile": {
+      "name": {
+        "ja": "くろまめ坊",
+        "zh": "黑豆小野豬"
+      },
+      "hobby": {
+        "ja": "黒豆を大きさ順に分ける",
+        "zh": "把黑豆按大小分開"
+      },
+      "saying": {
+        "ja": "これが一番大きい。",
+        "zh": "這顆最大。"
+      }
+    }
   },
   {
     "id": "tokamachi-snow-ermine",
@@ -397,7 +1083,21 @@
     "label": "新潟縣・十日町市",
     "ja": "新潟県・十日町市",
     "mask": "silhouettes/tokamachi-snow-ermine.svg",
-    "portrait": "animal-collection/portraits/tokamachi-snow-ermine.webp"
+    "portrait": "animal-collection/portraits/tokamachi-snow-ermine.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆきぞう",
+        "zh": "雪球鼬"
+      },
+      "hobby": {
+        "ja": "小さな雪像に顔をつける",
+        "zh": "幫小雪像做一張臉"
+      },
+      "saying": {
+        "ja": "そろそろ完成だ。",
+        "zh": "差不多要完成囉。"
+      }
+    }
   },
   {
     "id": "jp-39-shimanto",
@@ -410,7 +1110,21 @@
       "zh": "四萬十川的沉下橋沒有欄杆，漲水時會沒入水中。這隻烏龜就趴在低低的橋面上。",
       "source": "https://www.city.shimanto.lg.jp/soshiki/13/1454.html"
     },
-    "portrait": "animal-collection/portraits/jp-39-shimanto.webp"
+    "portrait": "animal-collection/portraits/jp-39-shimanto.webp",
+    "profile": {
+      "name": {
+        "ja": "はしかめ",
+        "zh": "橋慢慢"
+      },
+      "hobby": {
+        "ja": "橋の上で川の流れを眺める",
+        "zh": "站在橋上看河水流過"
+      },
+      "saying": {
+        "ja": "ここで休もう。",
+        "zh": "在這裡休息一下吧。"
+      }
+    }
   },
   {
     "id": "kagoshima-amami-tsumugi-rabbit",
@@ -423,7 +1137,21 @@
       "zh": "奄美大島紬是當地的絲織品。泥染的深色與細緻的絣紋，成了兔子身上的外衣。",
       "source": "https://www.city.amami.lg.jp/kanko/tokusan/tsumugi.html"
     },
-    "portrait": "animal-collection/portraits/kagoshima-amami-tsumugi-rabbit.webp"
+    "portrait": "animal-collection/portraits/kagoshima-amami-tsumugi-rabbit.webp",
+    "profile": {
+      "name": {
+        "ja": "つむうさ",
+        "zh": "紬小兔"
+      },
+      "hobby": {
+        "ja": "布の細かな模様を探す",
+        "zh": "找布料上細細的花紋"
+      },
+      "saying": {
+        "ja": "よく見てみて。",
+        "zh": "你仔細看看。"
+      }
+    }
   },
   {
     "id": "jp-26-uji",
@@ -436,7 +1164,21 @@
       "zh": "宇治平等院的鳳凰堂屋頂立著傳說中的鳳凰。畫裡的小鳥以金色羽翅呼應屋頂的身影。",
       "source": "https://www.byodoin.or.jp/column/post-6/"
     },
-    "portrait": "animal-collection/portraits/jp-26-uji.webp"
+    "portrait": "animal-collection/portraits/jp-26-uji.webp",
+    "profile": {
+      "name": {
+        "ja": "ほうぴよ",
+        "zh": "鳳啾"
+      },
+      "hobby": {
+        "ja": "ぴかぴかの羽を整える",
+        "zh": "把亮亮的羽毛理整齊"
+      },
+      "saying": {
+        "ja": "準備できたよ。",
+        "zh": "我準備好了。"
+      }
+    }
   },
   {
     "id": "jp-41-karatsu",
@@ -449,7 +1191,21 @@
       "zh": "唐津宮日祭裡，魚屋町拉的是一尾紅鯛魚。這隻小雞拉著縮小版的曳山，重現祭典場景。",
       "source": "https://www.city.karatsu.lg.jp/page/5053.html"
     },
-    "portrait": "animal-collection/portraits/jp-41-karatsu.webp"
+    "portrait": "animal-collection/portraits/jp-41-karatsu.webp",
+    "profile": {
+      "name": {
+        "ja": "たいぴよ",
+        "zh": "鯛小啾"
+      },
+      "hobby": {
+        "ja": "小さな曳山をそっと引く",
+        "zh": "輕輕拉著小小的祭典花車"
+      },
+      "saying": {
+        "ja": "よいしょ、もう少し！",
+        "zh": "嘿咻，再一下下！"
+      }
+    }
   },
   {
     "id": "miyazu-sandbar-crab",
@@ -462,7 +1218,21 @@
       "zh": "松樹沿著細長沙洲生長，沙洲兩側分別是宮津灣與阿蘇海。螃蟹身後就是天橋立。",
       "source": "https://www.pref.kyoto.jp/select200/geo09.html"
     },
-    "portrait": "animal-collection/portraits/miyazu-sandbar-crab.webp"
+    "portrait": "animal-collection/portraits/miyazu-sandbar-crab.webp",
+    "profile": {
+      "name": {
+        "ja": "まつがに",
+        "zh": "松小蟹"
+      },
+      "hobby": {
+        "ja": "砂の上で松ぼっくりを転がす",
+        "zh": "在沙地上滾松果"
+      },
+      "saying": {
+        "ja": "どこまで転がる？",
+        "zh": "會滾到哪裡呢？"
+      }
+    }
   },
   {
     "id": "fukui-obama-lacquer-seal",
@@ -475,7 +1245,21 @@
       "zh": "小濱的若狹漆筷有一種做法，是把貝殼用漆覆蓋，再磨出花紋。小海豹面前就放著一雙。",
       "source": "https://www1.city.obama.fukui.jp/kanko-bunka/rekishi-bunka/dentosangyo/133.html"
     },
-    "portrait": "animal-collection/portraits/fukui-obama-lacquer-seal.webp"
+    "portrait": "animal-collection/portraits/fukui-obama-lacquer-seal.webp",
+    "profile": {
+      "name": {
+        "ja": "ぬりあざ",
+        "zh": "漆小海豹"
+      },
+      "hobby": {
+        "ja": "箸に光を当てて模様を見る",
+        "zh": "把筷子拿到光下看花紋"
+      },
+      "saying": {
+        "ja": "よく磨いたね。",
+        "zh": "磨得真亮耶。"
+      }
+    }
   },
   {
     "id": "saitama-chichibu-meisen-marmot",
@@ -488,7 +1272,21 @@
       "zh": "秩父銘仙有一種「ほぐし捺染」技法，在織布前先把圖案印在經紗上。畫裡變成了土撥鼠的頭巾。",
       "source": "https://city.chichibu.lg.jp/1457.html"
     },
-    "portrait": "animal-collection/portraits/saitama-chichibu-meisen-marmot.webp"
+    "portrait": "animal-collection/portraits/saitama-chichibu-meisen-marmot.webp",
+    "profile": {
+      "name": {
+        "ja": "めいまる",
+        "zh": "銘仙丸"
+      },
+      "hobby": {
+        "ja": "着物の柄に合う帯を選ぶ",
+        "zh": "幫和服挑一條搭配花色的腰帶"
+      },
+      "saying": {
+        "ja": "これに決めた。",
+        "zh": "就選這個。"
+      }
+    }
   },
   {
     "id": "ibaraki-kasama-ceramic-dormouse",
@@ -501,7 +1299,21 @@
       "zh": "笠間燒從日用器皿發展出工藝陶器。睡鼠抱的那只小陶壺，也借用了釉色的變化。",
       "source": "https://www.city.kasama.lg.jp/page/page002072.html"
     },
-    "portrait": "animal-collection/portraits/ibaraki-kasama-ceramic-dormouse.webp"
+    "portrait": "animal-collection/portraits/ibaraki-kasama-ceramic-dormouse.webp",
+    "profile": {
+      "name": {
+        "ja": "かさむね",
+        "zh": "笠小眠"
+      },
+      "hobby": {
+        "ja": "ろくろで小さなカップをつくる",
+        "zh": "用陶輪拉一個小杯子"
+      },
+      "saying": {
+        "ja": "形になってきた。",
+        "zh": "慢慢成形了。"
+      }
+    }
   },
   {
     "id": "oita-taketa-oka-serow",
@@ -514,7 +1326,21 @@
       "zh": "竹田的岡城遺址還留著高聳的石牆，春天可賞櫻。日本鬣羚腳下就是縮小的石垣。",
       "source": "https://okajou.jp/"
     },
-    "portrait": "animal-collection/portraits/oita-taketa-oka-serow.webp"
+    "portrait": "animal-collection/portraits/oita-taketa-oka-serow.webp",
+    "profile": {
+      "name": {
+        "ja": "いしせろ",
+        "zh": "石垣小羚"
+      },
+      "hobby": {
+        "ja": "石垣に落ちた花びらを集める",
+        "zh": "撿落在石牆邊的花瓣"
+      },
+      "saying": {
+        "ja": "春が来たね。",
+        "zh": "春天到了呢。"
+      }
+    }
   },
   {
     "id": "iwakuni-kintaikyo-cormorant",
@@ -527,7 +1353,21 @@
       "zh": "岩國錦帶橋由五段木橋連成，中間三段是拱橋。鸕鶿腳下就是這幾道弧線。",
       "source": "https://kintaikyo.iwakuni-city.net/tech/tech1.html"
     },
-    "portrait": "animal-collection/portraits/iwakuni-kintaikyo-cormorant.webp"
+    "portrait": "animal-collection/portraits/iwakuni-kintaikyo-cormorant.webp",
+    "profile": {
+      "name": {
+        "ja": "きんう",
+        "zh": "錦橋小鸕"
+      },
+      "hobby": {
+        "ja": "川面に映る橋を眺める",
+        "zh": "看河面上橋的倒影"
+      },
+      "saying": {
+        "ja": "水に映ってる。",
+        "zh": "倒映在水裡了。"
+      }
+    }
   },
   {
     "id": "obihiro-draft-pony",
@@ -540,7 +1380,21 @@
       "zh": "帶廣的輓馬競賽承襲了北海道以馬耕作的歷史。畫裡這匹小馬取材自當年的農耕馬。",
       "source": "https://www.city.obihiro.hokkaido.jp/tourism/kankouchi/1005830.html"
     },
-    "portrait": "animal-collection/portraits/obihiro-draft-pony.webp"
+    "portrait": "animal-collection/portraits/obihiro-draft-pony.webp",
+    "profile": {
+      "name": {
+        "ja": "こむぎ丸",
+        "zh": "小麥丸"
+      },
+      "hobby": {
+        "ja": "小さな荷車を引く",
+        "zh": "拉著小推車散步"
+      },
+      "saying": {
+        "ja": "よいしょ、もう一歩",
+        "zh": "嘿咻，再走一步"
+      }
+    }
   },
   {
     "id": "umaji-yuzu-fawn",
@@ -553,7 +1407,21 @@
       "zh": "高知縣馬路村把當地的日本柚子榨汁，做成飲料與調味料。小鹿被枝頭那顆柚子吸引了。",
       "source": "https://www.yuzu.or.jp/ext/company.html"
     },
-    "portrait": "animal-collection/portraits/umaji-yuzu-fawn.webp"
+    "portrait": "animal-collection/portraits/umaji-yuzu-fawn.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆずね",
+        "zh": "柚音"
+      },
+      "hobby": {
+        "ja": "ゆずの香りをかぎ比べる",
+        "zh": "比較不同柚子的香氣"
+      },
+      "saying": {
+        "ja": "いい香り",
+        "zh": "好香啊"
+      }
+    }
   },
   {
     "id": "beppu-bamboo-mouse",
@@ -566,7 +1434,21 @@
       "zh": "以前來別府泡湯的人會用到竹籃和竹製廚具。小老鼠蜷睡的竹籃，靈感就來自別府竹工藝。",
       "source": "https://www.city.beppu.oita.jp/doc/sisei/sinogaiyou/gaiyou.pdf#page=12"
     },
-    "portrait": "animal-collection/portraits/beppu-bamboo-mouse.webp"
+    "portrait": "animal-collection/portraits/beppu-bamboo-mouse.webp",
+    "profile": {
+      "name": {
+        "ja": "あみすけ",
+        "zh": "小編"
+      },
+      "hobby": {
+        "ja": "かごのふちを編む",
+        "zh": "編籃子的邊緣"
+      },
+      "saying": {
+        "ja": "きつすぎず、ゆるすぎず",
+        "zh": "不太緊，也不太鬆"
+      }
+    }
   },
   {
     "id": "jp-42-nagasaki-shinchi",
@@ -579,7 +1461,21 @@
       "zh": "春節時，長崎新地中華街旁的湊公園和附近街道會掛起燈籠。蝙蝠抱著的紅燈籠，就取材自這場燈會。",
       "source": "https://www.city.nagasaki.lg.jp/page/2744.html"
     },
-    "portrait": "animal-collection/portraits/jp-42-nagasaki-shinchi.webp"
+    "portrait": "animal-collection/portraits/jp-42-nagasaki-shinchi.webp",
+    "profile": {
+      "name": {
+        "ja": "あかり羽",
+        "zh": "燈羽"
+      },
+      "hobby": {
+        "ja": "日が落ちたら灯りを数える",
+        "zh": "天黑後數數有幾盞燈"
+      },
+      "saying": {
+        "ja": "あかりをつけよう",
+        "zh": "把燈點亮吧"
+      }
+    }
   },
   {
     "id": "jp-01-hakodate-tram",
@@ -592,7 +1488,21 @@
       "zh": "函館的路面電車在十字街分岔，分別開往谷地頭和函館船塢前。這隻北海獅就從函館市電的車窗探出頭。",
       "source": "https://www.city.hakodate.hokkaido.jp/docs/2014012101042/file_contents/line_2025.pdf#page=1"
     },
-    "portrait": "animal-collection/portraits/jp-01-hakodate-tram.webp"
+    "portrait": "animal-collection/portraits/jp-01-hakodate-tram.webp",
+    "profile": {
+      "name": {
+        "ja": "べいベル",
+        "zh": "港鈴"
+      },
+      "hobby": {
+        "ja": "電車のベルをまねる",
+        "zh": "模仿路面電車的鈴聲"
+      },
+      "saying": {
+        "ja": "次、降ります",
+        "zh": "下一站下車"
+      }
+    }
   },
   {
     "id": "jp-12-narita-omotesando",
@@ -605,7 +1515,21 @@
       "zh": "通往成田山新勝寺的表參道上，有不少店家供應當地名物鰻魚。麻雀手裡捧的就是這道料理。",
       "source": "https://www.city.narita.chiba.jp/content/000177370.pdf#page=1"
     },
-    "portrait": "animal-collection/portraits/jp-12-narita-omotesando.webp"
+    "portrait": "animal-collection/portraits/jp-12-narita-omotesando.webp",
+    "profile": {
+      "name": {
+        "ja": "まちチュン",
+        "zh": "街啾"
+      },
+      "hobby": {
+        "ja": "坂道の店先をのぞく",
+        "zh": "沿著坡道看看店門口"
+      },
+      "saying": {
+        "ja": "もうすぐ着くよ",
+        "zh": "就快到了"
+      }
+    }
   },
   {
     "id": "aridagawa-budo-sansho-frog",
@@ -618,7 +1542,21 @@
       "zh": "有田川町發源的葡萄山椒果粒大、香氣濃，結實時像一串葡萄。青蛙身旁就有一枝葡萄山椒。",
       "source": "https://www.town.aridagawa.lg.jp/material/files/group/17/gurume_torippu_genkou2.pdf#page=16"
     },
-    "portrait": "animal-collection/portraits/aridagawa-budo-sansho-frog.webp"
+    "portrait": "animal-collection/portraits/aridagawa-budo-sansho-frog.webp",
+    "profile": {
+      "name": {
+        "ja": "ぴり助",
+        "zh": "小麻"
+      },
+      "hobby": {
+        "ja": "山椒色のビーズを並べる",
+        "zh": "排列山椒色的小珠子"
+      },
+      "saying": {
+        "ja": "少しで十分",
+        "zh": "一點點就夠了"
+      }
+    }
   },
   {
     "id": "yokosuka-rose-beetle",
@@ -631,7 +1569,21 @@
       "zh": "橫須賀的韋爾尼公園面向港口，法式花壇種著玫瑰。這隻花金龜就鑽進了園中玫瑰的花瓣裡。",
       "source": "https://www.city.yokosuka.kanagawa.jp/5560/sisetu/fc00000056.html"
     },
-    "portrait": "animal-collection/portraits/yokosuka-rose-beetle.webp"
+    "portrait": "animal-collection/portraits/yokosuka-rose-beetle.webp",
+    "profile": {
+      "name": {
+        "ja": "ばらポン",
+        "zh": "玫碰碰"
+      },
+      "hobby": {
+        "ja": "花びらの形をスケッチする",
+        "zh": "把花瓣的形狀畫下來"
+      },
+      "saying": {
+        "ja": "今日、咲いたよ",
+        "zh": "今天開花了"
+      }
+    }
   },
   {
     "id": "choshi-inubo-gull",
@@ -644,7 +1596,21 @@
       "zh": "白色的犬吠埼燈塔立在面向太平洋的崖上，至今仍為船隻指引方向。這隻海鷗就蹲在燈塔下方。",
       "source": "https://www.kaiho.mlit.go.jp/03kanku/choshi/page_aton/aton_inubosaki.html"
     },
-    "portrait": "animal-collection/portraits/choshi-inubo-gull.webp"
+    "portrait": "animal-collection/portraits/choshi-inubo-gull.webp",
+    "profile": {
+      "name": {
+        "ja": "いぬぼし",
+        "zh": "岬星"
+      },
+      "hobby": {
+        "ja": "海の向こうの船を数える",
+        "zh": "數遠方海面上的船"
+      },
+      "saying": {
+        "ja": "灯りが見えた",
+        "zh": "看到燈了"
+      }
+    }
   },
   {
     "id": "sakai-chusen-weasel",
@@ -657,7 +1623,21 @@
       "zh": "把染料注入布料、染出花紋的「注染」，是在堺市傳承下來的技法。這張注染手巾成了小鼬鼠的床。",
       "source": "https://www.city.sakai.lg.jp/kanko/sakai/keisho/dentosangyo/yukata_tenugui.html"
     },
-    "portrait": "animal-collection/portraits/sakai-chusen-weasel.webp"
+    "portrait": "animal-collection/portraits/sakai-chusen-weasel.webp",
+    "profile": {
+      "name": {
+        "ja": "そめ吉",
+        "zh": "染吉"
+      },
+      "hobby": {
+        "ja": "布に波の模様を描く",
+        "zh": "在布上畫波浪圖案"
+      },
+      "saying": {
+        "ja": "色がにじむね",
+        "zh": "顏色暈開了呢"
+      }
+    }
   },
   {
     "id": "shiroishi-umen-ferret",
@@ -670,7 +1650,21 @@
       "zh": "白石溫麵（うーめん）製作時不加油，麵條只有約九公分。雪貂面前這碗，就是白石的名物。",
       "source": "https://www.city.shiroishi.miyagi.jp/soshiki/40/28398.html"
     },
-    "portrait": "animal-collection/portraits/shiroishi-umen-ferret.webp"
+    "portrait": "animal-collection/portraits/shiroishi-umen-ferret.webp",
+    "profile": {
+      "name": {
+        "ja": "うーた",
+        "zh": "小溫"
+      },
+      "hobby": {
+        "ja": "短い麺をお箸でつまむ",
+        "zh": "用筷子夾短短的麵條"
+      },
+      "saying": {
+        "ja": "つるっといこう",
+        "zh": "咻一下就吃完"
+      }
+    }
   },
   {
     "id": "jp-46-kagoshima",
@@ -683,7 +1677,21 @@
       "zh": "櫻島栽培已久的櫻島蘿蔔又大又圓。放在小野豬旁邊，更能看出它有多大。",
       "source": "https://www.pref.kagoshima.jp/ag06/sangyo-rodo/nogyo/nosanbutu/dentou/sakura.html"
     },
-    "portrait": "animal-collection/portraits/jp-46-kagoshima.webp"
+    "portrait": "animal-collection/portraits/jp-46-kagoshima.webp",
+    "profile": {
+      "name": {
+        "ja": "だいごろ",
+        "zh": "大滾"
+      },
+      "hobby": {
+        "ja": "丸い野菜の重さを量る",
+        "zh": "秤圓滾滾的蔬菜"
+      },
+      "saying": {
+        "ja": "持ってみて",
+        "zh": "你拿拿看"
+      }
+    }
   },
   {
     "id": "jp-43-kumamoto",
@@ -696,7 +1704,21 @@
       "zh": "熊本鄉土料理「芥末蓮藕」是把芥末味噌填進蓮藕孔洞，再裹衣油炸。倉鼠抱著的蓮藕切片，也看得見一圈小孔。",
       "source": "https://www.city.kumamoto.jp/higashi/kiji00339169/index.html"
     },
-    "portrait": "animal-collection/portraits/jp-43-kumamoto.webp"
+    "portrait": "animal-collection/portraits/jp-43-kumamoto.webp",
+    "profile": {
+      "name": {
+        "ja": "からしん",
+        "zh": "小芥"
+      },
+      "hobby": {
+        "ja": "からし蓮根の輪切りを並べる",
+        "zh": "把芥末蓮藕切片排整齊"
+      },
+      "saying": {
+        "ja": "きれいに並べよう",
+        "zh": "排整齊吧"
+      }
+    }
   },
   {
     "id": "jp-13-taito",
@@ -709,7 +1731,21 @@
       "zh": "台東區合羽橋流傳著河童幫忙疏通水道的故事。這隻河童頭頂一只碗，把地方傳說與道具街的餐具特色放在一起。",
       "source": "https://t-navi.city.taito.lg.jp/spot/1244"
     },
-    "portrait": "animal-collection/portraits/jp-13-taito.webp"
+    "portrait": "animal-collection/portraits/jp-13-taito.webp",
+    "profile": {
+      "name": {
+        "ja": "さらカッパ",
+        "zh": "盤吉"
+      },
+      "hobby": {
+        "ja": "器を大きさ順に重ねる",
+        "zh": "按大小把碗盤疊起來"
+      },
+      "saying": {
+        "ja": "ぴったり重なった",
+        "zh": "剛好疊在一起"
+      }
+    }
   },
   {
     "id": "jp-09-utsunomiya",
@@ -722,7 +1758,21 @@
       "zh": "在宇都宮，除了煎餃，也吃得到水餃和炸餃。倉鼠面前這一盤是煎得金黃的煎餃。",
       "source": "https://www.city.utsunomiya.lg.jp/citypromotion/1007188.html"
     },
-    "portrait": "animal-collection/portraits/jp-09-utsunomiya.webp"
+    "portrait": "animal-collection/portraits/jp-09-utsunomiya.webp",
+    "profile": {
+      "name": {
+        "ja": "ぎょまめ",
+        "zh": "餃豆"
+      },
+      "hobby": {
+        "ja": "餃子のひだを折る",
+        "zh": "捏水餃皮的摺子"
+      },
+      "saying": {
+        "ja": "こんがり焼けた",
+        "zh": "煎得金黃了"
+      }
+    }
   },
   {
     "id": "jp-10-takasaki",
@@ -735,7 +1785,21 @@
       "zh": "高崎達磨的眉毛象徵鶴，鬍鬚象徵龜。貓咪抱著的紅色達磨，取材自高崎的祈福擺飾。",
       "source": "https://www.city.takasaki.gunma.jp/site/sightseeing/3052.html"
     },
-    "portrait": "animal-collection/portraits/jp-10-takasaki.webp"
+    "portrait": "animal-collection/portraits/jp-10-takasaki.webp",
+    "profile": {
+      "name": {
+        "ja": "だるニャ",
+        "zh": "達摩喵"
+      },
+      "hobby": {
+        "ja": "願いを紙に一つ書く",
+        "zh": "在紙上寫下一個願望"
+      },
+      "saying": {
+        "ja": "起き上がれるよ",
+        "zh": "還能再站起來"
+      }
+    }
   },
   {
     "id": "jp-11-kawagoe",
@@ -748,7 +1812,21 @@
       "zh": "「川越芋」是川越一帶的地瓜。兔子捧著的烤地瓜，紫紅色的皮裡露出金黃色的果肉。",
       "source": "https://www.city.kawagoe.saitama.jp/kurashi/nogyo/1003193/1003197.html"
     },
-    "portrait": "animal-collection/portraits/jp-11-kawagoe.webp"
+    "portrait": "animal-collection/portraits/jp-11-kawagoe.webp",
+    "profile": {
+      "name": {
+        "ja": "いもはね",
+        "zh": "薯跳"
+      },
+      "hobby": {
+        "ja": "焼きいもを半分こする",
+        "zh": "把烤地瓜分成兩半"
+      },
+      "saying": {
+        "ja": "熱いから気をつけて",
+        "zh": "很燙，小心喔"
+      }
+    }
   },
   {
     "id": "jp-12-funabashi",
@@ -761,7 +1839,21 @@
       "zh": "船橋的梨子吃起來爽脆多汁。這隻鴨子正小心抱著一顆梨子。",
       "source": "https://www.city.funabashi.lg.jp/funabashistyle/jp/001/p042360.html"
     },
-    "portrait": "animal-collection/portraits/jp-12-funabashi.webp"
+    "portrait": "animal-collection/portraits/jp-12-funabashi.webp",
+    "profile": {
+      "name": {
+        "ja": "なしカモ",
+        "zh": "梨鴨"
+      },
+      "hobby": {
+        "ja": "梨を薄く切って並べる",
+        "zh": "把梨子切成薄片排好"
+      },
+      "saying": {
+        "ja": "しゃきっとしてる",
+        "zh": "吃起來脆脆的"
+      }
+    }
   },
   {
     "id": "jp-19-koshu-katsunuma",
@@ -774,7 +1866,21 @@
       "zh": "勝沼留下了種葡萄和釀酒的工具。睡鼠在籃子裡睡著了，身旁是一串串葡萄。",
       "source": "https://www.city.koshu.yamanashi.jp/docs/2024090500040/"
     },
-    "portrait": "animal-collection/portraits/jp-19-koshu-katsunuma.webp"
+    "portrait": "animal-collection/portraits/jp-19-koshu-katsunuma.webp",
+    "profile": {
+      "name": {
+        "ja": "ぶどうねむ",
+        "zh": "葡萄眠"
+      },
+      "hobby": {
+        "ja": "籠のそばで昼寝する",
+        "zh": "在籃子旁睡午覺"
+      },
+      "saying": {
+        "ja": "あと五分だけ",
+        "zh": "再五分鐘就好"
+      }
+    }
   },
   {
     "id": "jp-21-gifu-nagara",
@@ -787,7 +1893,21 @@
       "zh": "長良川的鵜飼漁法會用篝火照亮河面，由鵜匠操控繫在鸕鶿身上的繩子。圖中鳥兒身旁的燈，讓人想起夜裡的捕魚場景。",
       "source": "https://www.city.gifu.lg.jp/kankoubunka/bunkazai/1013873/1013874.html"
     },
-    "portrait": "animal-collection/portraits/jp-21-gifu-nagara.webp"
+    "portrait": "animal-collection/portraits/jp-21-gifu-nagara.webp",
+    "profile": {
+      "name": {
+        "ja": "ともし",
+        "zh": "小燈"
+      },
+      "hobby": {
+        "ja": "川に映る灯りを数える",
+        "zh": "數河面上倒映的燈光"
+      },
+      "saying": {
+        "ja": "川が光ってる",
+        "zh": "河面在發光"
+      }
+    }
   },
   {
     "id": "jp-27-osaka-dotonbori",
@@ -800,7 +1920,21 @@
       "zh": "在道頓堀，除了吃章魚燒，也能體驗自己動手做。這隻章魚抱著一盤圓滾滾的章魚燒。",
       "source": "https://osaka-info.jp/spot/dotonbori-konamon-museum/"
     },
-    "portrait": "animal-collection/portraits/jp-27-osaka-dotonbori.webp"
+    "portrait": "animal-collection/portraits/jp-27-osaka-dotonbori.webp",
+    "profile": {
+      "name": {
+        "ja": "たこくる",
+        "zh": "章轉"
+      },
+      "hobby": {
+        "ja": "たこ焼きをくるっと返す",
+        "zh": "把章魚燒翻個面"
+      },
+      "saying": {
+        "ja": "もう一つ焼こう",
+        "zh": "再煎一顆吧"
+      }
+    }
   },
   {
     "id": "jp-28-himeji",
@@ -813,7 +1947,21 @@
       "zh": "姬路城因為外觀潔白，也被稱為「白鷺城」。圖中的白鷺鷥站在城堡旁，呼應這個別名。",
       "source": "https://www.city.himeji.lg.jp/kanko/0000001645.html"
     },
-    "portrait": "animal-collection/portraits/jp-28-himeji.webp"
+    "portrait": "animal-collection/portraits/jp-28-himeji.webp",
+    "profile": {
+      "name": {
+        "ja": "しらはね",
+        "zh": "白羽"
+      },
+      "hobby": {
+        "ja": "白い雲を絵に描く",
+        "zh": "把白雲畫下來"
+      },
+      "saying": {
+        "ja": "今日は空が高い",
+        "zh": "今天的天空好高"
+      }
+    }
   },
   {
     "id": "nagasaki-castella-hedgehog",
@@ -821,7 +1969,21 @@
     "label": "長崎縣・長崎市",
     "ja": "長崎県・長崎市",
     "mask": "silhouettes/nagasaki-castella-hedgehog.svg",
-    "portrait": "animal-collection/portraits/nagasaki-castella-hedgehog.webp"
+    "portrait": "animal-collection/portraits/nagasaki-castella-hedgehog.webp",
+    "profile": {
+      "name": {
+        "ja": "かすてん",
+        "zh": "卡斯甜"
+      },
+      "hobby": {
+        "ja": "カステラの端を切り分ける",
+        "zh": "把蜂蜜蛋糕的邊邊切來分"
+      },
+      "saying": {
+        "ja": "端っこが好き",
+        "zh": "我喜歡吃邊邊"
+      }
+    }
   },
   {
     "id": "imabari-towel-seal",
@@ -829,7 +1991,21 @@
     "label": "愛媛縣・今治市",
     "ja": "愛媛県・今治市",
     "mask": "silhouettes/imabari-towel-seal.svg",
-    "portrait": "animal-collection/portraits/imabari-towel-seal.webp"
+    "portrait": "animal-collection/portraits/imabari-towel-seal.webp",
+    "profile": {
+      "name": {
+        "ja": "ふわりん",
+        "zh": "柔柔"
+      },
+      "hobby": {
+        "ja": "タオルを角までそろえて畳む",
+        "zh": "把毛巾的角對準再摺好"
+      },
+      "saying": {
+        "ja": "ふわふわだね",
+        "zh": "軟綿綿的耶"
+      }
+    }
   },
   {
     "id": "kochi-tataki-gull",
@@ -837,7 +2013,21 @@
     "label": "高知縣・高知市",
     "ja": "高知県・高知市",
     "mask": "silhouettes/kochi-tataki-gull.svg",
-    "portrait": "animal-collection/portraits/kochi-tataki-gull.webp"
+    "portrait": "animal-collection/portraits/kochi-tataki-gull.webp",
+    "profile": {
+      "name": {
+        "ja": "たたき風",
+        "zh": "炙風"
+      },
+      "hobby": {
+        "ja": "魚を盛る皿を選ぶ",
+        "zh": "挑一個盛魚的盤子"
+      },
+      "saying": {
+        "ja": "薬味をのせよう",
+        "zh": "加點佐料吧"
+      }
+    }
   },
   {
     "id": "arita-porcelain-fox",
@@ -845,7 +2035,21 @@
     "label": "佐賀縣・西松浦郡有田町",
     "ja": "佐賀県・西松浦郡有田町",
     "mask": "silhouettes/arita-porcelain-fox.svg",
-    "portrait": "animal-collection/portraits/arita-porcelain-fox.webp"
+    "portrait": "animal-collection/portraits/arita-porcelain-fox.webp",
+    "profile": {
+      "name": {
+        "ja": "あおぎつね",
+        "zh": "青釉狐"
+      },
+      "hobby": {
+        "ja": "器に青い線を引く",
+        "zh": "在瓷器上畫藍線"
+      },
+      "saying": {
+        "ja": "線はのびのび",
+        "zh": "線條放開來畫"
+      }
+    }
   },
   {
     "id": "jp-14-yokohama",
@@ -853,7 +2057,21 @@
     "label": "神奈川縣・横濱市中区・赤レンガ倉庫",
     "ja": "神奈川県・横浜市中区・赤レンガ倉庫",
     "mask": "silhouettes/jp-14-yokohama.svg",
-    "portrait": "animal-collection/portraits/jp-14-yokohama.webp"
+    "portrait": "animal-collection/portraits/jp-14-yokohama.webp",
+    "profile": {
+      "name": {
+        "ja": "れんが便",
+        "zh": "紅磚鷗"
+      },
+      "hobby": {
+        "ja": "荷札に港の絵を描く",
+        "zh": "在行李吊牌上畫港口"
+      },
+      "saying": {
+        "ja": "お届けに来たよ",
+        "zh": "我來送東西了"
+      }
+    }
   },
   {
     "id": "jp-20-matsumoto",
@@ -861,7 +2079,21 @@
     "label": "長野縣・松本市",
     "ja": "長野県・松本市",
     "mask": "silhouettes/jp-20-matsumoto.svg",
-    "portrait": "animal-collection/portraits/jp-20-matsumoto.webp"
+    "portrait": "animal-collection/portraits/jp-20-matsumoto.webp",
+    "profile": {
+      "name": {
+        "ja": "まりもも",
+        "zh": "毬桃"
+      },
+      "hobby": {
+        "ja": "手まりの糸色を選ぶ",
+        "zh": "替手鞠挑絲線的顏色"
+      },
+      "saying": {
+        "ja": "どの色にする？",
+        "zh": "你想用哪個顏色？"
+      }
+    }
   },
   {
     "id": "jp-30-tanabe",
@@ -869,7 +2101,21 @@
     "label": "和歌山縣・田邊市",
     "ja": "和歌山県・田辺市",
     "mask": "silhouettes/jp-30-tanabe.svg",
-    "portrait": "animal-collection/portraits/jp-30-tanabe.webp"
+    "portrait": "animal-collection/portraits/jp-30-tanabe.webp",
+    "profile": {
+      "name": {
+        "ja": "うめしずく",
+        "zh": "梅滴"
+      },
+      "hobby": {
+        "ja": "梅の絵を瓶のラベルに描く",
+        "zh": "在罐子標籤上畫梅子"
+      },
+      "saying": {
+        "ja": "すっぱくて好き",
+        "zh": "酸酸的，我喜歡"
+      }
+    }
   },
   {
     "id": "jp-45-nichinan-cedar",
@@ -877,7 +2123,21 @@
     "label": "宮崎縣・日南市・飫肥",
     "ja": "宮崎県・日南市・飫肥",
     "mask": "silhouettes/jp-45-nichinan-cedar.svg",
-    "portrait": "animal-collection/portraits/jp-45-nichinan-cedar.webp"
+    "portrait": "animal-collection/portraits/jp-45-nichinan-cedar.webp",
+    "profile": {
+      "name": {
+        "ja": "すぎニャ",
+        "zh": "杉喵"
+      },
+      "hobby": {
+        "ja": "木目の模様を眺める",
+        "zh": "看木頭的紋路"
+      },
+      "saying": {
+        "ja": "木の匂いがする",
+        "zh": "聞得到木頭香"
+      }
+    }
   },
   {
     "id": "jp-40-hakata-ningyo",
@@ -885,7 +2145,21 @@
     "label": "福岡縣・福岡市・博多",
     "ja": "福岡県・福岡市・博多",
     "mask": "silhouettes/jp-40-hakata-ningyo.svg",
-    "portrait": "animal-collection/portraits/jp-40-hakata-ningyo.webp"
+    "portrait": "animal-collection/portraits/jp-40-hakata-ningyo.webp",
+    "profile": {
+      "name": {
+        "ja": "えつけ",
+        "zh": "彩筆"
+      },
+      "hobby": {
+        "ja": "細い筆でほっぺに色を足す",
+        "zh": "用細筆替人偶的臉頰上色"
+      },
+      "saying": {
+        "ja": "ちょっと色を足そう",
+        "zh": "再加一點顏色"
+      }
+    }
   },
   {
     "id": "takehara-lemon-lop",
@@ -893,7 +2167,21 @@
     "label": "廣島縣・竹原市・大久野島",
     "ja": "広島県・竹原市・大久野島",
     "mask": "silhouettes/takehara-lemon-lop.svg",
-    "portrait": "animal-collection/portraits/takehara-lemon-lop.webp"
+    "portrait": "animal-collection/portraits/takehara-lemon-lop.webp",
+    "profile": {
+      "name": {
+        "ja": "れもぴょん",
+        "zh": "檸跳"
+      },
+      "hobby": {
+        "ja": "レモンの輪切りを描く",
+        "zh": "畫切成圓片的檸檬"
+      },
+      "saying": {
+        "ja": "いい色になった",
+        "zh": "顏色變好看了"
+      }
+    }
   },
   {
     "id": "takamatsu-udon-shiba",
@@ -901,7 +2189,21 @@
     "label": "香川縣・高松市",
     "ja": "香川県・高松市",
     "mask": "silhouettes/takamatsu-udon-shiba.svg",
-    "portrait": "animal-collection/portraits/takamatsu-udon-shiba.webp"
+    "portrait": "animal-collection/portraits/takamatsu-udon-shiba.webp",
+    "profile": {
+      "name": {
+        "ja": "うどしば",
+        "zh": "烏龍柴"
+      },
+      "hobby": {
+        "ja": "麺をするっとすすってみる",
+        "zh": "吸溜一口烏龍麵"
+      },
+      "saying": {
+        "ja": "おつゆも飲む？",
+        "zh": "湯也要喝嗎？"
+      }
+    }
   },
   {
     "id": "jp-13-sumida",
@@ -909,7 +2211,21 @@
     "label": "東京都・墨田区",
     "ja": "東京都・墨田区",
     "mask": "silhouettes/jp-13-sumida.svg",
-    "portrait": "animal-collection/portraits/jp-13-sumida.webp"
+    "portrait": "animal-collection/portraits/jp-13-sumida.webp",
+    "profile": {
+      "name": {
+        "ja": "きりきら",
+        "zh": "切光蝠"
+      },
+      "hobby": {
+        "ja": "ガラスに映る光を追う",
+        "zh": "追著玻璃反射的光跑"
+      },
+      "saying": {
+        "ja": "光がはねた",
+        "zh": "光跳了一下"
+      }
+    }
   },
   {
     "id": "jp-28-toyooka",
@@ -917,7 +2233,21 @@
     "label": "兵庫縣・豐岡市",
     "ja": "兵庫県・豊岡市",
     "mask": "silhouettes/jp-28-toyooka.svg",
-    "portrait": "animal-collection/portraits/jp-28-toyooka.webp"
+    "portrait": "animal-collection/portraits/jp-28-toyooka.webp",
+    "profile": {
+      "name": {
+        "ja": "こめつる",
+        "zh": "米翼"
+      },
+      "hobby": {
+        "ja": "田んぼに映る空を見る",
+        "zh": "看水田倒映的天空"
+      },
+      "saying": {
+        "ja": "そっと歩こう",
+        "zh": "輕輕走吧"
+      }
+    }
   },
   {
     "id": "jp-02-hachinohe",
@@ -925,7 +2255,21 @@
     "label": "青森縣・八戸市",
     "ja": "青森県・八戸市",
     "mask": "silhouettes/jp-02-hachinohe.svg",
-    "portrait": "animal-collection/portraits/jp-02-hachinohe.webp"
+    "portrait": "animal-collection/portraits/jp-02-hachinohe.webp",
+    "profile": {
+      "name": {
+        "ja": "せんペン",
+        "zh": "餅企鵝"
+      },
+      "hobby": {
+        "ja": "小さなせんべいを割る",
+        "zh": "把小煎餅掰開"
+      },
+      "saying": {
+        "ja": "いい音がした",
+        "zh": "聲音真好聽"
+      }
+    }
   },
   {
     "id": "jp-18-echizen",
@@ -933,7 +2277,21 @@
     "label": "福井縣・越前市",
     "ja": "福井県・越前市",
     "mask": "silhouettes/jp-18-echizen.svg",
-    "portrait": "animal-collection/portraits/jp-18-echizen.webp"
+    "portrait": "animal-collection/portraits/jp-18-echizen.webp",
+    "profile": {
+      "name": {
+        "ja": "かみもぐ",
+        "zh": "紙鼴"
+      },
+      "hobby": {
+        "ja": "和紙を丸くちぎる",
+        "zh": "把和紙撕成圓形"
+      },
+      "saying": {
+        "ja": "手でちぎれるよ",
+        "zh": "用手就能撕開"
+      }
+    }
   },
   {
     "id": "jp-01-kushiro",
@@ -941,7 +2299,21 @@
     "label": "北海道・釧路市",
     "ja": "北海道・釧路市",
     "mask": "silhouettes/jp-01-kushiro.svg",
-    "portrait": "animal-collection/portraits/jp-01-kushiro.webp"
+    "portrait": "animal-collection/portraits/jp-01-kushiro.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆうイト",
+        "zh": "夕游"
+      },
+      "hobby": {
+        "ja": "水面の輪を数える",
+        "zh": "數水面上的圈圈"
+      },
+      "saying": {
+        "ja": "波が広がるね",
+        "zh": "漣漪散開了"
+      }
+    }
   },
   {
     "id": "amakusa-wild-dolphin",
@@ -949,7 +2321,21 @@
     "label": "熊本縣・天草市・五和町二江",
     "ja": "熊本県・天草市・五和町二江",
     "mask": "silhouettes/amakusa-wild-dolphin.svg",
-    "portrait": "animal-collection/portraits/amakusa-wild-dolphin.webp"
+    "portrait": "animal-collection/portraits/amakusa-wild-dolphin.webp",
+    "profile": {
+      "name": {
+        "ja": "なみイル",
+        "zh": "浪豚"
+      },
+      "hobby": {
+        "ja": "波の向こうへ跳ぶ",
+        "zh": "跳過浪頭"
+      },
+      "saying": {
+        "ja": "次はもっと高く",
+        "zh": "下一次跳更高"
+      }
+    }
   },
   {
     "id": "bizen-lamp-dormouse",
@@ -957,7 +2343,21 @@
     "label": "岡山縣・備前市・伊部",
     "ja": "岡山県・備前市・伊部",
     "mask": "silhouettes/bizen-lamp-dormouse.svg",
-    "portrait": "animal-collection/portraits/bizen-lamp-dormouse.webp"
+    "portrait": "animal-collection/portraits/bizen-lamp-dormouse.webp",
+    "profile": {
+      "name": {
+        "ja": "つちねむ",
+        "zh": "土眠鼠"
+      },
+      "hobby": {
+        "ja": "土色の小皿を集める",
+        "zh": "收集陶土色的小碟子"
+      },
+      "saying": {
+        "ja": "同じ色はないね",
+        "zh": "每個顏色都不一樣"
+      }
+    }
   },
   {
     "id": "iriomote-mangrove-cat",
@@ -965,7 +2365,21 @@
     "label": "沖繩縣・八重山郡竹富町・西表島",
     "ja": "沖縄県・八重山郡竹富町・西表島",
     "mask": "silhouettes/iriomote-mangrove-cat.svg",
-    "portrait": "animal-collection/portraits/iriomote-mangrove-cat.webp"
+    "portrait": "animal-collection/portraits/iriomote-mangrove-cat.webp",
+    "profile": {
+      "name": {
+        "ja": "しおネコ",
+        "zh": "潮貓"
+      },
+      "hobby": {
+        "ja": "干潮のあとに足跡を探す",
+        "zh": "退潮後找地上的腳印"
+      },
+      "saying": {
+        "ja": "だれが通った？",
+        "zh": "誰走過這裡？"
+      }
+    }
   },
   {
     "id": "kurayoshi-kasuri-otter",
@@ -973,7 +2387,21 @@
     "label": "鳥取縣・倉吉市",
     "ja": "鳥取県・倉吉市",
     "mask": "silhouettes/kurayoshi-kasuri-otter.svg",
-    "portrait": "animal-collection/portraits/kurayoshi-kasuri-otter.webp"
+    "portrait": "animal-collection/portraits/kurayoshi-kasuri-otter.webp",
+    "profile": {
+      "name": {
+        "ja": "かすり川",
+        "zh": "絣川"
+      },
+      "hobby": {
+        "ja": "布の小さな模様をなぞる",
+        "zh": "用指尖描布上的小花紋"
+      },
+      "saying": {
+        "ja": "ここ、よく見て",
+        "zh": "仔細看這裡"
+      }
+    }
   },
   {
     "id": "matsue-wagashi-mouse",
@@ -981,7 +2409,21 @@
     "label": "島根縣・松江市",
     "ja": "島根県・松江市",
     "mask": "silhouettes/matsue-wagashi-mouse.svg",
-    "portrait": "animal-collection/portraits/matsue-wagashi-mouse.webp"
+    "portrait": "animal-collection/portraits/matsue-wagashi-mouse.webp",
+    "profile": {
+      "name": {
+        "ja": "わかくさ",
+        "zh": "嫩草"
+      },
+      "hobby": {
+        "ja": "お茶菓子を一口ずつ味わう",
+        "zh": "一小口一小口吃茶點"
+      },
+      "saying": {
+        "ja": "お茶もどうぞ",
+        "zh": "也請喝點茶"
+      }
+    }
   },
   {
     "id": "hagi-yaki-badger",
@@ -989,7 +2431,21 @@
     "label": "山口縣・萩市",
     "ja": "山口県・萩市",
     "mask": "silhouettes/hagi-yaki-badger.svg",
-    "portrait": "animal-collection/portraits/hagi-yaki-badger.webp"
+    "portrait": "animal-collection/portraits/hagi-yaki-badger.webp",
+    "profile": {
+      "name": {
+        "ja": "はぎ茶",
+        "zh": "萩茶"
+      },
+      "hobby": {
+        "ja": "湯呑みを両手で温める",
+        "zh": "用雙手捧著茶杯取暖"
+      },
+      "saying": {
+        "ja": "手があったかい",
+        "zh": "手變暖了"
+      }
+    }
   },
   {
     "id": "kure-harbor-gull",
@@ -997,7 +2453,21 @@
     "label": "廣島縣・呉市",
     "ja": "広島県・呉市",
     "mask": "silhouettes/kure-harbor-gull.svg",
-    "portrait": "animal-collection/portraits/kure-harbor-gull.webp"
+    "portrait": "animal-collection/portraits/kure-harbor-gull.webp",
+    "profile": {
+      "name": {
+        "ja": "くれロープ",
+        "zh": "港繩"
+      },
+      "hobby": {
+        "ja": "桟橋で結び目を練習する",
+        "zh": "在碼頭練習打繩結"
+      },
+      "saying": {
+        "ja": "ほどけないよ",
+        "zh": "不會鬆開喔"
+      }
+    }
   },
   {
     "id": "kurume-kasuri-flying-squirrel",
@@ -1005,7 +2475,21 @@
     "label": "福岡縣・久留米市",
     "ja": "福岡県・久留米市",
     "mask": "silhouettes/kurume-kasuri-flying-squirrel.svg",
-    "portrait": "animal-collection/portraits/kurume-kasuri-flying-squirrel.webp"
+    "portrait": "animal-collection/portraits/kurume-kasuri-flying-squirrel.webp",
+    "profile": {
+      "name": {
+        "ja": "あいとび",
+        "zh": "藍飛"
+      },
+      "hobby": {
+        "ja": "藍色のショールを広げて回る",
+        "zh": "張開靛藍披肩轉個圈"
+      },
+      "saying": {
+        "ja": "ひらっと回る",
+        "zh": "輕輕轉一圈"
+      }
+    }
   },
   {
     "id": "takachiho-gorge-salamander",
@@ -1013,7 +2497,21 @@
     "label": "宮崎縣・西臼杵郡高千穂町・三田井",
     "ja": "宮崎県・西臼杵郡高千穂町・三田井",
     "mask": "silhouettes/takachiho-gorge-salamander.svg",
-    "portrait": "animal-collection/portraits/takachiho-gorge-salamander.webp"
+    "portrait": "animal-collection/portraits/takachiho-gorge-salamander.webp",
+    "profile": {
+      "name": {
+        "ja": "たきつぶ",
+        "zh": "瀑珠"
+      },
+      "hobby": {
+        "ja": "水しぶきの絵を描く",
+        "zh": "畫下濺起來的水珠"
+      },
+      "saying": {
+        "ja": "しぶきが飛んだ",
+        "zh": "水花濺起來了"
+      }
+    }
   },
   {
     "id": "uwajima-pearl-otter",
@@ -1021,7 +2519,21 @@
     "label": "愛媛縣・宇和島市",
     "ja": "愛媛県・宇和島市",
     "mask": "silhouettes/uwajima-pearl-otter.svg",
-    "portrait": "animal-collection/portraits/uwajima-pearl-otter.webp"
+    "portrait": "animal-collection/portraits/uwajima-pearl-otter.webp",
+    "profile": {
+      "name": {
+        "ja": "たまラッコ",
+        "zh": "珠獺"
+      },
+      "hobby": {
+        "ja": "貝を一枚ずつ並べる",
+        "zh": "一片一片排貝殼"
+      },
+      "saying": {
+        "ja": "大事に持ってね",
+        "zh": "要小心拿喔"
+      }
+    }
   },
   {
     "id": "yakushima-cedar-macaque",
@@ -1029,7 +2541,21 @@
     "label": "鹿児島縣・熊毛郡屋久島町",
     "ja": "鹿児島県・熊毛郡屋久島町",
     "mask": "silhouettes/yakushima-cedar-macaque.svg",
-    "portrait": "animal-collection/portraits/yakushima-cedar-macaque.webp"
+    "portrait": "animal-collection/portraits/yakushima-cedar-macaque.webp",
+    "profile": {
+      "name": {
+        "ja": "こけ太",
+        "zh": "苔太"
+      },
+      "hobby": {
+        "ja": "木の根の間をよじ登る",
+        "zh": "從樹根間往上爬"
+      },
+      "saying": {
+        "ja": "ここまで来たよ",
+        "zh": "我爬到這裡了"
+      }
+    }
   },
   {
     "id": "iiyama-uchiyama-owl",
@@ -1037,7 +2563,21 @@
     "label": "長野縣・飯山市",
     "ja": "長野県・飯山市",
     "mask": "silhouettes/iiyama-uchiyama-owl.svg",
-    "portrait": "animal-collection/portraits/iiyama-uchiyama-owl.webp"
+    "portrait": "animal-collection/portraits/iiyama-uchiyama-owl.webp",
+    "profile": {
+      "name": {
+        "ja": "かみあかり",
+        "zh": "紙燈"
+      },
+      "hobby": {
+        "ja": "紙越しの光を眺める",
+        "zh": "看透過紙的光"
+      },
+      "saying": {
+        "ja": "まぶしくないね",
+        "zh": "光線不刺眼呢"
+      }
+    }
   },
   {
     "id": "izumo-shussai-marten",
@@ -1045,7 +2585,21 @@
     "label": "島根縣・出雲市・斐川町",
     "ja": "島根県・出雲市・斐川町",
     "mask": "silhouettes/izumo-shussai-marten.svg",
-    "portrait": "animal-collection/portraits/izumo-shussai-marten.webp"
+    "portrait": "animal-collection/portraits/izumo-shussai-marten.webp",
+    "profile": {
+      "name": {
+        "ja": "うつわテン",
+        "zh": "器貂"
+      },
+      "hobby": {
+        "ja": "食卓に小皿を並べる",
+        "zh": "在桌上排好小碟子"
+      },
+      "saying": {
+        "ja": "これも使おう",
+        "zh": "這個也用上吧"
+      }
+    }
   },
   {
     "id": "kuroishi-komise-chipmunk",
@@ -1053,7 +2607,21 @@
     "label": "青森縣・黒石市",
     "ja": "青森県・黒石市",
     "mask": "silhouettes/kuroishi-komise-chipmunk.svg",
-    "portrait": "animal-collection/portraits/kuroishi-komise-chipmunk.webp"
+    "portrait": "animal-collection/portraits/kuroishi-komise-chipmunk.webp",
+    "profile": {
+      "name": {
+        "ja": "こみせチップ",
+        "zh": "廊栗"
+      },
+      "hobby": {
+        "ja": "屋根のある道を歩く",
+        "zh": "沿著有屋簷的街道散步"
+      },
+      "saying": {
+        "ja": "雨でも行けるよ",
+        "zh": "下雨也能去喔"
+      }
+    }
   },
   {
     "id": "hokuto-sunflower-bumblebee",
@@ -1061,7 +2629,21 @@
     "label": "山梨縣・北杜市・明野",
     "ja": "山梨県・北杜市・明野",
     "mask": "silhouettes/hokuto-sunflower-bumblebee.svg",
-    "portrait": "animal-collection/portraits/hokuto-sunflower-bumblebee.webp"
+    "portrait": "animal-collection/portraits/hokuto-sunflower-bumblebee.webp",
+    "profile": {
+      "name": {
+        "ja": "ひまぶん",
+        "zh": "向葵蜂"
+      },
+      "hobby": {
+        "ja": "ひまわりを一輪ずつ描く",
+        "zh": "一朵一朵畫向日葵"
+      },
+      "saying": {
+        "ja": "こっちを向いてる",
+        "zh": "它朝這邊呢"
+      }
+    }
   },
   {
     "id": "kakegawa-shoebill",
@@ -1069,7 +2651,21 @@
     "label": "靜岡縣・掛川市",
     "ja": "静岡県・掛川市",
     "mask": "silhouettes/kakegawa-shoebill.svg",
-    "portrait": "animal-collection/portraits/kakegawa-shoebill.webp"
+    "portrait": "animal-collection/portraits/kakegawa-shoebill.webp",
+    "profile": {
+      "name": {
+        "ja": "すいじろ",
+        "zh": "睡蓮郎"
+      },
+      "hobby": {
+        "ja": "池のふちでじっと待つ",
+        "zh": "在池邊靜靜等候"
+      },
+      "saying": {
+        "ja": "あわてなくていい",
+        "zh": "不用急"
+      }
+    }
   },
   {
     "id": "arao-manda-mole",
@@ -1077,7 +2673,21 @@
     "label": "熊本縣・荒尾市",
     "ja": "熊本県・荒尾市",
     "mask": "silhouettes/arao-manda-mole.svg",
-    "portrait": "animal-collection/portraits/arao-manda-mole.webp"
+    "portrait": "animal-collection/portraits/arao-manda-mole.webp",
+    "profile": {
+      "name": {
+        "ja": "れんがもぐ",
+        "zh": "磚鼴"
+      },
+      "hobby": {
+        "ja": "れんがの模様を紙に写す",
+        "zh": "把磚牆花紋畫到紙上"
+      },
+      "saying": {
+        "ja": "何段あるかな",
+        "zh": "有幾層呢？"
+      }
+    }
   },
   {
     "id": "shodoshima-olive-lamb",
@@ -1085,7 +2695,21 @@
     "label": "香川縣・小豆郡小豆島町",
     "ja": "香川県・小豆郡小豆島町",
     "mask": "silhouettes/shodoshima-olive-lamb.svg",
-    "portrait": "animal-collection/portraits/shodoshima-olive-lamb.webp"
+    "portrait": "animal-collection/portraits/shodoshima-olive-lamb.webp",
+    "profile": {
+      "name": {
+        "ja": "おりつぶ",
+        "zh": "橄欖粒"
+      },
+      "hobby": {
+        "ja": "オリーブの枝をスケッチする",
+        "zh": "速寫橄欖枝"
+      },
+      "saying": {
+        "ja": "葉っぱが細いね",
+        "zh": "葉子好細呢"
+      }
+    }
   },
   {
     "id": "kumano-shichiri-turtle",
@@ -1093,7 +2717,21 @@
     "label": "三重縣・熊野市",
     "ja": "三重県・熊野市",
     "mask": "silhouettes/kumano-shichiri-turtle.svg",
-    "portrait": "animal-collection/portraits/kumano-shichiri-turtle.webp"
+    "portrait": "animal-collection/portraits/kumano-shichiri-turtle.webp",
+    "profile": {
+      "name": {
+        "ja": "ころカメ",
+        "zh": "滾石龜"
+      },
+      "hobby": {
+        "ja": "丸い石を色ごとに並べる",
+        "zh": "把圓石頭按顏色排好"
+      },
+      "saying": {
+        "ja": "丸い石、見つけた",
+        "zh": "找到一顆圓石頭"
+      }
+    }
   },
   {
     "id": "okinawa-eisa-gecko",
@@ -1101,7 +2739,21 @@
     "label": "沖繩縣・沖繩市",
     "ja": "沖縄県・沖縄市",
     "mask": "silhouettes/okinawa-eisa-gecko.svg",
-    "portrait": "animal-collection/portraits/okinawa-eisa-gecko.webp"
+    "portrait": "animal-collection/portraits/okinawa-eisa-gecko.webp",
+    "profile": {
+      "name": {
+        "ja": "エイとん",
+        "zh": "鼓冬"
+      },
+      "hobby": {
+        "ja": "小さな太鼓の音を鳴らす",
+        "zh": "敲小鼓聽聲音"
+      },
+      "saying": {
+        "ja": "音を合わせよう",
+        "zh": "一起對節拍吧"
+      }
+    }
   },
   {
     "id": "tanabe-charcoal-bat",
@@ -1109,7 +2761,21 @@
     "label": "和歌山縣・田邊市",
     "ja": "和歌山県・田辺市",
     "mask": "silhouettes/tanabe-charcoal-bat.svg",
-    "portrait": "animal-collection/portraits/tanabe-charcoal-bat.webp"
+    "portrait": "animal-collection/portraits/tanabe-charcoal-bat.webp",
+    "profile": {
+      "name": {
+        "ja": "すみ羽",
+        "zh": "炭翼"
+      },
+      "hobby": {
+        "ja": "炭の黒を絵の具で作る",
+        "zh": "調顏料配出木炭的黑色"
+      },
+      "saying": {
+        "ja": "黒にも色がある",
+        "zh": "黑色也有好多種"
+      }
+    }
   },
   {
     "id": "odate-magewappa-puppy",
@@ -1117,7 +2783,21 @@
     "label": "秋田縣・大館市",
     "ja": "秋田県・大館市",
     "mask": "silhouettes/odate-magewappa-puppy.svg",
-    "portrait": "animal-collection/portraits/odate-magewappa-puppy.webp"
+    "portrait": "animal-collection/portraits/odate-magewappa-puppy.webp",
+    "profile": {
+      "name": {
+        "ja": "まげワン",
+        "zh": "曲木汪"
+      },
+      "hobby": {
+        "ja": "お弁当箱におかずを詰める",
+        "zh": "把配菜放進便當盒"
+      },
+      "saying": {
+        "ja": "お昼が楽しみ",
+        "zh": "好期待午餐"
+      }
+    }
   },
   {
     "id": "F01",
@@ -1125,7 +2805,21 @@
     "label": "元旦",
     "ja": "元日",
     "mask": "silhouettes/F01.svg",
-    "portrait": "general-festival-preview/portraits/F01.webp"
+    "portrait": "general-festival-preview/portraits/F01.webp",
+    "profile": {
+      "name": {
+        "ja": "あさひこ",
+        "zh": "晨光"
+      },
+      "hobby": {
+        "ja": "初日の空を一枚撮る",
+        "zh": "拍下新年第一道晨光"
+      },
+      "saying": {
+        "ja": "新しい朝だ",
+        "zh": "是新的早晨"
+      }
+    }
   },
   {
     "id": "F02",
@@ -1133,7 +2827,21 @@
     "label": "元旦",
     "ja": "元日",
     "mask": "silhouettes/F02.svg",
-    "portrait": "general-festival-preview/portraits/F02.webp"
+    "portrait": "general-festival-preview/portraits/F02.webp",
+    "profile": {
+      "name": {
+        "ja": "ときばり",
+        "zh": "時針"
+      },
+      "hobby": {
+        "ja": "懐中時計のねじを巻く",
+        "zh": "幫懷錶上發條"
+      },
+      "saying": {
+        "ja": "三、二、一！",
+        "zh": "三、二、一！"
+      }
+    }
   },
   {
     "id": "F03",
@@ -1141,7 +2849,21 @@
     "label": "春節",
     "ja": "春節",
     "mask": "silhouettes/F03.svg",
-    "portrait": "general-festival-preview/portraits/F03.webp"
+    "portrait": "general-festival-preview/portraits/F03.webp",
+    "profile": {
+      "name": {
+        "ja": "ししポン",
+        "zh": "獅蓬"
+      },
+      "hobby": {
+        "ja": "太鼓に合わせて跳ねる",
+        "zh": "跟著鼓聲蹦蹦跳"
+      },
+      "saying": {
+        "ja": "もう一回跳ぶよ",
+        "zh": "我再跳一次"
+      }
+    }
   },
   {
     "id": "F04",
@@ -1149,7 +2871,21 @@
     "label": "春節",
     "ja": "春節",
     "mask": "silhouettes/F04.svg",
-    "portrait": "general-festival-preview/portraits/F04.webp"
+    "portrait": "general-festival-preview/portraits/F04.webp",
+    "profile": {
+      "name": {
+        "ja": "あかまも",
+        "zh": "紅包熊"
+      },
+      "hobby": {
+        "ja": "紅い封筒を折る",
+        "zh": "摺紅色的信封"
+      },
+      "saying": {
+        "ja": "いい年になりますように",
+        "zh": "祝你有個好年"
+      }
+    }
   },
   {
     "id": "F05",
@@ -1157,7 +2893,21 @@
     "label": "元宵節",
     "ja": "元宵節",
     "mask": "silhouettes/F05.svg",
-    "portrait": "general-festival-preview/portraits/F05.webp"
+    "portrait": "general-festival-preview/portraits/F05.webp",
+    "profile": {
+      "name": {
+        "ja": "ほたる飛",
+        "zh": "飛燈"
+      },
+      "hobby": {
+        "ja": "花灯の道を仲間と歩く",
+        "zh": "和朋友一起走過花燈街"
+      },
+      "saying": {
+        "ja": "灯りを持っていこう",
+        "zh": "提著燈出發吧"
+      }
+    }
   },
   {
     "id": "F06",
@@ -1165,7 +2915,21 @@
     "label": "兒童節",
     "ja": "こどもの日",
     "mask": "silhouettes/F06.svg",
-    "portrait": "general-festival-preview/portraits/F06.webp"
+    "portrait": "general-festival-preview/portraits/F06.webp",
+    "profile": {
+      "name": {
+        "ja": "くるヤギ",
+        "zh": "風車羊"
+      },
+      "hobby": {
+        "ja": "紙の風車を回す",
+        "zh": "轉轉紙風車"
+      },
+      "saying": {
+        "ja": "風が来たよ",
+        "zh": "風來了喔"
+      }
+    }
   },
   {
     "id": "F07",
@@ -1173,7 +2937,21 @@
     "label": "勞動節",
     "ja": "メーデー",
     "mask": "silhouettes/F07.svg",
-    "portrait": "general-festival-preview/portraits/F07.webp"
+    "portrait": "general-festival-preview/portraits/F07.webp",
+    "profile": {
+      "name": {
+        "ja": "ぬいモグ",
+        "zh": "縫鼴"
+      },
+      "hobby": {
+        "ja": "布に小さな縫い目を入れる",
+        "zh": "在布上縫一排小針腳"
+      },
+      "saying": {
+        "ja": "一針ずつでいい",
+        "zh": "一針一針來就好"
+      }
+    }
   },
   {
     "id": "F08",
@@ -1181,7 +2959,21 @@
     "label": "母親節",
     "ja": "母の日",
     "mask": "silhouettes/F08.svg",
-    "portrait": "general-festival-preview/portraits/F08.webp"
+    "portrait": "general-festival-preview/portraits/F08.webp",
+    "profile": {
+      "name": {
+        "ja": "はなパカ",
+        "zh": "花羊駝"
+      },
+      "hobby": {
+        "ja": "花束に小さなカードを添える",
+        "zh": "在花束上放張小卡片"
+      },
+      "saying": {
+        "ja": "いつも見てくれてありがとう",
+        "zh": "謝謝你一直照顧我"
+      }
+    }
   },
   {
     "id": "F09",
@@ -1189,7 +2981,21 @@
     "label": "端午節",
     "ja": "端午節",
     "mask": "silhouettes/F09.svg",
-    "portrait": "general-festival-preview/portraits/F09.webp"
+    "portrait": "general-festival-preview/portraits/F09.webp",
+    "profile": {
+      "name": {
+        "ja": "ふね亀",
+        "zh": "舟龜"
+      },
+      "hobby": {
+        "ja": "仲間と舟を漕ぐ",
+        "zh": "和朋友一起划船"
+      },
+      "saying": {
+        "ja": "せーので漕ごう",
+        "zh": "數到三，一起划"
+      }
+    }
   },
   {
     "id": "F10",
@@ -1197,7 +3003,21 @@
     "label": "端午節",
     "ja": "端午節",
     "mask": "silhouettes/F10.svg",
-    "portrait": "general-festival-preview/portraits/F10.webp"
+    "portrait": "general-festival-preview/portraits/F10.webp",
+    "profile": {
+      "name": {
+        "ja": "ちまる",
+        "zh": "粽丸"
+      },
+      "hobby": {
+        "ja": "ちまきのひもを結ぶ",
+        "zh": "替粽子綁上棉繩"
+      },
+      "saying": {
+        "ja": "ほどくのが楽しみ",
+        "zh": "好期待拆開"
+      }
+    }
   },
   {
     "id": "F11",
@@ -1205,7 +3025,21 @@
     "label": "中秋節",
     "ja": "中秋節",
     "mask": "silhouettes/F11.svg",
-    "portrait": "general-festival-preview/portraits/F11.webp"
+    "portrait": "general-festival-preview/portraits/F11.webp",
+    "profile": {
+      "name": {
+        "ja": "つきもち",
+        "zh": "月兔"
+      },
+      "hobby": {
+        "ja": "月の形を絵に描く",
+        "zh": "把月亮的形狀畫下來"
+      },
+      "saying": {
+        "ja": "今夜は丸いね",
+        "zh": "今晚的月亮好圓"
+      }
+    }
   },
   {
     "id": "F12",
@@ -1213,7 +3047,21 @@
     "label": "中秋節",
     "ja": "中秋節",
     "mask": "silhouettes/F12.svg",
-    "portrait": "general-festival-preview/portraits/F12.webp"
+    "portrait": "general-festival-preview/portraits/F12.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆえころ",
+        "zh": "月餅球"
+      },
+      "hobby": {
+        "ja": "月餅をみんなで切り分ける",
+        "zh": "切月餅跟大家分享"
+      },
+      "saying": {
+        "ja": "分けるとおいしい",
+        "zh": "一起分著吃更好吃"
+      }
+    }
   },
   {
     "id": "F13",
@@ -1221,7 +3069,21 @@
     "label": "七夕",
     "ja": "七夕",
     "mask": "silhouettes/F13.svg",
-    "portrait": "general-festival-preview/portraits/F13.webp"
+    "portrait": "general-festival-preview/portraits/F13.webp",
+    "profile": {
+      "name": {
+        "ja": "ほしはし",
+        "zh": "星橋"
+      },
+      "hobby": {
+        "ja": "星と星の間に道を引く",
+        "zh": "把星星連成一條路"
+      },
+      "saying": {
+        "ja": "会いに行こう",
+        "zh": "我們去見面吧"
+      }
+    }
   },
   {
     "id": "F14",
@@ -1229,7 +3091,21 @@
     "label": "教師節",
     "ja": "教師の日",
     "mask": "silhouettes/F14.svg",
-    "portrait": "general-festival-preview/portraits/F14.webp"
+    "portrait": "general-festival-preview/portraits/F14.webp",
+    "profile": {
+      "name": {
+        "ja": "えんぴつウー",
+        "zh": "鉛筆鴞"
+      },
+      "hobby": {
+        "ja": "ノートに小さな丸をつける",
+        "zh": "在筆記本上圈出重點"
+      },
+      "saying": {
+        "ja": "よくできたね",
+        "zh": "做得真好"
+      }
+    }
   },
   {
     "id": "F15",
@@ -1237,7 +3113,21 @@
     "label": "國慶日",
     "ja": "台湾の国慶日",
     "mask": "silhouettes/F15.svg",
-    "portrait": "general-festival-preview/portraits/F15.webp"
+    "portrait": "general-festival-preview/portraits/F15.webp",
+    "profile": {
+      "name": {
+        "ja": "いろリボ",
+        "zh": "彩帶猴"
+      },
+      "hobby": {
+        "ja": "色とりどりのリボンを振る",
+        "zh": "揮舞五顏六色的彩帶"
+      },
+      "saying": {
+        "ja": "みんなでお祝い",
+        "zh": "大家一起慶祝"
+      }
+    }
   },
   {
     "id": "F16",
@@ -1245,7 +3135,21 @@
     "label": "聖誕節",
     "ja": "クリスマス",
     "mask": "silhouettes/F16.svg",
-    "portrait": "general-festival-preview/portraits/F16.webp"
+    "portrait": "general-festival-preview/portraits/F16.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆきシール",
+        "zh": "雪星豹"
+      },
+      "hobby": {
+        "ja": "窓に星の飾りを並べる",
+        "zh": "在窗邊排好星星掛飾"
+      },
+      "saying": {
+        "ja": "冬の夜も明るいね",
+        "zh": "冬夜也能亮晶晶"
+      }
+    }
   },
   {
     "id": "A01",
@@ -1253,7 +3157,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A01.svg",
-    "portrait": "general-achievement-preview/portraits/A01.webp"
+    "portrait": "general-achievement-preview/portraits/A01.webp",
+    "profile": {
+      "name": {
+        "ja": "おはツル",
+        "zh": "招呼鶴"
+      },
+      "hobby": {
+        "ja": "一番に朝のあいさつをする",
+        "zh": "每天第一個開口打招呼"
+      },
+      "saying": {
+        "ja": "こんにちは",
+        "zh": "你好"
+      }
+    }
   },
   {
     "id": "A02",
@@ -1261,7 +3179,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A02.svg",
-    "portrait": "general-achievement-preview/portraits/A02.webp"
+    "portrait": "general-achievement-preview/portraits/A02.webp",
+    "profile": {
+      "name": {
+        "ja": "ききコン",
+        "zh": "再聽狐"
+      },
+      "hobby": {
+        "ja": "聞こえた言葉を小声で繰り返す",
+        "zh": "小聲複誦剛聽到的話"
+      },
+      "saying": {
+        "ja": "もう一度お願いします",
+        "zh": "請再說一次"
+      }
+    }
   },
   {
     "id": "A03",
@@ -1269,7 +3201,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A03.svg",
-    "portrait": "general-achievement-preview/portraits/A03.webp"
+    "portrait": "general-achievement-preview/portraits/A03.webp",
+    "profile": {
+      "name": {
+        "ja": "みちミー",
+        "zh": "地圖獴"
+      },
+      "hobby": {
+        "ja": "地図に駅の場所を印づける",
+        "zh": "在地圖上標出車站"
+      },
+      "saying": {
+        "ja": "駅はどこですか",
+        "zh": "請問車站在哪裡？"
+      }
+    }
   },
   {
     "id": "A04",
@@ -1277,7 +3223,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A04.svg",
-    "portrait": "general-achievement-preview/portraits/A04.webp"
+    "portrait": "general-achievement-preview/portraits/A04.webp",
+    "profile": {
+      "name": {
+        "ja": "ちゅうパンダ",
+        "zh": "點餐熊貓"
+      },
+      "hobby": {
+        "ja": "絵のメニューを指さして選ぶ",
+        "zh": "指著有圖片的菜單選餐點"
+      },
+      "saying": {
+        "ja": "これをください",
+        "zh": "請給我這個"
+      }
+    }
   },
   {
     "id": "A05",
@@ -1285,7 +3245,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A05.svg",
-    "portrait": "general-achievement-preview/portraits/A05.webp"
+    "portrait": "general-achievement-preview/portraits/A05.webp",
+    "profile": {
+      "name": {
+        "ja": "まねきラコ",
+        "zh": "邀約獺"
+      },
+      "hobby": {
+        "ja": "もらった招待状を箱にしまう",
+        "zh": "把收到的邀請卡放進盒裡收藏"
+      },
+      "saying": {
+        "ja": "ぜひ行きたいです",
+        "zh": "我很想去！"
+      }
+    }
   },
   {
     "id": "A06",
@@ -1293,7 +3267,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A06.svg",
-    "portrait": "general-achievement-preview/portraits/A06.webp"
+    "portrait": "general-achievement-preview/portraits/A06.webp",
+    "profile": {
+      "name": {
+        "ja": "とけヤマ",
+        "zh": "時鐘鼠"
+      },
+      "hobby": {
+        "ja": "始まる時間をメモする",
+        "zh": "把開始的時間記下來"
+      },
+      "saying": {
+        "ja": "何時からですか",
+        "zh": "幾點開始呢？"
+      }
+    }
   },
   {
     "id": "A07",
@@ -1301,7 +3289,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A07.svg",
-    "portrait": "general-achievement-preview/portraits/A07.webp"
+    "portrait": "general-achievement-preview/portraits/A07.webp",
+    "profile": {
+      "name": {
+        "ja": "おれペン",
+        "zh": "謝謝企鵝"
+      },
+      "hobby": {
+        "ja": "贈り物にお礼の札をつける",
+        "zh": "在禮物上綁一張謝卡"
+      },
+      "saying": {
+        "ja": "ありがとうございます",
+        "zh": "謝謝您"
+      }
+    }
   },
   {
     "id": "A08",
@@ -1309,7 +3311,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A08.svg",
-    "portrait": "general-achievement-preview/portraits/A08.webp"
+    "portrait": "general-achievement-preview/portraits/A08.webp",
+    "profile": {
+      "name": {
+        "ja": "よやカワ",
+        "zh": "改約獺"
+      },
+      "hobby": {
+        "ja": "予定が変わった日をカレンダーで直す",
+        "zh": "在月曆上更改行程日期"
+      },
+      "saying": {
+        "ja": "予約の日を変えたいです",
+        "zh": "我想改預約日期"
+      }
+    }
   },
   {
     "id": "A09",
@@ -1317,7 +3333,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A09.svg",
-    "portrait": "general-achievement-preview/portraits/A09.webp"
+    "portrait": "general-achievement-preview/portraits/A09.webp",
+    "profile": {
+      "name": {
+        "ja": "もしオウ",
+        "zh": "喂喂鸚鵡"
+      },
+      "hobby": {
+        "ja": "電話の取次ぎを練習する",
+        "zh": "練習接電話並幫忙轉接"
+      },
+      "saying": {
+        "ja": "もしもし",
+        "zh": "喂，您好"
+      }
+    }
   },
   {
     "id": "A10",
@@ -1325,7 +3355,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A10.svg",
-    "portrait": "general-achievement-preview/portraits/A10.webp"
+    "portrait": "general-achievement-preview/portraits/A10.webp",
+    "profile": {
+      "name": {
+        "ja": "つづきラマ",
+        "zh": "追話駝"
+      },
+      "hobby": {
+        "ja": "話の続きを質問でつなぐ",
+        "zh": "用問題接住對話"
+      },
+      "saying": {
+        "ja": "それから？",
+        "zh": "然後呢？"
+      }
+    }
   },
   {
     "id": "A11",
@@ -1333,7 +3377,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A11.svg",
-    "portrait": "general-achievement-preview/portraits/A11.webp"
+    "portrait": "general-achievement-preview/portraits/A11.webp",
+    "profile": {
+      "name": {
+        "ja": "しらツビ",
+        "zh": "字典果子狸"
+      },
+      "hobby": {
+        "ja": "知らない語を辞書で引く",
+        "zh": "查字典找不懂的詞"
+      },
+      "saying": {
+        "ja": "ちょっと調べてみます",
+        "zh": "我查查看"
+      }
+    }
   },
   {
     "id": "A12",
@@ -1341,7 +3399,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A12.svg",
-    "portrait": "general-achievement-preview/portraits/A12.webp"
+    "portrait": "general-achievement-preview/portraits/A12.webp",
+    "profile": {
+      "name": {
+        "ja": "ことリス",
+        "zh": "卡片松鼠"
+      },
+      "hobby": {
+        "ja": "覚えた言葉をカードに集める",
+        "zh": "把學過的單字做成字卡"
+      },
+      "saying": {
+        "ja": "一つ増えたよ",
+        "zh": "又多學會一個"
+      }
+    }
   },
   {
     "id": "A13",
@@ -1349,7 +3421,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A13.svg",
-    "portrait": "general-achievement-preview/portraits/A13.webp"
+    "portrait": "general-achievement-preview/portraits/A13.webp",
+    "profile": {
+      "name": {
+        "ja": "いろカメ",
+        "zh": "配色龍"
+      },
+      "hobby": {
+        "ja": "色見本を明るい順に並べる",
+        "zh": "按照明暗排序色卡"
+      },
+      "saying": {
+        "ja": "どれがみどり？",
+        "zh": "哪個是綠色？"
+      }
+    }
   },
   {
     "id": "A14",
@@ -1357,7 +3443,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A14.svg",
-    "portrait": "general-achievement-preview/portraits/A14.webp"
+    "portrait": "general-achievement-preview/portraits/A14.webp",
+    "profile": {
+      "name": {
+        "ja": "おおオカ",
+        "zh": "大小㺢㹢狓"
+      },
+      "hobby": {
+        "ja": "大小のクッションを並べる",
+        "zh": "把大抱枕和小抱枕排在一起"
+      },
+      "saying": {
+        "ja": "どっちが大きい？",
+        "zh": "哪個比較大？"
+      }
+    }
   },
   {
     "id": "A15",
@@ -1365,7 +3465,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A15.svg",
-    "portrait": "general-achievement-preview/portraits/A15.webp"
+    "portrait": "general-achievement-preview/portraits/A15.webp",
+    "profile": {
+      "name": {
+        "ja": "ラジくち",
+        "zh": "收音巨嘴"
+      },
+      "hobby": {
+        "ja": "ラジオの外来語を耳で追う",
+        "zh": "聽收音機練習抓外來語"
+      },
+      "saying": {
+        "ja": "聞いたことがある",
+        "zh": "這個我聽過"
+      }
+    }
   },
   {
     "id": "A16",
@@ -1373,7 +3487,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A16.svg",
-    "portrait": "general-achievement-preview/portraits/A16.webp"
+    "portrait": "general-achievement-preview/portraits/A16.webp",
+    "profile": {
+      "name": {
+        "ja": "ゆげアル",
+        "zh": "蒸氣犰狳"
+      },
+      "hobby": {
+        "ja": "絵カードを見て単語を当てる",
+        "zh": "看圖卡猜單字"
+      },
+      "saying": {
+        "ja": "あたたかい",
+        "zh": "暖暖的"
+      }
+    }
   },
   {
     "id": "A17",
@@ -1381,7 +3509,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A17.svg",
-    "portrait": "general-achievement-preview/portraits/A17.webp"
+    "portrait": "general-achievement-preview/portraits/A17.webp",
+    "profile": {
+      "name": {
+        "ja": "いっぽんビバ",
+        "zh": "一根河狸"
+      },
+      "hobby": {
+        "ja": "細い木を一本ずつ数える",
+        "zh": "一根一根數細木頭"
+      },
+      "saying": {
+        "ja": "一本、二本、三本",
+        "zh": "一根、兩根、三根"
+      }
+    }
   },
   {
     "id": "A18",
@@ -1389,7 +3531,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A18.svg",
-    "portrait": "general-achievement-preview/portraits/A18.webp"
+    "portrait": "general-achievement-preview/portraits/A18.webp",
+    "profile": {
+      "name": {
+        "ja": "てがみナキ",
+        "zh": "信封鼠"
+      },
+      "hobby": {
+        "ja": "封筒と小包を分けて並べる",
+        "zh": "把信封和包裹分開排好"
+      },
+      "saying": {
+        "ja": "これは手紙です",
+        "zh": "這是信"
+      }
+    }
   },
   {
     "id": "A19",
@@ -1397,7 +3553,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A19.svg",
-    "portrait": "general-achievement-preview/portraits/A19.webp"
+    "portrait": "general-achievement-preview/portraits/A19.webp",
+    "profile": {
+      "name": {
+        "ja": "りんカモ",
+        "zh": "鈴鴨"
+      },
+      "hobby": {
+        "ja": "いろいろなベルの音を聴く",
+        "zh": "聽聽看不同鈴鐺的聲音"
+      },
+      "saying": {
+        "ja": "リンリン鳴ってる",
+        "zh": "鈴鈴地響著"
+      }
+    }
   },
   {
     "id": "A20",
@@ -1405,7 +3575,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A20.svg",
-    "portrait": "general-achievement-preview/portraits/A20.webp"
+    "portrait": "general-achievement-preview/portraits/A20.webp",
+    "profile": {
+      "name": {
+        "ja": "かぎロバ",
+        "zh": "鑰匙驢"
+      },
+      "hobby": {
+        "ja": "袋の中身を触って当てる",
+        "zh": "用手摸猜袋子裡是什麼"
+      },
+      "saying": {
+        "ja": "鍵がありました",
+        "zh": "找到鑰匙了"
+      }
+    }
   },
   {
     "id": "A21",
@@ -1413,7 +3597,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A21.svg",
-    "portrait": "general-achievement-preview/portraits/A21.webp"
+    "portrait": "general-achievement-preview/portraits/A21.webp",
+    "profile": {
+      "name": {
+        "ja": "どうぞスカ",
+        "zh": "請收鼬"
+      },
+      "hobby": {
+        "ja": "きれいなハンカチを手渡す",
+        "zh": "把乾淨的手帕遞給別人"
+      },
+      "saying": {
+        "ja": "どうぞ",
+        "zh": "請收下"
+      }
+    }
   },
   {
     "id": "A22",
@@ -1421,7 +3619,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A22.svg",
-    "portrait": "general-achievement-preview/portraits/A22.webp"
+    "portrait": "general-achievement-preview/portraits/A22.webp",
+    "profile": {
+      "name": {
+        "ja": "もんヤマ",
+        "zh": "門口豪豬"
+      },
+      "hobby": {
+        "ja": "地図に行き先の矢印を描く",
+        "zh": "在地圖上畫出往目的地的箭頭"
+      },
+      "saying": {
+        "ja": "門に向かいます",
+        "zh": "我要往大門走"
+      }
+    }
   },
   {
     "id": "A23",
@@ -1429,7 +3641,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A23.svg",
-    "portrait": "general-achievement-preview/portraits/A23.webp"
+    "portrait": "general-achievement-preview/portraits/A23.webp",
+    "profile": {
+      "name": {
+        "ja": "りんごパカ",
+        "zh": "蘋果駝"
+      },
+      "hobby": {
+        "ja": "手に持ったものを日本語で言う",
+        "zh": "用日文說出手裡拿的東西"
+      },
+      "saying": {
+        "ja": "りんごを持ちます",
+        "zh": "我拿起蘋果"
+      }
+    }
   },
   {
     "id": "A24",
@@ -1437,7 +3663,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A24.svg",
-    "portrait": "general-achievement-preview/portraits/A24.webp"
+    "portrait": "general-achievement-preview/portraits/A24.webp",
+    "profile": {
+      "name": {
+        "ja": "つくえクオ",
+        "zh": "書桌袋鼠"
+      },
+      "hobby": {
+        "ja": "机に向かって文字を書く",
+        "zh": "坐在桌前練習寫字"
+      },
+      "saying": {
+        "ja": "机で書きます",
+        "zh": "我在桌上寫"
+      }
+    }
   },
   {
     "id": "A25",
@@ -1445,7 +3685,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A25.svg",
-    "portrait": "general-achievement-preview/portraits/A25.webp"
+    "portrait": "general-achievement-preview/portraits/A25.webp",
+    "profile": {
+      "name": {
+        "ja": "となりコン",
+        "zh": "旁座狐"
+      },
+      "hobby": {
+        "ja": "隣の座布団を整える",
+        "zh": "把旁邊的坐墊擺好"
+      },
+      "saying": {
+        "ja": "一緒に座りませんか",
+        "zh": "要一起坐嗎？"
+      }
+    }
   },
   {
     "id": "A26",
@@ -1453,7 +3707,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A26.svg",
-    "portrait": "general-achievement-preview/portraits/A26.webp"
+    "portrait": "general-achievement-preview/portraits/A26.webp",
+    "profile": {
+      "name": {
+        "ja": "ふたカップ",
+        "zh": "選杯象"
+      },
+      "hobby": {
+        "ja": "二つのカップを見せて好みを聞く",
+        "zh": "拿兩個杯子問對方喜歡哪個"
+      },
+      "saying": {
+        "ja": "どちらにしますか",
+        "zh": "你要選哪一個？"
+      }
+    }
   },
   {
     "id": "A27",
@@ -1461,7 +3729,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A27.svg",
-    "portrait": "general-achievement-preview/portraits/A27.webp"
+    "portrait": "general-achievement-preview/portraits/A27.webp",
+    "profile": {
+      "name": {
+        "ja": "かさモル",
+        "zh": "雨傘豚鼠"
+      },
+      "hobby": {
+        "ja": "晴れた日に傘をたたむ",
+        "zh": "放晴時把傘收起來"
+      },
+      "saying": {
+        "ja": "傘はいりません",
+        "zh": "我不需要傘"
+      }
+    }
   },
   {
     "id": "A28",
@@ -1469,7 +3751,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A28.svg",
-    "portrait": "general-achievement-preview/portraits/A28.webp"
+    "portrait": "general-achievement-preview/portraits/A28.webp",
+    "profile": {
+      "name": {
+        "ja": "つみバク",
+        "zh": "積木貘"
+      },
+      "hobby": {
+        "ja": "途中の積み木を少しずつ積む",
+        "zh": "把還沒完成的積木慢慢疊高"
+      },
+      "saying": {
+        "ja": "まだ終わっていません",
+        "zh": "還沒完成"
+      }
+    }
   },
   {
     "id": "A29",
@@ -1477,7 +3773,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A29.svg",
-    "portrait": "general-achievement-preview/portraits/A29.webp"
+    "portrait": "general-achievement-preview/portraits/A29.webp",
+    "profile": {
+      "name": {
+        "ja": "はなハネ",
+        "zh": "畫花象鼩"
+      },
+      "hobby": {
+        "ja": "花の絵を一日一枚描く",
+        "zh": "每天畫一張花"
+      },
+      "saying": {
+        "ja": "花を描くのが好きです",
+        "zh": "我喜歡畫花"
+      }
+    }
   },
   {
     "id": "A30",
@@ -1485,7 +3795,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A30.svg",
-    "portrait": "general-achievement-preview/portraits/A30.webp"
+    "portrait": "general-achievement-preview/portraits/A30.webp",
+    "profile": {
+      "name": {
+        "ja": "ふくろモン",
+        "zh": "提袋猴"
+      },
+      "hobby": {
+        "ja": "小さな手提げ袋を集める",
+        "zh": "收集小提袋"
+      },
+      "saying": {
+        "ja": "袋をください",
+        "zh": "請給我袋子"
+      }
+    }
   },
   {
     "id": "A31",
@@ -1493,7 +3817,21 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A31.svg",
-    "portrait": "general-achievement-preview/portraits/A31.webp"
+    "portrait": "general-achievement-preview/portraits/A31.webp",
+    "profile": {
+      "name": {
+        "ja": "いすパフ",
+        "zh": "搬椅海鸚"
+      },
+      "hobby": {
+        "ja": "友達と椅子を並べる",
+        "zh": "跟朋友一起排椅子"
+      },
+      "saying": {
+        "ja": "椅子を動かしてもらえますか",
+        "zh": "可以幫我挪一下椅子嗎？"
+      }
+    }
   },
   {
     "id": "A32",
@@ -1501,6 +3839,416 @@
     "label": "學習成就",
     "ja": "学習達成",
     "mask": "silhouettes/A32.svg",
-    "portrait": "general-achievement-preview/portraits/A32.webp"
+    "portrait": "general-achievement-preview/portraits/A32.webp",
+    "profile": {
+      "name": {
+        "ja": "まきチラ",
+        "zh": "捲墊龍貓"
+      },
+      "hobby": {
+        "ja": "使う前に敷物を整える",
+        "zh": "先把墊子準備好"
+      },
+      "saying": {
+        "ja": "マットを巻いておきます",
+        "zh": "我先把墊子捲起來"
+      }
+    }
+  },
+  {
+    "id": "A33",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A33.webp",
+    "profile": {
+      "name": {
+        "ja": "たなビン",
+        "zh": "層架熊狸"
+      },
+      "hobby": {
+        "ja": "お菓子の缶を棚に並べる",
+        "zh": "把餅乾罐放上架子"
+      },
+      "saying": {
+        "ja": "上にあるよ",
+        "zh": "在上面喔"
+      }
+    }
+  },
+  {
+    "id": "A34",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A34.webp",
+    "profile": {
+      "name": {
+        "ja": "てぶくオコ",
+        "zh": "手套白鼬"
+      },
+      "hobby": {
+        "ja": "落とし物を籠から探す",
+        "zh": "在籃子裡找掉的東西"
+      },
+      "saying": {
+        "ja": "見つけた！",
+        "zh": "找到了！"
+      }
+    }
+  },
+  {
+    "id": "A35",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A35.webp",
+    "profile": {
+      "name": {
+        "ja": "みずオオ",
+        "zh": "倒水大嘴"
+      },
+      "hobby": {
+        "ja": "コップに水を少しずつ注ぐ",
+        "zh": "一點一點往杯子裡倒水"
+      },
+      "saying": {
+        "ja": "水を少し入れて",
+        "zh": "加一點水"
+      }
+    }
+  },
+  {
+    "id": "A36",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A36.webp",
+    "profile": {
+      "name": {
+        "ja": "あめカバ",
+        "zh": "等雨河馬"
+      },
+      "hobby": {
+        "ja": "雨上がりに外へ出る",
+        "zh": "等雨停了才出門"
+      },
+      "saying": {
+        "ja": "雨がやむまで待とう",
+        "zh": "我們等雨停吧"
+      }
+    }
+  },
+  {
+    "id": "A37",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A37.webp",
+    "profile": {
+      "name": {
+        "ja": "おとアル",
+        "zh": "試音犰狳"
+      },
+      "hobby": {
+        "ja": "オルゴールのねじを回す",
+        "zh": "轉轉音樂盒的發條"
+      },
+      "saying": {
+        "ja": "まず、やってみる",
+        "zh": "先試試看"
+      }
+    }
+  },
+  {
+    "id": "A38",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A38.webp",
+    "profile": {
+      "name": {
+        "ja": "よみまる",
+        "zh": "念念丸"
+      },
+      "hobby": {
+        "ja": "短い文を一行ずつ読む",
+        "zh": "一行一行念短句"
+      },
+      "saying": {
+        "ja": "ゆっくり読もう",
+        "zh": "慢慢念吧"
+      }
+    }
+  },
+  {
+    "id": "A39",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A39.webp",
+    "profile": {
+      "name": {
+        "ja": "かきのこ",
+        "zh": "筆記子"
+      },
+      "hobby": {
+        "ja": "習った言葉を一つ書き残す",
+        "zh": "把學過的一個詞寫下來"
+      },
+      "saying": {
+        "ja": "ここに書こう",
+        "zh": "寫在這裡吧"
+      }
+    }
+  },
+  {
+    "id": "A40",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A40.webp",
+    "profile": {
+      "name": {
+        "ja": "せつめい",
+        "zh": "講講"
+      },
+      "hobby": {
+        "ja": "やり方を順番に話す",
+        "zh": "按順序說明做法"
+      },
+      "saying": {
+        "ja": "順番に話します",
+        "zh": "我照順序說"
+      }
+    }
+  },
+  {
+    "id": "A41",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A41.webp",
+    "profile": {
+      "name": {
+        "ja": "くらべる",
+        "zh": "比比"
+      },
+      "hobby": {
+        "ja": "似ている言葉を並べる",
+        "zh": "把相近的詞排在一起"
+      },
+      "saying": {
+        "ja": "どこが違う？",
+        "zh": "哪裡不一樣？"
+      }
+    }
+  },
+  {
+    "id": "A42",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A42.webp",
+    "profile": {
+      "name": {
+        "ja": "こんど助",
+        "zh": "下回豆"
+      },
+      "hobby": {
+        "ja": "次に練習することを決める",
+        "zh": "決定下次要練什麼"
+      },
+      "saying": {
+        "ja": "今度はこれにする",
+        "zh": "下次就選這個"
+      }
+    }
+  },
+  {
+    "id": "A43",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A43.webp",
+    "profile": {
+      "name": {
+        "ja": "たしかね",
+        "zh": "確認鈴"
+      },
+      "hobby": {
+        "ja": "聞いた日にちを復唱する",
+        "zh": "把聽到的日期重複說一次"
+      },
+      "saying": {
+        "ja": "これで合っていますか",
+        "zh": "這樣對嗎？"
+      }
+    }
+  },
+  {
+    "id": "A44",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A44.webp",
+    "profile": {
+      "name": {
+        "ja": "できたん",
+        "zh": "完成球"
+      },
+      "hobby": {
+        "ja": "できたことに小さな丸をつける",
+        "zh": "完成一件事就畫一個小圓"
+      },
+      "saying": {
+        "ja": "ここまでできた",
+        "zh": "已經做到這裡了"
+      }
+    }
+  },
+  {
+    "id": "A45",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A45.webp",
+    "profile": {
+      "name": {
+        "ja": "こえのわ",
+        "zh": "聲圈"
+      },
+      "hobby": {
+        "ja": "短いせりふを役を替えて練習する",
+        "zh": "交換角色練習短對白"
+      },
+      "saying": {
+        "ja": "次はわたしの番",
+        "zh": "下一個輪到我"
+      }
+    }
+  },
+  {
+    "id": "A46",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A46.webp",
+    "profile": {
+      "name": {
+        "ja": "たすける",
+        "zh": "幫幫"
+      },
+      "hobby": {
+        "ja": "分からないところを一緒に見る",
+        "zh": "一起看不懂的地方"
+      },
+      "saying": {
+        "ja": "一緒に考えよう",
+        "zh": "一起想想吧"
+      }
+    }
+  },
+  {
+    "id": "A47",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A47.webp",
+    "profile": {
+      "name": {
+        "ja": "ひとやす",
+        "zh": "歇歇"
+      },
+      "hobby": {
+        "ja": "練習の途中でひと息つく",
+        "zh": "練習到一半時休息一下"
+      },
+      "saying": {
+        "ja": "ひと休みしよう",
+        "zh": "休息一下吧"
+      }
+    }
+  },
+  {
+    "id": "A48",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A48.webp",
+    "profile": {
+      "name": {
+        "ja": "おさらい",
+        "zh": "複習仔"
+      },
+      "hobby": {
+        "ja": "昨日のノートを開き直す",
+        "zh": "再次翻開昨天的筆記"
+      },
+      "saying": {
+        "ja": "もう覚えてるかな",
+        "zh": "還記得嗎？"
+      }
+    }
+  },
+  {
+    "id": "A49",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A49.webp",
+    "profile": {
+      "name": {
+        "ja": "つなぎ星",
+        "zh": "接力星"
+      },
+      "hobby": {
+        "ja": "二つの短い文をつなぐ",
+        "zh": "把兩個短句接起來"
+      },
+      "saying": {
+        "ja": "それで、どうなった？",
+        "zh": "所以後來怎麼樣？"
+      }
+    }
+  },
+  {
+    "id": "A50",
+    "series": "achievement",
+    "label": "學習成就",
+    "ja": "学習達成",
+    "previewOnly": true,
+    "portrait": "general-achievement-preview/portraits/A50.webp",
+    "profile": {
+      "name": {
+        "ja": "ひとつずつ",
+        "zh": "一步步"
+      },
+      "hobby": {
+        "ja": "週の終わりに練習を振り返る",
+        "zh": "一週結束時回顧練習內容"
+      },
+      "saying": {
+        "ja": "一歩ずつ進もう",
+        "zh": "一步一步來"
+      }
+    }
   }
 ]

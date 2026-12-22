@@ -3052,7 +3052,7 @@
       ${pending?'<div class="gacha-capsule gacha-capsule-v86"><span></span></div>':''}
       </div><span class="gacha-machine-lights"><i></i><i></i></span></div>
       <div class="gacha-copy"><h3>${title}</h3><p id="toolboxModalDescription">集滿 ${coinDisplay(GACHA_COST)} 枚扭蛋幣就能抽 1 次，角色不會重複。</p><strong class="gacha-credit" data-gacha-credit>可用扭蛋幣 ${coinDisplay(collection.balance)} 枚</strong><p class="gacha-balance">累計獲得（含已使用）：<strong data-gacha-lifetime>${coinDisplay(gachaLifetimeCoins(collection))}</strong> 枚</p><p class="gacha-balance" data-gacha-balance>${animals?(collection.available?'可以抽扭蛋了！':'以學習活動累積扭蛋幣。'):gachaHomeGoal(collection)}</p>${collection.banked>collection.available?`<p>另有 ${collection.banked-collection.available} 次已保留。</p>`:''}<div class="gacha-collection-count">已收藏 ${Math.max(0,collection.unlocked.length-(pending?1:0))} / ${collection.total}</div>
-      ${pending?`<button type="button" class="button primary" data-action="${animals?'animal-reveal':'gacha-reveal'}">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><i class="ctfe-prize-beam"></i><i class="ctfe-prize-ring"></i><div class="gacha-prize-figure">${animals?`<img src="${escapeHTML(revealed.portrait)}" alt="" decoding="async">`:toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="ctfe-gacha-confetti">${Array.from({length:24},(_,i)=>{const angle=(i*137.508)*Math.PI/180;const radius=90+(i*23)%58;return `<i style="--dx:${Math.round(Math.cos(angle)*radius)}px;--dy:${Math.round(Math.sin(angle)*radius)}px;--rot:${(i%2?-1:1)*(135+(i*27)%240)}deg;--wait:${(i%7)*19}ms;--col:${['#f1b93e','#ffe49d','#45a8a0','#dd7b47','#ffe082','#6999d0'][i%6]}"></i>`;}).join('')}</span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>${animals?'抽到了新的動物！':'恭喜！獲得新工具'}</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4>${!animals&&TOOL_STUDIO[revealed.type]?`<strong class="tool-studio-name">${escapeHTML(TOOL_STUDIO[revealed.type].nick)}</strong>${studioMakerLine(revealed)}`:''}<span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p></div></div>`:''}
+      ${pending?`<button type="button" class="button primary" data-action="${animals?'animal-reveal':'gacha-reveal'}">打開扭蛋！</button>`:revealed?`<div class="gacha-prize" role="group" tabindex="-1" aria-labelledby="gachaPrizeTitle"><div class="gacha-prize-stage" aria-hidden="true"><i class="ctfe-prize-beam"></i><i class="ctfe-prize-ring"></i><div class="gacha-prize-figure">${animals?`<img src="${escapeHTML(revealed.portrait)}" alt="" decoding="async">`:toolIcon(revealed.type)}</div><span class="gacha-shell"></span><span class="ctfe-gacha-confetti">${Array.from({length:24},(_,i)=>{const angle=(i*137.508)*Math.PI/180;const radius=90+(i*23)%58;return `<i style="--dx:${Math.round(Math.cos(angle)*radius)}px;--dy:${Math.round(Math.sin(angle)*radius)}px;--rot:${(i%2?-1:1)*(135+(i*27)%240)}deg;--wait:${(i%7)*19}ms;--col:${['#f1b93e','#ffe49d','#45a8a0','#dd7b47','#ffe082','#6999d0'][i%6]}"></i>`;}).join('')}</span><span class="gacha-prize-stars"><i style="--x:9%;--y:23%;--in-x:17px;--in-y:11px"></i><i style="--x:79%;--y:13%;--in-x:-14px;--in-y:12px;--delay:.08s"></i><i style="--x:86%;--y:56%;--in-x:-16px;--in-y:-3px;--delay:.04s"></i><i style="--x:20%;--y:69%;--in-x:11px;--in-y:-12px;--delay:.12s"></i></span></div><div><strong>${animals?'抽到了新的動物！':'恭喜！獲得新工具'}</strong><h4 id="gachaPrizeTitle">${escapeHTML(revealed.nameZh)}</h4>${!animals&&TOOL_STUDIO[revealed.type]?`<strong class="tool-studio-name">${escapeHTML(TOOL_STUDIO[revealed.type].nick)}</strong>${studioMakerLine(revealed)}`:''}<span lang="ja">${escapeHTML(revealed.nameJa)}</span><p>${escapeHTML(revealed.note)}</p>${animals?animalProfileHTML(revealed.profile,true):''}</div></div>`:''}
       ${!pending?`<button class="button primary" data-action="${animals?'animal-draw':'gacha-draw'}" ${collection.available?'':'disabled'}>${done?(animals?'已集滿本系列動物':'已集滿全部工具'):collection.available?`用 ${coinDisplay(GACHA_COST)} 枚扭蛋幣抽 1 次`:collection.banked?'抽獎機會已保留':'扭蛋幣不足'}</button>`:''}
       ${done&&!pending&&!animals?'<div class="gacha-complete" role="status">🏆 日本工具收藏・全制霸紀念章</div>':''}</div></section>`;
   }
@@ -3108,6 +3108,13 @@
     state.animalRewards=next;animalPrize=row.id;renderAnimals();
     main.querySelector('.gacha-prize')?.focus({preventScroll:true});
   }
+  function animalProfileHTML(p,expanded=false){
+    if(!p||!['name','hobby','saying'].every(key=>typeof p[key]?.zh==='string'&&typeof p[key]?.ja==='string'&&p[key].zh&&p[key].ja))return '';
+    return `<details class="animal-profile-details"${expanded?' open':''}><summary>${escapeHTML(p.name.zh)}｜角色小檔案</summary><dl>${[['name','名字'],['hobby','興趣'],['saying','喜歡的一句話']].map(([key,label])=>`<dt>${label}</dt><dd>${escapeHTML(p[key].zh)}<span lang="ja">${escapeHTML(p[key].ja)}</span></dd>`).join('')}</dl></details>`;
+  }
+  function isReadOnlyAchievement(r){
+    return r?.series==='achievement'&&r.previewOnly===true&&/^A(?:3[3-9]|4[0-9]|50)$/.test(r.id)&&r.portrait==='general-achievement-preview/portraits/'+r.id+'.webp';
+  }
   function renderAnimals(fresh=false){
     const heading='<'+'header class="career-heading"><small>CTFE 日本語・收藏</small><h1>動物扭蛋與圖鑑</h1><p>練習日語累積扭蛋幣，收集日本各地的動物。</p></header>';
     const back='<button type="button" class="button secondary small" data-action="study-return">← 返回</button>';
@@ -3120,9 +3127,9 @@
           if(!Array.isArray(rows))throw Error('catalog');
           const seen=new Set();
           animalRows=rows.filter(r=>{
-            if(typeof r?.id!=='string'||!/^[a-zA-Z0-9-]{1,90}$/u.test(r.id)||seen.has(r.id)||!animalTabs.some(([key])=>r.series===key)||r.mask!=='silhouettes/'+r.id+'.svg')return false;
+            if(typeof r?.id!=='string'||!/^[a-zA-Z0-9-]{1,90}$/u.test(r.id)||seen.has(r.id)||!animalTabs.some(([key])=>r.series===key)||(r.mask!=='silhouettes/'+r.id+'.svg'&&!isReadOnlyAchievement(r)))return false;
             seen.add(r.id);return true;
-          }).map(r=>({...r,mask:'animal-collection/'+r.mask,portrait:typeof r.portrait==='string'&&/^(?:animal-collection|general-regional-preview|general-festival-preview|general-achievement-preview)\/portraits\/[a-zA-Z0-9-]+\.webp$/u.test(r.portrait)&&r.portrait.split('/').at(-1)===r.id+'.webp'?r.portrait:''}));
+          }).map(r=>({...r,mask:r.mask?'animal-collection/'+r.mask:'',portrait:typeof r.portrait==='string'&&/^(?:animal-collection|general-regional-preview|general-festival-preview|general-achievement-preview)\/portraits\/[a-zA-Z0-9-]+\.webp$/u.test(r.portrait)&&r.portrait.split('/').at(-1)===r.id+'.webp'?r.portrait:''}));
           if(viewState.route.name==='animals')renderAnimals();
         }).catch(()=>{
           animalLoading=null;
@@ -3142,7 +3149,7 @@
     const cards=items.slice(animalPage*24,(animalPage+1)*24).map(row=>{
       const opened=row.series==='regional'&&s.unlocked.includes(row.id)&&s.reveal!==row.id&&row.portrait;
       const txt=opened?'已收藏':row.series!=='regional'?'圖鑑預覽・不在抽獎池':row.portrait?'尚未抽中':'角色準備中';
-      return `<li><img width="150" height="150" loading="lazy" decoding="async" src="${escapeHTML(opened?row.portrait:row.mask)}" alt=""><strong>${escapeHTML(row.label)}</strong><small lang="ja">${escapeHTML(row.ja||'')}</small><small>${txt}</small></li>`;
+      return `<li><img width="150" height="150" loading="lazy" decoding="async" src="${escapeHTML((opened||row.series!=='regional')&&row.portrait?row.portrait:row.mask)}" alt=""><strong>${escapeHTML(row.label)}</strong><small lang="ja">${escapeHTML(row.ja||'')}</small>${opened||row.series!=='regional'?animalProfileHTML(row.profile):''}<small>${txt}</small></li>`;
     }).join('');
     main.innerHTML=`<div class="page animal-gacha-page">${back}${heading}
       ${animalAllowed()&&regional.length?gachaHTML(c,prize?{...prize,nameZh:prize.label,nameJa:prize.ja,note:'加入你的動物圖鑑。'}:null,fresh,true):
