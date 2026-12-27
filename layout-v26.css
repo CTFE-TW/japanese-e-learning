@@ -1196,3 +1196,8 @@ body[data-mini-study] .ctfe-study-shelf{display:none!important}
 .ctfe-route-return .button{min-height:44px;padding-inline:12px;color:#18483e;background:#fffef9;border:1px solid #8fac9d}
 .ctfe-route-return-end{padding-block:6px 20px}
 .ctfe-route-return[hidden],body:is([data-study-shelf],[data-mini-study]) .ctfe-route-return{display:none!important}
+
+/* V264: permanent mascot above the capsule; the actual draw remains unrevealed. */
+.animal-gacha-page .animal-gacha-mascot{position:absolute;z-index:2;left:50%;top:18%;width:54%;height:52%;object-fit:contain;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 4px 6px #19312675)}
+.animal-gacha-page .animal-gacha-series{margin-block:24px 36px}
+.animal-gacha-page .animal-gacha-series h3{scroll-margin-top:110px;margin-bottom:12px}
