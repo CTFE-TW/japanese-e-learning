@@ -1208,3 +1208,12 @@ body[data-mini-study] .ctfe-study-shelf{display:none!important}
 .animal-gacha-page #ctfeLatestAnimalTitle{scroll-margin-top:clamp(110px,25vw,150px)}
 .animal-gacha-page .ctfe-latest-animal .ctfe-latest-tool-art img{display:block;width:100%;height:auto;max-width:180px;margin:auto;object-fit:contain}
 .animal-gacha-page .animal-gacha-grid .locked img{opacity:.8}
+
+@media(max-width:630px){
+ .animal-gacha-page{padding-bottom:calc(4.25rem + env(safe-area-inset-bottom,0px))}
+ .animal-gacha-page .ctfe-latest-animal .ctfe-latest-tool-art{overflow:hidden}
+ .animal-gacha-page .ctfe-latest-animal .ctfe-latest-tool-art img{width:100%;max-width:none}
+ .animal-gacha-page .gacha-stage-v86.is-prize .gacha-prize-stage{height:auto;min-height:0;max-height:none;aspect-ratio:1.04}
+ .animal-gacha-page .gacha-stage-v86.is-prize .gacha-prize-figure{width:92%;padding-block:0}
+ .animal-gacha-page .gacha-stage-v86.is-prize .gacha-prize-figure img{inline-size:100%;height:auto;max-block-size:none;object-fit:contain}
+}
