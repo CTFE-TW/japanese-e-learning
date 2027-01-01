@@ -5056,13 +5056,13 @@
     };
     element.addEventListener('kana-read-row-audio',event=>{
       const {text,focus}=event.detail||{};
-      if(typeof text==='string'&&/^(?:あ、い、う、え、お|ア、イ、ウ、エ、オ)$/u.test(text)&&text.split('、').includes(focus)){
+      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:、[ぁ-ゖァ-ヺ]){0,4}$/u.test(text)&&text.split('、').includes(focus)){
         playRecordedKana([text.split('、')],focus);
       }
     });
     element.addEventListener('kana-read-all-audio',event=>{
       const text=event.detail?.text;
-      if(typeof text==='string'&&/^(?:あ、い、う、え、お|ア、イ、ウ、エ、オ)$/u.test(text)){
+      if(typeof text==='string'&&/^[ぁ-ゖァ-ヺ](?:[、。][ぁ-ゖァ-ヺ]){45}$/u.test(text)){
         playRecordedKana(text.split('。').map(row=>row.split('、')));
       }
     });
